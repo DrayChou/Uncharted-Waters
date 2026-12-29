@@ -4,18 +4,13 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 666,
-    "bytes": 36278593,
+    "files": 665,
+    "bytes": 36149394,
     "reports_md": 132,
     "data_tsv": 448,
     "module_manifests": 78
   },
   "files": [
-    {
-      "path": "manifest.json",
-      "bytes": 129199,
-      "sha256": "b48864b841a081c49fe70f9afc8a98a298b8dde4f5c577300d35f86fca0a508a"
-    },
     {
       "path": "README.md",
       "bytes": 3988,

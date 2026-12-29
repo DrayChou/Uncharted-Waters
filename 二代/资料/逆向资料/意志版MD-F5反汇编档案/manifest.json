@@ -4,17 +4,22 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 657,
-    "bytes": 18917506,
+    "files": 666,
+    "bytes": 36278593,
     "reports_md": 132,
-    "data_tsv": 440,
+    "data_tsv": 448,
     "module_manifests": 78
   },
   "files": [
     {
+      "path": "manifest.json",
+      "bytes": 129199,
+      "sha256": "b48864b841a081c49fe70f9afc8a98a298b8dde4f5c577300d35f86fca0a508a"
+    },
+    {
       "path": "README.md",
-      "bytes": 3960,
-      "sha256": "0dff8ccae82afee829d26d00ad71a9d0d5d95e3186b67634fa995c3ea09b43f4"
+      "bytes": 3988,
+      "sha256": "c7715fa8e2da77fd36d1f0c82e3de3d83e2c8aa947d3283c672aefd36be27218"
     },
     {
       "path": "报告/02_MD_早期资料/报告/BizHawk动态抓取实验报告.md",
@@ -777,6 +782,11 @@
       "sha256": "ad49a5b92490a02f2e46d5ccd75788b774e187bf2c7a8511dae452d1149735ba"
     },
     {
+      "path": "数据表/01_MD_PicoDrive/main-index.tsv",
+      "bytes": 1619155,
+      "sha256": "1b28c8a61f81026b2bb4ccdb4f9aa71bf49c9248bddf1ccf2b9f088d25999e98"
+    },
+    {
       "path": "数据表/01_MD_PicoDrive/market-impact-check.tsv",
       "bytes": 851,
       "sha256": "46e0be69da645c85f8b2f4972b1cabb989343c8a7078e7f35a8b001653e31139"
@@ -1180,6 +1190,11 @@
       "path": "数据表/17_MD_城镇设施与房产/house-anchors.tsv",
       "bytes": 4426,
       "sha256": "12cbec29c52ec48b6a7b037e55c0990c33074d37d4bd7187c1ae6d4b46975a7f"
+    },
+    {
+      "path": "数据表/17_MD_城镇设施与房产/housing-cells.tsv",
+      "bytes": 885034,
+      "sha256": "c1cd8a4b5b01f5cb1676b9cc41494aa9d41793f6b93e2730edb46ac9ac2116d3"
     },
     {
       "path": "数据表/17_MD_城镇设施与房产/housing-states.tsv",
@@ -1767,6 +1782,11 @@
       "sha256": "998e1c4f6fbfd61e5ab3983e0c75b50813eb40daf69afdbc3daf65bb21e112e7"
     },
     {
+      "path": "数据表/43_MD_剧情区段与文本关联/message-links.tsv",
+      "bytes": 937906,
+      "sha256": "927f0071bebc349ea25f878512344458f5d2da6aec14dc23ddb858c2c4817af3"
+    },
+    {
       "path": "数据表/43_MD_剧情区段与文本关联/no-c8.tsv",
       "bytes": 1620,
       "sha256": "0e77387a81737a3cb271b8949be6ac62f8a698e494950c9060ed72cc72aa536d"
@@ -1805,6 +1825,11 @@
       "path": "数据表/46_MD_音序指令与音色/cursor-check.tsv",
       "bytes": 102391,
       "sha256": "c7e5c0792ee684092726ed2c4280fd4cc965cbbee3877a02e3e3cfb8c9f23c67"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/events.tsv",
+      "bytes": 1157228,
+      "sha256": "38d3f90b45bbf0383733e0f45d8a7f44c3ccdc2c8d383a33974b03bf83475309"
     },
     {
       "path": "数据表/46_MD_音序指令与音色/opcodes.tsv",
@@ -1907,6 +1932,11 @@
       "sha256": "5fbc55566f9a73e398b005a05e9fb46e73ebcf8a43681d3e781491be8addb19d"
     },
     {
+      "path": "数据表/50_MD_剧情选项与船名/all-links.tsv",
+      "bytes": 851313,
+      "sha256": "d4c6d4ba252a74c92039fecdbbbb8264cc082293bbe5a320e1eded3fa3d88701"
+    },
+    {
       "path": "数据表/50_MD_剧情选项与船名/options.tsv",
       "bytes": 2548,
       "sha256": "92a3d5f436e119c4eb9a7de244e33adaf715c6b4d79e95e71836c4c9c671fe66"
@@ -1950,6 +1980,11 @@
       "path": "数据表/51_MD_剧情变量与分支/flag-uses.tsv",
       "bytes": 73607,
       "sha256": "da42ac64cfbbeb1843ba05eeed14ff1b5072d6347c42b0444cf4ab2b49c4b0ae"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/instructions.tsv",
+      "bytes": 2789395,
+      "sha256": "be188013c9394646c50b99d8239ae2b3e7a1267001064ced0b2994f1f021379c"
     },
     {
       "path": "数据表/51_MD_剧情变量与分支/lengths.tsv",
@@ -2367,6 +2402,11 @@
       "sha256": "96d7addf471a69f2e78538ca672bd391c240b76aed89fbba47daa8edc5c08600"
     },
     {
+      "path": "数据表/67_MD_ROM地址覆盖/evidence.tsv",
+      "bytes": 2665032,
+      "sha256": "e47758c4b9bb837bdfbc75a948d5be23d55b33ecaa4fbc4b984b5bf542785992"
+    },
+    {
       "path": "数据表/67_MD_ROM地址覆盖/summary.tsv",
       "bytes": 288,
       "sha256": "8e4004d9d7c55eb27f10980876f931582cb7286dcadd9a259bbf3f5802df3c21"
@@ -2717,6 +2757,11 @@
       "sha256": "6d1cb9b1ba993be4493ced5b8c0af3824dd5074cd65ea3d04d2c024de54e9bc9"
     },
     {
+      "path": "数据表/81_MD_剩余区域拆解/code-disasm.tsv",
+      "bytes": 6327269,
+      "sha256": "7513f6be999730384fdb9aa9017262ce0f6a0adb4bde4977ddac33641edd2d64"
+    },
+    {
       "path": "数据表/81_MD_剩余区域拆解/code-regions.tsv",
       "bytes": 532,
       "sha256": "c6d00e1cb4275c4d49ce097c6951acdcaeb55638cb336ed0c7727f20cf5f7e94"
@@ -2878,8 +2923,8 @@
     },
     {
       "path": "未收录大TSV.tsv",
-      "bytes": 1159,
-      "sha256": "1e427896a33d3694f7ed3e4cf792b2ebf37a0bb328a7de4a99417a13eb4df1a3"
+      "bytes": 687,
+      "sha256": "0275e87eddd742ac0b39e09b3e1a672499e6cad64431bda9841593d33f622084"
     },
     {
       "path": "未收录统计.tsv",

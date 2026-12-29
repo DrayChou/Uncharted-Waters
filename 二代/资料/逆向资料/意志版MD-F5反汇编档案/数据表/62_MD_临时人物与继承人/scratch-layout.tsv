@@ -1,0 +1,8 @@
+﻿begin	end	bytes	role	evidence
+0x0000	0x0040	64	first two 32-byte person records used by F984C when D3=1 (two loop iterations), at +0 and +0x20	0xF984A–0xF99BE
+0x0040	0x0060	32	third 32-byte cell before fleet area; addressable by DE80C arithmetic, not filled by F984C two-record loop	0xDE80C + 0xF984C
+0x0060	0x0180	288	two 144-byte temporary fleet records at +0x60 and +0xF0	0xF9806 sets A4=FFFD20; 0xF99B6 adds 0x90 per record
+0x0180	0x0210	144	space before candidate list; not shown as filled by F984C	0xF936A saves/restores entire 0x240 buffer
+0x0210	0x0220	16	candidate IDs copied here after skipping FF001C current character; 17-byte source list has one skip when current matches	0xF9386–0xF93CA
+0x0220	0x0222	2	word 0x0201 written after participant IDs	0xF93CA
+0x0222	0x0240	30	remaining scratch area within 0x240 bytes	0xDC75A–0xDC7C0

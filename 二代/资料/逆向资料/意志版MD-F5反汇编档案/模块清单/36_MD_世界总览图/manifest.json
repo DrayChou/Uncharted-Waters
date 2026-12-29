@@ -1,0 +1,50 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "0xE8A14–0xE8B28，FF0813 bit5=0/32两套总览图，非航海地形逻辑表。0xE9158逐块原生解包，YZZL结尾。FF68C0起各地点bit4全关/全开两次显存与独立标记计算逐字节比较。all为实验状态，不是存档。",
+  "ranges": {
+    "marker-tables.bin": "0xC595E起，含两套位置及分块表",
+    "palette.bin": "0x199A0–0x19A00原始窗口"
+  },
+  "files": {
+    "0-all.4bpp": {
+      "bytes": 18080,
+      "sha256": "8892ec4741d96bdf5f5380cb78e99b5ff7a71f964ebb33c3778bbd23a03e1960"
+    },
+    "0-base.4bpp": {
+      "bytes": 18080,
+      "sha256": "1ad5b912d53e671cc4ca51eb514506c2729feb534168683ca8bcf3a5767f6f17"
+    },
+    "0-packed.bin": {
+      "bytes": 8644,
+      "sha256": "b0619d1a43d929fe8190e24ddb6a2eb5cb4dd9854d4ce50e1dc88a3ce2baf5da"
+    },
+    "32-all.4bpp": {
+      "bytes": 47808,
+      "sha256": "e9a2d48e6eee571e7861f2f51216a07550b35070603b80956f81c7b3eb397cc6"
+    },
+    "32-base.4bpp": {
+      "bytes": 47808,
+      "sha256": "def0d4380e40ad62e67ee5506aae5ef4db237f7d14fbc716a00f1720c877ad33"
+    },
+    "32-packed.bin": {
+      "bytes": 21610,
+      "sha256": "19e17187906b6f889e91feed73c37cb2f4e7730ba96e3d2ef3503cb383737883"
+    },
+    "chunks.tsv": {
+      "bytes": 3185,
+      "sha256": "2e97635ce4ec3ceeb634d530ad096fdbb48e789b2ff3447ea0aab620a5a060bf"
+    },
+    "marker-tables.bin": {
+      "bytes": 939,
+      "sha256": "4ef0a84adbe007e781d7ea2484011459e78b3b0edff647b353bac94ec6b6533e"
+    },
+    "markers.tsv": {
+      "bytes": 12323,
+      "sha256": "44ba6b8a0ed767b54508281e4ece15b4aa0588104a4561930f71a7aa4d8c8507"
+    },
+    "palette.bin": {
+      "bytes": 96,
+      "sha256": "89d88c1b6a87e1bedf365e54eccd2619a4887cca785e53b2d3a1d12521233cd9"
+    }
+  }
+}

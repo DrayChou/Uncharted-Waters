@@ -1,0 +1,101 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "ranges": {
+    "templates": [
+      "0x1ade64",
+      "0x1adfc4"
+    ],
+    "tavern": [
+      "0xf4b3c",
+      "0xf4c66"
+    ],
+    "child-a": [
+      "0xf4ca6",
+      "0xf4e50"
+    ],
+    "child-b": [
+      "0xf778c",
+      "0xf79e6"
+    ],
+    "portrait": [
+      "0xbab66",
+      "0xbab78"
+    ],
+    "event": [
+      "0x2654d5",
+      "0x2656a4"
+    ]
+  },
+  "slots": "FF4F80+32*i。F4B96和12F824扫描165–171姓名低24位，171另有F4B3C小倩初始化。172/173由F4D5C选空位，174/175由F77B8按两个地点缓存选择。名称表保留游戏原词，生成分支0女、1男。",
+  "test": "PicoDrive临时副本。小倩测试4种魅力低位与空/已用槽。子女自F4D92、F783A进入，强制指定空槽及分支，绕过前置触发，跳过EE582；33条酒馆模板构造测试输入，不代表所有组合可自然达成。主角127原始能力、FF06EF=6、地点94、年份字段0611、月4日17，母方输入见parents。",
+  "inherit": "A取双方+0A..13，B取+0A..11且两等级置1。每项为((主角ROM+另一方输入+1)&255)>>1，技能低5位取并集。A的+1D为酒馆行号×2+分支，B为月份×2+分支。B的+04记日期计数。F79BC在年龄为0时检查日期差>=300，否则返回年龄；F80AE另判15岁，F8142按AEh+缓存下标入队。",
+  "story": "0x2654D5–0x2656A4，组0节0块0入口5。原解释循环在指定边界截停。门槛36组：含主角1/125排除、空槽、年龄、bit7及队列检查。达16且bit7清零时先置位、改为15再查是否已入队。训练32组按15次R(3)/R(2)逐项核对上限100及种子；402组测试结果变量V9而非运行单挑。V7=172/173在265620分别到26562A/265625，未执行实际入队。",
+  "limits": "无自然触发、长期成长或存档回读证明。与45目录人工五行丹实验无关。",
+  "files": {
+    "child-a.bin": {
+      "bytes": 426,
+      "sha256": "58f01021f393a7a801c8d7df03b0339c679698d55c43d9fb1b63c93e4717b267"
+    },
+    "child-b.bin": {
+      "bytes": 602,
+      "sha256": "04b03a591e4316c1f5f6111daf6f2a9440774aa7e74eaa66f5affada5e6ec562"
+    },
+    "duel-result.tsv": {
+      "bytes": 7040,
+      "sha256": "d9acc0e820999f47de75220b7b140e70ee12e10153bb880a6ee9952149acb370"
+    },
+    "event-gates.tsv": {
+      "bytes": 1224,
+      "sha256": "bff1ac72976f3c8ad5784c07ce5e55f815743d1b84ef9a0206e3e5f1256304d5"
+    },
+    "event.bin": {
+      "bytes": 463,
+      "sha256": "d1c1d6d32a1cc09a63758976fd4c23600a5e3c2578cad7bd9fe5079b30a1ebdc"
+    },
+    "event.tsv": {
+      "bytes": 4290,
+      "sha256": "eaa31b86de494bfc9d5cfa58f00ef366b06a27ce60b1f9fb04f0fbabb738f12e"
+    },
+    "inheritance.tsv": {
+      "bytes": 36954,
+      "sha256": "cf96efe7373b582c43270e96b92678f1759edc65998b3841bbd4e694b64a9094"
+    },
+    "names.tsv": {
+      "bytes": 253,
+      "sha256": "f58fed3293e2273ba40449e2a775da55fa5f8936487dcf53c9a47924af63d31a"
+    },
+    "parents.tsv": {
+      "bytes": 2880,
+      "sha256": "6923b9b60cdc8691bd9bf8bbbdd12d327b51f44e8dc1f160efa0b04518154416"
+    },
+    "portrait.bin": {
+      "bytes": 18,
+      "sha256": "77d25856e2f1f5ea81e7017adad509c1ef7fc98e589227df63e007580c3c7c8a"
+    },
+    "slots.tsv": {
+      "bytes": 1870,
+      "sha256": "4d005064173e80ac049b93e4341a204126b6862584fccafd7c32fa3257bebb1f"
+    },
+    "tavern.bin": {
+      "bytes": 298,
+      "sha256": "65d5417e0e47ab8c1996dd1c4ae5ad67894e473d4fde10e45f50c77bf6cda75a"
+    },
+    "templates.bin": {
+      "bytes": 352,
+      "sha256": "173969fea78be3f3ddf9547a4776b9cec3a71012fb2168649224e5a1bf1c074d"
+    },
+    "time.tsv": {
+      "bytes": 292,
+      "sha256": "34261d9b4716e090b6c4df3fc266d058ca066711524fa5238045fb928c9e1732"
+    },
+    "training.tsv": {
+      "bytes": 2423,
+      "sha256": "f71a01eba5eda8713558f193a67798072b897be0382a3ebf27f528100c109afc"
+    },
+    "xiaoqian.tsv": {
+      "bytes": 1166,
+      "sha256": "6b983a800818913879b27166fd17c363123be34ae842419a0353907bd2faca8f"
+    }
+  }
+}

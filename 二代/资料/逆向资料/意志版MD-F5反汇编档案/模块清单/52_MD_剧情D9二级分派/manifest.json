@@ -1,0 +1,46 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "D9 5个参数。末字节FF经0x16017E按首参数选组，再按第二参数读BE16字偏移，目标=组入口+2×偏移。组7、8为空。0x1601D6–0x1607B8按相邻表边界枚举753项；非所有槽位均自然调用。",
+  "native": "临时ROM从0x148550分派，跳过1469F8显示和组首FF30，在二级JSR处捕获A0不执行目标；753项地址、返回值和逻辑PC增量6全部一致。immediate_rts仅按入口两字节判断。",
+  "others": "mode=0经148926把变量b所指长字复制到变量a；1经146854按模板覆盖人物两段姓名指针低24位（模板6另有特殊分支）；2经1468FA取得地点记录后写入1B2A48处指针。name-changes中的姓名为01目录历史基准标签，非当时实际姓名。",
+  "context": "previous/next为同一入口物理顺序最近文本指令地址和消息号，不代表实际执行次序。routine-prefix、callsites只统计目标到下一已知入口或512字节内、首个无条件转移/返回前线性调用候选，不等于完整调用图或语义。",
+  "files": {
+    "calls.tsv": {
+      "bytes": 222494,
+      "sha256": "64627713fd4dc4b0d97028ecac4b61aea208cdfd7820a19d69157d0b0c18b199"
+    },
+    "callsites.tsv": {
+      "bytes": 86176,
+      "sha256": "6a6fe7faae1700054574b6b745b96f191ab36deb3ac62425c80af7b0a21fafe6"
+    },
+    "dispatch.be32": {
+      "bytes": 40,
+      "sha256": "d4417156adabd691818ee95b5d15deab522a75d8780790a44776c0fec5385b7d"
+    },
+    "name-changes.tsv": {
+      "bytes": 3207,
+      "sha256": "4c3bf4c7b0a113e1d9c2e50d2a832542db462270514e227cce7ce1d0c4731720"
+    },
+    "names.be32": {
+      "bytes": 260,
+      "sha256": "25bdca32fb516745a980203347ba20318b310d0ea7d71b38805178de293a1d08"
+    },
+    "names.tsv": {
+      "bytes": 3324,
+      "sha256": "7e0285a35f41b80b3966818fd606387ac1380b24a5001a81d87076caa1d8df28"
+    },
+    "native.tsv": {
+      "bytes": 50337,
+      "sha256": "62dd07f9afcabac45fff62ca051b10f51116b341c99fd0f9f1f24e0559566bec"
+    },
+    "offsets.be16": {
+      "bytes": 1506,
+      "sha256": "2d03698c9e5620a1798859cbdf935f46fe3e45831d5cfb58e4a04e225f2174ae"
+    },
+    "routine-prefix.tsv": {
+      "bytes": 31563,
+      "sha256": "2073d9affa0bc2f579c2af610d2b8316a7579141366c26bbdb6fae7328703d71"
+    }
+  },
+  "names": "0x1B2948起32组双指针，末尾0x1B2A48为地点替换名。保留重复和未引用项。"
+}

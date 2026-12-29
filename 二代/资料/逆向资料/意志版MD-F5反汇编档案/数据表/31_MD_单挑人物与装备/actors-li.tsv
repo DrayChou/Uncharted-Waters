@@ -1,0 +1,166 @@
+﻿id	name1	name2	ram	portrait_hex	portrait_low9	fleet	branch	group	mask_119
+0	約翰	法雷爾	0xff4f80	0x0	0	0	lookup	3	1
+1	卡特琳娜	艾蘭茨	0xff4fa0	0x1	1	10	lookup	4	0
+2	奧托	斯賓諾拉	0xff4fc0	0x2	2	254	lookup	5	1
+3	恩斯特	洛佩斯	0xff4fe0	0x3	3	254	lookup	6	1
+4	皮耶德	康迪	0xff5000	0x4	4	254	lookup	7	1
+5	阿蘭	維薩斯	0xff5020	0x5	5	254	lookup	8	1
+6	西蒙	斯卡隆	0xff5040	0x3d	61	1	fleet	2	1
+7	路易	科斯塔	0xff5060	0x3e	62	2	fleet	2	1
+8	勞倫索	品特	0xff5080	0x8281	129	3	fleet	2	1
+9	洛波	菲雷拉	0xff50a0	0x8070	112	4	fleet	2	0
+10	拉斐爾	塞爾朗	0xff50c0	0x3f	63	5	fleet	1	1
+11	迪亞哥	索烏薩	0xff50e0	0x8dfb	507	6	fleet	1	0
+12	阿方索	安德拉德	0xff5100	0x851a	282	7	fleet	1	0
+13	卡洛西亞	阿爾瓦雷斯	0xff5120	0x40	64	8	fleet	1	1
+14	岡薩羅	西爾維拉	0xff5140	0x8b94	404	9	fleet	1	1
+15	艾斯圖帕	奧爾特加	0xff5160	0x41	65	11	fleet	2	1
+16	斯蒂芬	佩隆	0xff5180	0x9ea7	167	12	fleet	2	0
+17	佩拉隆索	阿基雷	0xff51a0	0x9214	20	13	fleet	2	1
+18	巴爾伯	奧利德	0xff51c0	0x42	66	14	fleet	2	1
+19	雅戈布	波佟文	0xff51e0	0x43	67	15	fleet	1	1
+20	烏果	蒙卡達	0xff5200	0x44	68	16	fleet	1	1
+21	佩德羅	耐普爾	0xff5220	0x9c6b	107	17	fleet	1	0
+22	貝爾納爾	羅堯拉	0xff5240	0x9a9e	158	18	fleet	1	1
+23	埃爾南	貝利奧	0xff5260	0x45	69	19	fleet	1	1
+24	烏宗	卡夫	0xff5280	0xa0d8	216	21	fleet	2	1
+25	伊斯卡	雅薩爾	0xff52a0	0xa877	119	22	fleet	2	0
+26	卡拉	羅姆	0xff52c0	0x46	70	23	fleet	2	1
+27	杜雷	希恩	0xff52e0	0x47	71	24	fleet	2	1
+28	塞南	帕夏	0xff5300	0x48	72	25	fleet	1	1
+29	蓋茨	凱莫爾	0xff5320	0x49	73	26	fleet	1	1
+30	阿弗梅特	穆西丁	0xff5340	0xdaf2	242	27	fleet	1	1
+31	薩利姆	哥賓德	0xff5360	0xab4b	331	255	no_fleet	2	0
+32	丹尼爾	米羅沙	0xff5380	0x4a	74	29	fleet	1	1
+33	約瑟夫	伊斯特曼	0xff53a0	0x4b	75	31	fleet	2	1
+34	托馬斯	格雷西亞姆	0xff53c0	0xb12d	301	32	fleet	2	0
+35	阿爾弗烈德	羅	0xff53e0	0x4c	76	33	fleet	2	1
+36	埃德蒙	哈維	0xff5400	0xbcfc	252	34	fleet	2	1
+37	羅伯特	懷爾德	0xff5420	0x4d	77	35	fleet	1	1
+38	文克特	拉塞爾	0xff5440	0x4e	78	36	fleet	1	1
+39	威廉	克萊伯	0xff5460	0xb297	151	37	fleet	1	0
+40	沃爾塔	洛倫斯	0xff5480	0xb249	73	38	fleet	1	1
+41	查爾斯	格拉夫登	0xff54a0	0xba19	25	39	fleet	1	1
+42	格延	本森	0xff54c0	0x4f	79	41	fleet	2	1
+43	約瑟夫	羅德維	0xff54e0	0xc2e7	231	42	fleet	2	1
+44	卡米勒	薩伯羅拉	0xff5500	0xcc4e	78	43	fleet	2	1
+45	約翰尼	維薩裏	0xff5520	0x50	80	44	fleet	2	1
+46	安德魯	紀堯姆	0xff5540	0x51	81	45	fleet	1	1
+47	卡比爾	卡魯其	0xff5560	0xcf54	340	46	fleet	1	0
+48	艾克斯塔	巴爾巴裏克	0xff5580	0xe6	230	47	fleet	1	1
+49	安德魯	多利亞	0xff55a0	0x52	82	48	fleet	1	1
+50	胡安	巴斯克斯	0xff55c0	0xc452	82	49	fleet	1	1
+51	雨果	奧爾紮克	0xff55e0	0x53	83	51	fleet	2	1
+52	克裏斯蒂	格羅提茲	0xff5600	0xd650	80	52	fleet	2	1
+53	尤裏斯	休根	0xff5620	0xda2a	42	53	fleet	2	1
+54	莫裏斯	萊登	0xff5640	0xd316	278	54	fleet	2	1
+55	皮耶德	溫菲克	0xff5660	0xdfc4	452	55	fleet	1	0
+56	威廉姆	海因	0xff5680	0x54	84	56	fleet	1	1
+57	朱利安	費盧米	0xff56a0	0x55	85	57	fleet	1	1
+58	康耐爾斯	亨德裏克	0xff56c0	0xdd73	371	58	fleet	1	0
+59	傑克遜	布魯姆	0xff56e0	0x56	86	59	fleet	1	1
+60	安東尼奧	卡恩	0xff5700	0x57	87	60	fleet	0	1
+61	皮耶爾	盧格蘭	0xff5720	0xed81	385	62	fleet	0	1
+62	路易斯	斯科特	0xff5740	0xe90f	271	63	fleet	0	0
+63	約翰	戴維斯	0xff5760	0xe212	18	64	fleet	0	1
+64	希爾頓	雷斯	0xff5780	0x58	88	65	fleet	0	1
+65	艾登	雷斯	0xff57a0	0x59	89	66	fleet	0	1
+66	穆罕默德	夏洛克	0xff57c0	0x5a	90	67	fleet	0	1
+67	沃爾格	阿裏	0xff57e0	0x5b	91	68	fleet	0	1
+68	傑克	拉康姆	0xff5800	0xe55d	349	69	fleet	0	1
+69	洛克	阿爾姆克	0xff5820	0x1f	31	254	no_fleet	2	1
+70	恩裏克	馬洛尼	0xff5840	0x20	32	254	no_fleet	2	1
+71	多明戈	馬尼亞納	0xff5860	0x21	33	254	no_fleet	2	1
+72	弗蘭克	薩努特	0xff5880	0x22	34	254	no_fleet	2	1
+73	安德魯	基德	0xff58a0	0x23	35	254	no_fleet	2	1
+74	呂蓓卡	卡特蘭德	0xff58c0	0x97	151	254	mask	10	0
+75	馬休	路易	0xff58e0	0x24	36	254	no_fleet	2	1
+76	凱麥隆	斯蒂芬	0xff5900	0x26	38	254	no_fleet	2	1
+77	羅伊德	斯塔特	0xff5920	0x27	39	254	no_fleet	2	1
+78	加翰	薩利姆	0xff5940	0x28	40	254	no_fleet	2	1
+79	比利	雷斯	0xff5960	0x29	41	28	fleet	1	1
+80	阿弗梅特	古拉尼	0xff5980	0x30	48	255	no_fleet	2	1
+81	阿蘭	法西	0xff59a0	0xadff	511	255	no_fleet	2	0
+82	紮卡諾斯	貝伊	0xff59c0	0x31	49	255	no_fleet	2	1
+83	費爾南	馮特	0xff59e0	0x2a	42	255	no_fleet	2	1
+84	約翰	卡斯特羅	0xff5a00	0x834c	332	255	no_fleet	2	0
+85	米歇爾	萊爾	0xff5a20	0x2c	44	255	no_fleet	2	1
+86	迪戈	法肯迪斯	0xff5a40	0x84be	190	255	no_fleet	2	1
+87	達爾德	培雷拉	0xff5a60	0x2b	43	255	no_fleet	2	1
+88	馬諾爾	佩雷斯特羅	0xff5a80	0x86d2	210	255	no_fleet	2	0
+89	弗朗西斯科	阿爾瓦雷斯	0xff5aa0	0x8e5f	95	255	no_fleet	2	1
+90	路易	法雷洛	0xff5ac0	0x8b0b	267	255	no_fleet	2	1
+91	凡	克薩	0xff5ae0	0x2e	46	255	no_fleet	2	1
+92	馬丁	帕爾博	0xff5b00	0x99ce	462	255	no_fleet	2	0
+93	貝爾南特	戈麥斯	0xff5b20	0x2f	47	255	no_fleet	2	1
+94	迪艾哥	百蘭斯	0xff5b40	0x2d	45	255	no_fleet	2	1
+95	潘菲洛	奧利德	0xff5b60	0x9adb	219	255	no_fleet	2	1
+96	阿隆索	門德薩	0xff5b80	0x9462	98	255	no_fleet	2	0
+97	安東尼	金索	0xff5ba0	0x33	51	255	no_fleet	2	1
+98	洛倫斯	艾德瓦茨	0xff5bc0	0x32	50	255	no_fleet	2	1
+99	勞爾	費奇	0xff5be0	0x34	52	255	no_fleet	2	1
+100	安東尼	夏利	0xff5c00	0xbf60	352	255	no_fleet	2	0
+101	阿洛基	約翰尼	0xff5c20	0x35	53	255	no_fleet	2	1
+102	強	朗姆	0xff5c40	0x36	54	255	no_fleet	2	1
+103	尼克	斯蒂芬	0xff5c60	0x37	55	255	no_fleet	2	1
+104	阿爾桑德	班卓	0xff5c80	0xc17f	383	255	no_fleet	2	0
+105	阿爾貝羅	斯基拉奇	0xff5ca0	0xcac2	194	255	no_fleet	2	1
+106	克耐斯	肖特	0xff5cc0	0xd1d9	473	255	no_fleet	2	0
+107	安普洛斯	艾因卡	0xff5ce0	0xd705	261	255	no_fleet	2	0
+108	蓋奧克	修帕	0xff5d00	0x38	56	255	no_fleet	2	1
+109	漢斯	休塔特	0xff5d20	0x39	57	255	no_fleet	2	1
+110	雅各布	威爾維克	0xff5d40	0x3a	58	255	no_fleet	2	1
+111	伊凡	阿爾馮斯	0xff5d60	0xeeba	186	255	no_fleet	0	1
+112	安東尼奧	品塔特	0xff5d80	0xe399	409	255	no_fleet	0	1
+113	卡紮萊	費德理	0xff5da0	0xe7d7	471	255	no_fleet	0	0
+114	弗蘭克	羅羅諾阿	0xff5dc0	0xef23	291	61	fleet	0	0
+115	亨利	蒙斯法爾	0xff5de0	0xec56	86	255	no_fleet	0	1
+116	加裏	費夏	0xff5e00	0xe6dd	221	255	no_fleet	0	1
+117	艾德瓦	旦比	0xff5e20	0xec34	52	255	no_fleet	0	1
+118	洛帕特	羅	0xff5e40	0x3c	60	255	no_fleet	0	1
+119	理查德	哈克斯	0xff5e60	0xe423	35	255	no_fleet	0	1
+120	赫克托	巴博薩	0xff5e80	0x8c	140	40	fleet	0	1
+121	阿爾曼多	薩拉查	0xff5ea0	0x8d	141	76	fleet	0	1
+122	戴維	瓊斯	0xff5ec0	0x8e	142	78	fleet	0	1
+123	嘯風		0xff5ee0	0x8f	143	50	fleet	0	1
+124	李美華		0xff5f00	0x89	137	254	mask	10	0
+125	米蘭達	貝爾蒂	0xff5f20	0x90	144	254	lookup	10	0
+126	薩爾巴多爾	雷斯	0xff5f40	0x92	146	254	lookup	11	1
+127	李光縉		0xff5f60	0xab	171	80	lookup	9	1
+128	楊辛		0xff5f80	0xac	172	254	lookup	12	1
+129	李寓西		0xff5fa0	0xad	173	80	fleet	12	1
+130	傑克	斯帕羅	0xff5fc0	0x8a	138	79	fleet	0	1
+131	托尼	羅西	0xff5fe0	0x91	145	254	no_fleet	2	1
+132	阿芝莎	努連納哈爾	0xff6000	0x8b	139	255	mask	10	0
+133	霍萊斯	迪斯塔爾蒂	0xff6020	0x93	147	254	no_fleet	0	1
+134	裏奧諾	阿班吉拉	0xff6040	0x94	148	254	no_fleet	0	1
+135	威爾	特納	0xff6060	0xe9	233	255	no_fleet	0	1
+136	伊麗莎白	斯旺	0xff6080	0xea	234	255	mask	10	0
+137	安吉莉卡	蒂奇	0xff60a0	0xeb	235	255	mask	10	0
+138	清風		0xff60c0	0xae	174	255	mask	10	0
+139	戚繼光		0xff60e0	0xaf	175	71	lookup	12	1
+140	俞大猷		0xff6100	0xb0	176	72	lookup	12	1
+141	鄧子龍		0xff6120	0xb1	177	73	lookup	12	1
+142	汪直		0xff6140	0xb2	178	254	lookup	15	1
+143	九鬼嘉隆		0xff6160	0xb3	179	75	lookup	14	1
+144	施太弘		0xff6180	0xde	222	255	lookup	12	1
+145	黃譽楓		0xff61a0	0xdf	223	255	lookup	12	1
+146	路飛		0xff61c0	0xec	236	254	lookup	16	1
+147	久賀島彌助		0xff61e0	0xa2	162	255	no_fleet	0	1
+148	張安順		0xff6200	0xa3	163	255	no_fleet	2	1
+149	馬臣		0xff6220	0xc0	192	255	no_fleet	0	1
+150	陸祿		0xff6240	0xc1	193	255	no_fleet	0	1
+151	喬洪		0xff6260	0xc2	194	255	no_fleet	0	1
+152	松本安正		0xff6280	0xc3	195	255	no_fleet	0	1
+153	澤田浩二		0xff62a0	0xc4	196	255	no_fleet	0	1
+154	長穀川隆一		0xff62c0	0xc5	197	255	no_fleet	0	1
+155	馬哈麥德	維爾馬	0xff62e0	0xc6	198	255	no_fleet	0	1
+156	席恩	艾弗森	0xff6300	0xc7	199	70	fleet	0	1
+157	修澤古曼	莫爾	0xff6320	0xc8	200	255	no_fleet	0	1
+158	迪傑	多米尼加	0xff6340	0xc9	201	255	no_fleet	0	1
+159	薩基爾夫	安德烈斯	0xff6360	0xca	202	255	no_fleet	0	1
+160	巴洛克	洛佩斯	0xff6380	0xcb	203	20	fleet	0	1
+161	愛德華	蒂奇	0xff63a0	0xdc	220	77	fleet	0	1
+162	伊達政宗		0xff63c0	0xb4	180	30	fleet	0	1
+163	土禦門親		0xff63e0	0xe0	224	255	no_fleet	0	1
+164	鄭君隆		0xff6400	0xdd	221	255	lookup	12	1

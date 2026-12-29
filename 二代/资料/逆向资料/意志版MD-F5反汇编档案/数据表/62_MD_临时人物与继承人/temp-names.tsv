@@ -1,0 +1,10 @@
+﻿index	id	template_rom	ptr1	name1	ptr2	name2	raw_hex
+0	176	0x1b24bc	0x3fa691	戴恩	0x3fa696	克羅寧	003fa691003fa696
+1	177	0x1b24c4	0x3fa69d	布什	0x3fa6a2	喬治	003fa69d003fa6a2
+2	178	0x1b24cc	0x3fa6a7	傑克	0x3fa6ac	艾爾登	003fa6a7003fa6ac
+3	179	0x1b24d4	0x3fa6b3	薩達姆	0x3fa6ba	侯賽因	003fa6b3003fa6ba
+4	180	0x1b24dc	0x3fa6c1	提克裏特	0x3fa6ca	哈桑	003fa6c1003fa6ca
+5	181	0x1b24e4	0x3fa6cf	穆罕默德	0x3fa6d8	阿爾	003fa6cf003fa6d8
+6	182	0x1b24ec	0x3fa6dd	黃譽家	0x3fa6e4		003fa6dd003fa6e4
+7	183	0x1b24f4	0x3fa6e5	鄭君武	0x3fa6ec		003fa6e5003fa6ec
+8	184	0x1b24fc	0x3fa6ed	施太歷	0x3fa6f4		003fa6ed003fa6f4

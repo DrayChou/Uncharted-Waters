@@ -1,0 +1,7 @@
+map	x	y	grid2x2_hex	kind	id
+small	857	352	4C4D9899	no_anchor	
+small	826	358	4C4DA0A1	no_anchor	
+small	401	364	C4C5C6C7	no_anchor	
+small	424	367	C4C5C6C7	no_anchor	
+small	373	739	C4C5C6C7	no_anchor	
+large	1638	825	00C5C6C7	site	141

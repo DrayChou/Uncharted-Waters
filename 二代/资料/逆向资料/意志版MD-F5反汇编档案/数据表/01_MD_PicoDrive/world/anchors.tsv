@@ -1,0 +1,681 @@
+map	kind	id	name	x	y	block	tile_hex
+small	port	0	裏斯本	120	358	1265	BC
+small	port	1	塞維利亞	142	372	1355	BC
+small	port	2	伊斯坦布爾	352	344	1274	BC
+small	port	3	巴塞羅納	194	342	1268	BC
+small	port	4	阿爾及爾	200	376	1358	BC
+small	port	5	突尼斯	242	372	1360	BC
+small	port	6	巴倫西亞	178	356	1267	BC
+small	port	7	馬賽	212	326	1178	BC
+small	port	8	熱那亞	230	320	1179	BC
+small	port	9	比薩	241	327	1180	BC
+small	port	10	那不勒斯	260	347	1270	BC
+small	port	11	錫拉庫紮	269	373	1361	BC
+small	port	12	帕爾瑪	196	358	1268	BC
+small	port	13	威尼斯	258	318	1180	BC
+small	port	14	拉古紮	288	338	1272	BC
+small	port	15	甘迪亞	330	386	1453	BC
+small	port	16	雅典	324	366	1363	BC
+small	port	17	薩洛尼卡	316	344	1273	BC
+small	port	18	亞歷山大	358	416	1544	BC
+small	port	19	雅法	390	410	1546	BC
+small	port	20	貝魯特	392	402	1456	BC
+small	port	21	尼科西亞	378	386	1455	BC
+small	port	22	的黎波裏	258	406	1450	BC
+small	port	23	卡法	386	316	1186	BC
+small	port	24	特納	410	302	1097	BC
+small	port	25	特拉比松	418	344	1277	BC
+small	port	26	休達	144	384	1446	BC
+small	port	27	波爾多	170	314	1177	BC
+small	port	28	南特	166	296	1086	BC
+small	port	29	倫敦	180	262	907	BC
+small	port	30	布裏斯托爾	162	264	996	BC
+small	port	31	都柏林	146	247	906	BC
+small	port	32	安特衛普	207	266	998	BC
+small	port	33	阿姆斯特丹	216	249	909	BC
+small	port	34	哥本哈根	254	230	820	BC
+small	port	35	漢堡	240	244	910	BC
+small	port	36	奧斯陸	242	190	640	BC
+small	port	37	斯德哥爾摩	294	196	732	BC
+small	port	38	盧卑克	244	242	910	BC
+small	port	39	但澤	288	240	912	BC
+small	port	40	裏加	322	218	823	BC
+small	port	41	卑爾根	210	192	728	BC
+small	port	42	加拉加斯	1904	588	2239	BC
+small	port	43	卡塔赫納	1852	592	2237	BC
+small	port	44	哈瓦那	1816	502	1875	BC
+small	port	45	馬加裏塔	1922	584	2240	BC
+small	port	46	巴拿馬城	1828	600	2326	BC
+small	port	47	波多韋羅	1826	596	2236	BC
+small	port	48	聖多明哥	1894	540	2058	BC
+small	port	49	韋拉克魯斯	1736	532	2052	BC
+small	port	50	牙買加	1848	542	2057	BC
+small	port	51	危地馬拉	1768	564	2143	BC
+small	port	52	伯南布哥	2064	722	2786	BC
+small	port	53	裏約熱內盧	2034	824	3144	BC
+small	port	54	馬拉開波	1874	590	2238	BC
+small	port	55	聖地亞哥	1852	526	1967	BC
+small	port	56	卡宴	1996	642	2423	BC
+small	port	57	馬德拉韋	74	402	1443	BC
+small	port	58	聖克魯斯	74	438	1623	BC
+small	port	59	聖約魯吉	162	596	2166	BC
+small	port	60	比紹	76	546	1983	BC
+small	port	61	羅安達	254	704	2620	BC
+small	port	62	阿爾金島	70	494	1802	BC
+small	port	63	巴瑟斯特	72	538	1983	BC
+small	port	64	廷巴克圖	154	530	1986	BC
+small	port	65	阿比讓	148	594	2166	BC
+small	port	66	索法拉	388	762	2806	BC
+small	port	67	馬林迪	418	662	2447	BC
+small	port	68	摩加迪沙	454	614	2268	BC
+small	port	69	蒙巴薩島	414	670	2447	BC
+small	port	70	莫桑比克	420	734	2717	BC
+small	port	71	克利馬內	400	748	2806	BC
+small	port	72	亞丁	458	540	1999	BC
+small	port	73	根布龍	520	450	1641	BC
+small	port	74	馬沙華	426	528	1997	BC
+small	port	75	蘇伊士	376	428	1545	BC
+small	port	76	巴士拉	470	426	1549	BC
+small	port	77	麥加	416	488	1817	BC
+small	port	78	卡塔爾	496	458	1730	BC
+small	port	79	社拉夫	502	450	1640	BC
+small	port	80	馬斯喀特	532	464	1732	BC
+small	port	81	第烏	576	458	1734	BC
+small	port	82	柯欽	632	562	2096	BC
+small	port	83	錫蘭	660	576	2187	BC
+small	port	84	安波那	934	652	2468	BC
+small	port	85	果阿	622	536	2005	BC
+small	port	86	馬六甲	786	606	2282	BC
+small	port	87	德那第	934	622	2288	BC
+small	port	88	曼穀	778	534	2012	BC
+small	port	89	帝汶	934	684	2558	BC
+small	port	90	帕塞	760	604	2281	BC
+small	port	91	巽他	820	666	2464	BC
+small	port	92	卡利卡特	628	552	2096	BC
+small	port	93	婆羅乃	867	594	2196	BC
+small	port	94	泉州	894	454	1657	C8
+small	port	95	廣州	866	470	1746	C8
+small	port	96	東關	812	482	1833	C8
+small	port	97	洛陽	854	390	1475	C8
+small	port	98	界	996	390	1481	BC
+small	port	99	長崎	956	402	1479	BC
+small	port	100	應天	882	410	1566	F4
+small	port	101	寧波	908	425	1567	C8
+small	port	102	蘇州	902	418	1567	C8
+small	port	103	首裏	948	446	1659	C8
+small	port	104	漢城	936	368	1389	C8
+small	port	105	舊港	800	633	2373	C8
+small	port	106	加爾各答	700	480	1829	BC
+small	port	107	金奈	659	536	2007	BC
+small	port	108	海參崴	970	326	1210	C8
+small	port	109	臺員	904	470	1747	C8
+small	port	110	赫克拉火山	64	142	452	C0
+small	port	111	納爾維克	278	114	371	C0
+small	port	112	開普敦	286	860	3161	C0
+small	port	113	蒙特維迪亞	1956	906	3411	C0
+small	port	114	塔馬塔夫	472	758	2809	C0
+small	port	115	迪克孫	666	60	207	C0
+small	port	116	澳門	862	476	1745	C8
+small	port	117	努爾幹	1023	252	942	C8
+small	port	118	棉蘭老島	936	578	2199	C0
+small	port	119	季克西	956	78	309	C0
+small	port	120	北海道	1020	334	1212	C0
+small	port	121	季隆	1028	884	3282	C0
+small	port	122	關島	1038	538	2023	C0
+small	port	123	莫爾茲比	1050	686	2563	C0
+small	port	124	科爾夫	1160	200	768	C0
+small	port	125	惠靈頓	1210	900	3380	C0
+small	port	126	朱諾	1510	228	872	C0
+small	port	127	諾姆	1342	156	595	C0
+small	port	128	歐胡	1400	498	1858	C0
+small	port	129	塔希提島	1414	732	2758	C0
+small	port	130	蘇瓦	1240	738	2751	C0
+small	port	131	科珀曼	1592	122	516	C0
+small	port	132	聖[A5]芭芭拉	1614	448	1687	C0
+small	port	133	邱吉爾	1770	242	973	C0
+small	port	134	卡亞俄	1834	724	2776	C0
+small	port	135	瓦爾帕萊索	1864	892	3407	C0
+small	port	136	莫延多	1870	778	2957	C0
+small	port	137	聖約翰	1906	372	1429	C0
+small	port	138	姆萬紮	385	652	2446	C0
+small	port	139	法爾維爾	2100	190	717	C0
+small	port	140	值賀	948	406	1479	4C
+small	port	141	凱爾蓋朗群島	585	943	3534	C0
+small	port	142	伊格盧利克	1761	108	433	C0
+small	port	143	復活節島	1574	890	3395	C0
+small	port	144	火地島	1879	1047	3948	C0
+small	site	0		168	269	997	C4
+small	site	1		354	418	1544	C4
+small	site	2		364	444	1635	C4
+small	site	3		386	502	1816	C4
+small	site	4		374	536	1995	C4
+small	site	5		398	562	2086	C4
+small	site	6		354	573	2084	C4
+small	site	7		406	607	2266	C4
+small	site	8		376	640	2355	C4
+small	site	9		228	632	2349	C4
+small	site	10		240	579	2170	C4
+small	site	11		164	530	1986	C4
+small	site	12		254	688	2530	C4
+small	site	13		319	580	2173	C4
+small	site	14		327	658	2443	C4
+small	site	15		244	730	2710	C4
+small	site	16		296	862	3162	C4
+small	site	17		320	771	2893	C4
+small	site	18		428	644	2357	C4
+small	site	19		484	784	2900	C4
+small	site	20		472	712	2629	C4
+small	site	21		404	460	1726	C4
+small	site	22		470	421	1549	C4
+small	site	23		572	458	1733	C4
+small	site	24		618	510	1915	C4
+small	site	25		738	538	2010	C4
+small	site	26		766	556	2101	C4
+small	site	27		752	586	2191	C4
+small	site	28		796	550	2013	C4
+small	site	29		832	478	1744	C4
+small	site	30		785	378	1382	C4
+small	site	31		1010	386	1482	C4
+small	site	32		1016	356	1302	C4
+small	site	33		840	388	1475	C4
+small	site	34		851	358	1295	C4
+small	site	35		847	429	1565	C4
+small	site	36		777	415	1562	C4
+small	site	37		1872	386	1518	C4
+small	site	38		1844	430	1606	C4
+small	site	39		1720	504	1961	C4
+small	site	40		1794	554	2144	C4
+small	site	41		1914	590	2239	C4
+small	site	42		1946	590	2241	C4
+small	site	43		1752	400	1513	C4
+small	site	44		1776	333	1244	C4
+small	site	45		1970	670	2512	C4
+small	site	46		1974	700	2692	C4
+small	site	47		1940	682	2600	C4
+small	site	48		1912	638	2419	C4
+small	site	49		1886	658	2508	C4
+small	site	50		1900	708	2689	C4
+small	site	51		1838	676	2596	C4
+small	site	52		1896	686	2599	C4
+small	site	53		525	502	1821	C4
+small	site	54		1942	894	3410	C4
+small	site	55		1960	860	3231	C4
+small	site	56		1976	822	3142	C4
+small	site	57		1934	822	3140	C4
+small	site	58		1856	1042	3947	C4
+small	site	59		1848	988	3767	C4
+small	site	60		1876	784	2958	C4
+small	site	61		1826	710	2686	C4
+small	site	62		1838	630	2416	C4
+small	site	63		1822	608	2325	C4
+small	site	64		1784	576	2234	C4
+small	site	65		1750	552	2142	C4
+small	site	66		1806	565	2145	C4
+small	site	67		1682	526	1960	C4
+small	site	68		1668	494	1869	C4
+small	site	69		1642	460	1778	C4
+small	site	70		1608	430	1597	C4
+small	site	71		1568	364	1415	C4
+small	site	72		810	668	2463	C4
+small	site	73		846	680	2555	C4
+small	site	74		900	680	2557	C4
+small	site	75		876	760	2826	C4
+small	site	76		1006	738	2741	C4
+small	site	77		938	842	3189	C4
+small	site	78		1044	906	3373	C4
+small	site	79		1068	860	3194	C4
+small	site	80		1160	942	3558	C4
+small	site	81		1002	668	2471	C4
+small	site	82		888	642	2377	C4
+small	site	83		828	618	2284	C4
+small	site	84		910	532	2017	C4
+small	site	85		938	544	2019	C4
+small	site	86		1230	890	3381	C4
+small	site	87		57	41	92	C4
+small	site	88		704	2	29	C4
+small	site	89		1252	94	322	C4
+small	site	90		1624	64	247	C4
+small	site	91		1778	4	74	C4
+small	site	92		1942	10	80	C4
+small	site	93		990	568	2111	C4
+small	site	94		1090	592	2205	C4
+small	site	95		1242	732	2751	C4
+small	site	96		1762	676	2593	C4
+small	site	97		1574	888	3395	C4
+small	site	98		344	822	3074	C4
+small	site	99		214	255	908	C4
+small	site	100		410	228	827	C4
+small	site	101		398	338	1276	C4
+small	site	102		250	338	1270	C4
+small	site	103		323	364	1363	C4
+small	site	104		364	441	1635	C4
+small	site	105		364	438	1635	C4
+small	site	106		340	708	2624	C4
+small	site	107		141	548	1985	C4
+small	site	108		655	437	1647	C4
+small	site	109		479	446	1639	C4
+small	site	110		747	510	1921	C4
+small	site	111		677	424	1558	C4
+small	site	112		585	912	3444	C4
+small	site	113		834	548	2014	C4
+small	site	114		907	500	1837	C4
+small	site	115		857	391	1475	C4
+small	site	116		802	415	1563	C4
+small	site	117		854	418	1565	C4
+small	site	118		871	438	1656	C4
+small	site	119		868	264	1026	C4
+small	site	120		821	455	1654	C4
+small	site	121		895	424	1567	C4
+small	site	122		717	409	1559	C4
+small	site	123		887	359	1296	C4
+small	site	124		1584	307	1146	C4
+small	site	125		1939	449	1700	C4
+small	site	126		1706	542	2051	C4
+small	site	127		1882	734	2778	C4
+small	site	128		1874	816	3138	C4
+small	site	129		1787	370	1424	C4
+small	site	130		1853	419	1607	C4
+small	site	131		1004	860	3191	C4
+small	site	132		795	509	1923	C4
+small	site	133		613	448	1645	C4
+small	site	134		391	718	2626	C4
+small	site	135		286	646	2351	C4
+small	site	136		885	399	1476	C4
+small	site	137		645	415	1556	C4
+small	site	138		1938	710	2690	C4
+small	site	139		1076	645	2384	C4
+small	site	140		1906	946	3589	C4
+small	site	141		819	418	1564	C4
+small	site	142		830	399	1474	C4
+small	site	143		1041	926	3463	C4
+small	site	144		67	148	542	C4
+small	site	145		439	704	2628	C4
+small	site	146		644	484	1826	C4
+small	site	147		2040	1035	3955	C4
+small	site	148		996	380	1391	C4
+small	site	149		760	411	1561	C4
+small	site	150		334	802	2983	C4
+small	event	0	磷火	780	21	32	00
+small	event	1	鯨魚群	1221	95	320	00
+small	event	2	磷火	1647	81	338	00
+small	event	3	巨型烏賊	1971	92	352	00
+small	event	4	巨型烏賊	1327	142	505	00
+small	event	5	幽靈船	241	148	550	00
+small	event	6	海妖	300	178	642	00
+small	event	7	飛龍	303	208	732	00
+small	event	8	鯨魚群	1358	205	776	00
+small	event	9	飛龍	137	228	815	00
+small	event	10	磷火	99	267	994	00
+small	event	11	海妖	324	325	1183	00
+small	event	12	濃霧	1064	324	1214	00
+small	event	13	海妖	1955	316	1251	00
+small	event	14	飛龍	908	364	1387	00
+small	event	15	魔鬼魚	950	440	1659	00
+small	event	16	火鳥	563	463	1733	00
+small	event	17	龍卷風	714	484	1829	00
+small	event	18	磷火	1395	492	1858	00
+small	event	19	海妖	1634	484	1868	00
+small	event	20	龍卷風	1838	481	1876	00
+small	event	21	火鳥	425	513	1907	00
+small	event	22	巨型烏賊	614	526	1915	00
+small	event	23	龍卷風	1771	513	1963	00
+small	event	24	火鳥	173	528	1987	01
+small	event	25	飛龍	512	545	2001	00
+small	event	26	龍卷風	1042	537	2023	00
+small	event	27	幽靈船	1905	538	2059	00
+small	event	28	磷火	488	568	2090	00
+small	event	29	魔鬼魚	1844	597	2236	00
+small	event	30	魔鬼魚	176	601	2257	00
+small	event	31	幽靈船	1502	620	2312	00
+small	event	32	濃霧	881	647	2376	00
+small	event	33	巨型烏賊	993	627	2381	00
+small	event	34	火鳥	1953	684	2601	80
+small	event	35	濃霧	436	738	2718	00
+small	event	36	濃霧	1843	759	2866	00
+small	event	37	鯨魚群	477	789	2899	00
+small	event	38	磷火	260	809	2980	00
+small	event	39	魔鬼魚	1088	808	3015	00
+small	event	40	鯨魚群	1235	891	3381	00
+small	event	41	鯨魚群	585	919	3444	00
+small	event	42	磷火	1897	1011	3859	00
+small	event	43	幽靈船	1744	1060	4032	00
+large	port	0	裏斯本	238	718	5229	BC
+large	port	1	塞維利亞	286	744	5591	BC
+large	port	2	伊斯坦布爾	708	690	5069	BC
+large	port	3	巴塞羅納	388	686	5056	BC
+large	port	4	阿爾及爾	400	752	5596	BC
+large	port	5	突尼斯	484	744	5600	BC
+large	port	6	巴倫西亞	358	712	5234	BC
+large	port	7	馬賽	424	652	4877	BC
+large	port	8	熱那亞	460	642	4699	BC
+large	port	9	比薩	482	654	4880	BC
+large	port	10	那不勒斯	520	693	5061	BC
+large	port	11	錫拉庫紮	540	746	5602	BC
+large	port	12	帕爾瑪	392	716	5236	BC
+large	port	13	威尼斯	516	638	4701	BC
+large	port	14	拉古紮	576	676	5064	BC
+large	port	15	甘迪亞	660	772	5787	BC
+large	port	16	雅典	648	732	5427	BC
+large	port	17	薩洛尼卡	632	686	5066	BC
+large	port	18	亞歷山大	716	832	6149	BC
+large	port	19	雅法	780	820	6152	BC
+large	port	20	貝魯特	784	804	5972	BC
+large	port	21	尼科西亞	756	772	5791	BC
+large	port	22	的黎波裏	516	812	5961	BC
+large	port	23	卡法	772	634	4712	BC
+large	port	24	特納	820	604	4534	BC
+large	port	25	特拉比松	836	688	5074	BC
+large	port	26	休達	289	768	5772	BC
+large	port	27	波爾多	340	628	4694	BC
+large	port	28	南特	329	593	4333	BC
+large	port	29	倫敦	360	526	3795	BC
+large	port	30	布裏斯托爾	324	528	3973	BC
+large	port	31	都柏林	294	494	3612	BC
+large	port	32	安特衛普	414	532	3977	BC
+large	port	33	阿姆斯特丹	434	498	3618	BC
+large	port	34	哥本哈根	510	460	3441	BC
+large	port	35	漢堡	480	488	3620	BC
+large	port	36	奧斯陸	487	382	2720	BC
+large	port	37	斯德哥爾摩	588	392	2904	BC
+large	port	38	盧卑克	488	484	3620	BC
+large	port	39	但澤	576	480	3624	BC
+large	port	40	裏加	644	436	3266	BC
+large	port	41	卑爾根	420	384	2897	BC
+large	port	42	加拉加斯	3808	1176	8978	BC
+large	port	43	卡塔赫納	3704	1184	8974	BC
+large	port	44	哈瓦那	3632	1004	7531	BC
+large	port	45	馬加裏塔	3844	1168	8800	BC
+large	port	46	巴拿馬城	3656	1202	9152	BC
+large	port	47	波多韋羅	3652	1192	8972	BC
+large	port	48	聖多明哥	3788	1082	8257	BC
+large	port	49	韋拉克魯斯	3472	1064	8064	BC
+large	port	50	牙買加	3696	1086	8254	BC
+large	port	51	危地馬拉	3536	1130	8607	BC
+large	port	52	伯南布哥	4128	1446	10972	BC
+large	port	53	裏約熱內盧	4068	1650	12409	BC
+large	port	54	馬拉開波	3748	1180	8976	BC
+large	port	55	聖地亞哥	3704	1054	7894	BC
+large	port	56	卡宴	3994	1284	9706	BC
+large	port	57	馬德拉韋	150	805	5946	BC
+large	port	58	聖克魯斯	150	876	6486	BC
+large	port	59	聖約魯吉	324	1194	8833	BC
+large	port	60	比紹	157	1094	8106	BC
+large	port	61	羅安達	506	1408	10461	BC
+large	port	62	阿爾金島	148	983	7206	BC
+large	port	63	巴瑟斯特	144	1076	7926	BC
+large	port	64	廷巴克圖	308	1062	7932	BC
+large	port	65	阿比讓	296	1189	8832	BC
+large	port	66	索法拉	778	1524	11372	BC
+large	port	67	馬林迪	836	1326	9934	BC
+large	port	68	摩加迪沙	908	1230	9217	BC
+large	port	69	蒙巴薩島	830	1340	9934	BC
+large	port	70	莫桑比克	842	1468	11015	BC
+large	port	71	克利馬內	800	1498	11193	BC
+large	port	72	亞丁	916	1082	8138	BC
+large	port	73	根布龍	1040	902	6703	BC
+large	port	74	馬沙華	852	1056	7955	BC
+large	port	75	蘇伊士	754	856	6331	BC
+large	port	76	巴士拉	942	852	6339	BC
+large	port	77	麥加	832	978	7234	BC
+large	port	78	卡塔爾	994	916	6881	BC
+large	port	79	社拉夫	1004	900	6701	BC
+large	port	80	馬斯喀特	1064	928	6884	BC
+large	port	81	第烏	1152	918	6888	BC
+large	port	82	柯欽	1264	1124	8332	BC
+large	port	83	錫蘭	1320	1152	8695	BC
+large	port	84	安波那	1873	1302	9798	BC
+large	port	85	果阿	1244	1072	7971	BC
+large	port	86	馬六甲	1572	1214	9065	BC
+large	port	87	德那第	1868	1244	9257	BC
+large	port	88	曼穀	1556	1070	7984	BC
+large	port	89	帝汶	1868	1368	10337	BC
+large	port	90	帕塞	1520	1208	9063	BC
+large	port	91	巽他	1640	1332	9968	BC
+large	port	92	卡利卡特	1256	1104	8332	BC
+large	port	93	婆羅乃	1734	1188	8892	BC
+large	port	94	泉州	1789	907	6734	C8
+large	port	95	廣州	1726	933	6911	C8
+large	port	96	東關	1624	966	7267	C8
+large	port	97	洛陽	1708	780	5831	C8
+large	port	98	界	1992	780	5843	BC
+large	port	99	長崎	1913	805	6019	BC
+large	port	100	應天	1772	820	6193	F4
+large	port	101	寧波	1816	850	6375	C8
+large	port	102	蘇州	1804	836	6195	C8
+large	port	103	首裏	1897	894	6739	C8
+large	port	104	漢城	1873	737	5478	C8
+large	port	105	舊港	1600	1266	9426	C8
+large	port	106	加爾各答	1402	962	7258	BC
+large	port	107	金奈	1320	1072	7975	BC
+large	port	108	海參崴	1934	660	4940	C8
+large	port	109	臺員	1808	940	7095	C8
+large	port	110	赫克拉火山	128	286	1985	C0
+large	port	111	納爾維克	556	228	1643	C0
+large	port	112	開普敦	569	1721	12803	C0
+large	port	113	蒙特維迪亞	3912	1814	13663	C0
+large	port	114	塔馬塔夫	946	1516	11379	C0
+large	port	115	迪克孫	1332	120	955	C0
+large	port	116	澳門	1726	954	7091	C8
+large	port	117	努爾幹	2046	504	3865	C8
+large	port	118	棉蘭老島	1874	1158	8718	C0
+large	port	119	季克西	1912	156	1159	C0
+large	port	120	北海道	2048	670	4945	C0
+large	port	121	季隆	2057	1771	13225	C0
+large	port	122	關島	2076	1076	8006	C0
+large	port	123	莫爾茲比	2100	1372	10347	C0
+large	port	124	科爾夫	2359	370	2798	C0
+large	port	125	惠靈頓	2424	1822	13601	C0
+large	port	126	朱諾	3020	456	3545	C0
+large	port	127	諾姆	2684	314	2451	C0
+large	port	128	歐胡	2802	996	7496	C0
+large	port	129	塔希提島	2828	1464	11097	C0
+large	port	130	蘇瓦	2484	1477	11083	C0
+large	port	131	科珀曼	3184	244	1932	C0
+large	port	132	聖[A5]芭芭拉	3228	898	6794	C0
+large	port	133	邱吉爾	3540	484	3747	C0
+large	port	134	卡亞俄	3668	1448	10952	C0
+large	port	135	瓦爾帕萊索	3728	1784	13475	C0
+large	port	136	莫延多	3740	1556	11675	C0
+large	port	137	聖約翰	3814	744	5738	C0
+large	port	138	姆萬紮	769	1305	9752	C0
+large	port	139	法爾維爾	4200	380	2875	C0
+large	port	140	值賀	1896	812	6019	4C
+large	port	141	凱爾蓋朗群島	1170	1887	14088	C0
+large	port	142	伊格盧利克	3524	218	1766	C0
+large	port	143	復活節島	3150	1775	13271	C0
+large	port	144	火地島	3760	2094	15816	C0
+large	site	0		336	542	3974	C4
+large	site	1		708	836	6149	C4
+large	site	2		730	890	6690	C4
+large	site	3		772	1006	7412	C4
+large	site	4		748	1072	7951	C4
+large	site	5		796	1124	8313	C4
+large	site	6		710	1148	8489	C4
+large	site	7		812	1214	9033	C4
+large	site	8		754	1280	9571	C4
+large	site	9		456	1264	9379	C4
+large	site	10		482	1158	8660	C4
+large	site	11		328	1060	7933	C4
+large	site	12		508	1376	10281	C4
+large	site	13		638	1160	8666	C4
+large	site	14		656	1316	9747	C4
+large	site	15		488	1460	10820	C4
+large	site	16		592	1726	12804	C4
+large	site	17		640	1542	11546	C4
+large	site	18		858	1288	9575	C4
+large	site	19		968	1568	11740	C4
+large	site	20		944	1424	10659	C4
+large	site	21		808	920	6873	C4
+large	site	22		940	842	6339	C4
+large	site	23		1144	918	6887	C4
+large	site	24		1233	1021	7611	C4
+large	site	25		1460	1083	8160	C4
+large	site	26		1532	1112	8343	C4
+large	site	27		1504	1172	8702	C4
+large	site	28		1592	1100	8166	C4
+large	site	29		1664	958	7089	C4
+large	site	30		1572	756	5645	C4
+large	site	31		2022	774	5844	C4
+large	site	32		2032	712	5304	C4
+large	site	33		1680	776	5830	C4
+large	site	34		1702	716	5290	C4
+large	site	35		1694	858	6370	C4
+large	site	36		1556	830	6184	C4
+large	site	37		3746	772	5916	C4
+large	site	38		3688	862	6453	C4
+large	site	39		3442	1008	7703	C4
+large	site	40		3588	1108	8429	C4
+large	site	41		3828	1180	8979	C4
+large	site	42		3892	1180	8982	C4
+large	site	43		3504	802	6086	C4
+large	site	44		3552	666	5008	C4
+large	site	45		3940	1342	10064	C4
+large	site	46		3963	1481	11145	C4
+large	site	47		3880	1364	10241	C4
+large	site	48		3826	1276	9699	C4
+large	site	49		3772	1318	9877	C4
+large	site	50		3703	1457	10954	C4
+large	site	51		3676	1352	10233	C4
+large	site	52		3792	1374	10418	C4
+large	site	53		1052	1006	7423	C4
+large	site	54		3884	1788	13481	C4
+large	site	55		3920	1720	12943	C4
+large	site	56		3952	1644	12404	C4
+large	site	57		3870	1644	12401	C4
+large	site	58		3712	2086	15634	C4
+large	site	59		3696	1976	14914	C4
+large	site	60		3768	1546	11677	C4
+large	site	61		3652	1422	10772	C4
+large	site	62		3676	1260	9513	C4
+large	site	63		3644	1218	9151	C4
+large	site	64		3568	1154	8788	C4
+large	site	65		3500	1106	8425	C4
+large	site	66		3614	1130	8610	C4
+large	site	67		3364	1054	7880	C4
+large	site	68		3336	988	7519	C4
+large	site	69		3284	922	6976	C4
+large	site	70		3216	860	6434	C4
+large	site	71		3136	728	5530	C4
+large	site	72		1620	1336	9967	C4
+large	site	73		1692	1362	10150	C4
+large	site	74		1800	1360	10155	C4
+large	site	75		1752	1520	11413	C4
+large	site	76		2016	1470	11064	C4
+large	site	77		1876	1686	12678	C4
+large	site	78		2088	1812	13587	C4
+large	site	79		2138	1720	12869	C4
+large	site	80		2320	1884	14136	C4
+large	site	81		2004	1336	9983	C4
+large	site	82		1776	1284	9614	C4
+large	site	83		1656	1236	9249	C4
+large	site	84		1822	1064	7995	C4
+large	site	85		1876	1088	8178	C4
+large	site	86		2462	1780	13422	C4
+large	site	87		116	82	544	C4
+large	site	88		1408	6	58	C4
+large	site	89		2504	190	1364	C4
+large	site	90		3248	128	1035	C4
+large	site	91		3556	10	148	C4
+large	site	92		3884	20	161	C4
+large	site	93		1980	1138	8542	C4
+large	site	94		2180	1184	8910	C4
+large	site	95		2484	1464	11083	C4
+large	site	96		3524	1352	10226	C4
+large	site	97		3148	1774	13271	C4
+large	site	98		688	1644	12268	C4
+large	site	99		430	508	3797	C4
+large	site	100		820	456	3454	C4
+large	site	101		796	676	5073	C4
+large	site	102		500	678	5060	C4
+large	site	103		646	727	5426	C4
+large	site	104		730	884	6510	C4
+large	site	105		730	878	6510	C4
+large	site	106		680	1416	10648	C4
+large	site	107		282	1096	8111	C4
+large	site	108		1310	876	6534	C4
+large	site	109		961	894	6700	C4
+large	site	110		1494	1020	7622	C4
+large	site	111		1354	848	6356	C4
+large	site	112		1240	1950	14631	C4
+large	site	113		1670	1096	8169	C4
+large	site	114		1814	999	7455	C4
+large	site	115		1714	782	5831	C4
+large	site	116		1606	830	6186	C4
+large	site	117		1713	836	6191	C4
+large	site	118		1742	876	6552	C4
+large	site	119		1736	528	4032	C4
+large	site	120		1642	912	6908	C4
+large	site	121		1809	851	6375	C4
+large	site	122		1434	818	6179	C4
+large	site	123		1776	720	5474	C4
+large	site	124		3168	616	4632	C4
+large	site	125		3878	898	6821	C4
+large	site	126		3412	1086	8242	C4
+large	site	127		3759	1507	11316	C4
+large	site	128		3748	1632	12396	C4
+large	site	129		3584	741	5549	C4
+large	site	130		3706	838	6274	C4
+large	site	131		2094	1665	12507	C4
+large	site	132		1590	1020	7626	C4
+large	site	133		1228	896	6711	C4
+large	site	134		782	1438	10652	C4
+large	site	135		574	1292	9563	C4
+large	site	136		1770	800	6013	C4
+large	site	137		1290	830	6173	C4
+large	site	138		3799	1416	10778	C4
+large	site	139		2152	1298	9809	C4
+large	site	140		3812	1894	14198	C4
+large	site	141		1638	825	6188	00
+large	site	142		1660	800	6009	C4
+large	site	143		2088	1852	13947	C4
+large	site	144		134	298	2165	C4
+large	site	145		878	1408	10476	C4
+large	site	146		1288	968	7253	C4
+large	site	147		4080	2070	15650	C4
+large	site	148		1992	760	5663	C4
+large	site	149		1520	822	6183	C4
+large	site	150		668	1606	11907	C4
+large	event	0	磷火	1560	42	245	00
+large	event	1	磷火	3294	162	1217	00
+large	event	2	鯨魚群	2442	190	1361	00
+large	event	3	巨型烏賊	3942	184	1424	00
+large	event	4	巨型烏賊	2654	284	2090	00
+large	event	5	幽靈船	482	296	2180	00
+large	event	6	海妖	600	356	2545	00
+large	event	7	飛龍	606	416	3085	00
+large	event	8	鯨魚群	2716	410	3173	00
+large	event	9	飛龍	274	456	3431	00
+large	event	10	磷火	198	534	3968	00
+large	event	11	海妖	3910	632	4842	00
+large	event	12	海妖	648	650	4887	80
+large	event	13	濃霧	2128	648	4948	00
+large	event	14	飛龍	1816	728	5475	00
+large	event	15	魔鬼魚	1900	880	6559	00
+large	event	16	火鳥	1126	926	6886	00
+large	event	17	龍卷風	1428	968	7259	00
+large	event	18	海妖	3268	968	7336	00
+large	event	19	龍卷風	3676	962	7353	00
+large	event	20	磷火	2790	984	7496	00
+large	event	21	火鳥	850	1026	7595	00
+large	event	22	龍卷風	3542	1026	7707	00
+large	event	23	巨型烏賊	1228	1052	7791	00
+large	event	24	火鳥	346	1056	7934	86
+large	event	25	龍卷風	2084	1074	8006	00
+large	event	26	幽靈船	3810	1076	8078	00
+large	event	27	飛龍	1024	1090	8142	00
+large	event	28	磷火	976	1136	8500	00
+large	event	29	魔鬼魚	3688	1194	8973	00
+large	event	30	魔鬼魚	352	1202	9014	00
+large	event	31	幽靈船	3004	1240	9305	00
+large	event	32	巨型烏賊	1986	1254	9442	00
+large	event	33	濃霧	1762	1294	9613	00
+large	event	34	火鳥	3906	1368	10422	80
+large	event	35	濃霧	872	1476	11016	00
+large	event	36	濃霧	3686	1518	11493	00
+large	event	37	鯨魚群	954	1578	11739	00
+large	event	38	磷火	520	1618	12081	00
+large	event	39	魔鬼魚	2176	1616	12150	00
+large	event	40	鯨魚群	2470	1782	13422	00
+large	event	41	鯨魚群	1170	1838	13728	00
+large	event	42	磷火	3794	2022	15278	00
+large	event	43	幽靈船	3488	2120	15985	00

@@ -1,0 +1,13 @@
+{
+  "scope": "PicoDrive历史显存快照，不是完整ROM美术库。每帧按32字节切块，包括图案、名称表、精灵表及其他非图形数据，不作资源身份猜测。",
+  "storage": "unique-vram-32.bin 保留快照字节序，offset=block_id*32。frame-index.u32le 每帧2048个小端32位索引，帧偏移见 frames.tsv。若分析MD图案，应先交换每对字节，再按4bpp高半字节在前读取。",
+  "verified_frames": 67,
+  "blocks": 137216,
+  "unique": 3711,
+  "files": {
+    "blocks.tsv": "a495dbe770733e3ca293b7aecbd09dc18701ad29fb031d187f18aeda0a50adfa",
+    "frame-index.u32le": "1b09f2059004d459079ddcfdb2624728d9688d2521293ff2ed6dbd4d6092f45d",
+    "frames.tsv": "3d83398f6dff5f8ad28cd2dece2760d051e8f29faa7ed68c568eec5c33416f8b",
+    "unique-vram-32.bin": "466bfb5d0e82e5b202f4b1f4f362b29cf055ca08f9713f56debd030abd32d549"
+  }
+}

@@ -28,6 +28,7 @@
 | [imported/sea2_demo/](imported/sea2_demo/) | 选定导入的原始 Markdown / JSON / 脚本文件，保留来源路径语义 |
 | [assets/sea2_demo/](assets/sea2_demo/) | 从原仓库挑出的高价值图片素材：头像、道具、港口原图、船只、世界图、总览图 |
 | [generated/](generated/) | 为本仓库生成的 CSV / JSON 等二次整理文件 |
+| [意志版MD-F5反汇编档案/](意志版MD-F5反汇编档案/) | 意志之路 MD《大航海时代 II》1.9F5 修正2 的静态反汇编归档精选：85 模块报告、455 张表索引、≤500 KB 数据表、字节覆盖与剩余未知结论 |
 | [manifest.json](manifest.json) | 本次导入文件、来源 commit、用途与置信度索引 |
 
 ## 为什么没有整包搬运
@@ -61,3 +62,4 @@
 - 重点参考：`README.md`、`docs/PORTS_CATALOG.md`、`docs/游戏逻辑说明.md`、`docs/PHASE1_DATA_TABLES.md`、`output/game_data/guide_ports_reference.json`
 - 原始导入文件列表：见 [`imported/sea2_demo/README.md`](imported/sea2_demo/README.md)
 - 本仓库二次提炼文件列表：见 [`manifest.json`](manifest.json)
+- 意志版 MD 1.9F5 反汇编档案：来源本地归档 `E:/Games/大航海时代2_资料汇总`（提交 `9167b8f`，标签 `archive-v1.18`），精选收录说明见 [`意志版MD-F5反汇编档案/README.md`](意志版MD-F5反汇编档案/README.md)

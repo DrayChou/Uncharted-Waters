@@ -1,0 +1,97 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "resources": "0x1AFBCB 至 0x1B04C8 不含终点，767条大端24位地址，743个不同地址。decoded.bin 按源地址去重；packed.bin 按索引排列，含重复，按实际消耗长度保存。",
+  "verification": "767条用PicoDrive的0xDB150与独立解包逐字节及读取长度比对。280项部件与0xDB150比对，53个组合结果与0xDCA5C比对。",
+  "people": "0xE20DA 读人物+8。高位为0时，0xEC404选主表（索引0–411），编号小于236可按年份、模式和状态位选备用表（412–647）。高位为1则用7组×5部位×8选项的组合表，顺序4,0,1,2,3。人物槽对应基础记录，不等同于每段剧情的实际出镜者。",
+  "portraits": "每条960字节，5×6个8×8图块，每字节高半字节在前。历史VRAM偏移0xB400，换序后比对。screen_y_if_matched只表示截图x=24的40×48区域每个索引对应单一RGB且至少6色；未匹配帧不能据显存断言实际显示。screen-colors为观测颜色，不等于完整调色板。",
+  "town": "0x117002与0x117470，资源索引648–766。layout_id 0–117为32×32，118为2048字节，保留附加层不猜用途。两模式各145条港口映射。town-palettes按0x117078对应四个时相的16个原始大端颜色字，不包含其他调色板和渲染修改。",
+  "raw_offsets": {
+    "town-palettes.bin": "0x18CE0",
+    "town-lookup.bin": "0xBC0E2",
+    "parts-pointers.bin": "0x1AF37E",
+    "parts-layout.bin": "0xBB5EE",
+    "portrait-year-addend.bin": "0xBA876"
+  },
+  "files": {
+    "decoded.bin": {
+      "bytes": 721920,
+      "sha256": "789fee2bd025391f67a0508c64c027eaba73f95f48a947ccc0ec75d89892626a"
+    },
+    "packed.bin": {
+      "bytes": 439594,
+      "sha256": "964d2a0a2440b683022e11f8f2b7e702046f4d942930dc14fcf2e4dd086edefb"
+    },
+    "packed.tsv": {
+      "bytes": 61868,
+      "sha256": "4200c3b21af188cb4fc94b483dca0767fff70eb0d79e2fdd77755573985eab11"
+    },
+    "parts-layout.bin": {
+      "bytes": 140,
+      "sha256": "eef4747733afc97b2973b901852348c9ea1cc0432d4e89b9ec6eb2989e8685c2"
+    },
+    "parts-packed.bin": {
+      "bytes": 42011,
+      "sha256": "f367ccaf606767bf988af7794c155dfc1c7f154bd68ee359d1cc815b0f0156f4"
+    },
+    "parts-packed.tsv": {
+      "bytes": 23585,
+      "sha256": "46cc8a30669eddd765fb07f7e4a8afff7b6807d2933907fdc21b71115a47bd94"
+    },
+    "parts-pointers.bin": {
+      "bytes": 1120,
+      "sha256": "542eeda69083a08c19601a94e3a77325290060ff31936accb07287c407f57408"
+    },
+    "parts.bin": {
+      "bytes": 68352,
+      "sha256": "4db5900a203ff3a5cf690adcddf7809bdb932e76f98fde547d9e11cc90e3a33d"
+    },
+    "parts.tsv": {
+      "bytes": 30311,
+      "sha256": "1cb76f879c89352f78aee3c7d1a9732e689868fb04b3bd2be6a9deaa217083f2"
+    },
+    "people-composite.bin": {
+      "bytes": 50880,
+      "sha256": "b4ca15507e6027f2e6847adf64687ba405db2a9fed54fc4b5356bf9bbb303e12"
+    },
+    "people.tsv": {
+      "bytes": 8359,
+      "sha256": "19071a1bbb741bb3fca8ab5a27ae2b5ffcf391b3940e2313d97bc787bddf00bc"
+    },
+    "pointers.be24": {
+      "bytes": 2301,
+      "sha256": "9ac5c6d560948a4556c7272465596f888eb31fbebb5bf9855e4846feb91d9eae"
+    },
+    "portrait-year-addend.bin": {
+      "bytes": 236,
+      "sha256": "11c3b8b7a0feeaaf50f5d7d4b78151bf8c37fcfb5c085629ce64634ac5c1f676"
+    },
+    "resources.tsv": {
+      "bytes": 78316,
+      "sha256": "c9d84261b75a6eb22eceee547277411be68e2ecb9c6395f1f37725e328c24ae7"
+    },
+    "screen-colors.tsv": {
+      "bytes": 2261,
+      "sha256": "3d1926c63deb876fb88b3c7a27b369f38f581bee72939968d566521d71c34cb3"
+    },
+    "town-index.tsv": {
+      "bytes": 16061,
+      "sha256": "87f4820b8df35442d0b2444cbd973c5152bcc8607a8e1701bad7555588e7e2a4"
+    },
+    "town-lookup.bin": {
+      "bytes": 154,
+      "sha256": "89ca6e435df624b8878412248b4d2caddeb8fd476bf17c1a99293faae3f31b0d"
+    },
+    "town-palettes.bin": {
+      "bytes": 1920,
+      "sha256": "3bb2f330f606916e8c23e470025a294ad2dc4b7e1fc253b4c7fc9930b62a1f4a"
+    },
+    "town-palettes.tsv": {
+      "bytes": 38695,
+      "sha256": "582646adfdbfedd8dbf336e8b01a95171211a4e794623eb24c1cfb4e6792a5de"
+    },
+    "vram-matches.tsv": {
+      "bytes": 5169,
+      "sha256": "9489e470bb06d00f77c2fcad4e6d3852bcaa62ee8c817b1474f539bd659d8509"
+    }
+  }
+}

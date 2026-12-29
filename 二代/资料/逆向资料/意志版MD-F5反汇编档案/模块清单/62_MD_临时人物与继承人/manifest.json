@@ -1,0 +1,73 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "accessor": "0xDE80C: ID <176 -> FF4F80+ID*32; ID >=176 -> FFFCC0+(ID-176)*32. Tested IDs 0..193 in PicoDrive. Address arithmetic alone does not establish persistence or valid use of all scratch cells.",
+  "temp": "0x1B24BC nine 8-byte name pairs for IDs 176–184 (B0–B8); 0xED884 nine 14-byte tables. F987C native test: A3/A1=FF9000, A4=FF7000, D3=0, hero pointer FF8AE0 with +18=42; temporary RTS patch at F98E8 stops before downstream fleet processing. Results in temp-native.tsv.",
+  "scratch": "0xDC75A stores 0x240 bytes from FFFCC0 to save-device offset 0x7D00; 0xDC7C0 restores. 0xF936A saves scratch and fills candidates; 0xF9582 restores. FFFCC0 is temporary working memory, not a permanent 176+ character table.",
+  "heir": "Static path F7C2A–F7D6C. Current hero pointer FF8AE0; candidate scan FF08B8 for IDs 174/175 (AE/AF); prompt type CC via E0C64; selected via DE80C; confirm via DFD76. Copy map in heir-fields.tsv. No native execution of full retirement flow; downstream call effects not interpreted.",
+  "files": {
+    "accessor.bin": {
+      "bytes": 36,
+      "sha256": "5de22d2eaf163cdcca2830d1bfca87ef3f170b50f85ee1ccfd62ea72b8f97da5"
+    },
+    "accessor.tsv": {
+      "bytes": 4262,
+      "sha256": "5460b05c8c5e0ac11a033e65d8e1832a6e08f784001e9f7d5547efd0ed7a5a94"
+    },
+    "candidate-list.tsv": {
+      "bytes": 752,
+      "sha256": "0e472098d216b61eca8a7de393c2785671cd01e6c421dcf0c36f2acfaa62e269"
+    },
+    "candidate-window.bin": {
+      "bytes": 17,
+      "sha256": "9e52a4fdc1ae3c2997000fe4ec685c4c8f779f163038817d00ca080bdfc1afd6"
+    },
+    "heir-fields.tsv": {
+      "bytes": 153,
+      "sha256": "9f1f9c7257ab57287056d2498d30362848f31fb77d938f4ae309d0a4ca9f6481"
+    },
+    "heir-steps.tsv": {
+      "bytes": 748,
+      "sha256": "9e02b4d3387b0461e1477576f5efd10d82aec9299dc1c5f39581f8ced879665c"
+    },
+    "heir.bin": {
+      "bytes": 324,
+      "sha256": "6ef259e2ab6557bbe0c1416ace9ebc9fb44ce1935c0bd1ef9ca6cfd3c1fbeb74"
+    },
+    "scratch-init.bin": {
+      "bytes": 96,
+      "sha256": "c7b08ff22b31c29298340b5eb3d5c9f63a5f9f3472cad28064d3327686ee55ed"
+    },
+    "scratch-layout.tsv": {
+      "bytes": 859,
+      "sha256": "2a9073e0f4d42587a5c33b67541c47f55acdc158792f2da1eb8669d9618897a3"
+    },
+    "scratch-save-restore.bin": {
+      "bytes": 340,
+      "sha256": "517dc857f4fb030752ebdd7f2a0ed2e2c4bb111ce468762c1a1e86809ce9dd4a"
+    },
+    "temp-build.bin": {
+      "bytes": 116,
+      "sha256": "96d5362544377cb05eb1e0615167c73b84806e8dcd8e66b2cbdafba0e74dce2a"
+    },
+    "temp-names-raw.bin": {
+      "bytes": 72,
+      "sha256": "e0c4942fb050d64d1f3f18bbb14e53ca9834b80abdaa1205d71268b3a3b9d8a8"
+    },
+    "temp-names.tsv": {
+      "bytes": 656,
+      "sha256": "f1a444d80f8869129b9538d2ca0228ba802550a9f492a368a4b442675d6abaa5"
+    },
+    "temp-native.tsv": {
+      "bytes": 696,
+      "sha256": "df352b7423f2407294771b61f75b047a7a449c1835895cf7973bdd15bb9cb87b"
+    },
+    "temp-stats-raw.bin": {
+      "bytes": 126,
+      "sha256": "b0553decd88715dfd2680e3901879d01f367d9fd8f33097b12cc88ee417bf917"
+    },
+    "temp-templates.tsv": {
+      "bytes": 769,
+      "sha256": "417e278b5dc7143dc2aff611b156701b0ccb603eb0d46c0bbe470951cf1a89db"
+    }
+  }
+}

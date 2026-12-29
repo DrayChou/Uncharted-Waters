@@ -1,0 +1,50 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "归档内全部 .bin 与ROM逐字节匹配(220份)；67号unknown.tsv；81号bank/patch/font切片；静态引用扫描(lea/movea/pea/jsr/jmp立即数)与capstone线性反汇编(81号)。",
+  "scope": "二阶段剩余区域拆解：识别已归档raw .bin但被67号漏计的区间(如20号fleets-rom、36号marker-tables、37号声音窗口、65号wrapper等)；重算未知覆盖率(1,465,347→867,576)；对剩余最大30段给类型/熵/引用线索并导出data-slices.bin；从代码线性反汇编提取函数入口候选。",
+  "counts": {
+    "raw_bin_matches": 220,
+    "base_resolved_81": 562572,
+    "extra_resolved_by_raw_bins": 35199,
+    "total_resolved_unknown": 597771,
+    "remaining_unknown": 867576,
+    "remaining_top30_code_bytes": 508533,
+    "remaining_top30_data_bytes": 304996,
+    "region_notes": 30,
+    "data_slices": 30,
+    "code_function_candidates": 2813
+  },
+  "limits": [
+    "raw .bin匹配仅匹配原始ROM字节切片(小于2MB)；解码/变换后的图形(bin/4bpp)不在匹配范围。",
+    "region-notes.tsv引用线索来自指令立即数扫描(lea/movea/pea/jsr/jmp等)与已知模块结论，未逐区域完整反汇编命名。",
+    "代码候选按rts/link密度启发式判定；函数入口候选仅为link.w/movem/region_start/after_rts启发式，不是完整函数边界证据。",
+    "0x3142E9–0x321ED6/0x0B03F5–0x0B9110/0x09C7EB–0x0A09FE等仍未识别语义，只做了切片/熵/引用扫描。",
+    "data-slices.bin是Top30剩余区间原文拼接，映射见data-slices.tsv；全部未知字节仍已完整保存在81号unknown-all.bin。"
+  ],
+  "files": {
+    "raw-rom-slices.tsv": {
+      "bytes": 18049,
+      "sha256": "af2273179b0cfbe43ca0e30cdb4fdc5422bb16a10e184c0d7d894e004f278ffa"
+    },
+    "region-notes.tsv": {
+      "bytes": 4722,
+      "sha256": "0721e3e78c03a4398947c6204d73c1a743e25b488ef45b3cbcffade3f525fc9c"
+    },
+    "data-slices.bin": {
+      "bytes": 813529,
+      "sha256": "aa59b8bf3256d30d1c641c0531a0e7e32205343f39db199d685170a9b8701be6"
+    },
+    "data-slices.tsv": {
+      "bytes": 4957,
+      "sha256": "d35e4532fa2dddd935ee4f7bca63e6fa748963a5eccbe342cfffea048eadeb0e"
+    },
+    "code-function-candidates.tsv": {
+      "bytes": 149164,
+      "sha256": "19fc421d6c0acc277ecb4849724bafe584e08890c098c1d44787b41fc3d55350"
+    },
+    "coverage-summary.tsv": {
+      "bytes": 374,
+      "sha256": "63d576bd71d31e87ca54d4e697d1284799d8578e76bafa3613520e12fe578020"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "native": "PicoDrive temporary copy; code waits at FF7000, host prepares 176×32 person bytes at FF4F80 and 35×7 tavern rows at FF0536, then calls FB1B0. 13B2A6 temporarily returns D1=1000; EE582 stubbed. Verified FFA53C 99->100, FF0014 7F->0, all 176 records and all 35 tavern rows. Inputs include ordinary age10, empty name, age255 with +1E bit5 clear/set, child174 date800 (current1000 <1100 -> no increment but bit4 cleared), child175 date700 (1000>=1000 -> age5->6), tavern row4 FF.",
+  "limits": "The test uses controlled dates and records. It verifies FB1B0 arithmetic and branches, not the natural year transition UI or save persistence. 172/173 have no separate unborn gate here.",
+  "files": {
+    "annual-age.bin": {
+      "bytes": 174,
+      "sha256": "9a2b65c7de123b39f21fe843daa006bb22882275d6fa6b440f1f55529f6b1423"
+    },
+    "caller.tsv": {
+      "bytes": 220,
+      "sha256": "ba46b783d4b51dd561458abd38ea612d60375d4dbd15b5a515e002c56f9c1f36"
+    },
+    "changed-people.tsv": {
+      "bytes": 5384,
+      "sha256": "50a304a9ca91f4acd7eb156a1688f2a494cff25f8662075b8ad091a23038b2b3"
+    },
+    "key-cases.tsv": {
+      "bytes": 251,
+      "sha256": "bfa59eea0454ba3d42903810f3a18cb8d5cc247e256f104b05d73436c7a1c664"
+    },
+    "people-after.bin": {
+      "bytes": 5632,
+      "sha256": "c0e8ac2ab281cfe7bf1b3b973b1c95e059dc61ccd5f7a70c556a0bd8889e6007"
+    },
+    "people-before.bin": {
+      "bytes": 5632,
+      "sha256": "779d0e56b91aeb00117554d5a2a2418ffe3f99344fb03de21f903c54d87ad44f"
+    },
+    "rules.tsv": {
+      "bytes": 597,
+      "sha256": "b1b9ed09c6dc970f36978aa62b7b4ec513f18a3a2db0349670c0ed97ae7d2f69"
+    },
+    "tavern-after.bin": {
+      "bytes": 245,
+      "sha256": "0ceed4b8f56401f5800db221e208f8ccd086c9556afdf2ede8323fb0b8a7ca76"
+    },
+    "tavern.tsv": {
+      "bytes": 371,
+      "sha256": "dcf948d753fca6b17cbd1f4e65b4e04d8aeffe8dc0f8ad88f042606c359f08e4"
+    },
+    "year-progression-caller.bin": {
+      "bytes": 174,
+      "sha256": "7dec913611e43752bcaf9a9e46c89a6afab9c48e3dae275cc7999ff82751cefc"
+    }
+  }
+}

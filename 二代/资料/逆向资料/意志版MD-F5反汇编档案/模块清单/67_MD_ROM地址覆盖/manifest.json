@@ -1,0 +1,157 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "01–66各模块manifest中明确声明的ROM区间、各TSV中同时给出起点与长度/终点的区间、10_MD_F5原表/原表索引.tsv及少量manifest文字中明确起止的区间。按ROM偏移（ROM起始为0）整理，逐条核对起点与终点均落在4,194,304字节ROM范围内。",
+  "method": {
+    "range_accounting": "同字节被多个类别命中时，主类别按 代码>图形>声音>文本>剧情脚本>数据表>候选宽区间 取一；coverage.tsv 同时保留命中类别与涉及模块。",
+    "fill": "仅对未被任何证据命中的字节，连续≥32字节的全00或全FF才记为填充；不把短零散同值字节当填充。",
+    "unknown": "未被任何证据区间命中的其余字节均记未知，不按外观猜测用途。",
+    "evidence": "evidence.tsv 为逐条原始证据（25,187条）；coverage.tsv 为4,194,304字节的连续分段总表；unknown.tsv 按字节数倒序列出未知区间。"
+  },
+  "counts": {
+    "rom_bytes": 4194304,
+    "evidence_rows": 25187,
+    "coverage_rows": 4350,
+    "unknown_intervals": 2165,
+    "unknown_bytes": 1465347,
+    "categories": {
+      "数据表": {
+        "intervals": 62,
+        "bytes": 1061800,
+        "evidence_raw_bytes": 1062236
+      },
+      "图形": {
+        "intervals": 1944,
+        "bytes": 885906,
+        "evidence_raw_bytes": 914757
+      },
+      "文本": {
+        "intervals": 1,
+        "bytes": 371849,
+        "evidence_raw_bytes": 371849
+      },
+      "剧情脚本": {
+        "intervals": 1,
+        "bytes": 200643,
+        "evidence_raw_bytes": 792243
+      },
+      "声音": {
+        "intervals": 1,
+        "bytes": 67580,
+        "evidence_raw_bytes": 133266
+      },
+      "代码": {
+        "intervals": 17,
+        "bytes": 11942,
+        "evidence_raw_bytes": 12480
+      },
+      "候选宽区间": {
+        "intervals": 8,
+        "bytes": 117500,
+        "evidence_raw_bytes": 119572
+      },
+      "填充FF": {
+        "intervals": 76,
+        "bytes": 7885,
+        "evidence_raw_bytes": 0
+      },
+      "填充00": {
+        "intervals": 75,
+        "bytes": 3852,
+        "evidence_raw_bytes": 0
+      },
+      "未知": {
+        "intervals": 2165,
+        "bytes": 1465347,
+        "evidence_raw_bytes": 0
+      }
+    }
+  },
+  "unknown_head": [
+    {
+      "start": "0x37529a",
+      "end": "0x3e2000",
+      "bytes": 445798,
+      "first16": "80040000800a00000000000000000000"
+    },
+    {
+      "start": "0x1150f2",
+      "end": "0x14374c",
+      "bytes": 190042,
+      "first16": "0c130008654a0c130028654660420c13"
+    },
+    {
+      "start": "0x2f5d28",
+      "end": "0x30e558",
+      "bytes": 100400,
+      "first16": "5a4f20004b5e3111cbd6b190435e3913"
+    },
+    {
+      "start": "0x148c68",
+      "end": "0x15fefe",
+      "bytes": 94870,
+      "first16": "4e5e4e7548e73820247c00ff014842b9"
+    },
+    {
+      "start": "0x0fa2ba",
+      "end": "0x10f352",
+      "bytes": 86168,
+      "first16": "487900ffb1004878001e4878002842a7"
+    },
+    {
+      "start": "0x3142e9",
+      "end": "0x321ed6",
+      "bytes": 56301,
+      "first16": "0000000006bc994143084288889998cb"
+    },
+    {
+      "start": "0x0d1108",
+      "end": "0x0deaaa",
+      "bytes": 55714,
+      "first16": "00810082ffff0083ffffffffffffffff"
+    },
+    {
+      "start": "0x0dec7e",
+      "end": "0x0e8a14",
+      "bytes": 40342,
+      "first16": "4e56ffb8598f48e73f3c41eeff8c6100"
+    },
+    {
+      "start": "0x0ebac0",
+      "end": "0x0f4b3c",
+      "bytes": 36988,
+      "first16": "207900ff8ae0726308280007001e6702"
+    },
+    {
+      "start": "0x0b03f5",
+      "end": "0x0b9110",
+      "bytes": 36123,
+      "first16": "009032c3fe8c6f196159d026b933ee15"
+    }
+  ],
+  "limits": [
+    "代码类别仅含归档中明确给出起止的程序区间；仅有单点入口地址（如0xDE23C、0x148550、0xFB1B0等）或未给出边界的函数未计为已覆盖字节，因此未知区包含大量尚未逐函数归档的68K程序代码（例如0x148c68起的未知区首字节为4e5e4e75）。",
+    "10_MD_F5原表/剧情/1B1F04_direct_pointer_range.bin 与 3E2000_extended_text_range.bin 原说明为非严格/历史候选范围，单列为候选宽区间，不计入已归档数据。",
+    "16_MD_城镇图块 banks.tsv 的 src_rom 起点与 bytes 为解压后输出长度（原ROM为压缩数据），缺少压缩长度，未计入覆盖；patches.tsv 同样未纳入。",
+    "15_MD_图形资源/raw_offsets 以偏移+原样bin文件长度纳入；15/23/24/25/26/27/31/36/40的图形资源按 packed 长度计入；38/46与同步产生的 voices 39字节窗口计入声音。",
+    "01_MD_PicoDrive/world/blocks.tsv 的 data_rom+packed_bytes 为连续无重叠的20,250段(0x163882–0x264B84)；01_MD_PicoDrive/main-index.tsv 文本区间与10原表文本总字节一致(371,849)，未重复计入证据。",
+    "仅表示'归档资料声明覆盖'，不证明每段字节已解码、语义已解释或自然执行验证。未知区不等于空区。"
+  ],
+  "files": {
+    "evidence.tsv": {
+      "bytes": 2665032,
+      "sha256": "e47758c4b9bb837bdfbc75a948d5be23d55b33ecaa4fbc4b984b5bf542785992"
+    },
+    "coverage.tsv": {
+      "bytes": 194603,
+      "sha256": "96d7addf471a69f2e78538ca672bd391c240b76aed89fbba47daa8edc5c08600"
+    },
+    "unknown.tsv": {
+      "bytes": 93601,
+      "sha256": "1f1986abdefc4c3b621dad47c1840521c8bcbd26324fa2bf69273cbc9f57425e"
+    },
+    "summary.tsv": {
+      "bytes": 288,
+      "sha256": "8e4004d9d7c55eb27f10980876f931582cb7286dcadd9a259bbf3f5802df3c21"
+    }
+  }
+}

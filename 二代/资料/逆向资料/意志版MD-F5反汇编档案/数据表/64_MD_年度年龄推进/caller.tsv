@@ -1,0 +1,6 @@
+﻿rom	action
+FB6A0	month loop body
+FB716–FB71A	compare (A4) with 12; continue while below
+FB722–FB72A	check 114CC8; if nonzero skip aging
+FB72C	bsr FB1B0 annual aging routine
+FB730	continues post-aging checks

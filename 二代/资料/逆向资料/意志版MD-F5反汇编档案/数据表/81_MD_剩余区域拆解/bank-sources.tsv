@@ -1,0 +1,19 @@
+﻿bank	loader	src_rom	decoded_bytes	source_slice_bytes	bin_offset	XOR解码验证	说明
+4	0xdb434	0x2f5d28	8192	8196	bin+0	是	bank 4: 0xdb434
+5	0xdb434	0x2f7d2c	8192	8196	bin+8196	是	bank 5: 0xdb434
+6	0xdb434	0x2f9d30	8192	8196	bin+16392	是	bank 6: 0xdb434
+8	0xdb434	0x2fbd34	8192	8196	bin+24588	是	bank 8: 0xdb434
+13	0xdb434	0x2fdd38	8192	8196	bin+32784	是	bank 13: 0xdb434
+14	0xdb434	0x2ffd3c	8192	8196	bin+40980	是	bank 14: 0xdb434
+15	0xdb434	0x301d40	8192	8196	bin+49176	是	bank 15: 0xdb434
+16	0xdb434	0x303d44	8192	8196	bin+57372	是	bank 16: 0xdb434
+17	0xdb434	0x305d48	8192	8196	bin+65568	是	bank 17: 0xdb434
+2	0xdb434	0x307d4c	8192	8196	bin+73764	是	bank 2: 0xdb434
+0	0xdb434	0x30e558	2048	2052	bin+81960	是	bank 0: 0xdb434
+1	0xdb434	0x30ed5c	2048	2052	bin+84012	是	bank 1: 0xdb434
+3	0xdb514	0x311200	8192	9470	bin+86064	边界按未知区尾截取;解码器0xDB514未实现验证	bank 3: 0xdb514
+18	0xe9452	0x36a098	8192	4854	bin+95534	边界=相邻0xE9452源起点差(连续铺满未验证);解码器0xE9452未实现验证	bank 18: 0xe9452
+7	0xe9452	0x36b38e	8192	1716	bin+100388	边界=相邻0xE9452源起点差(连续铺满未验证);解码器0xE9452未实现验证	bank 7: 0xe9452
+9	0xe9452	0x36ba42	8192	1828	bin+102104	边界=相邻0xE9452源起点差(连续铺满未验证);解码器0xE9452未实现验证	bank 9: 0xe9452
+10	0xe9452	0x36c166	8192	1352	bin+103932	边界=相邻0xE9452源起点差(连续铺满未验证);解码器0xE9452未实现验证	bank 10: 0xe9452
+12	0xe9452	0x36c6ae	8192	1078	bin+105284	边界=相邻0xE9452源起点差(连续铺满未验证);解码器0xE9452未实现验证	bank 12: 0xe9452

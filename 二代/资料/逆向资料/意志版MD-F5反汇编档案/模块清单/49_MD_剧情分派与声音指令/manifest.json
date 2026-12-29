@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x148550读取FF8EB0，C0–FF按0x14858C起有符号大端偏移分派；按原表保留重复及默认项。0x1479FA读单字节，0x147A0E读大端字。",
+  "native": "临时ROM在0xDF1B2、0xDF220截取调用号，跳过下游播放和等待。CA与FD各遍历256种参数，读1字节且FFA51C前进2。CA参数0–21查0xBF098，7与8对换；25依次请求25、19；51及以上不请求。FD仅0–10。非实际音频验证。",
+  "candidates": "在43目录337个已验块内按字节搜索可调用的CA/FD加参数，未排除其他指令的操作数或数据，不能直接当作自然执行记录。",
+  "files": {
+    "dispatch.be16": {
+      "bytes": 128,
+      "sha256": "0a8f38b992c342e46291cbf514d1b9b426c24baeb17f8d9f1d83dc75000a4821"
+    },
+    "dispatch.tsv": {
+      "bytes": 3369,
+      "sha256": "ad7aaafcbd65e52a4d7329d1d2d7c7d596ccd9bf8ea3dd71f896f334bc81db58"
+    },
+    "music-handler.bin": {
+      "bytes": 132,
+      "sha256": "8dc47e7030b6d8863eb3616f2e879ee1a6221ccd7622c0d2e9215e94da475018"
+    },
+    "music-map.bin": {
+      "bytes": 22,
+      "sha256": "4ded14ba26c9494bfb5891028471b715583aee7169aa36c058fea0e0e5b699a9"
+    },
+    "native.tsv": {
+      "bytes": 8648,
+      "sha256": "973f3af88a325aab1d4255b43f34214bb34a665ca891c9b6783d37366df20b8e"
+    },
+    "script-candidates.tsv": {
+      "bytes": 18893,
+      "sha256": "5fbc55566f9a73e398b005a05e9fb46e73ebcf8a43681d3e781491be8addb19d"
+    }
+  }
+}

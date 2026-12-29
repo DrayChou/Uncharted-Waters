@@ -1,0 +1,23 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": {
+    "experience.bin": "0x14374C–0x14393C",
+    "settle.bin": "0x10F352–0x10F550，均不含尾地址"
+  },
+  "native": "1512次PicoDrive临时副本调用0x14374C和0x10F48E–0x10F4D4，记录双方指针相同/不同的经验参数，不等于实际入账。FF0813掩码0、16、32、48；等级0–125；剑术0、75、125。",
+  "static": "0x14379A使用人物+13等级、+16经验，检查同舰队、地址、年龄和头像。普通升级门槛30×min(等级,18)²；bit4设定时10000，若bit5未设且等级<10则6000。0x10F500：经验函数返回低字非0或主角剑术不高于A2人物时，剑术+0F和勇气+0E分别加R(3)，+1E bit7控制上限100或125。未验证自然升级及持久化。",
+  "files": {
+    "experience.bin": {
+      "bytes": 496,
+      "sha256": "f6e5be225e461280cde48c05c24c86955498a4d60be0ceae246a87bd4f3eebe2"
+    },
+    "native.tsv": {
+      "bytes": 36374,
+      "sha256": "123963bf93ae2ac0fc4bd82b599984972751ddb4f13f5691d7e3d1ca6d131ff7"
+    },
+    "settle.bin": {
+      "bytes": 510,
+      "sha256": "8ee1f13b9b84127067f0d47270c17b4ff8fcd521ffe28d47c9584bc1a4984c07"
+    }
+  }
+}

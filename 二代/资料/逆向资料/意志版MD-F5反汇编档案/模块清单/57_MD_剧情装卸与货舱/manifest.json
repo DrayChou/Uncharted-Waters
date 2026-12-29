@@ -1,0 +1,54 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "load-remove": [
+      "0x146e6a",
+      "0x1470a4"
+    ],
+    "capacity": [
+      "0x1473c8",
+      "0x147448"
+    ],
+    "usage": [
+      "0xdeaaa",
+      "0xdeb12"
+    ],
+    "goods-mask": [
+      "0xeba40",
+      "0xebac0"
+    ]
+  },
+  "logic": "E2按首变量商品、次变量数量顺序装入，已有同品优先，若无则用首个空位；未装完调用146052。E3扣除后将该商品余量合计写回第二变量，传0可统计。EE汇总可用船舱。仅+8&30h=10h的船参与。FF0A20起32字节，+0C起五数量字、+16起五编号，FF为空。用量为+0和+2两字分别整除10，再加+4、+6及有效货物数量。FF0814起10字节为商品位表。",
+  "tests": "PicoDrive从148550执行17处原参数；EB6E8、EB7DC省略外围处理，146052只截取余量及商品号。每案十船前三艘参与（inactive全部不参与），船型16货舱550，其他占用40。empty空，mixed含同品和空位，full同品510，no_match五槽异品，inactive无活动船。商品及数量为试验输入，不等同剧情合同。逐案比对320字节、商品掩码、返回变量及余量。ships为前三艘部分样本。",
+  "limits": "count按前一条直接清零判别；remove_from_var实际数量仍取变量。E2先置商品位，未装入时也可能保留，未模拟溢出菜单及后续存档。",
+  "files": {
+    "capacity.bin": {
+      "bytes": 128,
+      "sha256": "cf37e76ba058df33a84716456b0891795f487e68e0fc65a1f838cb21aacbc854"
+    },
+    "goods-mask.bin": {
+      "bytes": 128,
+      "sha256": "5db8c86e03d25ee1ce9f24be8ec44f0a89a932f8c319553415c7e8fdcb67ca23"
+    },
+    "load-remove.bin": {
+      "bytes": 570,
+      "sha256": "8c6414b0fc9e318f07e01e0684f564ed2f5e48ec8db37d582792d4c457951f68"
+    },
+    "native.tsv": {
+      "bytes": 149648,
+      "sha256": "b4ba69a8d876cf25aeb31d6954b3c0bad0d7df0424893488dea8851be251b0a0"
+    },
+    "references.tsv": {
+      "bytes": 1152,
+      "sha256": "c5e16eabf704a109e1f05bcfbbfc31e46e0f492d91fb122f6d4646d3c08d16e0"
+    },
+    "ships.tsv": {
+      "bytes": 28314,
+      "sha256": "90b0baeec92689470bd9f38f5a5d6cc12c7dd74813d7cd5f6dc0e2f884ebe5e4"
+    },
+    "usage.bin": {
+      "bytes": 104,
+      "sha256": "af229bd7c96c0d9d7372407aa2399ab203a1700d8ea4a5ec0804db90a0f0f9b8"
+    }
+  }
+}

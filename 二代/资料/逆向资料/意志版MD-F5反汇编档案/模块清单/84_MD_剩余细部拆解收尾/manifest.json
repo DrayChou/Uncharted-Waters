@@ -1,0 +1,52 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "01_MD_PicoDrive/world/overrides.tsv(ptr_rom/data_rom/packed_bytes)；83号raw-slices-all.tsv；81号bank/patch/font/fleet跨度；67号unknown.tsv；静态引用扫描线索。",
+  "scope": "收尾拆解：提取01号世界地图override的7组指针单元+压缩流并验证指针值；将剩余关键表/指针表/高熵区显式切片为extracted-tables.bin；给出区域分析结论表；重算未知覆盖(含overrides额外命中)。",
+  "counts": {
+    "override_spans": 7,
+    "override_bytes": 796,
+    "override_extra_resolved_unknown": 796,
+    "extracted_table_slices": 12,
+    "extracted_table_bytes": 198470,
+    "final_resolved_unknown": 608006,
+    "final_remaining_unknown": 857341,
+    "final_remaining_intervals": 2144
+  },
+  "limits": [
+    "overrides.tsv 7组数据共768B压缩流+7个4字节指针已提取并验证指针值=data_rom；这些流仍是世界地图块override压缩数据(解码输出已在01世界块实验)。",
+    "0x3142e9/0x0b03f5/0x09c7eb/0x3fe000等仍为未识别数据，只做切片与熵/引用扫描，不猜测内容。",
+    "0x348c30区域仅确认0x34AFAC经pea→E92AC(VDP LZ解压)；未实现E92AC解码验证其余字节。",
+    "0x0d1442/0x012d16等混合区仍含未拆函数/未命名表；代码函数边界/调用边沿用83号启发式。",
+    "所有字节已在归档内可读：unknown-all.bin + final-slices.bin + extracted-tables.bin + 各模块数据。"
+  ],
+  "files": {
+    "overrides-spans.bin": {
+      "bytes": 796,
+      "sha256": "f282c4edd20c5145cfb50bbcc7de08ed8e3619c68d3e9045cdc897446fcf1635"
+    },
+    "overrides-spans.tsv": {
+      "bytes": 467,
+      "sha256": "0802e261ab8d00436cca86e7f4ab056ba1eab50a5485701ef4fad2a3e4785a8f"
+    },
+    "extracted-tables.bin": {
+      "bytes": 198470,
+      "sha256": "5c81abaca71d861bcff54d59a425f7b049ea1de689f18578fecbf644c435558c"
+    },
+    "extracted-tables.tsv": {
+      "bytes": 1553,
+      "sha256": "e91fc8d665be622d30b314c8472d07dceb79d06a068235d6f254c4309b8c5cdf"
+    },
+    "region-analysis.tsv": {
+      "bytes": 1831,
+      "sha256": "88b9ce2ca4ebc8fb432932f97a492591bedb84bd55d6780a5cad06e77d0eba98"
+    },
+    "coverage-final-v2.tsv": {
+      "bytes": 244,
+      "sha256": "d1df27998ca56be57210c46d9730365658d74b0828437d487a743e0a2bef74c6"
+    },
+    "remaining-unresolved.tsv": {
+      "bytes": 1460,
+      "sha256": "1805c73a59ed62354799d02210e3f77ebf64e59ca7cffd8f21739af01f5d0d1a"
+    }
+  }
+}

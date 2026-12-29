@@ -1,0 +1,36 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0xF79E6–0xF7BB2 original program; 0xF79E6 birthday entry. Static trigger/filter analysis; PicoDrive tests use temporary JMP at F79EA to F7AC0 and stub EE548,F185C,F1816,EE582,DE53A; DEA3C/DEA4C execute original.",
+  "native": "17 cases: one item per category 0..15, plus duplicate case using second category-0 item in two slots. Child record all 0x50 with +19=50,+1F=0; item value byte 60 (95 for cats 6/14, 99 for cat10); flags low nibble=category with bit5 set. Verified child record, inventory slot, and owned flags. Trigger/filter not dynamically tested.",
+  "limits": "Menu selection, E0C64, messages, F185C/F1816 internals stubbed. No natural birthday flow or persistence verification.",
+  "files": {
+    "consume-and-effect.bin": {
+      "bytes": 242,
+      "sha256": "f4c5d624636a47d5eb9d40da01b7b76c64fe1c4a2890e54c0175089b521bd17b"
+    },
+    "effects.tsv": {
+      "bytes": 472,
+      "sha256": "da05f1f4d862aa9c990820fb3f59e71de085b2cf48f86b6abacdd88b7ccee16f"
+    },
+    "gift-filter.tsv": {
+      "bytes": 271,
+      "sha256": "88e575d35feb2c903800adae2f888d4e32e3b0fbdbf7ed9f093da2158c2f944d"
+    },
+    "inventory-rules.tsv": {
+      "bytes": 405,
+      "sha256": "709f3fd7f99374139485fae9030bfe5d9aa2d8395f2e2bb3a8f21ca6306b20ce"
+    },
+    "native.tsv": {
+      "bytes": 1776,
+      "sha256": "e15b225c8ad8d2c1701016753d7d7b69ff409f9ed2ce31a54e20f3e765e1c616"
+    },
+    "trigger-and-filter.bin": {
+      "bytes": 284,
+      "sha256": "e68bc40d6fdcfec68d1e5476c62ac3b59deefbb2ebc3f3d051cfb12d8864ef8b"
+    },
+    "trigger.tsv": {
+      "bytes": 324,
+      "sha256": "444be266871ea59a3a7685e143692ca5d85d8d148a5b0f5a1b4f26d25a2b3d28"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "37(sfx.tsv/voices.tsv)、48(channels/events/fm-operators/observed/samples/call-candidates/manifest)、65(effect-calls/effect-usage/constant-calls)汇总；不重新采样音频。",
+  "scope": "按音效ID(0–10)汇总11组/33通道：数据/选择器入口、启用槽、音色与FM算子数、事件数/ticks、观测指标、调用点/常量调用；含64条事件、40条FM算子、75条调用点、2970采样计数。",
+  "counts": {
+    "sfx_groups": 11,
+    "channels": 33,
+    "events": 64,
+    "fm_operators": 40,
+    "observed_rows": 33,
+    "sample_rows": 2970,
+    "call_candidates": 90,
+    "effect_calls_65": 75,
+    "effect_usage_65": 7,
+    "anomalies": 5
+  },
+  "limits": [
+    "目录为已有37/48/65号数据汇总，不是重新采样/播放/波形导出；未验证听感与音频长度。",
+    "ticks_sum为音效事件计数和(每项1字节代码+小端16位计数)，非秒；first_terminal_sample为剩余计数首次>60000的样本号，非精确音频长度。",
+    "enabled按Z80 0x1019高三位，等于启用位不等于此刻发声；编号9两条零时长事件未观测到倒计时。",
+    "48号调用候选仅扫描绝对地址与单挑已核对A3路径，不是正式音效命名；65号effect-calls只含绝对调用/常量参数，动态间接未命名。",
+    "样本数据仅计数与原始归档指向；本模块未重算波形/音高，也未验证所有通道槽并发行为。"
+  ],
+  "files": {
+    "sfx.tsv": {
+      "bytes": 1006,
+      "sha256": "d5bc86620b8483689bf12dca5e9ea0cf39439f9615cd65f19b9daf77dea363e0"
+    },
+    "sfx-channels.tsv": {
+      "bytes": 1877,
+      "sha256": "62e777ff56566d190609b9ac51ab93aeae5657121127c45ad1fe7064e062a50e"
+    },
+    "sfx-events.tsv": {
+      "bytes": 2089,
+      "sha256": "6d66fa2d6a6aef7459e50971fda1349c98794b0d9adccc49949387054516b92a"
+    },
+    "sfx-fm-operators.tsv": {
+      "bytes": 2243,
+      "sha256": "4bbcf3fa320e0d1c2dc843812455de95de4219eb6a91a3f12f8c94674cfe141f"
+    },
+    "sfx-calls.tsv": {
+      "bytes": 4826,
+      "sha256": "9c1903dfe7bbf6ac5825f7c219d700d31c36c98599476f4f2e65bf8f7f294b39"
+    },
+    "sfx-usage.tsv": {
+      "bytes": 617,
+      "sha256": "892362d45241e86809075c79b700662b7c64e56dba833aec50de9e694e8f36e5"
+    },
+    "anomalies.tsv": {
+      "bytes": 675,
+      "sha256": "9c7d48b8c3cddd7a300fc8d925ce3d4c4bf0c1d7fdfb78e9ef8d18c5365a3c38"
+    }
+  }
+}

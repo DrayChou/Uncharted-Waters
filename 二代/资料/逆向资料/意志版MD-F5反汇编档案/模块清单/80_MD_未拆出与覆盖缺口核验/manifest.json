@@ -1,0 +1,48 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "核对67号unknown.tsv/coverage.tsv、10号原表、16号banks/patches、20号fleet raw、00_索引待核与缺失、各模块manifest limits/unresolved(08等)、04/05/08跨版本目录与本轮79号核验结果。",
+  "scope": "回答'是否全部拆出'：确认已知已拆范围，列出未拆/未归类/未验证/仅部分的内容与量化缺口；并将67号未知区前40段按16号压缩源、68K代码线索、未识别数据作提示分类。",
+  "counts": {
+    "unknown_gaps_listed": 40,
+    "unknown_total_bytes": 1465347,
+    "code_hint_bytes_top40": 513242,
+    "bank_gap_bytes_top40": 130078,
+    "other_hint_bytes_top40": 774537,
+    "not_extracted_items": 16,
+    "historical_pending": 26,
+    "module_leftover_notes": 22
+  },
+  "notes": {
+    "top_code_hint_bytes": "unknown-gaps.tsv前40段中按rts/link密度判代码候选的字节合计",
+    "top_bank_gap_bytes": "前40段中含16号banks/patches源址的区间字节合计",
+    "top_other_bytes": "前40段中其余未识别数据字节合计"
+  },
+  "limits": [
+    "仅在原有范围做覆盖缺口/未完成项核对；没有新反汇编未知代码段或新提取未知数据。",
+    "unknown-gaps.tsv分类提示按首16字节+样本rts/link密度+16号源址启发式，代码/数据/压缩边界未经反汇编或解包证实。",
+    "67号未知1,465,347B中含已归档而未被其区间规则计入的内容(如20号fleets-rom.bin)，故真实未提取量低于该值；两者差异未完全量清。",
+    "audio/图形/跨版本未做播放/渲染/数值等价等动态验证，相关'未完成'以静态证据与各模块manifest限制为准。"
+  ],
+  "files": {
+    "unknown-gaps.tsv": {
+      "bytes": 4911,
+      "sha256": "046955e6f42ba67a98df77d8ef4bfb1d9cf7e9805ec7d9dcd17749ba0322264f"
+    },
+    "extracted-not-in-67.tsv": {
+      "bytes": 1242,
+      "sha256": "6f6cdb5e49f407766826e46994b2ebba02ce6f74a49568f2cb87a13bef0435f5"
+    },
+    "not-extracted-summary.tsv": {
+      "bytes": 4046,
+      "sha256": "90a2fd6caa98601eb4518da876dca311ea6d54a7045a314e78464c08f3510475"
+    },
+    "historical-pending.tsv": {
+      "bytes": 3783,
+      "sha256": "df96dc9706766452ca31a1dd98265a497313e7d8c937961e8cd88551c5140c75"
+    },
+    "module-leftovers.tsv": {
+      "bytes": 2631,
+      "sha256": "01c3aac505d07312eb09a787f459abfc94e1c665792aaf22f00423a35cb36ee7"
+    }
+  }
+}

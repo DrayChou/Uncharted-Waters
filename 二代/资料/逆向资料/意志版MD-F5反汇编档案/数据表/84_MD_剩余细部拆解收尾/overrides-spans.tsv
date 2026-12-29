@@ -1,0 +1,8 @@
+﻿bit	block	ptr_rom	data_rom	packed_bytes	ptr_bin_offset	data_bin_offset	指针值与data_rom一致	changed_cells
+3	6331	0x0d8f56	0x0d8f62	200	bin+0	bin+4	是	28
+2	8972	0x0d8f5a	0x0d902a	78	bin+204	bin+208	是	9
+2	9152	0x0d8f5e	0x0d9078	82	bin+286	bin+290	是	5
+5	6151	0x0d90d2	0x0d90e2	68	bin+372	bin+376	是	7
+5	6331	0x0d90d6	0x0d9126	192	bin+444	bin+448	是	39
+4	8972	0x0d90da	0x0d91e6	76	bin+640	bin+644	是	16
+4	9152	0x0d90de	0x0d9232	72	bin+720	bin+724	是	12

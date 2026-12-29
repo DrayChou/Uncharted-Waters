@@ -1,0 +1,65 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw_ranges": {
+    "pointers.be32": [
+      "0x1ae576",
+      740
+    ],
+    "npc-triplets.bin": [
+      "0xba2c5",
+      555
+    ],
+    "tile-lookup.be16": [
+      "0xbc17c",
+      1792
+    ]
+  },
+  "source": "26_MD_海战效果与场景/scene-native.tsv 表中D5枚举及模式，非自然到访清单。",
+  "layouts": "0x118A28：185个BE32指针，142种内容。layouts.bin仅原始解包输出，前20字节原样保留。两种RAM初值下0xDB150输出和源消耗一致。181条300字节，118–121号240字节。",
+  "links": "0x1185AC计算base_id；0x1189D2对地点97、102、4、8、10特定参数修正layout_id。北海道特殊模式7项layout_id超表，保留未解引用，其中4项scene也超表。未被有效组合选中的布局仍保留。",
+  "npc": "0x118934用修正前base_id查三字节，FF跳过。selector不是人物ID，非FF不证明实际在场。首槽覆盖：布局town_layout=0且D5=1强制0x61；否则地点51/D5=11为0x9D，97/10为0xA4，D5=1且(FF8FFC指向记录)+20h为6时为0x9B。另有FA00加载分支。",
+  "plane": "0x118A58从FF9018读20×16格，FF为空，其余低7位查0xBC17C，场景0–5同号，12用6，其余用5。每格展开2×2字，输出40×32大端字。169种布局与映射库组合各运行两次，338个输出与独立计算逐字一致。",
+  "limits": "planes-trials.be16每组连续2560字节尾填00实验和2560字节尾填FF实验。解包起点FF9004，显示读取跳过前20字节；stable_prefix_bytes仅前2240或1760字节由布局确定。余下40或100格依赖原内存，实验尾部不是原图，不推定可见性。",
+  "files": {
+    "layouts.bin": {
+      "bytes": 55260,
+      "sha256": "b2951ed3e4252436539bbf80c70c376038a444ac0db5dfa1e3f67dd6e94fa52d"
+    },
+    "layouts.tsv": {
+      "bytes": 27360,
+      "sha256": "fe6fbd2435fdabdf5d3908d9799be38cd203162b1173f1c368fe097b41fab2bd"
+    },
+    "links.tsv": {
+      "bytes": 88141,
+      "sha256": "5d95dac63cb9914199ddcba3ffcb3ab5d54a171f947467b2f5259e2b0596220d"
+    },
+    "npc-slots.tsv": {
+      "bytes": 14908,
+      "sha256": "022edcb6d7cc709fbb7c9ef5a6c8202971e072f03ed262f4bd37c43f3b7fd27a"
+    },
+    "npc-triplets.bin": {
+      "bytes": 555,
+      "sha256": "b17d8d5bc104be19ae03578cda47233c01cc2c8f4ee0c219c242e6f947756195"
+    },
+    "packed.bin": {
+      "bytes": 21139,
+      "sha256": "474ed2d8fa42ecb5b9755353d8be65c0c4d6024d346280a489e90ce77312768c"
+    },
+    "planes-trials.be16": {
+      "bytes": 865280,
+      "sha256": "764405d202213d5bd877736e184c3671df0c6d49fe87950fe3dba2a658147aa9"
+    },
+    "planes.tsv": {
+      "bytes": 25691,
+      "sha256": "853528ab8d3b8d09517267f3c64389e3eb77e7d1456b29234430791807cc95ca"
+    },
+    "pointers.be32": {
+      "bytes": 740,
+      "sha256": "7a36a20824a4b33db568d1605e89251047830d346077e025c06b818bdfb784f5"
+    },
+    "tile-lookup.be16": {
+      "bytes": 1792,
+      "sha256": "e49fb01dbafbb9ddefdc0ecbd6350bbbead4cc48e4726100df1dcff46dd9f8e1"
+    }
+  }
+}

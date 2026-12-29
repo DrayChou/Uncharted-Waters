@@ -1,0 +1,76 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw_ranges": {
+    "facility-direct.bin": {
+      "rom": "0x1a7222",
+      "bytes": 2736
+    },
+    "facility-shared.bin": {
+      "rom": "0x1a7cd2",
+      "bytes": 120
+    },
+    "house-xy.bin": {
+      "rom": "0x1a7dba",
+      "bytes": 220
+    },
+    "house-patterns.bin": {
+      "rom": "0x1a7e96",
+      "bytes": 193
+    },
+    "special-xy.bin": {
+      "rom": "0x1a720a",
+      "bytes": 16
+    }
+  },
+  "facility": "0x116F04复制12对坐标至0xFFA8F8，0x115B12按槽位0–11比较，FFFF表示缺位。两种地图模式各145个地点。普通表114记录，共享表5记录。编号116、117、140及大图120走普通表的额外记录。",
+  "special": "0x117CDE 按0x17选择房产坐标。0x117CFA 按0x0E查前8个指定地点的特殊目标，其余回退到常规槽位5。仅记录直接指针关系，不推断建筑名称。",
+  "housing": "0xF8C00覆盖原始32×32布局，输入来自15目录，输出是16目录城镇显示转换之前的格值。state=记录+0x1C高2位，level=bit3..5，实验低3位设7；分支只读高5位。110个经济港各32种合成输入，不代表均能自然触发。state=0或level=0保持原图；state=2/3时锚点上方格为0F/FF。",
+  "validation": "原游戏函数核对290组设施坐标。经济港32种输入在小图跑全量，大图另测0和31；其他35处两模式测试0与31均不改布局。泉州与r6000样本12对坐标一致。每个输出1024字节，偏移见housing-states.tsv。4/5及6/7同状态的格值相同，不表示其他属性相同。",
+  "changed_cell_rows": 45732,
+  "files": {
+    "facility-direct.bin": {
+      "bytes": 2736,
+      "sha256": "471b4eca346123c7b094f465db25987444359e5bc92ed4065d32158d70eeb30c"
+    },
+    "facility-shared.bin": {
+      "bytes": 120,
+      "sha256": "a6e8ad8eabb81677a40d5ce62bf8fe2bcf74691bc3ff980fa927a105f450e623"
+    },
+    "facility-slots.tsv": {
+      "bytes": 159396,
+      "sha256": "b024c2bb85a3a30148b9980482513e90265fa332022209521e5af31c412eee79"
+    },
+    "house-anchors.tsv": {
+      "bytes": 4426,
+      "sha256": "12cbec29c52ec48b6a7b037e55c0990c33074d37d4bd7187c1ae6d4b46975a7f"
+    },
+    "house-patterns.bin": {
+      "bytes": 193,
+      "sha256": "22f9e9d11b291f4ec72ee39dc53ff95d19586dd2ce085502cbafd7b5c851ce2a"
+    },
+    "house-xy.bin": {
+      "bytes": 220,
+      "sha256": "fe11c5a387b2559d4a0b591183b28bfcfb1698b5630cd4dec9cf479650469d57"
+    },
+    "housing-cells.tsv": {
+      "bytes": 885034,
+      "sha256": "c1cd8a4b5b01f5cb1676b9cc41494aa9d41793f6b93e2730edb46ac9ac2116d3"
+    },
+    "housing-grids.u8": {
+      "bytes": 3604480,
+      "sha256": "6c7cf325a0b062c3054e934833dc71aefed1b38d3a0027b217d998690cdfe9be"
+    },
+    "housing-states.tsv": {
+      "bytes": 366097,
+      "sha256": "ee5cb9e6beea0d06c9098bec2d60ea2eca8f748e172be7035b73f65064db4953"
+    },
+    "special-targets.tsv": {
+      "bytes": 276,
+      "sha256": "43afcbceab0ccbcd49004ddcb56fbaad6b1d54e6e7799260438ec4972c678491"
+    },
+    "special-xy.bin": {
+      "bytes": 16,
+      "sha256": "60fdc08d15e787bf1b79252329b5d0dcf475a475ab17614cd41f120837a218e8"
+    }
+  }
+}

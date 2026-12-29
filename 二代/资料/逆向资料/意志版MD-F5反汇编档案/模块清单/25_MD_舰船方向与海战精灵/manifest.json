@@ -1,0 +1,120 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "classes.bin": [
+      "0xb94ce",
+      45
+    ],
+    "sailing-dir.bin": [
+      "0xbb766",
+      16
+    ],
+    "battle-dir-overlay.bin": [
+      "0xbb802",
+      24
+    ],
+    "battle-dir-bg.bin": [
+      "0xbb94a",
+      24
+    ],
+    "battle-dir-sprite.bin": [
+      "0xbb962",
+      24
+    ],
+    "battle-main.bin": [
+      "0x1aed6e",
+      96
+    ],
+    "battle-secondary.bin": [
+      "0x1aede6",
+      48
+    ]
+  },
+  "banks": "0xFB0B2/0xFB0C2加载0x30C554至4000、0x309D50至6000；0xF5894在FF0017=FF时加载0x30FDF8至8800。bank保留4字节头。三库均独立还原并对照PicoDrive VRAM。4000库仅作为同场加载资源，不推定全部是船。",
+  "sailing": "6000与8800库连续，10组×40块。每4块16×16，按列。0xFABD6使用组号×40和0xBB766方向字。方向0–7依次取0/1/2/3/4/3/2/1，1–3水平翻转。每方向相邻两份，未验证切换时序。frame_a/b为sailing-frames行号从0起。",
+  "sailing_tests": "39固定船型×8方向×2调用上下文。0xE41A0基数8300和0x12509A基数83A0，后者类别>=4减4（固定船型范围）。输入由表构造，原程序0xFABD6跳过显示等待，坐标为实验参数。非自然航海截图。",
+  "battle": "0x101024和0x101120按记录+12模6取方向，+15输入分别为十进制0、128，对应转换后<20和>=20。battle-native的field15_hex_as_decimal存十进制值。原程序468组，截取0xDB9DA上传前512字节与解包表比对，另核对背景四字及精灵记录。方位0–5取0/1/2/3/2/1，1、2水平翻转。",
+  "resources": "前24条对应0x1AED6E，后12条对应0x1AEDE6（0xFED72配套读取）。每份512字节，4个128字节物理帧，保留重复。36条原生解包，27份不同内容。未验证全部特殊类别、实战播放或最终色板。",
+  "files": {
+    "bank-4000.bin": {
+      "bytes": 8196,
+      "sha256": "c920a21bb5863f62c5b28bb2cb291a25d8f6208445c697d6399c795676fb49b4"
+    },
+    "bank-6000.bin": {
+      "bytes": 10244,
+      "sha256": "47c35f4eba94ac125a2f88a56879a4027c2ea84c2af457aec09aba624daa95d8"
+    },
+    "bank-8800.bin": {
+      "bytes": 2564,
+      "sha256": "03bc6fe88d965046f4c2e749be74c2ae2271174cc86c4285d49ab8b590099ad1"
+    },
+    "battle-dir-bg.bin": {
+      "bytes": 24,
+      "sha256": "7f8b9b3cd19005e699fab7ca219823067d36d0abe881ddfc4ab361cc598748b6"
+    },
+    "battle-dir-overlay.bin": {
+      "bytes": 24,
+      "sha256": "7f8b9b3cd19005e699fab7ca219823067d36d0abe881ddfc4ab361cc598748b6"
+    },
+    "battle-dir-sprite.bin": {
+      "bytes": 24,
+      "sha256": "7f8b9b3cd19005e699fab7ca219823067d36d0abe881ddfc4ab361cc598748b6"
+    },
+    "battle-main.bin": {
+      "bytes": 96,
+      "sha256": "6ae47b1715498945498feeda7c52770a4685a1d4dd7407d373ab975f1ee35b03"
+    },
+    "battle-native.tsv": {
+      "bytes": 32608,
+      "sha256": "f65cf1e740446611f0ddc801026a8ceb504dbcd5ae33ad775e943f579b846b72"
+    },
+    "battle-packed.bin": {
+      "bytes": 12551,
+      "sha256": "ef1c50c5df200895050d6b4889e4e70c50e19f9b5b197a80dd9fa33daed37bd1"
+    },
+    "battle-secondary.bin": {
+      "bytes": 48,
+      "sha256": "2425c7a91f0de0ae50a204b17cb42b5ad20af027db09dad30f85a11b313fd5c4"
+    },
+    "battle.4bpp": {
+      "bytes": 18432,
+      "sha256": "a58e2d27e1145786b97a172daafb8edfd2d259d8df526acb19ae724651560e10"
+    },
+    "classes.bin": {
+      "bytes": 45,
+      "sha256": "e38a57c8ac939be8e125c9ebdc31585c75f9bd69542000e8b148c96cd12a7995"
+    },
+    "resources.tsv": {
+      "bytes": 3841,
+      "sha256": "8a1285b97592bd83f4394a19ec4c504c9a435a5aa72865e02d7ac4a19fa4bac7"
+    },
+    "sailing-dir.bin": {
+      "bytes": 16,
+      "sha256": "4eb1795e03b9fabf19cf2d783fa93f10588d3d847dcf1ef26c5e8faf06e1dbb9"
+    },
+    "sailing-frames.tsv": {
+      "bytes": 9548,
+      "sha256": "1b5a0126c7c2a004e3663a62056365a511e71fb505118a9a114cd4dca6f56be1"
+    },
+    "sailing-links.tsv": {
+      "bytes": 21259,
+      "sha256": "e8090db0befb91568b12b63c8e8b9d1c7cd81640cc0db632845e51e3de19978c"
+    },
+    "sailing-native.tsv": {
+      "bytes": 37883,
+      "sha256": "55a7c18cbdc457ecb8ee7dcd1f01153ab24a42e3f65e2490c20deb8fbdec7ef5"
+    },
+    "vram-4000.4bpp": {
+      "bytes": 8192,
+      "sha256": "75ce9c322113ecf4d1b19b497e96d554e85509c8de86281aec8a9cb096ae6123"
+    },
+    "vram-6000.4bpp": {
+      "bytes": 10240,
+      "sha256": "85e0c67d4fc718610b2183207213b6997be6f33025c35b70f44e602fa5f7ebe3"
+    },
+    "vram-8800.4bpp": {
+      "bytes": 2560,
+      "sha256": "322ca284627d7bde41c1c42c8947595478e5b6570f76f107449a506ff07582ff"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "create": "13条F9从原始参数读取船型与第二字节（均05，处理器未传入）。按+08&30h非10h/20h扫描40船槽，另找+04=FF的动态定义。测试槽与定义分别为0/0、3/8、10/19、39/39。地点94，扩展+1B暂为DE。耐久取详细表+1的90%向下取整，船型25取原值并复制3E33E2起6字节及零终止符。名称按字节地址异或1回读，修正两条奇地址采样错位。未测全满。",
+  "handover": "FA读第一个字节后按大端消息编号取名。每案从同组较早F9创建槽0；10处紧邻，海南中间FD00未执行，黑斯Ⅱ相距1155字节仅作试验输入，不能证明实际船型。以127或128为候选首人，保留10F966，跳过11BB12后续处理。+1B写船长，人物+1C置1或2，当前港口+23h置FF。",
+  "limits": "24组主角与非主角人工状态。steps为各FA之后直接相邻且可确定的船槽/扩展写入，未执行其他剧情调用。无后续写入时船员及炮数0只是当前切片状态。非自然流程，不代表最终交付配置。",
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "create-handler.bin": [
+      "0x147614",
+      "0x1477c2"
+    ],
+    "handover-handler.bin": [
+      "0x1477c2",
+      "0x14793a"
+    ],
+    "captain-list.bin": [
+      "0x10f966",
+      "0x10fa6e"
+    ]
+  },
+  "files": {
+    "captain-list.bin": {
+      "bytes": 264,
+      "sha256": "46e631ca154cb826755487d4623468f811634138eff310d431f55287d02e9c3a"
+    },
+    "create-handler.bin": {
+      "bytes": 430,
+      "sha256": "34517fd167dc6fc5310e7af3b59482494d5543a9e605a2fd77cbb7b35f997bf0"
+    },
+    "create.tsv": {
+      "bytes": 7824,
+      "sha256": "58043b8d9fae9828009652c11fde43cd8e47e026c90d1a6c7a6ba09a3630a9cc"
+    },
+    "handover-handler.bin": {
+      "bytes": 376,
+      "sha256": "22cd8c64d755be296784acd4ef37e7be8650d3b45d242cd977a51f1c843c20d5"
+    },
+    "handover.tsv": {
+      "bytes": 5846,
+      "sha256": "726ad7eef9682283f53f4a22216aeac69ffd349a0278549516861bb44a4783af"
+    },
+    "ship-links.tsv": {
+      "bytes": 1886,
+      "sha256": "0ee8d4b215f9c1bb144d1f476e3302fe886d65599c4bdf92362ed5659f5d84f3"
+    },
+    "steps.tsv": {
+      "bytes": 23289,
+      "sha256": "466a45f4fe6290ff7ddc8e509fc166a4e2d72e230eedc26eb6902c1b075a24ca"
+    }
+  }
+}

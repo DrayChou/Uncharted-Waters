@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x146E38从变量取得舰队编号，0x1491EC先调用EAFE2遍历有效船，再按+1B分派。0–3和9把+1C当地点，4取主角舰队，5–8及大于9按+1C读人物所属舰队。目标+29 bit0未开走自身+26地点。常规路径写+04坐标、+0C=4000h，并清+29的0x30。",
+  "references": "51目录61个D1。immediate_fleet仅在紧邻同变量0C且非跳入点时填。nearby_writes同入口向前最多12条，#为十进制常量编号，V为变量，字段和写入值为十六进制；仅相邻地址与1D配对，不以邻近代替实际数据流。人物名为基础标签。",
+  "tests": "PicoDrive临时副本从148550执行D1，用原地址和变量。未知舰队给定10；两种地图、动作0–10，地点94、人物60、主角127所在舰队80、回退地点8、目标坐标500/345。来源舰队60时排除可能自指的人物路径。无活动船，跳过EAFE6的FF30，未触发避障重定位或船只再初始化。逐案核对144字节，不等于实际航行。",
+  "files": {
+    "d1.bin": {
+      "bytes": 50,
+      "sha256": "d8d48c00d1b8d7498d30341e9c690e8b95023c5628ce7711155822dbc9e50980"
+    },
+    "fleet-target.bin": {
+      "bytes": 524,
+      "sha256": "17ac6da5923b9a9c75020ec155af19cea4bcff5586b17c3b65e6a5821cbcd52b"
+    },
+    "native.tsv": {
+      "bytes": 227902,
+      "sha256": "9722be07fa6275e94090d852a4931a54a83d6633b689867697953432b60ce52a"
+    },
+    "nearby-targets.tsv": {
+      "bytes": 1976,
+      "sha256": "1c57b8e6ba8bd1d5d4cfaa23d07e1872d26e0d45eca3228de22199c1a9dad789"
+    },
+    "references.tsv": {
+      "bytes": 7940,
+      "sha256": "68002df7ee986fbb1349c2c4f8cfdd3a6310fd8856c23b3f0b76ec64734b7985"
+    },
+    "ship-init-loop.bin": {
+      "bytes": 82,
+      "sha256": "282f13af6b8f303707557deb61268f628c12dd7821a9c1e3b2f5784e6c89fc0a"
+    }
+  }
+}

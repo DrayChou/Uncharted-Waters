@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "静态反汇编 0x11ABB6–0x11AEB0(住宅月度全景)、0xF752C–0xF778A(面板/房价/特产代购)、0xF8BCC(管家薪资)、0xF7EDC–0xF7F22(薪资检查)；消息取自14号messages.tsv(0x67F–0x6B0)。",
+  "scope": "补齐68号遗留：住宅月度结算(扩建倒计时/等级状态随机刷新/失窃与仓储损耗/自动代购)、房价公式、特产代购执行步骤、住宅信息面板、管家薪资算法、住宅相关系统消息原文。",
+  "counts": {
+    "monthly_steps": 11,
+    "price_steps": 6,
+    "auto_buy_steps": 10,
+    "panel_rows": 4,
+    "messages": 50,
+    "factor_table": 14
+  },
+  "limits": [
+    "仅静态分析，无原生执行；月度结算中0xF1950/0xF182E/0x11AB32/0xF17F8/0xF18A6/0xF71BA/0xF9004/0xEF22A/0xEF23A内部未拆，按调用关系记录。",
+    "月度随机分支(0xDE5C6参数0x14/0xA/0x5/0xB/0x32/0x1E/0x8/0x64)的具体概率/返回语义未验证；只记录常量与比较分支。",
+    "房价公式中0xF9056对特殊港(0x78/0x8C)引用的ROM表0xA01559超出4MiB镜像，未验证；表F76B8索引来自港口经济记录+0x21，其字段含义未证。",
+    "特产代购中0xF90BA、0xEF22A/0xEF23A(银行)与0xF4240=1,000,000阈值单位未证；d4公式(3-d1)*level 及0x1E=30/0x64=100常量按指令读法记录。",
+    "0xF8BCC输入d0来源与0xFF08D6数组语义未追清；FF0813 bit4为其乘数分支。",
+    "T04/T05/T06等数值阈值/状态位按反汇编逐条记录，不保证自然游戏观测一致。"
+  ],
+  "files": {
+    "monthly-house-tick.tsv": {
+      "bytes": 2335,
+      "sha256": "8cb2e56f8117d93ff6a8713542e5d93a91c4e7cec0925e5df8d28a13c63ddd7a"
+    },
+    "house-price-formula.tsv": {
+      "bytes": 738,
+      "sha256": "556473f4c6c108b48cbf70b60af7790fd6bda9a71006f24fb33281924e1dd3eb"
+    },
+    "auto-buy.tsv": {
+      "bytes": 1255,
+      "sha256": "cbf04135e84066c2265ce3cb149285b033fd4c47b17a6ac5649e7d1e16ccf2c1"
+    },
+    "house-display-salary.tsv": {
+      "bytes": 765,
+      "sha256": "e36f514fc9f718e7f73db3aeb68048a9078cf613c06a202bde2642af57109577"
+    },
+    "house-messages.tsv": {
+      "bytes": 4072,
+      "sha256": "883a2003761cb38e794324be74c754e96b2297271f31c75afcfab7a6cd548684"
+    },
+    "price-factor-table.tsv": {
+      "bytes": 738,
+      "sha256": "b6c0d4d39a69e0a726bf769873b439da9af8a2cd389d657f6aeeeeea2231372c"
+    }
+  }
+}

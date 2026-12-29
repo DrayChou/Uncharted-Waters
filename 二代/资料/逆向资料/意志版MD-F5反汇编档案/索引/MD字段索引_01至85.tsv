@@ -1,0 +1,456 @@
+﻿路径	记录数	列数	异常行	原字段
+01_MD_PicoDrive/world/anchors.tsv	680	8	0	map | kind | id | name | x | y | block | tile_hex
+01_MD_PicoDrive/world/blocks.tsv	20250	10	0	map | id | bx | by | row_ptr_rom | entry_rom | data_rom | packed_bytes | blocks_file_offset | decoded_sha256
+01_MD_PicoDrive/world/environment/monthly-index.tsv	24	8	0	timer_nonzero | month0 | month1 | primary_rom | adjacent_rom | second_add1 | offset_in_timer_bin | sha256
+01_MD_PicoDrive/world/environment/observed-pointers.tsv	5	9	0	file | sha256 | month0 | FF_A460 | FF_8BCC | FF_6B2E | FF_0813 | FF_001A | FF_001B
+01_MD_PicoDrive/world/environment/raw-fields.tsv	1350	9	0	table | id | x | y | rom | raw_hex | bits_0_2 | bits_3_5 | bits_6_7
+01_MD_PicoDrive/world/environment/samples.tsv	101250	12	0	profile | month0 | timer_nonzero | zone_id | first_hex | second_hex | first_lo | first_mid | first_hi | second_lo | second_mid | second_hi
+01_MD_PicoDrive/world/environment/special-zones.tsv	5	5	0	rom | y24 | x24 | first_or | second_high
+01_MD_PicoDrive/world/environment/zone-index.tsv	4050	9	0	id | x24 | y24 | table_cell | small_x0 | small_y0 | large_x0 | large_y0 | override
+01_MD_PicoDrive/world/overrides.tsv	7	10	0	bit | block | bx | by | ptr_rom | data_rom | packed_bytes | file_offset | changed_cells | sha256
+01_MD_PicoDrive/world/site-crosscheck.tsv	4	7	0	map | x | y | site | name | tile_hex | difference
+01_MD_PicoDrive/world/terrain/anchor-footprints.tsv	680	10	0	map | kind | id | name | x | y | grid2x2_hex | single_blocked | footprint_blocked | grid3x3_hex
+01_MD_PicoDrive/world/terrain/marker-exceptions.tsv	6	6	0	map | x | y | grid2x2_hex | kind | id
+01_MD_PicoDrive/world/terrain/override-cells.tsv	116	8	0	bit | block | x | y | before_hex | after_hex | before_single_blocked | after_single_blocked
+01_MD_PicoDrive/world/terrain/override-combinations.tsv	9	5	0	effective_mask_hex | blocks | changed_cells | blocked_to_clear_2x2 | clear_to_blocked_2x2
+01_MD_PicoDrive/world/terrain/tile-classes.tsv	512	6	0	map | tile_hex | count | single_blocked | count_2x2_blocked | count_2x2_clear
+01_MD_PicoDrive/world/tiles.tsv	512	3	0	map | tile_hex | count
+01_MD_PicoDrive/achievement-ships-3.tsv	3	7	0	ship_id | ship | source | set_rom | check_rom | ram | mask
+01_MD_PicoDrive/achievement-star-18.tsv	18	9	0	id | id_hex | name | star_achievement | record_offset | name_offset | field_04 | field_06_u16 | raw_hex
+01_MD_PicoDrive/items-152.tsv	152	9	0	id | id_hex | name | star_achievement | record_offset | name_offset | field_04 | field_06_u16 | raw_hex
+01_MD_PicoDrive/li-attributes.tsv	8	5	0	offset | 名称 | 第4900帧数值 | label_ptr | ram
+01_MD_PicoDrive/people-165-base.tsv	165	17	0	slot | name1 | name2 | field08 | 統率力 | 航海術 | 知識 | 直覺 | 勇氣 | 劍術 | 魅力 | 運氣原值 | 等級12 | 等級13 | flags1e | rom_offset | raw_hex
+01_MD_PicoDrive/ship-types-39.tsv	39	17	0	id | 船型 | 总容量 | 货舱 | 水手上限 | 剩余分配_疑似炮位 | 帆图标上限 | 舵图标上限 | 航海级_00 | 航海级_10 | 航海级_20 | record_offset | name_offset | stats_offset | record_hex | stats_rom_hex | stats_decoded_hex
+01_MD_PicoDrive/ports-145-coordinates.tsv	145	7	0	id_hex | name | large_x | large_y | small_x | small_y | name_rom
+01_MD_PicoDrive/buy-li-1100.tsv	1100	10	0	port_id | port | slot | item_id | item | threshold | passes_threshold | price_index | base | buy
+01_MD_PicoDrive/east-4port-spreads.tsv	114	8	0	from_id | origin | to_id | destination | item | buy | sell_fresh | spread
+01_MD_PicoDrive/east-4port-stock-check.tsv	114	10	0	from_id | origin | to_id | destination | item | buy | sell_fresh | spread | supply_cap | gross_70_if_available
+01_MD_PicoDrive/housing-li-estimates.tsv	110	14	0	id | 港口 | 区域 | 户型 | 状态 | 已拥有 | 顶格 | 区域系数 | RAM物价均值 | 估值金块 | 普通含费 | 对应免税证 | 持证含费 | 急售净额
+01_MD_PicoDrive/market-stock-li-1100.tsv	1100	10	0	port_id | port | slot | item_id | item | buy | raw_index | limit | development_ok | supply_cap
+01_MD_PicoDrive/port-economy-li.tsv	110	34	0	id | 港口 | 旗帜对应类别 | 区域 | ROM字段00 | ROM字段04 | 当前商业候选 | 当前工业候选 | 特产 | 特产ID | 特产基数 | 特产门槛 | 当前通过数值门槛 | 葡 | 西 | 奥 | 英 | 意 | 荷 | 明 | 香料 | 嗜好品 | 食品 | 纖維 | 紡織品 | 寶石 | 貴金屬 | 礦石 | 奢侈品 | 其他 | ROM | RAM | ROM原始 | RAM原始
+01_MD_PicoDrive/port-name-pairs.tsv	145	7	0	id_hex | name | name_offset | table1_a | table1_b | table2_a | table2_b
+01_MD_PicoDrive/sell-fresh-li-8800.tsv	8800	6	0	port_id | port | item_id | item | price_index | sell_fresh
+01_MD_PicoDrive/trade-goods-80.tsv	80	16	0	id | 商品 | 分类 | 区0 | 区1 | 区2 | 区3 | 区4 | 区5 | 区6 | 区7 | 区8 | 区9 | 区10 | 区11 | 区12
+01_MD_PicoDrive/trade-li-all-67689.tsv	67689	11	0	from_id | origin | to_id | destination | map_distance | item_id | item | supply | buy | sell | spread
+01_MD_PicoDrive/trade-li-oneway-3900.tsv	10381	14	0	from_id | origin | to_id | destination | map_distance | item_id | item | supply | buy | sell | spread | qty | cost | gross
+01_MD_PicoDrive/trade-li-oneway-70.tsv	10381	14	0	from_id | origin | to_id | destination | map_distance | item_id | item | supply | buy | sell | spread | qty | cost | gross
+01_MD_PicoDrive/trade-li-roundtrip-3900.tsv	4684	17	0	from_id | origin | to_id | destination | map_distance | outbound | qty1 | buy1 | sell1 | gross1 | inbound | qty2 | buy2 | sell2 | gross2 | total_gross | start_cash
+01_MD_PicoDrive/trade-li-roundtrip-70.tsv	4684	17	0	from_id | origin | to_id | destination | map_distance | outbound | qty1 | buy1 | sell1 | gross1 | inbound | qty2 | buy2 | sell2 | gross2 | total_gross | start_cash
+01_MD_PicoDrive/trade-li-ship-capacity-best.tsv	33	19	0	capacity | ships | from_id | origin | to_id | destination | map_distance | outbound | qty1 | buy1 | sell1 | gross1 | inbound | qty2 | buy2 | sell2 | gross2 | total_gross | start_cash
+01_MD_PicoDrive/trade-regional-list.tsv	117	7	0	区域 | 序位 | 商品ID | 商品 | 基数 | 末段原值 | 末段乘10候选
+01_MD_PicoDrive/trade-regions-13.tsv	13	5	0	区域 | 地址 | 示例港口 | 九种区域商品 | 原始记录
+01_MD_PicoDrive/wuxing-port-check.tsv	10	4	0	id_hex | name | old_man_port_filter | exchange_port_filter
+01_MD_PicoDrive/market-impact-check.tsv	22	7	0	mode | port | item | quantity | price | index_before | index_after
+01_MD_PicoDrive/pill-breakthrough-check.tsv	14	14	0	changed_field | value | flags_before | flags_after | 0xa | 0xb | 0xc | 0xd | 0xe | 0xf | 0x10 | 0x11 | 0x12 | 0x13
+01_MD_PicoDrive/quanzhou-procurement-check.tsv	6	15	0	item_id | count | listed_ceramic | buy_quote | supply_cap | raw0 | raw1 | raw2 | raw3 | raw4 | raw5 | raw6 | raw7 | raw8 | raw9
+01_MD_PicoDrive/quanzhou-tax-check.tsv	60	12	0	nation | test_item | port_id | port | slot | item_id | item | threshold | passes_threshold | price_index | base | buy
+01_MD_PicoDrive/srm-li-treasure.tsv	9	8	0	map_id | map_name | treasure | site | nearest_port | 經緯儀 | x | y
+01_MD_PicoDrive/srm-roundtrip.tsv	8	4	0	field | ram | bytes | differences
+01_MD_PicoDrive/trade-li-quanzhou-3900.tsv	87	17	0	from_id | origin | to_id | destination | map_distance | outbound | qty1 | buy1 | sell1 | gross1 | inbound | qty2 | buy2 | sell2 | gross2 | total_gross | start_cash
+01_MD_PicoDrive/trade-li-quanzhou-70.tsv	87	17	0	from_id | origin | to_id | destination | map_distance | outbound | qty1 | buy1 | sell1 | gross1 | inbound | qty2 | buy2 | sell2 | gross2 | total_gross | start_cash
+01_MD_PicoDrive/control-counts.tsv	35	2	0	token | count
+01_MD_PicoDrive/direct-index-1b.tsv	1018	5	0	ptr_offset | rom_offset | speaker | text | raw_hex
+01_MD_PicoDrive/glyphs.tsv	90	4	0	code | reading | frames | mask16x16_msb
+01_MD_PicoDrive/li-branch-probes.tsv	44	5	0	source | original_bytes | flags_hex | observed_exit | probe_pc
+01_MD_PicoDrive/li-flag39.tsv	10	7	0	section | block | block_base | opcode_offset | operation | target | next_bytes
+01_MD_PicoDrive/li-rescue-entries.tsv	29	7	0	section | block | entry_offset | selector_hex | port_candidate | event_hex | target
+01_MD_PicoDrive/main-index.tsv	10858	8	0	group | index | ptr_offset | rom_offset | bytes | speaker | text | raw_hex
+01_MD_PicoDrive/rom-text-review.tsv	14359	4	0	offset | start | text | raw_hex
+01_MD_PicoDrive/samples.tsv	9	4	0	frame | rom_offset | speaker | visible_text
+01_MD_PicoDrive/simsun-exact.tsv	6912	2	0	code | matched_chars
+01_MD_PicoDrive/sndt-c8-candidates.tsv	10834	9	0	group | section | block | block_base | opcode_offset | message | rom_offset | observed_frame | text
+01_MD_PicoDrive/sndt-groups.tsv	11	6	0	group | base | sections | messages | c8_candidate_ids | other_ids
+01_MD_PicoDrive/speaker-index.tsv	54	3	0	speaker | count | rom_offsets
+01_MD_PicoDrive/unicode-map.tsv	6833	3	0	code | char | basis
+01_MD_PicoDrive/unicode-symbols-supplement.tsv	9	3	0	code | char | basis
+01_MD_PicoDrive/discoveries-167.tsv	167	12	0	id | name | name_rom | description_rom | in_li6000_pool | value | gold_factor2 | gold_factor3 | gold_factor4 | gold_factor5 | fame_base | description
+01_MD_PicoDrive/discoveries-extra-16.tsv	16	12	0	id | name | name_rom | description_rom | in_li6000_pool | value | gold_factor2 | gold_factor3 | gold_factor4 | gold_factor5 | fame_base | description
+01_MD_PicoDrive/discoveries-li6000-70.tsv	70	16	0	id | name | nearest_large | large_reading | large_x | large_y | small_reading | small_x | small_y | value | gold_factor2 | gold_factor3 | gold_factor4 | gold_factor5 | fame_base | description
+01_MD_PicoDrive/navigation-events.tsv	88	11	0	event | material | nearest_port | dx | dy | map | x | y | 經緯儀 | 六分儀 | 四分儀
+01_MD_PicoDrive/navigation-ports.tsv	290	8	0	port_hex | name | map | x | y | 經緯儀 | 六分儀 | 四分儀
+01_MD_PicoDrive/navigation-village-candidates.tsv	302	14	0	site | active_li6000 | flag_li6000 | rom | field04 | nearest_port | dx | dy | map | x | y | 經緯儀 | 六分儀 | 四分儀
+01_MD_PicoDrive/navigation-villages-li6000.tsv	140	14	0	site | active_li6000 | flag_li6000 | rom | field04 | nearest_port | dx | dy | map | x | y | 經緯儀 | 六分儀 | 四分儀
+01_MD_PicoDrive/srm-li-discoveries.tsv	86	9	0	id | name | found | reported | value | nearest_port | 經緯儀 | x | y
+01_MD_PicoDrive/treasure-maps-li6000.tsv	9	12	0	map_id | map_name | item_id | item_name | site | nearest_large | large_reading | large_x | large_y | small_reading | small_x | small_y
+01_MD_PicoDrive/village-starts-check.tsv	3	4	0	delay_frames | player | active_site_ids | treasure_site_ids_in_item_order
+01_MD_PicoDrive/alchemy-costs.tsv	909	6	0	luck | units_per_furnace | rate_at_50_percent | min_full_coins | min_full_whole_bars | three_furnaces_whole_bars
+01_MD_PicoDrive/alchemy-recipes.tsv	4	5	0	material_id_hex | material | product_id_hex | product | days
+01_MD_PicoDrive/hunter-prices.tsv	2304	4	0	ff0785_decimal | material | quantity | total_gold_bars
+01_MD_PicoDrive/monster-materials.tsv	4	7	0	monster_index | name | name_rom | material_id | material | product | merchant_possible
+01_MD_PicoDrive/monster-spots-34.tsv	34	13	0	map | index | rom | cell | x | y | type | event | script | nearest_record | dx | dy | material
+01_MD_PicoDrive/sea-events-88.tsv	88	13	0	map | index | rom | cell | x | y | type | event | script | nearest_record | dx | dy | material
+01_MD_PicoDrive/shipyard-formula-check.tsv	6	5	0	field_10 | field_11 | days | gold_bars | rng_state
+01_MD_PicoDrive/talisman-thresholds.tsv	4	3	0	min_gold_bars | item_id | item
+01_MD_PicoDrive/treasure-ship-items.tsv	2	8	0	item_id | name | record | name_offset | grant_script | group7_message | context | shipyard_item_ref
+13_MD_显存图块/blocks.tsv	3711	9	0	block_id | byte_offset | first_frame | first_slot | last_frame | last_slot | occurrences | frames | sha256
+13_MD_显存图块/frames.tsv	67	6	0	frame | source | sha256 | offset | distinct_blocks | cumulative_distinct
+14_MD_系统文本/direct-calls.tsv	217	6	0	push_rom | call_rom | id_hex | text_rom | text | instruction_hex
+14_MD_系统文本/messages.tsv	1746	10	0	id | id_hex | pointer_rom | text_rom | bin_offset | bytes_including_end | previous_scan_start_match | raw_tokens | text | raw_hex
+14_MD_系统文本/unmapped-tokens.tsv	26	2	0	code_hex | occurrences
+15_MD_图形资源/packed.tsv	767	4	0	index | offset | bytes | sha256
+15_MD_图形资源/parts-packed.tsv	280	4	0	ptr_rom | offset | bytes | sha256
+15_MD_图形资源/parts.tsv	280	11	0	group | part | choice | ptr_rom | data_rom | packed_bytes | decoded_offset | decoded_bytes | tile_start | tile_count_field | sha256
+15_MD_图形资源/people.tsv	165	11	0	slot | name1 | name2 | field08_hex | mode | primary_index | alt_index | year_addend | group | choices_0_4 | composite_offset
+15_MD_图形资源/resources.tsv	767	7	0	index | ptr_rom | data_rom | packed_size | decoded_offset | decoded_size | sha256
+15_MD_图形资源/screen-colors.tsv	119	4	0	frame | y | palette_index | observed_rgb_hex
+15_MD_图形资源/town-index.tsv	290	10	0	port_id | name | mode | layout_id | resource_index | rom | decoded_offset | decoded_bytes | palette_group | field_B9A4A
+15_MD_图形资源/town-palettes.tsv	476	5	0	layout_id | group | phase | rom | raw_16_words_hex
+15_MD_图形资源/vram-matches.tsv	67	4	0	frame | resource_indexes | sha256 | screen_y_if_matched
+16_MD_城镇图块/bank-links.tsv	290	12	0	port_id | name | mode | layout | base_4000 | base_4800 | base_6800 | rule_group | pal0_count | pal1_count | pal2_count | pal3_count
+16_MD_城镇图块/banks.tsv	18	9	0	bank | ptr_rom | src_rom | loader | vram | offset | bytes | tile_count | sha256
+16_MD_城镇图块/patches.tsv	9	7	0	port_id | rom | row | vram | offset | bytes | sha256
+16_MD_城镇图块/priority-rules.tsv	267	5	0	rule_group | rom | word_hex | return_code | kind
+16_MD_城镇图块/quanzhou-check.tsv	67	6	0	frame | plane_equal | runtime_equal | bank0 | bank2 | bank13
+16_MD_城镇图块/tile-index.tsv	4224	5	0	bank | index | vdp_tile | offset | sha256
+16_MD_城镇图块/town-layers.tsv	290	11	0	port_id | name | mode | layout_id | graphics_group | rule_group | palette_group | plane_offset | runtime_offset | plane_sha256 | runtime_sha256
+17_MD_城镇设施与房产/facility-slots.tsv	3480	10	0	port_id | name | mode | layout | slot | pair_rom | x | y | present | base_tile_hex
+17_MD_城镇设施与房产/house-anchors.tsv	110	7	0	port_id | name | xy_rom | x | y | state_ram | graphics_group
+17_MD_城镇设施与房产/housing-cells.tsv	45732	7	0	port_id | state | level | x | y | before_hex | after_hex
+17_MD_城镇设施与房产/housing-states.tsv	3520	10	0	port_id | name | x | y | state | level | input_hex | offset | cells_changed | sha256
+17_MD_城镇设施与房产/special-targets.tsv	8	6	0	port_id | name | selector | pair_rom | x | y
+18_MD_设施分派/dispatch.tsv	12	10	0	slot | label | ptr_rom | handler | gate_rom | small_present | large_present | ticks_regular | ticks_port120 | evidence
+18_MD_设施分派/facility-access.tsv	3480	14	0	port_id | port | mode | slot | label | present | x | y | pair_rom | handler | branch_target | gate_offset | passed_ticks | ticks0_47
+18_MD_设施分派/residents.tsv	21	11	0	row | name_rom | name | record_rom | ram | raw_hex | type | handler | field03 | port_byte | port_if_active
+18_MD_设施分派/tavern.tsv	35	13	0	row | name_rom | name | record_rom | ram | rom_hex | li_ram_hex | port_id | port | field00 | portrait_lookup | portrait_130976 | achievement_loop
+19_MD_酒馆人物/gift-pool.tsv	17	5	0	index | rom | item_id | item_name | sample_count
+19_MD_酒馆人物/messages.tsv	27	5	0	id | hex | rom | text | raw_hex
+19_MD_酒馆人物/native-tests.tsv	512	6	0	input_byte | age_reply_when_favor | timer_after_one_step | test_item | all34_first_count | all34_second_count
+19_MD_酒馆人物/ram-check.tsv	4	4	0	source | sha256_245bytes | gift_bytes | diff_vs_reload
+19_MD_酒馆人物/recruit-templates.tsv	33	17	0	row | name | rom | raw_hex | 統率力 | 航海術 | 知識 | 直覺 | 勇氣 | 劍術 | 魅力 | 運氣 | level12 | level13 | flags1e | raw1f | written1f
+19_MD_酒馆人物/recruit-tests.tsv	66	15	0	row | name | d4_input | prepared_record_hex | tavern_after_hex | delta_0a | delta_0b | delta_0c | delta_0d | delta_0e | delta_0f | delta_10 | delta_11 | delta_12 | delta_13
+19_MD_酒馆人物/tavern-li.tsv	35	18	0	row | name | port | ram | raw_hex | age | port_id | favor | inquiry | timer | flags | preference | msg_id | preference_text | gift_id | gift | achievement_loop | template_candidate
+20_MD_舰队编制/fleets.tsv	164	26	0	source | fleet | address | leader_id | leader_name | flags_hex | high4 | class_label_hint | low4 | faction_hint | x00 | y02 | x04 | y06 | x08 | y0a | match00_large | match04_large | field1c | port1c_hint | field26 | port26_hint | slot_state_1 | model_counts | header_hex | sha256
+20_MD_舰队编制/native-address-check.tsv	326	4	0	function | index | expected | observed
+20_MD_舰队编制/people-links.tsv	330	10	0	source | person_id | person_name | address | fleet_byte1a | byte1b | byte1c | fleet_leader_id | fleet_leader_name | is_leader
+20_MD_舰队编制/rom-li-diff.tsv	1202	6	0	fleet | relative | rom | ram | rom_hex | ram_hex
+20_MD_舰队编制/ship-field-differences.tsv	25	9	0	source | fleet | slot | model_id | model_name | comparison | observed | reference | raw_hex
+20_MD_舰队编制/ship-slots.tsv	1640	19	0	source | fleet | slot | address | state_1 | ref | kind | definition | model_id | model_name | word00 | byte02 | byte03 | byte04 | byte05 | byte06 | flags08_hex | byte09 | raw_hex
+20_MD_舰队编制/snapshots.tsv	6	5	0	source | fleet_sha256 | bytes_different_vs_reload | changed_fleet_ids | fleet80_hex
+21_MD_火炮参数/cannons.tsv	9	20	0	id | name | short_name | load_factor | range_field | combat_factor | unit_cost | weight_row | w0 | w1 | w2 | w3 | w4 | byte18 | byte19 | byte1a | byte1b | byte1c | message_id | description
+21_MD_火炮参数/fleet-cannons.tsv	164	14	0	source | fleet | leader | state1_slots | mounted | capacity | id1 | id2 | id3 | id4 | id5 | id6 | id7 | id8
+21_MD_火炮参数/native-check.tsv	45	9	0	id | test_quantity | amount | byte18 | byte19 | byte1a | byte1b | byte1c | byte1d
+21_MD_火炮参数/ports-li.tsv	110	7	0	port_id | port | field00 | field04 | purchase_count | resupply_rank | normal_purchase_ids
+21_MD_火炮参数/ship-cannons.tsv	1640	12	0	source | fleet | slot | model | state1 | flags08_hex | cannon_id | cannon_name | mounted | capacity | load_term | raw_hex
+22_MD_船厂与船首像/figureheads.tsv	11	5	0	id | pointer_rom | name_rom | name | cost_coins
+22_MD_船厂与船首像/groups.tsv	288	7	0	table | group | slot | rom | model_id | name | field04_required
+22_MD_船厂与船首像/material-native.tsv	229	4	0	ship_id | material_id | cost_intermediate | durability
+22_MD_船厂与船首像/materials.tsv	6	5	0	id | pointer_rom | name_rom | name | factor_percent
+22_MD_船厂与船首像/models.tsv	39	7	0	model_id | name | field04_required | durability_base | cost_base | msg_id | description
+22_MD_船厂与船首像/new-port-models.tsv	598	9	0	port_id | port | group | model_id | model | field04 | required | passed | gap
+22_MD_船厂与船首像/ports-li.tsv	110	11	0	port_id | port | group | field00 | field04 | new_count | new_ids | used_draw_count | used_draw_prefix | material_count | figurehead_base_count
+22_MD_船厂与船首像/used-cache.tsv	18	6	0	source | row | ram | raw_hex | port_byte | slots_raw
+22_MD_船厂与船首像/used-exclusion.tsv	14	4	0	index | rom | model_id | name
+22_MD_船厂与船首像/used-native.tsv	1320	5	0	port_id | port | sample | five_slots_hex | above_field04_ids
+22_MD_船厂与船首像/used-pools.tsv	110	8	0	port_id | port | threshold_pass_ids | draw_prefix_ids | differs | extra_pool_ids | first_draws | extra_draws
+23_MD_物品与图标/equipment.tsv	48	9	0	id | name | category | field | value | panel_grade_raw | icon_index | star | description
+23_MD_物品与图标/icon-links.tsv	378	7	0	kind | id | name | icon_index | display_param | offset | visible_bytes
+23_MD_物品与图标/icons.tsv	335	10	0	index | group | slice | pointer_rom | source_rom | packed_offset | packed_size | decoded_offset | decoded_size | sha256
+23_MD_物品与图标/item-details.tsv	152	18	0	id | name | category_id | category | rom_value | li_value | li_flags_hex | equipped_bit | owned_bit | field06_u16 | image_slice | icon_index | value_rom | value_ram | desc_rom | desc_offset | desc_bytes | description
+23_MD_物品与图标/unused-item-slices.tsv	16	2	0	image_slice | icon_index
+24_MD_城镇人物精灵/frames.tsv	1068	6	0	index | frame | direction_bank | phase | raw_offset | sha256
+24_MD_城镇人物精灵/sprite-check.tsv	670	12	0	frame | slot | ram_hex | vram_hex | equal_except_link | x_minus128 | y_minus128 | tile | hflip | bank | frame_in_bank | resource_indices
+24_MD_城镇人物精灵/sprites.tsv	178	8	0	index | pointer_rom | source_rom | packed_offset | packed_size | decoded_offset | decoded_size | sha256
+24_MD_城镇人物精灵/town-links.tsv	145	9	0	place_id | name | group | triplet_rom | A300 | A600 | A900 | AC00 | exception
+24_MD_城镇人物精灵/vram-check.tsv	67	10	0	frame | place_byte | player_byte | A000 | A300 | A600 | A900 | AC00 | AF00 | matched_slots
+25_MD_舰船方向与海战精灵/battle-native.tsv	468	11	0	ship_id | name | class | field15_hex_as_decimal | heading | resource | frame | hflip | offset | bg_hex | sprite_hex
+25_MD_舰船方向与海战精灵/resources.tsv	36	8	0	index | pointer_rom | source_rom | packed_offset | packed_bytes | decoded_offset | decoded_bytes | sha256
+25_MD_舰船方向与海战精灵/sailing-frames.tsv	100	8	0	group | orientation | pair_index | vram | tile | bank | bank_offset | sha256
+25_MD_舰船方向与海战精灵/sailing-links.tsv	624	7	0	model | name | base | heading | frame_a | adjacent_frame_b | hflip
+25_MD_舰船方向与海战精灵/sailing-native.tsv	624	10	0	ship_id | name | class | base | group | heading | attr | tile | hflip | experiment_sprite_hex
+26_MD_海战效果与场景/effect-frames.tsv	34	4	0	resource | frame | offset | sha256
+26_MD_海战效果与场景/effect-sequences.tsv	29	9	0	sequence | step_or_index | resource | frame | sat_rom | sat_hex | tile | wait_arg | offset
+26_MD_海战效果与场景/resources.tsv	48	9	0	group | id | pointer_rom | source_rom | source_offset | source_bytes | decoded_offset | decoded_bytes | sha256
+26_MD_海战效果与场景/scene-native.tsv	1898	9	0	place | name | ff0813_mask | d5 | layout | group | scene | overlay | in_table
+27_MD_室内布局/layouts.tsv	185	9	0	id | ptr_rom | src_rom | packed_offset | packed_size | raw_offset | raw_size | first20_hex | sha256
+27_MD_室内布局/links.tsv	1898	13	0	place | name | mode_bit | d5 | town_layout | group | scene | base_id | layout_id | in_table | plane | npc_base_hex | overlay
+27_MD_室内布局/npc-slots.tsv	555	6	0	base_id | slot | rom | selector | vram | not_ff
+27_MD_室内布局/planes.tsv	169	7	0	plane | layout_id | bank | offset | stable_prefix_bytes | sha256_00 | sha256_ff
+28_MD_室内人物分派/links-li.tsv	2489	13	0	place | name | mode_bit | d5 | base_id | slot | vram | raw | selected | override | resolved | rule | resource_indices
+28_MD_室内人物分派/native.tsv	3849	9	0	place | mode_bit | d5 | slot | selector | random_input | resolved | resource_index | source_rom
+28_MD_室内人物分派/place-rules.tsv	49	6	0	place | name | d5 | slot | rom | selector
+28_MD_室内人物分派/tavern.tsv	35	7	0	row | name | place | port | pointer_rom | selector | resource_index
+29_MD_室内调色板/colors.tsv	256	8	0	row | slot | rom | word_hex | red3 | green3 | blue3 | in_copy_prefix
+29_MD_室内调色板/layout-check.tsv	1891	13	0	native_index | place | name | mode_bit | d5 | usage_id | row1 | row2 | unbound_tiles | blank_tiles | overlay_tiles | line1_tail_pixels | line2_tail_pixels
+29_MD_室内调色板/native.tsv	1898	11	0	place | name | mode_bit | d5 | group | initial_scene | scene | plane | row1 | row2 | copied_sha256
+29_MD_室内调色板/pairs.tsv	15	3	0	row1 | row2 | cases
+29_MD_室内调色板/tail-samples.tsv	67	5	0	frame | place_byte | line1_tail_hex | line2_tail_hex | ram_sha256
+29_MD_室内调色板/usage.tsv	338	21	0	usage_id | plane | scene | overlay | line | slot0 | slot1 | slot2 | slot3 | slot4 | slot5 | slot6 | slot7 | slot8 | slot9 | slot10 | slot11 | slot12 | slot13 | slot14 | slot15
+30_MD_室内人物站位/motion-native.tsv	72	9	0	direction | counter | slot | x | y | attr | tile | hflip | sat_hex
+30_MD_室内人物站位/native-li.tsv	3782	13	0	link_index | place | name | mode_bit | d5 | entry | position_id | player_x | player_y | anchor_x | anchor_y | npc_8x3_hex | branch
+30_MD_室内人物站位/npc-li.tsv	5673	18	0	link_index | place | name | mode_bit | d5 | base_id | position_id | slot | raw_x | raw_y | x | y | direction | changed | state | selected | resolved | resource_indices
+30_MD_室内人物站位/positions.tsv	185	11	0	id | rom | raw_hex | anchor_x | anchor_y | x0 | y0 | x1 | y1 | x2 | y2
+31_MD_单挑人物与装备/actors-li.tsv	165	10	0	id | name1 | name2 | ram | portrait_hex | portrait_low9 | fleet | branch | group | mask_119
+31_MD_单挑人物与装备/equipment-native.tsv	96	10	0	id | name | category | value | mask_119 | test_actor | record_hex | duel_type | graphic_group | source_rom
+31_MD_单挑人物与装备/portrait-rules.tsv	53	5	0	row | portrait | group | key_rom | value_rom
+31_MD_单挑人物与装备/resources.tsv	260	10	0	kind | group | frame | ptr_rom | source_rom | packed_offset | packed_bytes | raw_offset | raw_bytes | sha256
+32_MD_单挑攻防判定/card-layouts.tsv	8	5	0	index | ptr_rom | source_rom | offset | sha256
+32_MD_单挑攻防判定/command-frames.tsv	9	7	0	role | command | candidate | card_frame | action_index | actor_frame | weapon_frame
+32_MD_单挑攻防判定/matchup.tsv	9	7	0	attack | defense | attack_candidate | defense_candidate | rom | matrix | zero_branch
+32_MD_单挑攻防判定/native.tsv	1152	13	0	profile | weapon_type | attack | defense | side | order | high | coefficient | matrix | pre_a | pre_b | rng_args | result
+32_MD_单挑攻防判定/offsets.tsv	30	5	0	side | frame | rom | x_word | y_word
+32_MD_单挑攻防判定/profiles.tsv	4	9	0	profile | weapon | armor | attack_0f | attack_13 | defense_0f | defense_13 | ffa9de | ffa910
+32_MD_单挑攻防判定/weapon-coeff.tsv	12	6	0	weapon_type | category | attack | candidate | rom | coefficient
+33_MD_单挑数值条与结算/bar-native.tsv	402	5	0	value | order | d4 | d5 | tiles_hex
+33_MD_单挑数值条与结算/crew-native.tsv	9	2	0	before | after
+33_MD_单挑数值条与结算/from-32.tsv	1152	6	0	native32_index | side | result | final_from_100 | steps | endpoint
+33_MD_单挑数值条与结算/settle-native.tsv	56	5	0	value | d2 | field15_high | status_after | ship_word_after
+33_MD_单挑数值条与结算/transition-native.tsv	40200	7	0	side | start | result | final | endpoint | steps | interpolation_hex
+34_MD_单挑发牌与选牌/auto.tsv	13	7	0	hand | tie_input | slot | type | number | types_after | numbers_after
+34_MD_单挑发牌与选牌/hands.tsv	8	3	0	hand | types | numbers
+34_MD_单挑发牌与选牌/initial.tsv	9	3	0	trial | types | numbers
+34_MD_单挑发牌与选牌/opponent.tsv	1280	11	0	order | side | group | roll | hand | preference | slot | type | number | types_after | numbers_after
+34_MD_单挑发牌与选牌/refill.tsv	302	9	0	opponent | order | value | turn | used | bound | draw | type | flags_after
+34_MD_单挑发牌与选牌/special-native.tsv	112	8	0	weapon | attack | defense | side | order | coefficient_rom | coefficient | result
+34_MD_单挑发牌与选牌/thresholds.tsv	8	8	0	role | group | rom | lower | upper | count0 | count1 | count2
+35_MD_单挑经验与成长/native.tsv	1512	6	0	ff0813_mask | level_13 | sword_0f | threshold | gain_a2_ne_a3 | gain_a2_eq_a3
+36_MD_世界总览图/chunks.tsv	33	7	0	mode | chunk | rom | packed_bytes | offset | bytes | sha256
+36_MD_世界总览图/markers.tsv	290	9	0	mode | chunk | place | name | list_rom | nibble | offset | low | color
+37_MD_声音驱动与音序/call-candidates.tsv	30	4	0	rom | callee | id | kind
+37_MD_声音驱动与音序/music.tsv	52	7	0	id | offset_rom | raw_word | target_rom | window_offset | first12_hex | note
+37_MD_声音驱动与音序/sfx.tsv	11	5	0	id | selector_rom | selectors_hex | data_rom | slot48_hex
+37_MD_声音驱动与音序/voices.tsv	33	6	0	id | channel | selector | pointer_rom | source_rom | copied39_hex
+38_MD_音序通道/channels.tsv	255	11	0	id | slot | base_rom | field_rom | relative | start_z80 | cursor_z80 | delta | linear_rom | status | overlaps_next_field
+38_MD_音序通道/native.tsv	255	8	0	id | slot | base_rom | offset | expected_z80 | actual_z80 | mapped_rom | match
+38_MD_音序通道/segments.tsv	302	7	0	rom | end_exclusive | offset | bytes | channel_start | entry_start | sha256
+39_MD_航海地形显示/native-windows.tsv	184	4	0	map | x | y | sha256
+39_MD_航海地形显示/tile-use.tsv	512	5	0	map | tile | cells | vram | bank_tile_sha256
+40_MD_单挑背景与卡面/backgrounds.tsv	4	7	0	ff0017 | tiles_id | plane_id | palette_rom | used_tiles | min | max
+40_MD_单挑背景与卡面/cards.tsv	72	5	0	parity | command | number | offset | sha256
+40_MD_单挑背景与卡面/resources.tsv	11	8	0	id | ptr_rom | source_rom | packed_offset | packed_bytes | offset | bytes | sha256
+41_MD_海洋动画与色带/palette-index.tsv	104	5	0	band | phase | pair | ptr_rom | source_rom
+41_MD_海洋动画与色带/palette-native.tsv	1032	9	0	mode | y | field07eb | phase_in | phase_out | even_band | odd_band | offset | sha256
+41_MD_海洋动画与色带/wave-native.tsv	4	5	0	update | frame | ram | vram | sha256
+42_MD_设施场景与追加站位/extra-positions.tsv	23	8	0	template | slot | rom | x | y | direction | graphic_slot | display_slot
+42_MD_设施场景与追加站位/facility-links.tsv	3480	12	0	place | name | mode | slot | label | present | d5 | link_index | layout_id | scene | plane | unbound_tiles
+42_MD_设施场景与追加站位/palace-stage13.tsv	8	10	0	place | name | first_template | group | layout_id | scene | bank | selectors | resolved | positions
+42_MD_设施场景与追加站位/unbound-review.tsv	26	7	0	link_index | place | name | d5 | unbound_tiles | small_present | large_present
+43_MD_剧情区段与文本关联/blocks.tsv	337	10	0	group | section | block | rom | end_exclusive | group_offset | bytes | last_byte | c8_count | sha256
+43_MD_剧情区段与文本关联/message-links.tsv	10858	7	0	group | id | pointer_rom | text_rom | c8_count | c8_rom | text
+43_MD_剧情区段与文本关联/no-c8.tsv	35	7	0	group | id | pointer_rom | text_rom | c8_count | c8_rom | text
+43_MD_剧情区段与文本关联/sections.tsv	90	9	0	group | header_id | section | rom | end_exclusive | group_offset | bytes | blocks | sha256
+44_MD_音乐运行采样/observed.tsv	255	7	0	id | slot | expected_z80 | distinct_cursors | min_sample_rom | max_sample_rom | initial_match
+44_MD_音乐运行采样/samples.tsv	3315	8	0	id | frame | slot | expected_z80 | start_z80 | cursor_z80 | bank_rom_candidate | snapshot_offset
+45_MD_五行丹判定与非凡写入/native.tsv	355	7	0	id | input | changed_field | value | branch | before_hex | after_hex
+45_MD_五行丹判定与非凡写入/snapshot.tsv	165	8	0	id | name1 | name2 | rom | ram | raw_hex | extraordinary | threshold_met
+46_MD_音序指令与音色/channels.tsv	255	12	0	id | slot | source_status | rom | end_exclusive | offset | bytes | events | end_reason | fe_restart_rom | d_repeat_rom | sha256
+46_MD_音序指令与音色/cursor-check.tsv	3315	6	0	id | slot | sample_frame | cursor_z80 | mapped_rom | result
+46_MD_音序指令与音色/events.tsv	28575	9	0	id | slot | rom | relative | opcode | raw_hex | kind | handler_z80 | voice_rom
+46_MD_音序指令与音色/opcodes.tsv	256	5	0	opcode | bytes | handler_z80 | kind | references
+46_MD_音序指令与音色/overlaps.tsv	22	6	0	id | slot | other_id | other_slot | start_rom | shared_bytes
+46_MD_音序指令与音色/voices.tsv	130	6	0	index | rom | offset | references | music_ids | sha256
+47_MD_音序循环与音色字段/channels.tsv	249	13	0	id | slot | linear_count | executed_count | note_events | duration_sum | marks | back_jumps | fd_exits | fe_marks | restart_rom | end_reason | expanded_sha256
+47_MD_音序循环与音色字段/differences.tsv	58	8	0	sample_index | id | slot | frame | control_match | voice_match | cursor_at_restart | snapshot_hex
+47_MD_音序循环与音色字段/fm-operators.tsv	488	17	0	index | register_order | operator | algorithm | feedback | stereo_nibble | DT | MUL | TL | RS | AR | AM | D1R | D2R | SL | RR | raw_hex
+47_MD_音序循环与音色字段/loop-events.tsv	949	12	0	id | slot | step | rom | opcode | action | count_before | count_after | loop_rom | exit_rom | restart_rom | next_rom
+47_MD_音序循环与音色字段/psg-fields.tsv	30	9	0	index | rom | byte00 | flag01_bit0 | byte02 | extended | word03_le | byte05 | raw_prefix
+47_MD_音序循环与音色字段/state-check.tsv	3315	13	0	id | slot | frame | cursor_z80 | count | loop_z80 | exit_z80 | restart_z80 | voice_z80 | status | states_at_cursor | control_match | voice_match
+47_MD_音序循环与音色字段/voice-fields.tsv	130	8	0	index | rom | paths | byte00 | byte01 | flag25 | byte26 | signed26
+47_MD_音序循环与音色字段/voice-use.tsv	1445	7	0	id | slot | step | opcode_rom | voice_index | voice_rom | path
+48_MD_音效通道与事件/call-candidates.tsv	90	6	0	instruction_rom | target | kind | candidate_ids | context | window_hex
+48_MD_音效通道与事件/channels.tsv	33	9	0	id | slot | selector | voice_rom | enabled | start_rom | events | ticks_sum | end_fe
+48_MD_音效通道与事件/events.tsv	64	9	0	id | slot | index | rom | z80 | code | ticks_le | prior_ticks | raw_hex
+48_MD_音效通道与事件/fm-operators.tsv	40	17	0	voice_rom | register_order | operator | algorithm | feedback | stereo_nibble | DT | MUL | TL | RS | AR | AM | D1R | D2R | SL | RR | raw_hex
+48_MD_音效通道与事件/observed.tsv	33	7	0	id | slot | events | ticks_sum | observed_indices | first_terminal_sample | unseen_indices
+48_MD_音效通道与事件/samples.tsv	2970	8	0	id | frame | slot | enabled | cursor | index | remaining | snapshot_offset
+49_MD_剧情分派与声音指令/dispatch.tsv	64	6	0	opcode | word_rom | delta | handler | label | first10_hex
+49_MD_剧情分派与声音指令/native.tsv	512	6	0	opcode | argument | calls | pc_delta | arg_bytes | return_word
+49_MD_剧情分派与声音指令/script-candidates.tsv	393	8	0	group | section | block | rom | opcode | argument | calls | context_hex
+50_MD_剧情选项与船名/all-links.tsv	10858	6	0	group | id | kind | candidate_rom | text_rom | text
+50_MD_剧情选项与船名/options.tsv	49	8	0	group | id | opcode_rom | variable | option_index | pointer_ram | raw_hex | text
+50_MD_剧情选项与船名/resolved.tsv	35	11	0	group | id | opcode | opcode_rom | section | block | arg | text_rom | option_count | raw_hex | text
+51_MD_剧情变量与分支/address-dispatch.tsv	20	4	0	id | handler | count | note
+51_MD_剧情变量与分支/address-uses.tsv	2412	12	0	group | section | block | entry | rom | opcode | destination | domain | index_kind | index | field | source
+51_MD_剧情变量与分支/branches.tsv	4813	12	0	group | section | block | entry | rom | opcode | condition | target_rom | fallthrough_rom | target_entry | cross_entry | backward
+51_MD_剧情变量与分支/d9-calls.tsv	3913	11	0	group | section | block | entry | rom | arg1 | arg2 | arg3 | arg4 | mode | handler
+51_MD_剧情变量与分支/entries.tsv	1499	13	0	group | section | block | entry | directory_rom | key_hex | start_rom | end_exclusive | bytes | instructions | messages | last_opcode | sha256
+51_MD_剧情变量与分支/excluded.tsv	17	5	0	candidate_rom | byte | owner_rom | owner_raw_hex | offset_in_owner
+51_MD_剧情变量与分支/flag-uses.tsv	1878	12	0	group | section | block | entry | rom | opcode | flag | byte | bit | action | value | target_offset
+51_MD_剧情变量与分支/instructions.tsv	68734	10	0	group | section | block | entry | rom | offset | opcode | bytes | raw_hex | operation
+51_MD_剧情变量与分支/lengths.tsv	256	4	0	opcode | bytes | occurrences | operation
+51_MD_剧情变量与分支/native.tsv	768	9	0	opcode | profile | input_window | return_word | error_hook | pc_after | cursor_after | left_after | branch
+51_MD_剧情变量与分支/opcodes.tsv	192	7	0	opcode | entry | accepted | bytes | operation | left | right
+51_MD_剧情变量与分支/profiles.tsv	4	5	0	index | left | right | flag2 | flag5
+51_MD_剧情变量与分支/query-dispatch.tsv	22	4	0	id | handler | count | note
+51_MD_剧情变量与分支/sound-links.tsv	387	8	0	group | section | block | entry | rom | opcode | arg | calls
+51_MD_剧情变量与分支/text-links.tsv	10858	9	0	group | section | block | entry | rom | opcode | message | text_rom | text
+52_MD_剧情D9二级分派/calls.tsv	3913	13	0	group | section | block | entry | rom | mode | a | b | target | previous_text_rom | previous_id | next_text_rom | next_id
+52_MD_剧情D9二级分派/callsites.tsv	1918	6	0	target | references | call_rom | mnemonic | operand | raw_hex
+52_MD_剧情D9二级分派/name-changes.tsv	40	10	0	rom | actor | name1 | name2 | template | template_rom | template_hex | pointer1 | pointer2 | special6
+52_MD_剧情D9二级分派/names.tsv	65	8	0	kind | id | part | pointer_rom | name_rom | text | raw_hex | references
+52_MD_剧情D9二级分派/native.tsv	753	9	0	bank | id | entry | ptr_rom | offset_words | target | references | immediate_rts | first12_hex
+52_MD_剧情D9二级分派/routine-prefix.tsv	693	6	0	target | references | scanned_bytes | stop | call_count | calls
+53_MD_剧情人物与舰队改写/actor-diff.tsv	531	7	0	sequence | actor | offset | snapshot | after_d9 | after_sequence | later_write
+53_MD_剧情人物与舰队改写/attributes.tsv	40	20	0	sequence | actor | template | name1 | name2 | portrait_hex | leadership | navigation | knowledge | intuition | courage | sword | charm | luck | level12 | level13 | byte18 | fleet | flags_hex | explicitly_written_after_d9
+53_MD_剧情人物与舰队改写/context.tsv	40	11	0	sequence | actor | base1 | base2 | template | name1 | name2 | previous_rom | previous_text | next_rom | next_text
+53_MD_剧情人物与舰队改写/sequences.tsv	40	14	0	group | section | block | entry | rom | actor | template | name1 | name2 | snapshot_hex | after_d9_hex | after_sequence_hex | next_rom | steps
+53_MD_剧情人物与舰队改写/ships.tsv	20	7	0	sequence_rom | fleet | slot | ram | before_hex | after_hex | fleet_2b_after
+53_MD_剧情人物与舰队改写/steps.tsv	781	7	0	sequence | step | rom | opcode | operation | raw_hex | is_jump_target
+53_MD_剧情人物与舰队改写/writes.tsv	307	6	0	sequence_rom | instruction_rom | raw_hex | ram | before_hex | after_hex
+54_MD_剧情物品读写/inventory.tsv	81	10	0	group | section | block | entry | rom | raw_hex | dest_var | field | base_ram | next_raw
+54_MD_剧情物品读写/items.tsv	42	9	0	id | name | category | set_count | clear_count | literal_value | variable_value | f7_count | references
+54_MD_剧情物品读写/native.tsv	365	8	0	rom | profile | item | address | input_value | before_hex | after_hex | steps
+54_MD_剧情物品读写/references.tsv	81	18	0	group | section | block | entry | rom | raw_hex | effect | item | name | index_var | field | operand | write_rom | path | previous_rom | previous_text | next_rom | next_text
+55_MD_剧情资金与选择结果/native.tsv	828	8	0	rom | opcode | profile | balance | amount | answer | initial_flag_byte | output
+55_MD_剧情资金与选择结果/operations.tsv	207	13	0	group | section | block | entry | rom | opcode | action | arg | source_kind | expression | source_rom | previous_rom | previous_text
+55_MD_剧情资金与选择结果/prompt-masks.tsv	64	6	0	rom | flag | byte_offset | true_or | false_and | clear_bits_if_false
+56_MD_剧情单挑与分支/comparisons.tsv	30	8	0	rom | opcode | var | threshold | fallthrough | jump | fallthrough_count | targets_be32_sha256
+56_MD_剧情单挑与分支/duels.tsv	26	13	0	group | section | block | entry | rom | raw_hex | query_rom | variable | intervening_before_query | intervening_after_query | comparisons | previous_rom | previous_text
+56_MD_剧情单挑与分支/participants.tsv	48	9	0	rom | opcode | left | left_base_name | right | right_base_name | mode | arg2_ptr | arg3_ptr
+56_MD_剧情单挑与分支/ranges.tsv	56	5	0	duel_rom | low | high | destination | next_raw
+57_MD_剧情装卸与货舱/native.tsv	770	13	0	rom | case | scenario | goods | name | input | capacity | variable_after | overflow_amount | overflow_goods | mask_after | before_sha256 | after_sha256
+57_MD_剧情装卸与货舱/references.tsv	17	12	0	group | section | block | entry | rom | instruction | action | goods_var | value_var | preceding | previous_rom | previous_text
+57_MD_剧情装卸与货舱/ships.tsv	195	5	0	rom | case | ship | before_hex | after_hex
+58_MD_剧情舰队目标/native.tsv	1734	12	0	rom | fleet | mode | action | route | target_active | input_1c | result_1b | result_1c | x | y | header_hex
+58_MD_剧情舰队目标/nearby-targets.tsv	52	9	0	rom | address_index | action | target | kind | base_label | field29 | immediate_fleet | same_index_expression
+58_MD_剧情舰队目标/references.tsv	61	9	0	group | section | block | entry | rom | variable | immediate_fleet | nearby_writes | preceding_rom
+59_MD_剧情船只交付/create.tsv	52	10	0	group | rom | model | name | slot | dynamic_ref | ship_hex | extended_hex | definition_hex | special_name_hex
+59_MD_剧情船只交付/handover.tsv	24	16	0	group | rom | ship_name | preceding_f9 | distance | test_model | model_name | captain | ship_hex | extended_hex | final_ship_hex | final_extended_hex | crew | cannons | cannon_type | followup_steps
+59_MD_剧情船只交付/ship-links.tsv	12	20	0	fa_rom | name | test_f9 | evidence | test_model | arg1 | steps | crew | byte02 | byte03 | sail | rudder | cannons | cannon_id | ext00 | ext02 | ext04 | ext06 | previous_rom | previous_text
+59_MD_剧情船只交付/steps.tsv	196	6	0	fa_rom | captain | rom | instruction | ship_hex | extended_hex
+60_MD_剧情入队离队与撤船/context.tsv	28	6	0	rom | raw_hex | actor | base_name | previous_rom | previous_text
+60_MD_剧情入队离队与撤船/e5-native.tsv	320	3	0	slot1_flags | slot2_flags | removed
+60_MD_剧情入队离队与撤船/references.tsv	28	9	0	group | section | block | entry | rom | raw_hex | actor | base_name | next_raw
+60_MD_剧情入队离队与撤船/removal-native.tsv	32	7	0	rom | opcode | case | removed | ship_slots_0_3_hex | extended1_hex | definition1_hex
+60_MD_剧情入队离队与撤船/roster-native.tsv	100	8	0	rom | opcode | actor | case | roster_before | roster_after | actor_before | actor_after
+61_MD_扩展人物与子女生成/duel-result.tsv	402	3	0	slot | value | next_rom
+61_MD_扩展人物与子女生成/event-gates.tsv	36	9	0	hero | slot | age | bit7 | in_roster | named | stop_rom | age_after | field1d_after
+61_MD_扩展人物与子女生成/event.tsv	145	5	0	rom | instruction | operation | jump | text
+61_MD_扩展人物与子女生成/inheritance.tsv	264	20	0	tavern_row | slot | branch | name_ram | name7_hex | record_hex | portrait | leadership | navigation | knowledge | intuition | courage | sword | charm | luck | level12 | level13 | byte1d | byte1e | byte1f
+61_MD_扩展人物与子女生成/names.tsv	5	4	0	rom | text_hex | name | window7_hex
+61_MD_扩展人物与子女生成/parents.tsv	33	4	0	tavern_row | name | template_rom | synthetic_record_hex
+61_MD_扩展人物与子女生成/slots.tsv	11	7	0	id | rom | ram | template_hex | li_hex | name_low24 | use
+61_MD_扩展人物与子女生成/time.tsv	28	3	0	age | elapsed | return_low8
+61_MD_扩展人物与子女生成/training.tsv	32	15	0	slot | seed | initial | field0a | field0b | field0c | field0d | field0e | field0f | field10 | field11 | level12 | level13 | exp_hex | seed_after
+61_MD_扩展人物与子女生成/xiaoqian.tsv	8	5	0	charm_low2 | occupied | before_hex | after_hex | portrait
+62_MD_临时人物与继承人/accessor.tsv	194	3	0	id | address | region
+62_MD_临时人物与继承人/candidate-list.tsv	17	5	0	index | value | hex | name | class
+62_MD_临时人物与继承人/heir-fields.tsv	7	5	0	dest_offset | bytes | selected_offset | copied_from_selected | preserved_old
+62_MD_临时人物与继承人/heir-steps.tsv	9	3	0	step | rom | action
+62_MD_临时人物与继承人/scratch-layout.tsv	7	5	0	begin | end | bytes | role | evidence
+62_MD_临时人物与继承人/temp-names.tsv	9	8	0	index | id | template_rom | ptr1 | name1 | ptr2 | name2 | raw_hex
+62_MD_临时人物与继承人/temp-native.tsv	9	4	0	id | template | d3 | record_hex
+62_MD_临时人物与继承人/temp-templates.tsv	9	8	0	index | id | template_rom | raw_hex | used_byte0 | used_byte1 | used_word2 | unused_hex
+63_MD_生日礼物与成长/effects.tsv	4	7	0	category | item_byte_used | divisor | target_offsets | operation | cap | always_after
+63_MD_生日礼物与成长/gift-filter.tsv	16	3	0	item_category | accepted | condition
+63_MD_生日礼物与成长/inventory-rules.tsv	7	2	0	step | action
+63_MD_生日礼物与成长/native.tsv	17	10	0	case | item_id | name | category | attr_value | field06 | slot | duplicate | child_after_hex | flags_after
+63_MD_生日礼物与成长/trigger.tsv	5	2	0	step | condition
+64_MD_年度年龄推进/caller.tsv	5	2	0	rom | action
+64_MD_年度年龄推进/changed-people.tsv	174	8	0	id | name_ptr_low24 | age_before | age_after | field1e_before | field1e_after | field1f_before | field1f_after
+64_MD_年度年龄推进/key-cases.tsv	6	7	0	id | age_before | age_after | field1f_before | field1f_after | field1e_before | field1e_after
+64_MD_年度年龄推进/rules.tsv	7	3	0	phase | operation | detail
+64_MD_年度年龄推进/tavern.tsv	35	3	0	row | age_before | age_after
+65_MD_音乐音效调用点/api.tsv	6	3	0	address | role | notes
+65_MD_音乐音效调用点/constant-calls.tsv	89	4	0	kind | id | call_rom | target
+65_MD_音乐音效调用点/effect-calls.tsv	75	5	0	call_rom | target | id | kind | context_hex
+65_MD_音乐音效调用点/effect-usage.tsv	7	3	0	id | constant_call_count | call_roms
+65_MD_音乐音效调用点/music-calls.tsv	32	5	0	call_rom | target | id | kind | context_hex
+65_MD_音乐音效调用点/music-usage.tsv	11	3	0	id | constant_call_count | call_roms
+66_MD_住宅管家与家庭菜单/branch-map.tsv	24	4	0	program_rom | condition | result_rom | action
+66_MD_住宅管家与家庭菜单/menus.tsv	14	7	0	menu | count | call_site | option_index | pointer_rom | pointer | text
+66_MD_住宅管家与家庭菜单/messages.tsv	25	3	0	message_id | hex | text
+67_MD_ROM地址覆盖/coverage.tsv	4350	7	0	起点 | 终点不含 | 字节数 | 主类别 | 命中类别 | 涉及模块数 | 涉及模块
+67_MD_ROM地址覆盖/evidence.tsv	25187	8	0	起点 | 终点不含 | 字节数 | 类别 | 模块 | 来源文件 | 字段 | 说明
+67_MD_ROM地址覆盖/summary.tsv	10	4	0	类别 | 区间数 | 字节数 | 占比
+67_MD_ROM地址覆盖/unknown.tsv	2165	6	0	起点 | 终点不含 | 字节数 | 00占比 | FF占比 | 首16字节HEX
+68_MD_住宅记录与仓储操作/capacity-by-level.tsv	8	6	0	等级level | 可访问槽数 | 每槽容量 | 单槽折合货物件数 | 合计容量(单位) | 证据
+68_MD_住宅记录与仓储操作/house-record.tsv	20	5	0	偏移 | 字节 | 字段 | 说明 | 证据
+68_MD_住宅记录与仓储操作/routines.tsv	23	6	0	入口 | 结束不含 | 名称 | 作用 | 关键调用 | 说明
+68_MD_住宅记录与仓储操作/special-items.tsv	7	6	0	索引范围 | 十六进制 | 名称 | 类别 | 触发代码 | 处理说明
+68_MD_住宅记录与仓储操作/storage-rules.tsv	28	5	0	编号 | 主题 | 规则 | 值/公式 | 证据
+68_MD_住宅记录与仓储操作/ui-strings.tsv	17	5	0	ROM地址 | 解码文本 | 原始HEX | 引用位置 | 说明
+69_MD_剧情D9目标与场景例程/families.tsv	29	6	0	家族 | 说明 | 目标数 | 引用合计 | 代表目标 | 常见调用签名
+69_MD_剧情D9目标与场景例程/shared-routines.tsv	123	8	0	入口 | 名称 | 被目标调用数 | 引用合计 | 直接调用(去重) | RAM引用 | ROM数据引用 | 识别依据与说明
+69_MD_剧情D9目标与场景例程/signatures.tsv	60	5	0	调用签名 | 目标数 | 引用合计 | 示例目标 | 父家族/说明
+69_MD_剧情D9目标与场景例程/targets.tsv	753	14	0	目标地址 | bank | id | 入口 | 引用数 | 指令数 | 字节数 | 首指令 | 直接调用签名 | 间接调用 | RAM引用 | ROM数据引用 | 家族 | 家族说明
+70_MD_场景脚本与命令分派/command-opcodes.tsv	14	6	0	操作码 | ASCII | 处理器入口 | 功能 | 行为/字段 | 证据
+70_MD_场景脚本与命令分派/command-slot-ff8be8.tsv	12	5	0	偏移 | 字节 | 字段 | 说明 | 证据
+70_MD_场景脚本与命令分派/script-blocks.tsv	113	5	0	脚本块地址 | 引用来源 | 8个指针dword | 有效子流数 | 说明
+70_MD_场景脚本与命令分派/script-opcodes.tsv	21	6	0	操作码 | ASCII | 处理器 | 功能 | 消费字节数 | 证据
+70_MD_场景脚本与命令分派/script-streams.tsv	336	5	0	流地址 | 引用来源 | 首字节 | 前32字节HEX | 说明
+70_MD_场景脚本与命令分派/slot7-interpreter.tsv	4	5	0	操作码 | 处理器/入口 | 功能 | 说明 | 证据
+71_MD_场景脚本反编译/instructions.tsv	1988	7	0	流地址 | 序号 | 字节地址 | 操作码 | 长度 | 原始HEX | 参数说明
+71_MD_场景脚本反编译/opcode-counts.tsv	9	5	0	操作码 | ASCII | 说明 | 指令次数 | 出现流数
+71_MD_场景脚本反编译/script-blocks.tsv	133	4	0	脚本块地址 | 引用来源 | 8个dword指针 | 非空子流数
+71_MD_场景脚本反编译/script-streams.tsv	338	7	0	流地址 | 解释器 | 引用来源 | 指令数 | 总字节(含结束) | 结束字节 | 前16字节HEX
+71_MD_场景脚本反编译/unparsed.tsv	2	5	0	候选地址 | 引用来源 | 首字节 | 前24字节HEX | 原因
+72_MD_场景脚本对剧情目录/block-text-links.tsv	570	10	0	脚本块 | 目标 | bank | id | 分组 | 前文本ID | 前文本 | 后文本ID | 后文本 | 调用点数
+72_MD_场景脚本对剧情目录/blocks-catalog.tsv	133	12	0	脚本块地址 | 引用来源(目标/表) | 触发目标数 | 目标引用合计 | 调用点数 | 子流 | 子流数 | 指令总数 | 总字节 | 操作码直方图 | 解释器 | 关联剧情文本(组:前→后)
+72_MD_场景脚本对剧情目录/streams-catalog.tsv	340	10	0	流地址 | 所属块 | 直接引用目标 | 解释器 | 指令数 | 总字节 | 结束字节 | 操作码直方图 | 前3条指令摘要 | 前16字节HEX
+72_MD_场景脚本对剧情目录/targets-catalog.tsv	230	9	0	目标地址 | bank | id | 引用数 | 关联脚本块 | 关联块数 | 直接关联流数 | 调用点数 | 涉及剧情组
+73_MD_音乐曲目通道目录/anomalies.tsv	18	5	0	标记 | id | slot | 说明 | 来源
+73_MD_音乐曲目通道目录/calls.tsv	32	5	0	call_rom | target | id | kind | context_hex
+73_MD_音乐曲目通道目录/overlaps.tsv	22	6	0	id | slot | other_id | other_slot | start_rom | shared_bytes
+73_MD_音乐曲目通道目录/track-channels.tsv	255	33	0	id | slot | base_rom | start_z80 | linear_rom | 通道status | overlaps_next_field | source_status | rom | end_exclusive | bytes | events | end_reason | fe_restart_rom | d_repeat_rom | linear_count | executed_count | note_events | duration_sum | marks | back_jumps | fd_exits | fe_marks | restart_rom | loop_end_reason | expanded_sha256 | distinct_cursors | min_sample_rom | max_sample_rom | initial_match | voice_count | overlaps_participant | sha256
+73_MD_音乐曲目通道目录/tracks.tsv	52	32	0	id | offset_rom | raw_word | target_rom | window_offset | first12_hex | note | channels_46 | channels_rom | zero_slots | window_wrap_slots | rom_min | rom_max_end | bytes_sum | events_sum | linear_count_sum | executed_count_sum | note_events_sum | duration_max | duration_zero_slots | marks_sum | back_jumps_sum | fd_exits_sum | fe_marks_sum | distinct_voices | observed_distinct_cursors_max | observed_min_sample_rom | observed_max_sample_rom | initial_match_all | constant_call_count | call_sites | flags
+73_MD_音乐曲目通道目录/usage.tsv	11	3	0	id | constant_call_count | call_roms
+74_MD_跨版本对照目录/existing-cross-checks.tsv	28	5	0	文件 | 标题/状态 | 结果(原JSON result) | 要点 | 注意事项/备注
+74_MD_跨版本对照目录/name-overlap-exact.tsv	6	7	0	数据族 | MD数量 | 对照版本 | 对照数量 | 精确同名数 | 同名示例 | 说明
+74_MD_跨版本对照目录/schema-compare.tsv	7	6	0	数据族 | MD | DOS繁中(05) | 外传(08) | 差异说明 | 证据来源
+74_MD_跨版本对照目录/sfc-text-files.tsv	6	4	0	文件 | 字节数 | 行数 | 类型
+74_MD_跨版本对照目录/versions-inventory.tsv	28	6	0	版本 | 数据族 | 数量 | 结构/字段摘要 | 来源文件 | 备注
+75_MD_音效通道与事件目录/anomalies.tsv	5	4	0	标记 | id | 说明 | 来源
+75_MD_音效通道与事件目录/sfx-calls.tsv	75	5	0	call_rom | target | id | kind | context_hex
+75_MD_音效通道与事件目录/sfx-channels.tsv	33	17	0	id | slot | selector | voice_rom | enabled | start_rom | events | ticks_sum | end_fe | pointer_rom | source_rom | observed_indices | first_terminal_sample | unseen_indices | fm_operator_count | samples_rows | events_rows
+75_MD_音效通道与事件目录/sfx-events.tsv	64	9	0	id | slot | index | rom | z80 | code | ticks_le | prior_ticks | raw_hex
+75_MD_音效通道与事件目录/sfx-fm-operators.tsv	40	17	0	voice_rom | register_order | operator | algorithm | feedback | stereo_nibble | DT | MUL | TL | RS | AR | AM | D1R | D2R | SL | RR | raw_hex
+75_MD_音效通道与事件目录/sfx-usage.tsv	7	3	0	id | constant_call_count | call_roms
+75_MD_音效通道与事件目录/sfx.tsv	11	17	0	id | selector_rom | selectors_hex | data_rom | channels | enabled_channels | disabled_slots | distinct_voices | fm_operators | events | ticks_sum_max | ticks_sum_total | first_terminal_sample_max | constant_call_count | effect_calls_65 | constant_calls_65 | flags
+76_MD_场景命令处理器细节/command-behavior.tsv	7	7	0	操作码 | 处理器 | 读取字段 | 核心行为 | 结束/保持 | 绘制/写回 | 调用
+76_MD_场景命令处理器细节/command-fields.tsv	43	5	0	操作码 | 偏移 | 字段 | 说明 | 证据
+76_MD_场景命令处理器细节/helpers.tsv	15	5	0	入口 | 名称 | 行为/参数 | 调用 | 范围
+76_MD_场景命令处理器细节/rom-tables.tsv	12	6	0	地址 | 类型 | 原始HEX | dword值 | 引用程序 | 说明
+76_MD_场景命令处理器细节/slot-ffa964.tsv	6	5	0	偏移 | 字节 | 字段 | 说明 | 证据
+77_MD_住宅月度结算与价格代购/auto-buy.tsv	10	5	0	编号 | 地址 | 步骤/条件 | 说明 | 证据
+77_MD_住宅月度结算与价格代购/house-display-salary.tsv	4	5	0	入口 | 名称 | 行为 | 证据/限制 | 范围
+77_MD_住宅月度结算与价格代购/house-messages.tsv	50	3	0	id_hex | text_rom | text
+77_MD_住宅月度结算与价格代购/house-price-formula.tsv	6	5	0	步骤 | 名称 | 公式/取值 | 常量 | 证据
+77_MD_住宅月度结算与价格代购/monthly-house-tick.tsv	11	6	0	编号 | 地址范围 | 阶段 | 行为/公式 | 常量/证据 | 证据
+77_MD_住宅月度结算与价格代购/price-factor-table.tsv	14	3	0	索引 | 字节值 | 说明
+78_MD_名称繁简归一匹配/near-matches.tsv	142	8	0	数据族 | 对照版本 | MD原名 | 对照原名 | MD归一 | 对照归一 | LCS相似度 | 说明
+78_MD_名称繁简归一匹配/normalized-matches.tsv	298	5	0	数据族 | 对照版本 | MD原名 | 对照原名 | 归一后名
+78_MD_名称繁简归一匹配/normalized-overlap.tsv	6	7	0	数据族 | 对照版本 | MD数量(含重复) | 对照数量(含重复) | 原始精确同名 | 繁简归一后同名 | 归一后同名示例
+78_MD_名称繁简归一匹配/t2s-map.tsv	210	3	0	繁体 | 简体 | 说明
+79_MD_全档案核验/checks.tsv	4	5	0	检查项 | 期望/索引数 | 实际数 | 索引多出 | 磁盘多出/不符
+79_MD_全档案核验/disk-summary.tsv	4	4	0	范围 | 文件数 | 总字节 | 不同SHA256
+79_MD_全档案核验/mismatches.tsv	0	5	0	模块 | 文件 | 类型 | 期望 | 实际
+79_MD_全档案核验/module-checks.tsv	78	6	0	模块 | 磁盘文件数 | manifest条目数 | 条目核对通过 | 不符数 | 说明
+80_MD_未拆出与覆盖缺口核验/extracted-not-in-67.tsv	5	5	0	项目 | ROM区间/地址 | 字节 | 说明 | 来源
+80_MD_未拆出与覆盖缺口核验/historical-pending.tsv	26	4	0	路径 | 状态 | 原因/说明 | 来源
+80_MD_未拆出与覆盖缺口核验/module-leftovers.tsv	22	2	0	模块 | 未完成/限制(摘自各manifest/核验)
+80_MD_未拆出与覆盖缺口核验/not-extracted-summary.tsv	16	4	0	项目 | 类别 | 说明 | 证据/来源
+80_MD_未拆出与覆盖缺口核验/unknown-gaps.tsv	40	10	0	起点 | 终点不含 | 字节数 | 00占比 | FF占比 | 首16字节HEX | rts_2KB | link_2KB | 整段不同字节值数 | 分类提示
+81_MD_剩余区域拆解/bank-sources.tsv	18	8	0	bank | loader | src_rom | decoded_bytes | source_slice_bytes | bin_offset | XOR解码验证 | 说明
+81_MD_剩余区域拆解/code-disasm.tsv	156834	4	0	区域起点 | 地址 | 机器码HEX | 助记符/操作数
+81_MD_剩余区域拆解/code-regions.tsv	12	7	0	起点 | 终点不含 | 字节数 | 指令/条目数 | .byte数 | rts数 | link数
+81_MD_剩余区域拆解/data-regions.tsv	23	7	0	起点 | 终点不含 | 字节数 | 熵(8bit) | 16位递增比 | 前32字节HEX | 提示
+81_MD_剩余区域拆解/font-guide.tsv	6	3	0	入口 | 名称 | 规则/说明
+81_MD_剩余区域拆解/font-layout.tsv	8	7	0	文件偏移逻辑 | 起点 | 终点不含 | 字节数 | 区域 | 提取/解码 | 说明
+81_MD_剩余区域拆解/patch-sources.tsv	4	8	0	src_rom | header | rows | row_bytes | decoded_bytes | source_slice_bytes | bin_offset | 对应patches行校验
+81_MD_剩余区域拆解/remaining-unknown.tsv	2162	3	0	未拆解起点 | 未拆解终点 | 未拆解字节
+81_MD_剩余区域拆解/resolved-summary.tsv	4	2	0	项目 | 字节数
+81_MD_剩余区域拆解/unknown-map.tsv	2165	7	0	序号 | 起点 | 终点不含 | 字节数 | bin_offset | 已拆解匹配 | 分类/处置
+82_MD_剩余区域二阶段/code-function-candidates.tsv	2813	5	0	区域起点 | 地址 | 指令 | 摘录 | 判定
+82_MD_剩余区域二阶段/coverage-summary.tsv	8	2	0	项目 | 字节数
+82_MD_剩余区域二阶段/data-slices.tsv	30	7	0	切片 | 起点 | 终点不含 | 字节数 | bin_offset | 类型 | 说明
+82_MD_剩余区域二阶段/raw-rom-slices.tsv	220	6	0	文件 | 字节数 | ROM起点 | ROM终点 | 填补67未知字节 | 状态
+82_MD_剩余区域二阶段/region-notes.tsv	30	9	0	编号 | 起点 | 终点不含 | 字节数 | 熵 | rts_2KB | link_2KB | 类型 | 说明/引用线索
+83_MD_剩余区域最终拆解/coverage-final.tsv	10	2	0	项目 | 值
+83_MD_剩余区域最终拆解/final-slices.tsv	45	7	0	编号 | 起点 | 终点不含 | 字节数 | bin_offset | 类型 | 说明/线索
+83_MD_剩余区域最终拆解/function-calls.tsv	8481	3	0	函数 | 调用点/函数起 | 目标
+83_MD_剩余区域最终拆解/functions-stats.tsv	4	2	0	项目 | 值
+83_MD_剩余区域最终拆解/functions.tsv	3280	10	0	函数 | 区域起点 | 起点 | 终点不含 | 字节数 | 指令数 | 边界判定 | 首指令 | 调用目标数 | 调用目标示例
+83_MD_剩余区域最终拆解/pointer-tables.tsv	4	6	0	提取名 | ROM起点 | 字节数 | 内容 | 归档来源 | 校验
+83_MD_剩余区域最终拆解/raw-slices-all.tsv	245	4	0	文件 | 字节数 | ROM起点 | ROM终点
+83_MD_剩余区域最终拆解/remaining-small-gaps.tsv	2099	3	0	起点 | 终点不含 | 字节数
+84_MD_剩余细部拆解收尾/coverage-final-v2.tsv	7	2	0	项目 | 值
+84_MD_剩余细部拆解收尾/extracted-tables.tsv	12	6	0	名称 | 起点 | 终点不含 | 字节数 | bin_offset | 说明
+84_MD_剩余细部拆解收尾/overrides-spans.tsv	7	9	0	bit | block | ptr_rom | data_rom | packed_bytes | ptr_bin_offset | data_bin_offset | 指针值与data_rom一致 | changed_cells
+84_MD_剩余细部拆解收尾/region-analysis.tsv	11	4	0	区间 | 类型 | 结论/线索 | 产物
+84_MD_剩余细部拆解收尾/remaining-unresolved.tsv	62	3	0	起点 | 终点不含 | 字节数
+85_MD_代码语义注解与R2代码拆解/classification-final.tsv	9	2	0	项目 | 字节数/数量
+85_MD_代码语义注解与R2代码拆解/function-calls-all.tsv	8579	5	0	函数 | 函数起点 | 调用目标 | 次数 | 已知接口名
+85_MD_代码语义注解与R2代码拆解/functions-annotated.tsv	3584	10	0	函数 | 区域起点 | 起点 | 终点不含 | 字节数 | 指令数 | 边界判定 | 首指令 | 已知接口调用数 | 已知接口类别摘要
+85_MD_代码语义注解与R2代码拆解/helper-dictionary.tsv	68	3	0	地址 | 名称 | 来源
+85_MD_代码语义注解与R2代码拆解/helper-usage.tsv	55	3	0	接口名 | 调用函数数 | 示例函数
+85_MD_代码语义注解与R2代码拆解/r2-code-disasm.tsv	7267	4	0	区域起点 | 地址 | 机器码HEX | 助记符/操作数

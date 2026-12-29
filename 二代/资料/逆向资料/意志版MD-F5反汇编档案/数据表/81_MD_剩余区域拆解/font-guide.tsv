@@ -1,0 +1,7 @@
+﻿入口	名称	规则/说明
+0xDD964	字符索引/字形表选择	参数charCode：if char!=0xE7: char^=0xE7；char-=0x8101；idx = char - (char>>8)；offset=idx*32；若offset<0x34DC0且FF0813 bit6=0用表0x377706，否则用0x3AC4C6；调用0xDD846解码
+0xDD9CA	半宽字形索引	参数code：d2 = code>0x7F ? 0x376F06 : 0x376706；offset=(code&0x7F)*16；调用0xDD846(长度2)
+0xDD846	字形解码	每8输入字节为1个8×8图块：第d4字节先 XOR ((1<<d4)+d4+7)；再按每2bit生成2像素(调色板nibble来自ROM[0x8D68]+9或RAM FF7498，FF7498=0x0D时取0xDD942表)；本文按像素位提取二值掩码(每图块8字节行掩码)，每32B记录→4个图块=16×16
+0xDDA0C	字符集合检查	线性扫描0x3752E4起null结尾字节表，返回是否包含给定字节
+0x1402C6	偏移字符串读取	word(0x3752EC+2*index)相对0x3752EC偏移→读取长度前缀字符串(用于开场/标题文本?)
+0xDD846(d)	半宽/汉字来源	0xDD9CA处理code<=0x7F用0x376706/0x376F06的半宽表；0xDD964处理汉字双字节码查两张汉字表

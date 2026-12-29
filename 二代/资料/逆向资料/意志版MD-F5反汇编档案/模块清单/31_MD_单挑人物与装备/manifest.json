@@ -1,0 +1,92 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "ranges": {
+    "actor-pointers.bin": [
+      "0x1ae8be",
+      1020
+    ],
+    "weapon-pointers.bin": [
+      "0x1aee1e",
+      16
+    ],
+    "weapon-index.bin": [
+      "0xbbddf",
+      8
+    ],
+    "portrait-keys.bin": [
+      "0xba80c",
+      53
+    ],
+    "portrait-groups.bin": [
+      "0xba841",
+      53
+    ],
+    "mask119-window.bin": [
+      "0xbaafe",
+      64
+    ],
+    "group-mask-window.bin": [
+      "0xbab32",
+      64
+    ]
+  },
+  "graphics": "0x10CAE8及0x10CBB8按组号×60取15个BE32指针，每帧3×3图块288字节，显示图块基号0x320、0x3B0，0x10CA6A写FF721C。原始解包不含运行时修改、翻转、调色板。末5项为四种武器及无武器分支，分别1664字节，0x10C926立即数的地址字段0x10C928。",
+  "actors": "0x10F194读取李光縉样本165个RAM人物槽，名字沿用01目录people-165-base.tsv。53项头像表逆序查询，另有头像268、位表、当前主角和舰队分支。组号为本次函数返回，不表示均可自然参战。两个mask各保存低9位索引可覆盖的64字节窗口，范围重叠，并非已证实独立表长。",
+  "equipment": "0x10C884遍历FF083F起120个编号，检查装备位。类别14归0，武器覆盖，类别6累加。119号物品额外检查0xF4C90，以头像低9位查0xBAAFE，位1时跳过。0xBBDDF每隔2字节读图形编号。未装备武器时graphic_group=4是归档标记。",
+  "verification": "260项PicoDrive 0xDB150与独立解码对照，5项另与0xDB514直写VRAM比对。165次角色选择与独立计算一致。48件装备×2个测试角色，隔离设置单件装备、测试列表及初始记录，运行0x10C870至0x10C92C截取图形指针和8字节记录。非自然装备流程，非最终伤害。",
+  "files": {
+    "actor-pointers.bin": {
+      "bytes": 1020,
+      "sha256": "6bfc8449cbb395fcd34abb3e90ef32be632323e4aece920dc802258dc3cc7b52"
+    },
+    "actors-li.tsv": {
+      "bytes": 9246,
+      "sha256": "238581d75764041faf74084d50c1d8a07d2bcadcf4fc7b907a30f00bd3dda14a"
+    },
+    "equipment-native.tsv": {
+      "bytes": 5193,
+      "sha256": "ca855e96063e43cdd2a61c69630baee855777216d4e8ecd2217e26ec99cb6478"
+    },
+    "group-mask-window.bin": {
+      "bytes": 64,
+      "sha256": "143955697c13715abbe8f36c14c4dcda50dcf4f01e43543a0828088f13f5c1d9"
+    },
+    "mask119-window.bin": {
+      "bytes": 64,
+      "sha256": "039fcf9701a9769da139838fe5d23e7feddcaba00b7ffe3feacfcd22a2aded9d"
+    },
+    "packed.bin": {
+      "bytes": 49867,
+      "sha256": "f9e109e96792c9252e9f917b94a906d1d93afab79413be1fccaac8accc26883b"
+    },
+    "portrait-groups.bin": {
+      "bytes": 53,
+      "sha256": "d3fa7ecde4146989b62267d254b1d4b7aca3779675d382c17fd3ecc3bdce3660"
+    },
+    "portrait-keys.bin": {
+      "bytes": 53,
+      "sha256": "28bce9b834125c8f489bae8976f7d5a6aa3923b4b6d29d022fbdb4506eeee2ee"
+    },
+    "portrait-rules.tsv": {
+      "bytes": 1411,
+      "sha256": "1ef88d03eb74037aa894eddb944a51686113a5b382258cb90724b1d1956437d1"
+    },
+    "raw.4bpp": {
+      "bytes": 81760,
+      "sha256": "051d4b0794b0cf149ec02847358e142591baf31ec7ed58c8c9f1eaecd8397b85"
+    },
+    "resources.tsv": {
+      "bytes": 29566,
+      "sha256": "177a13b66f7a148c3e102961386e72da8470a04e9445f55c1afc32959c63c61d"
+    },
+    "weapon-index.bin": {
+      "bytes": 8,
+      "sha256": "415093c7a014e1aba1f54f87ae7747228f31cbf4ed40a68476d48a4651551be3"
+    },
+    "weapon-pointers.bin": {
+      "bytes": 16,
+      "sha256": "2e1fad4ac2255fca5977728b66e6d4257c2de09b12cbfefef9f038f7d506ea68"
+    }
+  }
+}

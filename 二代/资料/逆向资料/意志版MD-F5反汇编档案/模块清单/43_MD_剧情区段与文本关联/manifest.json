@@ -1,0 +1,24 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "10_MD_F5原表/剧情/*_sndt_*.bin和01_MD_PicoDrive/main-index.tsv、sndt-c8-candidates.tsv。group_offset相对相应SNDT文件。",
+  "verified": "11组原文件逐字节比对；从+10h按BE32组内偏移取节表，节内BE16相对偏移取块，按下一起点确定上界。不以F2猜边界。所有候选C8及目标编号和10858条文本原字节已回读。",
+  "limits": "C8为旧扫描候选，未证明自然执行或全部指令边界。no-c8为未命中该类引用的文本，不是缺失文本。",
+  "files": {
+    "blocks.tsv": {
+      "bytes": 36329,
+      "sha256": "998e1c4f6fbfd61e5ab3983e0c75b50813eb40daf69afdbc3daf65bb21e112e7"
+    },
+    "message-links.tsv": {
+      "bytes": 937906,
+      "sha256": "927f0071bebc349ea25f878512344458f5d2da6aec14dc23ddb858c2c4817af3"
+    },
+    "no-c8.tsv": {
+      "bytes": 1620,
+      "sha256": "0e77387a81737a3cb271b8949be6ac62f8a698e494950c9060ed72cc72aa536d"
+    },
+    "sections.tsv": {
+      "bytes": 9350,
+      "sha256": "7620ad58863bd731e88de2e0e249ac1f4130e681487a4682e177c558e6063e0c"
+    }
+  }
+}

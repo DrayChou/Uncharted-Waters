@@ -1,0 +1,20 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "scope": "0xEA908–0xEA984原生分支，临时副本在消息或后处理入口返回实验标志：2=已非凡，0=未达标，1=完成标志及字段写入。snapshot为读档人物原值；threshold、one_field、flag为人工输入。没有验证自然服用、扣药及保存，不覆盖旧黑屏失败记录。",
+  "rules": "人物+1E bit7需为0，+0A至+10及+12、+13九个字节均须恰好100，跳过+11运气。成功后置bit7；若低5位有空位，按4至0顺序，以+18对空位数取余选一位置位。九字段恢复到该人物ROM初始记录对应字节。35目录为后续成长上限依据。",
+  "files": {
+    "branch.bin": {
+      "bytes": 172,
+      "sha256": "c7b43b59ccdadae59b1069c83b93230f2766220fb5a1c7edad8f95d80388813a"
+    },
+    "native.tsv": {
+      "bytes": 52696,
+      "sha256": "c8e7d3d9c1bc17aca25b1f90bde457aa3b914c5447a098b364bbb8b9d2aff662"
+    },
+    "snapshot.tsv": {
+      "bytes": 18151,
+      "sha256": "c66f5ceeb8baceda020cd666d197ec6b3c1ef5abe400639a8e294a28c86c612c"
+    }
+  }
+}

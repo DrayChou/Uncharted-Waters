@@ -1,0 +1,56 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "Direct 0x4E B9 absolute-long JSR references in ROM 0x0D0000–0x15FFFF to DF1B2, DF1F2, DF220, F9DF6. Immediate arguments detected by exact preceding PEA.W/PEA.L or MOVE.L #imm,-(SP). Other direct call sites are recorded as dynamic_or_indirect; no register-value inference.",
+  "results": {
+    "music_direct": 32,
+    "music_constant": 26,
+    "music_dynamic": 6,
+    "effect_direct": 75,
+    "effect_constant": 63,
+    "effect_dynamic": 12
+  },
+  "usage": "Music IDs appear only as direct constant calls: [(3, 2), (15, 3), (16, 3), (17, 1), (18, 1), (20, 2), (21, 4), (22, 5), (23, 1), (24, 3), (50, 1)]. Effect IDs: [(1, 20), (4, 1), (5, 7), (6, 3), (7, 16), (8, 6), (9, 10)]. These are static call-site counts, not runtime usage frequency.",
+  "limits": "Calls via register/indirect addresses and computed arguments are not assigned IDs. Sound request ID 0 is silent/no-op in F9DF6 wrapper context. No listening or timing verification.",
+  "files": {
+    "api.tsv": {
+      "bytes": 658,
+      "sha256": "ec6310d4f6308e717834801d1e1d55ac21ae32d2320cb08ed42cd2734fb0702b"
+    },
+    "constant-calls.tsv": {
+      "bytes": 2409,
+      "sha256": "f1f1c2152a41d35023ffbea6253fa695347d5bf4bf1465f2bae288adb6a2f9f2"
+    },
+    "effect-calls.tsv": {
+      "bytes": 4902,
+      "sha256": "9a12287d2f4b721fdb78e6d10235f8466b87aec57574d2d61f9fee56bde9977e"
+    },
+    "effect-request.bin": {
+      "bytes": 186,
+      "sha256": "5eedad271f7ea98672c23ea006502a2d066530d2f62898945c3c312a9f783542"
+    },
+    "effect-usage.tsv": {
+      "bytes": 625,
+      "sha256": "fde0ca4c38bec1af67df980318689100b3d9c94fc4b4fd52127020f9ae8df5f7"
+    },
+    "effect-wrapper.bin": {
+      "bytes": 18,
+      "sha256": "9931c834ca4ea0b326593b881979a22433fc664712ae7353839c3ee17880dd81"
+    },
+    "music-calls.tsv": {
+      "bytes": 2154,
+      "sha256": "64a2d862c81a29a86be338a5f2f872411470cb4193cff8e46c73c4644fcf9bab"
+    },
+    "music-engine.bin": {
+      "bytes": 138,
+      "sha256": "94a9d1698b0aafe62dfa460a0af0c379bb2e80cfca6e841c055a0e8e7f6bab51"
+    },
+    "music-request.bin": {
+      "bytes": 86,
+      "sha256": "2f53e4b23330482cdd358781168da10f152bb0f4d62009db64763178c5f5b684"
+    },
+    "music-usage.tsv": {
+      "bytes": 333,
+      "sha256": "e1d583383c73e8238439a9196c380ac9636dfc4475da53ea188a910ebb3b5ef6"
+    }
+  }
+}

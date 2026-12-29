@@ -1,0 +1,103 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "52号native.tsv的753个D9二级目标(0x1601D6–0x1607B8表) + ROM静态反汇编(capstone M68K)；参数只抓取调用前紧邻的常量入栈；引用计数沿用52号统计。",
+  "scope": "把753个D9二级目标按直接调用目标、常量参数签名、RAM/ROM引用归类，并标注主要共享例程。多数目标属于港町场景演出引擎(0xFFA964对象、0xFF8BE8/0xFF8C88命令槽、0xD9DFC绘制分派、0x14A*精灵辅助)，部分为音效(0xF9DF6/0x14C6D2链)或其它。",
+  "scene_engine": "0x14BF4E初始化/复用场景状态；0x14BE2C装载/推进0x20字节场景命令块；0x14BD14逐帧推进FF8BE8的7个命令槽；0x14C14E在FFA964槽放置对象；0x14C214/0x14C288/0x152924/0x152DDA播放ROM脚本；0x14C2B4/0x14C502/0x14DB86/0x14FECC/0x14FFA6/0x14FA32等操作槽坐标/附加tile/动画帧。均按调用关系与读写地址描述，未逐原子解释绘制细节。",
+  "counts": {
+    "targets": 753,
+    "total_references": 3829,
+    "targets_with_zero_references": 167,
+    "immediate_rts_targets": 87,
+    "targets_no_direct_call": 93,
+    "families": 29,
+    "shared_routines_listed": 123
+  },
+  "top_families": [
+    [
+      "shared:0x14be2c",
+      143,
+      404
+    ],
+    [
+      "空返回",
+      87,
+      9
+    ],
+    [
+      "shared:0x14c214",
+      54,
+      744
+    ],
+    [
+      "shared:0x152924",
+      54,
+      107
+    ],
+    [
+      "shared:0x14db86",
+      49,
+      138
+    ],
+    [
+      "shared:0x14bf4e",
+      45,
+      129
+    ],
+    [
+      "shared:0x14fecc",
+      42,
+      212
+    ],
+    [
+      "单一非共享调用",
+      36,
+      84
+    ],
+    [
+      "shared:0x14c6d2",
+      32,
+      110
+    ],
+    [
+      "shared:0x14c2b4",
+      31,
+      394
+    ],
+    [
+      "shared:0x14a468",
+      29,
+      150
+    ],
+    [
+      "shared:0x1213f8",
+      20,
+      68
+    ]
+  ],
+  "limits": [
+    "仅静态分析，无原生执行/UI验证；共享例程语义按调用关系、读写RAM/ROM与参数常量描述，不等于完整自然行为证明。",
+    "调用参数只识别调用前连续压栈的常量/寄存器名，未做数据流分析；遇到计算表达式会显示寄存器名或?，复杂包装的参数未完全解。",
+    "家族归类仅有优先顺序：首个命中的共享例程决定家族；多调用目标的其它调用仍保留在targets.tsv的完整调用签名中。",
+    "0x14BD14的命令字节0x4A..0x57跳转分支、0x14A*精灵例程、0xD9DFC绘制分派、0x1213F8事件队列等内部语义未逐条解析。",
+    "refs=0的槽位(共167个)保留在targets.tsv中，不能据此认定自然不可达；52号已注明753项非全部自然调用。",
+    "0xF9DF6/0x14C6D2/0xDF220的音效语义沿用48/65号结论，本模块未重新验证。"
+  ],
+  "files": {
+    "targets.tsv": {
+      "bytes": 114172,
+      "sha256": "1b1321319e50dd119007c126f7105896bc1b973ab35e37c8e7f7941e17cc3a80"
+    },
+    "families.tsv": {
+      "bytes": 4223,
+      "sha256": "f468c41bc6eb46c497853f5a1373bc33506bad87960a0a1ecaab26b5fb1654d5"
+    },
+    "shared-routines.tsv": {
+      "bytes": 13346,
+      "sha256": "a2e38dbd6e90336101d50b4acd7d9eee49d6047fe2074e6b06cd40cfb759a0fa"
+    },
+    "signatures.tsv": {
+      "bytes": 4014,
+      "sha256": "d87e2de949771cea051ac9dc3e732f38e29f929262742f8374e17580bc70121f"
+    }
+  }
+}

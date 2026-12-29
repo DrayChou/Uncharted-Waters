@@ -1,0 +1,18 @@
+{
+  "sha256_rom": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "entry": "0xDE23C",
+  "pointer_rom": "[0x1B04C8,0x1B193E) 24-bit big endian",
+  "count": 1746,
+  "bytes": 58719,
+  "not_in_previous_scan_at_same_start": 183,
+  "with_raw_tokens": 124,
+  "direct_calls": 217,
+  "notes": "messages.bin 按消息编号拼接，含结束符。沿用既有码表，未解释的字节以[十六进制]保存，不假定为汉字。direct-calls 只列 0xD0000–0x15FFFF 内紧邻 PEA.w 和 JSR 0xDE23C 的静态候选，不含间接、动态调用。旧扫描按起始地址比对，不能直接相加。",
+  "files": {
+    "direct-calls.tsv": "4859ac796a45541c8315bb5d0e6931931af12698f5c4798444dfe9b18d737597",
+    "messages.bin": "0201fd82cab0d3425098f34899f931173125bcd53986be0d81c73e25810c05e4",
+    "messages.tsv": "1c870f0f7d50deb0d258e6480080a6ce3c96eecb117878d077638439b9672aac",
+    "pointers.be24": "3d736ab6cdcd9ba3c188e7bf5979b85c531b7c9f0c5086121c36937b9b8cfc8d",
+    "unmapped-tokens.tsv": "a4cc8a93dad0e86984e4c6e6aa931cbd9ac32ccafb839e96cd3658bde8076b33"
+  }
+}

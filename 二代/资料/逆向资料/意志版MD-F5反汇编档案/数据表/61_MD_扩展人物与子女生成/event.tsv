@@ -1,0 +1,146 @@
+﻿rom	instruction	operation	jump	text
+0x2654d5	dc09020007	address_index_const		
+0x2654da	0c0e0000	assign		
+0x2654de	050e09	assign_byte		
+0x2654e1	8d0e010a3e	ne	0x2656a4	
+0x2654e6	8d0e7d0a3e	ne	0x2656a4	
+0x2654eb	0c0700ac	assign		
+0x2654ef	0c0a0000	assign		
+0x2654f3	d009030700	address_index_var		
+0x2654f8	4c0901	add		
+0x2654fb	050a09	assign_byte		
+0x2654fe	8f0a0008a8	le_u	0x26550e	
+0x265503	4c0901	add		
+0x265506	040b09	assign		
+0x265509	8d0b0009c9	ne	0x26562f	
+0x26550e	d009030718	address_index_var		
+0x265513	050a09	assign_byte		
+0x265516	8e0a1009c9	ge_u	0x26562f	
+0x26551b	d00903071d	address_index_var		
+0x265520	050a09	assign_byte		
+0x265523	6d0a80	and		
+0x265526	8f0a0009c9	le_u	0x26562f	
+0x26552b	050a09	assign_byte		
+0x26552e	6c0a80	or		
+0x265531	11090a	assign_byte		
+0x265534	d009030718	address_index_var		
+0x265539	1d090f	assign_byte		
+0x26553c	0c0b0000	assign		
+0x265540	d009060003	address_index_var		
+0x265545	050a09	assign_byte		
+0x265548	810a0709c9	ne	0x26562f	
+0x26554d	4c0901	add		
+0x265550	4c0b01	add		
+0x265553	8e0b1e08df	ge_u	0x265545	
+0x265558	d00903070a	address_index_var		
+0x26555d	0c0b0000	assign		
+0x265561	050a09	assign_byte		
+0x265564	0c0d0000	assign		
+0x265568	8e0b08090e	ge_u	0x265574	
+0x26556d	eb0c0002			
+0x265571	fe0912	jump	0x265578	
+0x265574	eb0c0003			
+0x265578	400a0c	add		
+0x26557b	4c0d01	add		
+0x26557e	8e0d0f0902	ge_u	0x265568	
+0x265583	8e0a640926	ge_u	0x26558c	
+0x265588	0c0a0064	assign		
+0x26558c	11090a	assign_byte		
+0x26558f	4c0901	add		
+0x265592	4c0b01	add		
+0x265595	8e0b0a08fb	ge_u	0x265561	
+0x26559a	d009030716	address_index_var		
+0x26559f	1c09804c	assign		
+0x2655a3	d009030714	address_index_var		
+0x2655a8	1c09804b	assign		
+0x2655ac	d207			
+0x2655ae	e1070e			
+0x2655b1	d009030708	address_index_var		
+0x2655b6	040c09	assign		
+0x2655b9	d009030e08	address_index_var		
+0x2655be	040b09	assign		
+0x2655c1	0f0906	query		
+0x2655c4	8d09c80a20	ne	0x265686	
+0x2655c9	8f09000a2d	le_u	0x265693	
+0x2655ce	c001			
+0x2655d0	cd0c			
+0x2655d2	c80033	message		可惡！\n既然殺不了你，你殺了我吧！
+0x2655d5	c7			
+0x2655d6	d00903071d	address_index_var		
+0x2655db	050a09	assign_byte		
+0x2655de	6d0a7f	and		
+0x2655e1	6e0a01	lsr		
+0x2655e4	d009050a00	address_index_var		
+0x2655e9	d90d09000000	subdispatch		
+0x2655ef	c001			
+0x2655f1	cd0b			
+0x2655f3	c80034	message		你是...\n$r13是你什麽人？
+0x2655f6	c7			
+0x2655f7	c001			
+0x2655f9	cd0c			
+0x2655fb	c80035	message		嘿！\n沒想到你還記得她！
+0x2655fe	c7			
+0x2655ff	c3			
+0x265600	fd04	effect		
+0x265602	c000			
+0x265604	c80036	message		狗血劇情
+0x265607	d719			
+0x265609	fd04	effect		
+0x26560b	c80037	message		\n請自行腦補
+0x26560e	d719			
+0x265610	fd04	effect		
+0x265612	c80038	message		\n繼續腦補...
+0x265615	d71e			
+0x265617	c002			
+0x265619	cd0b			
+0x26561b	c80039	message		既然誤會澄清，你以後就跟我吧！
+0x26561e	c7			
+0x26561f	c3			
+0x265620	8d07ac09c4	ne	0x26562a	
+0x265625	fbad			
+0x265627	fe0a3e	jump	0x2656a4	
+0x26562a	fbac			
+0x26562c	fe0a3e	jump	0x2656a4	
+0x26562f	4c0701	add		
+0x265632	8e07ae0889	ge_u	0x2654ef	
+0x265637	d0090e0000	address_index_var		
+0x26563c	050a09	assign_byte		
+0x26563f	6d0a10	and		
+0x265642	8d0a000a3e	ne	0x2656a4	
+0x265647	d900610000ff	subdispatch		
+0x26564d	d900430000ff	subdispatch		
+0x265653	ca31	music		
+0x265655	c001			
+0x265657	cc00ed			
+0x26565a	c8003a	message		哼，終於逮住你了！
+0x26565d	c7			
+0x26565e	d900490000ff	subdispatch		
+0x265664	d902370000ff	subdispatch		
+0x26566a	fd04	effect		
+0x26566c	d900320000ff	subdispatch		
+0x265672	c001			
+0x265674	cc00ee			
+0x265677	c8003b	message		嘿，這種渣男，我最愛吃了。
+0x26567a	c7			
+0x26567b	c3			
+0x26567c	d900380000ff	subdispatch		
+0x265682	f8	clear_return		
+0x265683	f420			
+0x265685	f2	stop		
+0x265686	c001			
+0x265688	cd0c			
+0x26568a	c8003c	message		你也有今天！
+0x26568d	c7			
+0x26568e	c3			
+0x26568f	f8	clear_return		
+0x265690	f41f			
+0x265692	f2	stop		
+0x265693	c001			
+0x265695	cd0c			
+0x265697	c8003d	message		今天算你走運！
+0x26569a	c7			
+0x26569b	c001			
+0x26569d	cd0b			
+0x26569f	c8003e	message		莫名其妙！你是不是認錯人了。
+0x2656a2	c7			
+0x2656a3	c3			

@@ -1,0 +1,93 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "weapon-coeff.bin": [
+      "0xbc05a",
+      24
+    ],
+    "matchup.bin": [
+      "0xbc072",
+      18
+    ],
+    "card-frames.bin": [
+      "0xbc04e",
+      12
+    ],
+    "card-pointers.bin": [
+      "0xbc02e",
+      32
+    ],
+    "weapon-offsets.bin": [
+      "0xbbd5c",
+      120
+    ],
+    "weapon-sprites.bin": [
+      "0xbc084",
+      32
+    ]
+  },
+  "scope": "0x10EFF0调用0x10DE82，返回值交0x10E728。仅枚举常规攻防低2位0–2，编号3有特别分支，不纳入矩阵。matrix=4直接返回0且不调用随机函数，1或2是分母系数。最后上限99。结果为本函数返回，不声称完成自然对局。",
+  "labels": "中文名为候选：结合14目录消息503、504（十六进制）、武器分类和系数推断，非菜单图像确认。以数字编号为主。",
+  "native": "PicoDrive临时副本只替换0xDE5C6为参数记录器。high=0固定返回0，high=1返回max(0,参数-1)，非随机概率试验。四组人工输入×4类武器×9组合×2个FF8B68值×2个FFA92E值×2种随机输入。逐条对照独立计算与随机入参。profile中FFA9DE及FFA910为缩放输入，含边界实验，非真实卡片取值范围。",
+  "inputs": "攻击方记录+0F剑术、+13等级，防御方同字段。装备FFA528两条各8字节。FF8B68选择进攻方；与FFA92E和的奇偶决定缩放方向。FFA4C0、FF8BD3低两位为两方指令。",
+  "formula": "A=min(80,武器×系数//2)+5；B=min(75,防具)+5。pre_a=min(100,(2×攻等级+攻剑术)×A//200)×A//5；pre_b=min(100,(min(100,防等级)+防剑术)×B//200)×B//5。非零分支a,b各为10+4×pre//5+R(pre//5)。第三参数delta=((攻等级+攻剑术)&255)//4-((防等级+防剑术)&255)，若delta<=5改用min(5,攻等级//2)。结果=min(99,(100×a//(matrix×(a+b)+10))×(x+8)//(y+8)+R(第三参数))；偶数时x,y分别为FFA9DE,FFA910，奇数交换。按实验范围描述。",
+  "animation": "0x10DFA0附近为数值计算。0x10DB48复制5×6卡面并改写+26h，0x10DBA0查询预览帧。0x10E738–0x10E82A设置动作与武器描述，人物基帧偏移2，0x10E91C等读取偏移。command-frames为静态索引关系，不代表完整播放时序。offsets两侧保留有符号原值。",
+  "files": {
+    "card-frames.bin": {
+      "bytes": 12,
+      "sha256": "c24a6a4400adc557617263e8856fe4704b994186fa495d18bb1163b843ee9f46"
+    },
+    "card-layouts.be16": {
+      "bytes": 480,
+      "sha256": "bb48fee02c94462ddb77dcf83e4f361aab3e3398d824f95a3af1b0dc78a0c2a7"
+    },
+    "card-layouts.tsv": {
+      "bytes": 744,
+      "sha256": "c5f1f3da8b906c5ef79132cd17c0288c03e1936b0612870be9bf3613c79ab18e"
+    },
+    "card-pointers.bin": {
+      "bytes": 32,
+      "sha256": "e409d6d02d5579c3542dae1838ff062fd523e78b4d2d0930fed6d627921d9912"
+    },
+    "command-frames.tsv": {
+      "bytes": 307,
+      "sha256": "0317566d1cee765d7d1769137cf7d6496e7215a3586a877fec31a5eced6f48ed"
+    },
+    "matchup.bin": {
+      "bytes": 18,
+      "sha256": "1f8e9c78055bcb782663862865272899c3c147e6b709bb1d21aef30ae08d82cf"
+    },
+    "matchup.tsv": {
+      "bytes": 356,
+      "sha256": "024c9a0109b6a8fc19dd737c46f3832cd2d079b6f5951daea7f48e13315e2a83"
+    },
+    "native.tsv": {
+      "bytes": 39822,
+      "sha256": "25c38b8cf162d64702c3fff07a37935bf6c08f68dd149eb8eb5238f771ff6739"
+    },
+    "offsets.tsv": {
+      "bytes": 611,
+      "sha256": "ce29415281b201e8398661a7e62912f0323d3ea20931d48f03434a9a89f6e3e7"
+    },
+    "profiles.tsv": {
+      "bytes": 189,
+      "sha256": "9de96af7b743a2aebf4bce2bda649f1c6b1586157f1371c0eecee15cc0e385a1"
+    },
+    "weapon-coeff.bin": {
+      "bytes": 24,
+      "sha256": "d74e2a609df09b02be832f90f22867920c362e4a0a22766cb31365248e3e341e"
+    },
+    "weapon-coeff.tsv": {
+      "bytes": 436,
+      "sha256": "1a8eac3d4ce42ee439377d6d9389ba200d5849c26b0a3e291913dc81d1ba3f69"
+    },
+    "weapon-offsets.bin": {
+      "bytes": 120,
+      "sha256": "ad584c7614aff175cc9e521aaa0dd513344bd1702c226840e9156fba4baec700"
+    },
+    "weapon-sprites.bin": {
+      "bytes": 32,
+      "sha256": "0115fac0bd8f5031ec156b86f6b06654f4fffaaa52e96add894bbb1c58f6f5b3"
+    }
+  }
+}

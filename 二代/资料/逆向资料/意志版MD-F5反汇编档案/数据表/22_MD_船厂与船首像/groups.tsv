@@ -1,0 +1,289 @@
+﻿table	group	slot	rom	model_id	name	field04_required
+new	0	0	0x1b4962	0	單桅漁船	100
+new	0	1	0x1b4963	18	輕型排槳船	100
+new	0	2	0x1b4964	5	斜帆卡拉維爾	200
+new	0	3	0x1b4965	7	雙桅海盜船	600
+new	0	4	0x1b4966	19	佛蘭德式加萊	600
+new	0	5	0x1b4967	8	拿屋帆船	500
+new	0	6	0x1b4968	9	卡拉克商船	600
+new	0	7	0x1b4969	10	蓋倫軍艦	800
+new	1	0	0x1b496a	6	橫帆卡拉維爾	200
+new	1	1	0x1b496b	8	拿屋帆船	500
+new	1	2	0x1b496c	9	卡拉克商船	600
+new	1	3	0x1b496d	10	蓋倫軍艦	800
+new	1	4	0x1b496e	13	護衛艦	700
+new	1	5	0x1b496f	14	英式蓋倫	800
+new	1	6	0x1b4970	15	英式戰列艦	1000
+new	1	7	0x1b4971	255		
+new	2	0	0x1b4972	1	漢薩柯克船	100
+new	2	1	0x1b4973	5	斜帆卡拉維爾	200
+new	2	2	0x1b4974	8	拿屋帆船	500
+new	2	3	0x1b4975	9	卡拉克商船	600
+new	2	4	0x1b4976	10	蓋倫軍艦	800
+new	2	5	0x1b4977	14	英式蓋倫	800
+new	2	6	0x1b4978	16	巨型戰列艦	1000
+new	2	7	0x1b4979	255		
+new	3	0	0x1b497a	1	漢薩柯克船	100
+new	3	1	0x1b497b	18	輕型排槳船	100
+new	3	2	0x1b497c	6	橫帆卡拉維爾	200
+new	3	3	0x1b497d	19	佛蘭德式加萊	600
+new	3	4	0x1b497e	8	拿屋帆船	500
+new	3	5	0x1b497f	12	輕型舢板船	350
+new	3	6	0x1b4980	21	法式加萊	600
+new	3	7	0x1b4981	10	蓋倫軍艦	800
+new	4	0	0x1b4982	18	輕型排槳船	100
+new	4	1	0x1b4983	4	泰裏達帆船	200
+new	4	2	0x1b4984	5	斜帆卡拉維爾	200
+new	4	3	0x1b4985	3	大型雙桅漁船	700
+new	4	4	0x1b4986	19	佛蘭德式加萊	600
+new	4	5	0x1b4987	8	拿屋帆船	500
+new	4	6	0x1b4988	20	加萊賽戰艦	700
+new	4	7	0x1b4989	9	卡拉克商船	600
+new	5	0	0x1b498a	18	輕型排槳船	100
+new	5	1	0x1b498b	5	斜帆卡拉維爾	200
+new	5	2	0x1b498c	19	佛蘭德式加萊	600
+new	5	3	0x1b498d	8	拿屋帆船	500
+new	5	4	0x1b498e	11	阿拉伯戰船	500
+new	5	5	0x1b498f	20	加萊賽戰艦	700
+new	5	6	0x1b4990	9	卡拉克商船	600
+new	5	7	0x1b4991	255		
+new	6	0	0x1b4992	18	輕型排槳船	100
+new	6	1	0x1b4993	2	單桅拉丁帆船	300
+new	6	2	0x1b4994	11	阿拉伯戰船	500
+new	6	3	0x1b4995	255		
+new	6	4	0x1b4996	255		
+new	6	5	0x1b4997	255		
+new	6	6	0x1b4998	255		
+new	6	7	0x1b4999	255		
+new	7	0	0x1b499a	18	輕型排槳船	100
+new	7	1	0x1b499b	6	橫帆卡拉維爾	200
+new	7	2	0x1b499c	8	拿屋帆船	500
+new	7	3	0x1b499d	9	卡拉克商船	600
+new	7	4	0x1b499e	255		
+new	7	5	0x1b499f	255		
+new	7	6	0x1b49a0	255		
+new	7	7	0x1b49a1	255		
+new	8	0	0x1b49a2	24	關船	200
+new	8	1	0x1b49a3	29	海南船	200
+new	8	2	0x1b49a4	31	水艍船	400
+new	8	3	0x1b49a5	34	南洋海盜船	500
+new	8	4	0x1b49a6	255		
+new	8	5	0x1b49a7	255		
+new	8	6	0x1b49a8	255		
+new	8	7	0x1b49a9	255		
+new	9	0	0x1b49aa	24	關船	200
+new	9	1	0x1b49ab	23	安宅船	400
+new	9	2	0x1b49ac	22	鐵甲艦	1000
+new	9	3	0x1b49ad	255		
+new	9	4	0x1b49ae	255		
+new	9	5	0x1b49af	255		
+new	9	6	0x1b49b0	255		
+new	9	7	0x1b49b1	255		
+new	10	0	0x1b49b2	7	雙桅海盜船	600
+new	10	1	0x1b49b3	12	輕型舢板船	350
+new	10	2	0x1b49b4	8	拿屋帆船	500
+new	10	3	0x1b49b5	9	卡拉克商船	600
+new	10	4	0x1b49b6	10	蓋倫軍艦	800
+new	10	5	0x1b49b7	255		
+new	10	6	0x1b49b8	255		
+new	10	7	0x1b49b9	255		
+new	11	0	0x1b49ba	30	八櫓船	250
+new	11	1	0x1b49bb	31	水艍船	400
+new	11	2	0x1b49bc	33	海滄船	600
+new	11	3	0x1b49bd	255		
+new	11	4	0x1b49be	255		
+new	11	5	0x1b49bf	255		
+new	11	6	0x1b49c0	255		
+new	11	7	0x1b49c1	255		
+new	12	0	0x1b49c2	18	輕型排槳船	100
+new	12	1	0x1b49c3	5	斜帆卡拉維爾	200
+new	12	2	0x1b49c4	19	佛蘭德式加萊	600
+new	12	3	0x1b49c5	8	拿屋帆船	500
+new	12	4	0x1b49c6	11	阿拉伯戰船	500
+new	12	5	0x1b49c7	20	加萊賽戰艦	700
+new	12	6	0x1b49c8	9	卡拉克商船	600
+new	12	7	0x1b49c9	28	亞伯拉罕戰艦	1000
+new	13	0	0x1b49ca	18	輕型排槳船	100
+new	13	1	0x1b49cb	2	單桅拉丁帆船	300
+new	13	2	0x1b49cc	11	阿拉伯戰船	500
+new	13	3	0x1b49cd	28	亞伯拉罕戰艦	1000
+new	13	4	0x1b49ce	255		
+new	13	5	0x1b49cf	255		
+new	13	6	0x1b49d0	255		
+new	13	7	0x1b49d1	255		
+new	14	0	0x1b49d2	30	八櫓船	250
+new	14	1	0x1b49d3	26	東海沙船	800
+new	14	2	0x1b49d4	17	車輪軻	600
+new	14	3	0x1b49d5	33	海滄船	600
+new	14	4	0x1b49d6	27	大福船	700
+new	14	5	0x1b49d7	255		
+new	14	6	0x1b49d8	255		
+new	14	7	0x1b49d9	255		
+new	15	0	0x1b49da	29	海南船	200
+new	15	1	0x1b49db	30	八櫓船	250
+new	15	2	0x1b49dc	31	水艍船	400
+new	15	3	0x1b49dd	32	南海廣船	700
+new	15	4	0x1b49de	255		
+new	15	5	0x1b49df	255		
+new	15	6	0x1b49e0	255		
+new	15	7	0x1b49e1	255		
+new	16	0	0x1b49e2	30	八櫓船	250
+new	16	1	0x1b49e3	31	水艍船	400
+new	16	2	0x1b49e4	33	海滄船	600
+new	16	3	0x1b49e5	35	龜船	600
+new	16	4	0x1b49e6	255		
+new	16	5	0x1b49e7	255		
+new	16	6	0x1b49e8	255		
+new	16	7	0x1b49e9	255		
+new	17	0	0x1b49ea	30	八櫓船	250
+new	17	1	0x1b49eb	26	東海沙船	800
+new	17	2	0x1b49ec	17	車輪軻	600
+new	17	3	0x1b49ed	33	海滄船	600
+new	17	4	0x1b49ee	27	大福船	700
+new	17	5	0x1b49ef	38	大明寶船	1000
+new	17	6	0x1b49f0	255		
+new	17	7	0x1b49f1	255		
+used	0	0	0x1b49f2	0	單桅漁船	100
+used	0	1	0x1b49f3	18	輕型排槳船	100
+used	0	2	0x1b49f4	5	斜帆卡拉維爾	200
+used	0	3	0x1b49f5	7	雙桅海盜船	600
+used	0	4	0x1b49f6	19	佛蘭德式加萊	600
+used	0	5	0x1b49f7	8	拿屋帆船	500
+used	0	6	0x1b49f8	9	卡拉克商船	600
+used	0	7	0x1b49f9	10	蓋倫軍艦	800
+used	1	0	0x1b49fa	6	橫帆卡拉維爾	200
+used	1	1	0x1b49fb	8	拿屋帆船	500
+used	1	2	0x1b49fc	9	卡拉克商船	600
+used	1	3	0x1b49fd	10	蓋倫軍艦	800
+used	1	4	0x1b49fe	13	護衛艦	700
+used	1	5	0x1b49ff	14	英式蓋倫	800
+used	1	6	0x1b4a00	255		
+used	1	7	0x1b4a01	255		
+used	2	0	0x1b4a02	1	漢薩柯克船	100
+used	2	1	0x1b4a03	5	斜帆卡拉維爾	200
+used	2	2	0x1b4a04	8	拿屋帆船	500
+used	2	3	0x1b4a05	9	卡拉克商船	600
+used	2	4	0x1b4a06	10	蓋倫軍艦	800
+used	2	5	0x1b4a07	14	英式蓋倫	800
+used	2	6	0x1b4a08	255		
+used	2	7	0x1b4a09	255		
+used	3	0	0x1b4a0a	1	漢薩柯克船	100
+used	3	1	0x1b4a0b	18	輕型排槳船	100
+used	3	2	0x1b4a0c	6	橫帆卡拉維爾	200
+used	3	3	0x1b4a0d	19	佛蘭德式加萊	600
+used	3	4	0x1b4a0e	8	拿屋帆船	500
+used	3	5	0x1b4a0f	12	輕型舢板船	350
+used	3	6	0x1b4a10	21	法式加萊	600
+used	3	7	0x1b4a11	10	蓋倫軍艦	800
+used	4	0	0x1b4a12	18	輕型排槳船	100
+used	4	1	0x1b4a13	4	泰裏達帆船	200
+used	4	2	0x1b4a14	5	斜帆卡拉維爾	200
+used	4	3	0x1b4a15	3	大型雙桅漁船	700
+used	4	4	0x1b4a16	19	佛蘭德式加萊	600
+used	4	5	0x1b4a17	8	拿屋帆船	500
+used	4	6	0x1b4a18	20	加萊賽戰艦	700
+used	4	7	0x1b4a19	9	卡拉克商船	600
+used	5	0	0x1b4a1a	18	輕型排槳船	100
+used	5	1	0x1b4a1b	5	斜帆卡拉維爾	200
+used	5	2	0x1b4a1c	19	佛蘭德式加萊	600
+used	5	3	0x1b4a1d	8	拿屋帆船	500
+used	5	4	0x1b4a1e	11	阿拉伯戰船	500
+used	5	5	0x1b4a1f	20	加萊賽戰艦	700
+used	5	6	0x1b4a20	9	卡拉克商船	600
+used	5	7	0x1b4a21	255		
+used	6	0	0x1b4a22	18	輕型排槳船	100
+used	6	1	0x1b4a23	2	單桅拉丁帆船	300
+used	6	2	0x1b4a24	11	阿拉伯戰船	500
+used	6	3	0x1b4a25	255		
+used	6	4	0x1b4a26	255		
+used	6	5	0x1b4a27	255		
+used	6	6	0x1b4a28	255		
+used	6	7	0x1b4a29	255		
+used	7	0	0x1b4a2a	18	輕型排槳船	100
+used	7	1	0x1b4a2b	6	橫帆卡拉維爾	200
+used	7	2	0x1b4a2c	8	拿屋帆船	500
+used	7	3	0x1b4a2d	9	卡拉克商船	600
+used	7	4	0x1b4a2e	255		
+used	7	5	0x1b4a2f	255		
+used	7	6	0x1b4a30	255		
+used	7	7	0x1b4a31	255		
+used	8	0	0x1b4a32	24	關船	200
+used	8	1	0x1b4a33	29	海南船	200
+used	8	2	0x1b4a34	31	水艍船	400
+used	8	3	0x1b4a35	34	南洋海盜船	500
+used	8	4	0x1b4a36	255		
+used	8	5	0x1b4a37	255		
+used	8	6	0x1b4a38	255		
+used	8	7	0x1b4a39	255		
+used	9	0	0x1b4a3a	24	關船	200
+used	9	1	0x1b4a3b	23	安宅船	400
+used	9	2	0x1b4a3c	255		
+used	9	3	0x1b4a3d	255		
+used	9	4	0x1b4a3e	255		
+used	9	5	0x1b4a3f	255		
+used	9	6	0x1b4a40	255		
+used	9	7	0x1b4a41	255		
+used	10	0	0x1b4a42	7	雙桅海盜船	600
+used	10	1	0x1b4a43	12	輕型舢板船	350
+used	10	2	0x1b4a44	8	拿屋帆船	500
+used	10	3	0x1b4a45	9	卡拉克商船	600
+used	10	4	0x1b4a46	10	蓋倫軍艦	800
+used	10	5	0x1b4a47	255		
+used	10	6	0x1b4a48	255		
+used	10	7	0x1b4a49	255		
+used	11	0	0x1b4a4a	255		
+used	11	1	0x1b4a4b	255		
+used	11	2	0x1b4a4c	255		
+used	11	3	0x1b4a4d	255		
+used	11	4	0x1b4a4e	255		
+used	11	5	0x1b4a4f	255		
+used	11	6	0x1b4a50	255		
+used	11	7	0x1b4a51	255		
+used	12	0	0x1b4a52	18	輕型排槳船	100
+used	12	1	0x1b4a53	5	斜帆卡拉維爾	200
+used	12	2	0x1b4a54	19	佛蘭德式加萊	600
+used	12	3	0x1b4a55	8	拿屋帆船	500
+used	12	4	0x1b4a56	11	阿拉伯戰船	500
+used	12	5	0x1b4a57	20	加萊賽戰艦	700
+used	12	6	0x1b4a58	9	卡拉克商船	600
+used	12	7	0x1b4a59	255		
+used	13	0	0x1b4a5a	18	輕型排槳船	100
+used	13	1	0x1b4a5b	2	單桅拉丁帆船	300
+used	13	2	0x1b4a5c	11	阿拉伯戰船	500
+used	13	3	0x1b4a5d	255		
+used	13	4	0x1b4a5e	255		
+used	13	5	0x1b4a5f	255		
+used	13	6	0x1b4a60	255		
+used	13	7	0x1b4a61	255		
+used	14	0	0x1b4a62	30	八櫓船	250
+used	14	1	0x1b4a63	26	東海沙船	800
+used	14	2	0x1b4a64	17	車輪軻	600
+used	14	3	0x1b4a65	33	海滄船	600
+used	14	4	0x1b4a66	27	大福船	700
+used	14	5	0x1b4a67	255		
+used	14	6	0x1b4a68	255		
+used	14	7	0x1b4a69	255		
+used	15	0	0x1b4a6a	29	海南船	200
+used	15	1	0x1b4a6b	30	八櫓船	250
+used	15	2	0x1b4a6c	31	水艍船	400
+used	15	3	0x1b4a6d	32	南海廣船	700
+used	15	4	0x1b4a6e	255		
+used	15	5	0x1b4a6f	255		
+used	15	6	0x1b4a70	255		
+used	15	7	0x1b4a71	255		
+used	16	0	0x1b4a72	30	八櫓船	250
+used	16	1	0x1b4a73	31	水艍船	400
+used	16	2	0x1b4a74	33	海滄船	600
+used	16	3	0x1b4a75	35	龜船	600
+used	16	4	0x1b4a76	255		
+used	16	5	0x1b4a77	255		
+used	16	6	0x1b4a78	255		
+used	16	7	0x1b4a79	255		
+used	17	0	0x1b4a7a	30	八櫓船	250
+used	17	1	0x1b4a7b	26	東海沙船	800
+used	17	2	0x1b4a7c	17	車輪軻	600
+used	17	3	0x1b4a7d	33	海滄船	600
+used	17	4	0x1b4a7e	27	大福船	700
+used	17	5	0x1b4a7f	255		
+used	17	6	0x1b4a80	255		
+used	17	7	0x1b4a81	255		

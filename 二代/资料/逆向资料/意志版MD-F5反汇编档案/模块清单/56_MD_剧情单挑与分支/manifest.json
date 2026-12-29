@@ -1,0 +1,28 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x1471D4–0x147292，关联51目录指令与分支。E8当前主角与固定槽；EF两固定槽；E1取变量低字节。名称是基础标签，60、142等可被剧情替换，不能作实际身份结论。",
+  "participants": "PicoDrive临时副本执行0x148550，跳过界面及后续刷新，在0x10F264入口捕获参数，不执行战斗。E8人工主角0和127，E1以5组变量值验证，EF用指令本身。双人模式：首槽不在60/142且次槽在60/142则参数1，否则0。",
+  "comparisons": "每处取同一入口后续0F xx 06查询及首个连续同变量比较段。逐地址向原生0x148382输入0–200；各行哈希按值升序连接201个大端32位绝对目标。ranges沿连续比较段合并，区间含首尾。未执行中间D9等调用，分支仅针对比较时变量值，不认定为最终胜负或必经剧情。",
+  "files": {
+    "comparisons.tsv": {
+      "bytes": 3270,
+      "sha256": "02ed01a3127b309464678c504d9ac83fdca1e7a9dd7e77400dda6cc26de7cbfd"
+    },
+    "duel-handlers.bin": {
+      "bytes": 190,
+      "sha256": "d3d3e7afca1c5ae5967d0ed3c9a14f25a96123d35da4efb1c00279139e8cf617"
+    },
+    "duels.tsv": {
+      "bytes": 2806,
+      "sha256": "70b7d522cb25d65aaf50cd00fde9ca926f2dfbd8b670a128469c726aa547b167"
+    },
+    "participants.tsv": {
+      "bytes": 2941,
+      "sha256": "d74b29bf4e25378bc91441950cd2d78eda93eed7fdb2b94dba5a70fd4e72439f"
+    },
+    "ranges.tsv": {
+      "bytes": 1930,
+      "sha256": "c0bce5e8359587337a2536c4e06c0df0f5e0b353122765c8e0474868df722055"
+    }
+  }
+}

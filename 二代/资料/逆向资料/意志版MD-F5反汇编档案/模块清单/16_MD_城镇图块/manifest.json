@@ -1,0 +1,71 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "城镇基础显示资源。未套入房产变更函数0xF8C00、NPC、精灵、动态背景或其他运行时覆盖。不是最终合成画面。",
+  "bank": "0x1AE872 起19个大端地址。tiles.4bpp为游戏原生加载函数输出，按VRAM地址还原MD字节序，每块32字节。bank 11 对应未引用组7，指针与bank 12共用，不单独执行。layout-groups.u8来自0xB9B6C。",
+  "patch": "0xDB49A，记录4个覆盖源的9行数据，all为共用，其他按地点编号；按patches.tsv的VRAM地址另行叠加。",
+  "layers": "隔离执行0x1174A0显示循环，输入15目录原布局；planes.be16为64×64大端VDP字，低11位图块号，bit11水平翻转，bit12垂直翻转，bit13–14调色板，bit15优先级。town-runtime.u8为循环后32×32字节格值。均按行排列，按town-layers.tsv的字节偏移读取。",
+  "association": "145地点两种模式，共290行，146个地点与布局组合。119份布局中的113号未被本次映射选中。地点4使用规则15；地点102专用0xBA674；组14为独立双层路径。优先级表由0x116F88读取，FFFE进入下一组，FFFF结束。",
+  "validation": {
+    "bank_count": 18,
+    "tiles": 4224,
+    "unique_tiles": 2003,
+    "distinct_planes": 118,
+    "quanzhou_all_five_equal": 53,
+    "frames_checked": 67,
+    "note": "历史帧含不同场景；不一致不直接认定为解码错误。只做泉州实景比对，其余核对原程序输出和落盘散列。"
+  },
+  "files": {
+    "bank-links.tsv": {
+      "bytes": 13471,
+      "sha256": "422ba4c52766bb33eadac2bd45c704cdfed6ae6b848ebee6c14f698aed86004e"
+    },
+    "banks.tsv": {
+      "bytes": 2160,
+      "sha256": "03a9c9b06ac98161f7ac97aed2f9f50bb801c22b6cfe2dc16352ee8e7c3a481b"
+    },
+    "layout-groups.u8": {
+      "bytes": 119,
+      "sha256": "06df1025fdedce6b22a997e6b05c60e11efc2544af5116bbb19a72ddc9840e0d"
+    },
+    "patches.4bpp": {
+      "bytes": 640,
+      "sha256": "3dd946fd17d84fb987c48ce463fb8d42bad9135b0b3ef2ae42e4851506da58e8"
+    },
+    "patches.tsv": {
+      "bytes": 894,
+      "sha256": "4a72b1025d6d867dc41fccd634e275b9491486cbfca7089bbb841378f9e83500"
+    },
+    "planes.be16": {
+      "bytes": 1196032,
+      "sha256": "3b2f878bd71322b563a62027218bd415170ec9965a0aef3b38fc5a843d412695"
+    },
+    "pointers.be32": {
+      "bytes": 76,
+      "sha256": "46df7647c46367b716844db838609ba87dcacc7d3900c9661da25056d1c48039"
+    },
+    "priority-rules.tsv": {
+      "bytes": 5996,
+      "sha256": "82e9bce09d4e6434a7f40682fbe4a16b0426e77416b9392ea579be6794707c8d"
+    },
+    "quanzhou-check.tsv": {
+      "bytes": 1127,
+      "sha256": "b9c226f1ad87a6f2b790c7d4c34c70ab4bf422ca8c82d68b5a81779f88a6490e"
+    },
+    "tile-index.tsv": {
+      "bytes": 348527,
+      "sha256": "1b6f12d4d819a751fe245abb094cb04db1059f39e435831acf83d8ea88d5798e"
+    },
+    "tiles.4bpp": {
+      "bytes": 135168,
+      "sha256": "1b1ddd2949cd6c426bdbc50ed704bdf2830402881b03bb8b06c72cad5563ca73"
+    },
+    "town-layers.tsv": {
+      "bytes": 50417,
+      "sha256": "08f450f63e0822fd132ef9f988d7ac2ab86117fea7252b78786ee14fcbc82813"
+    },
+    "town-runtime.u8": {
+      "bytes": 149504,
+      "sha256": "87d4ea34f75c1da0bdda3dc79f48fbe6cf2839a4f0929afcd715ac28fcf262fd"
+    }
+  }
+}

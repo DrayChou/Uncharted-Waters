@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "汇总37(music.tsv)、38(channels.tsv)、44(observed.tsv)、46(channels/overlaps.tsv)、47(channels/voice-use/differences)、65(music-calls/usage.tsv)；不重新执行音频。",
+  "scope": "按曲目ID(0–51)汇总：入口/窗口偏移、通道槽(0–50各5槽共255行)、ROM区间/字节/事件、线性与展开指令数、音符事件与duration_sum、循环/回跳/FE标记、音色数、44号采样游标范围、调用点与重叠/异常。",
+  "counts": {
+    "tracks": 52,
+    "tracks_with_channels": 51,
+    "track_channels": 255,
+    "calls65": 32,
+    "usage65": 11,
+    "overlaps": 22,
+    "anomalies": 18
+  },
+  "limits": [
+    "目录为已有37/38/44/46/47/65号数据的汇总，不是重新采样/播放或音频导出；未验证曲名、听感与实际时长。",
+    "duration_sum是47号按驱动计数推算的音符时长总和(初值48，0按256计)，不是秒；每轨取各槽最大值，槽间可为0(无音符事件)。",
+    "曲目51仅有37号入口(重叠音效索引)，未展开/未运行；49号槽4为窗口截断(window_wrap, bytes=0)；5个空槽(25/4,42/2,42/3,47/2,47/3)。",
+    "38/44/46/47的slot均按0–4；46号26–49号槽4/槽0等22条重叠见overlaps.tsv；47号58条联合差异见differences.tsv；7次无D0的Dn在26–47号槽4。",
+    "调用点65号只统计绝对调用/立即数；动态/间接调用id为空，未推断。"
+  ],
+  "files": {
+    "tracks.tsv": {
+      "bytes": 11499,
+      "sha256": "fcb4c2b5a74789d3ba4eab24cef72395cb8f3cd49e29d466e735c622d3895d0d"
+    },
+    "track-channels.tsv": {
+      "bytes": 64570,
+      "sha256": "b6a83cfe99dd80a13020cb668ae3350dd2e6aad3f3b5e301360bac77db111f53"
+    },
+    "calls.tsv": {
+      "bytes": 2121,
+      "sha256": "ce59dbf8e9112fc2b57050203b0054daf172f3933fc38b6de10ead53a7858cd7"
+    },
+    "usage.tsv": {
+      "bytes": 321,
+      "sha256": "0d3a75b8a544861e2311fde47bebe5ef351f2232b0eb3148b94959692cc52e53"
+    },
+    "overlaps.tsv": {
+      "bytes": 509,
+      "sha256": "527abe9cfe283759d14b0b0c88d80e4b30a7927988e757fff8b5e35f18a85df4"
+    },
+    "anomalies.tsv": {
+      "bytes": 2003,
+      "sha256": "9614c05ea6cc567e23fb253451d4a8b330fb89be091fcaaea9d1c33ddb1e813a"
+    }
+  }
+}

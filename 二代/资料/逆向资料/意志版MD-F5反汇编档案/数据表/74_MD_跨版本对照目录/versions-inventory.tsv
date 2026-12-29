@@ -1,0 +1,29 @@
+﻿版本	数据族	数量	结构/字段摘要	来源文件	备注
+MD v1.9F5修正2	人物基础表	165	32字节/人，1AC9C4–1ADE64；另有11槽扩展模板1ADE64	10_MD_F5原表/基础表/1AC9C4_people_named.bin	10号原表索引
+MD v1.9F5修正2	船型	39	39型；模型记录+船名+耐久/价格/消息	22_MD_船厂与船首像/models.tsv	39=1AE3A2→1AE576(39×12)
+MD v1.9F5修正2	物品	152	152项；物品表1B2D20 8B/项，属性1AE1D4 2B/项	23_MD_物品与图标/item-details.tsv	含说明/图标/数值
+MD v1.9F5修正2	商品	80	商品名指针1B2A4C 80项；商品参数见10号地理/经济表	10_MD_F5原表/原表索引.tsv	
+MD v1.9F5修正2	港口	110	110经济港；住宅/经济记录0xFF110C+0x26*n(运行时)，ROM锚点1A7DBA	17_MD_城镇设施与房产/house-anchors.tsv	另5个共享/特殊设施记录
+MD v1.9F5修正2	发现物	167	167条；名称/说明指针+数值/金块因子/声望	01_MD_PicoDrive/discoveries-167.tsv	
+MD v1.9F5修正2	系统消息	1746	1746条；指针表1B04C8–1B193E，文本3E42C6–3FDA A7	14_MD_系统文本/messages.tsv	
+MD v1.9F5修正2	剧情文本	10858	11组SNDT/文本；含选项/船名候选关联	43_MD_剧情区段与文本关联/message-links.tsv	
+MD v1.9F5修正2	音乐曲目	52	52个入口(0–51)，0–50各5槽；51重叠音效索引未展开	73_MD_音乐曲目通道目录/tracks.tsv	
+MD v1.9F5修正2	音效组	11组/33通道槽	64条事件、40条FM算子	48_MD_音效通道与事件/manifest.json	
+MD v1.9F5修正2	住宅记录	110	0xFF110C+0x26*港；3仓储槽/等级/管家等	68_MD_住宅记录与仓储操作/house-record.tsv	
+MD v1.9F5修正2	场景脚本块/流	133/338	0x20B块=8子流指针；1,988条解码指令	71_MD_场景脚本反编译/script-streams.tsv	
+DOS繁中(05)	人物头像	128(实名61)	KAO 0–127，64×80；另NAME.TBL名称表96条×26B	05_DOS繁中/既有提取/tables/sea2_imported/characters.json	sea2_portrait_map.json为名称对应
+DOS繁中(05)	船型	25	仅25条已提取；名称KOEI自定义码未解(raw hex)	05_DOS繁中/既有提取/tables/sea2_imported/ships.json	与MD 39型数量不同
+DOS繁中(05)	物品	99	99项×20B：[u16 price/100][u8 rating][u8 category][14B KOEI名]	05_DOS繁中/既有提取/tables/sea2_item_table.json	中文名已部分解码
+DOS繁中(05)	港口	100	100港；num/name/region/lat/lon/wx/wy/proj	05_DOS繁中/既有提取/tables/sea2_imported/ports_projected.json	
+DOS繁中(05)	发现物	100	100条×177B COLONY.DAT @0：name CSTR@0/picture/description@16	05_DOS繁中/既有提取/tables/sea2_discoveries.json	末2条为游戏自身
+DOS繁中(05)	名称表	96	96条×26B；NAME.TBL	05_DOS繁中/既有提取/tables/sea2_name_table.json	
+DOS繁中(05)	原始数据文件	多份	DATA1.LZW/NAME.TBL/COLONY.DAT/EVENT0-6.DAT/D2.MML/GRAPH.DAT等	05_DOS繁中/源数据/	原始容器未全部结构化
+外传(08)	船厂目录	25	25型；含材料/耐久/价格/可造港	08_外传_交叉参考/tables/shipyard_catalog_solved.json	与二代/外传对照见05报告
+外传(08)	船名表	72	72条×22B SDATA.DAT	08_外传_交叉参考/tables/sdata_ship_names_72.json	
+外传(08)	物品	100	100项×22B SDATA.DAT：+0..16 GBK名,+17 u16le价/100,+19图切片,+20 rating,+21 type	08_外传_交叉参考/tables/sdata_item_records_100.json	
+外传(08)	人物	120	120条×27B SDATA.DAT @3046	08_外传_交叉参考/tables/sdata_character_records_120.json	
+外传(08)	港口/地点	130	130地点；cn/jp/x/y/flag/tile/23? 记录布局见record_layout	08_外传_交叉参考/tables/port_locations_corrected.json	含中/日文名与坐标
+外传(08)	殖民地	100	record_size=177	08_外传_交叉参考/tables/colonies.json	
+外传(08)	剧情消息	7659	SNR0/1/2.MES语料；含说话人标记	08_外传_交叉参考/tables/story_corpus.json	
+外传(08)	静态解析/校验JSON	135个	tables目录下JSON数量(含solved/校验/数据表)	08_外传_交叉参考/tables/	见existing-cross-checks/FILES
+SFC(04)	文本提取	6个txt	仅文本提取/码表/译文，无结构化字段表	04_SFC_对照/	行数见sfc-text-files.tsv

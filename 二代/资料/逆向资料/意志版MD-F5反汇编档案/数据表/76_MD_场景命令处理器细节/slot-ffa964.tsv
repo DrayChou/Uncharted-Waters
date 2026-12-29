@@ -1,0 +1,7 @@
+﻿偏移	字节	字段	说明	证据
++0x00	2	active	0=非活动；1=活跃(14BD14绘制/推进)	14BD14/14C14E
++0x02	2	tile_base	精灵tile基号(0x500=槽1..? 14C14E写0x500+slot*0x18；14A468再加BF16E偏移*4)	14C14E/14A468/14BE2C
++0x04	2	x_cell	格坐标x；D9DFC屏幕x=x*16+0x80	14A468/14B4FA
++0x06	2	y_cell	格坐标y；屏幕y=y*16+0x80-(slot0?8:0)	14A468
++0x08	2	field08	14C14E初始化=3；0x14B21A等未直接改写	14C14E/14C036
++0x0A	2	direction	方向/状态码；0x14B21A写方向码(FFA96E+slot*12)，0x4D/0x51初始从槽+0xA取(读FFA968? 14B0b4)	14B21A/14B02E/14C14E

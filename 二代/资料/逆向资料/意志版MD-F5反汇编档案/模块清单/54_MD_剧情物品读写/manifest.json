@@ -1,0 +1,25 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "scope": "域17：61个DC固定索引、12个D0变量索引；另列8处F7显示调用。域6另表保存初始地址，后续可由变量加法移动。OR 20h置持有位，30h同置装备位，A0h还置bit7；AND DFh清持有，CFh亦清装备。未推定bit7含义。",
+  "native": "73处地址指令各5种输入，逐条执行至局部写回或地址返回，含2654B2的FE跳转。核对游标、PC、地址变量及304字节物品区。profile0为李光縉样本属性；1–4保留低四位，状态高位分别00/10/20/F0。动态索引输入依次0/51/89/119/151，变量值写入输入0/1/41/127/255。并未模拟背包容量、完整触发和持久化。",
+  "context": "物品名来自23目录。previous/next按同一入口内物理顺序。F7入口134C10读取物品号，未作为发放；items仅计固定编号，次数不是独立获得次数。",
+  "files": {
+    "inventory.tsv": {
+      "bytes": 4183,
+      "sha256": "3e27a4db3c56974f09ec3a14a489c3e4d89f247bbc3c7c08092b944791f42db0"
+    },
+    "items.tsv": {
+      "bytes": 2215,
+      "sha256": "b8c02bcb3c171dfbede8a630d12635c120c5a241b479afdac01e74ef163ae5df"
+    },
+    "native.tsv": {
+      "bytes": 13710,
+      "sha256": "c4529cfe96344f47aeea5266050e2390a670b2077b11db0e99a4bde98f916e9d"
+    },
+    "references.tsv": {
+      "bytes": 16155,
+      "sha256": "53836c54e46cda9145927ad6bed0ac9729430d9407f81aa2903a3e45c2839ce0"
+    }
+  }
+}

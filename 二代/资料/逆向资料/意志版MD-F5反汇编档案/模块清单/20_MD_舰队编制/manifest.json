@@ -1,0 +1,70 @@
+{
+  "source_rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample": "01_MD_PicoDrive/li-reloaded.ram",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "scope": "ROM基础表和李光縉读档样本分开，LI为PicoDrive RAM逐字交换后结果。含预留槽、玩家槽及指挥官为FF的槽，不等于82支活动舰队。",
+  "layout": "ROM 0x1A9BA4、RAM 0xFF2160，82×0x90。每条头部0x2C字节，后接10×10字节船槽。+2A指挥官编号与人物+1A反查。+2B高4位用0x124F2A显示分支推导标签，低4位为原始阵营线索，低位6在该界面存在按人物编号取模的显示逻辑，不将标签当作正式势力。+1C/+26为港口候选编号。坐标只按LI大图精确匹配，不把ROM预设坐标解释为实船位置。",
+  "ships": "slot+8 & 0x30 == 0x10记为state_1；非存在性证明。slot+7 为40..78时减40查ROM，0..39查0xFF0F20动态表，再取+4船型。FF按空槽记录。当前样本0号动态船指向海南船。ship-field-differences保留与船型参数不同的原值，非错误判定。",
+  "evidence": "0xDE854、0xDE80C、0xDE8C0 原生函数隔离测试326组；0x11C720、0x11B9D4、0x124E58。ROM/LI各82条由头表和船槽重组；1202条字节差分重放一致。存档前与读档后仅舰队80的+1E不同，不将其归因于存档损坏。",
+  "counts": {
+    "ROM": {
+      "leader_not_FF": 80,
+      "ship_state1": 780,
+      "ship_refs": {
+        "empty": 40,
+        "fixed": 780
+      }
+    },
+    "LI": {
+      "leader_not_FF": 79,
+      "ship_state1": 781,
+      "ship_refs": {
+        "empty": 39,
+        "fixed": 780,
+        "ram": 1
+      }
+    }
+  },
+  "files": {
+    "fleets-li.bin": {
+      "bytes": 11808,
+      "sha256": "a3bf16356b15708b6de13a6e975f26679f171ca3bc32631e8e90e232491286b7"
+    },
+    "fleets-rom.bin": {
+      "bytes": 11808,
+      "sha256": "1f8d0b1fec4abb673ea511548fad9a58d8be83ba9e7584456b8322a6299ec90d"
+    },
+    "fleets.tsv": {
+      "bytes": 47251,
+      "sha256": "1a8b47950096517a11f1bb43754021992805a68730a66789e47f87e55c8c927e"
+    },
+    "li-custom-ship-records.bin": {
+      "bytes": 480,
+      "sha256": "49a2dca39bbc88c723cdcac3c50b178525b2394fdab1320ed70099b30eca352c"
+    },
+    "native-address-check.tsv": {
+      "bytes": 9852,
+      "sha256": "630959671e1534a5ef5f3b7a2d0d91cdd8c6bb442e180e7d3458204cb7ce8e4e"
+    },
+    "people-links.tsv": {
+      "bytes": 19143,
+      "sha256": "667d10591b94cb712aa5a294e3705a076b3b835ec232b6a90bd167dd191eb8f7"
+    },
+    "rom-li-diff.tsv": {
+      "bytes": 38717,
+      "sha256": "b25465b4fcb2f5394f0c2e3580f17e21716cf79e426893055f5b974f7b3c8c5b"
+    },
+    "ship-field-differences.tsv": {
+      "bytes": 1910,
+      "sha256": "03be53d4d136b9af6459ec7b45010c5623d96515810d81e7c476f002366e6271"
+    },
+    "ship-slots.tsv": {
+      "bytes": 164998,
+      "sha256": "c23fac66bd353f570a9837f3c4a3c5e6dc9f06b7ae18e10b7ff80b3a4c364b02"
+    },
+    "snapshots.tsv": {
+      "bytes": 2323,
+      "sha256": "eaed3674347db05828e080750771f7182865c3c01f5112e546b97b9ae71350af"
+    }
+  }
+}

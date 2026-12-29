@@ -1,0 +1,19 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "0–50号音乐入口顺序送入原Z80驱动，确认命令完成后采样。frame为间隔的模拟器帧计数，0为首次应答。每份记录为Z80 0xE84+44×槽位的44字节。+2游标，+4初始化指针。",
+  "limits": "ROM候选地址采用入口所在32KiB窗口，非独立曲目边界。最小最大值仅限13次采样，不代表全曲范围。游标变化不等于听感或音频完整性验证。51号未运行。",
+  "files": {
+    "observed.tsv": {
+      "bytes": 7882,
+      "sha256": "45a60a2dad19382a015adadaeb1c36df9bf14fdaaa5d8dd30a307dace20d4436"
+    },
+    "samples.tsv": {
+      "bytes": 139549,
+      "sha256": "65ef2a9969e2530b04535947dc49c4856acd090722cc885f709b60682d1b65b1"
+    },
+    "snapshots.bin": {
+      "bytes": 145860,
+      "sha256": "10d40218a3d397dd65982b099d303002d21766b5fe9dbc57e7a6975fbe2e0cfa"
+    }
+  }
+}

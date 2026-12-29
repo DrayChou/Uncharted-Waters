@@ -1,0 +1,62 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "全部归档raw切片(扩展名bin/be16/be24/be32/le16/u8等)与ROM逐字节匹配(245份)；81号反汇编code-disasm.tsv分割函数；82号区域线索与引用扫描；67号unknown.tsv。",
+  "scope": "最终阶段：补记245份raw切片(含14号文本指针/15号图形指针/23号图标指针等24位表)对未知区的补全覆盖；将81号12段代码线性反汇编按link/movem/after-rts启发式分割为函数候选及调用边；对剩余未知字节全部按区间导出final-slices.bin并标注类型与引用线索。",
+  "counts": {
+    "raw_slice_matches_all": 245,
+    "base81_resolved": 562572,
+    "raw_all_resolved": 607210,
+    "extra_resolved_by_raw_all": 44638,
+    "remaining_unknown_bytes": 858137,
+    "remaining_code_bytes": 512154,
+    "remaining_data_bytes": 321186,
+    "remaining_small_bytes": 24797,
+    "functions": 3280,
+    "function_calls": 8481,
+    "final_slices": 45
+  },
+  "limits": [
+    "函数边界为启发式(region_start/link.w/movem.l-(a7)/rts后下一条)，非完整控制流证明；调用边只提取绝对jsr/bsr助记符中的$addr。",
+    "0x3142E9/0x0B03F5/0x09C7EB/0x3FE000等仍未识别语义；0x0D1442/0x348C30/0x012D16/0x0CBA7A等仅给出引用线索与切片。",
+    "本阶段未做动态执行/音频导出/截图验证；所有结论仍为静态证据。",
+    "所有ROM字节已可读：已归档数据在01–81模块，原始未知字节在81号unknown-all.bin，剩余区域切片在final-slices.bin，映射见final-slices.tsv。"
+  ],
+  "files": {
+    "raw-slices-all.tsv": {
+      "bytes": 16262,
+      "sha256": "eade867b35cebb514fe19e48de679a8507bfbe796932089c72cad8de41999273"
+    },
+    "pointer-tables.tsv": {
+      "bytes": 770,
+      "sha256": "dea2dca49bb73018aac03fdf59dc628386eb9844234fa8fe6a3226b682118026"
+    },
+    "functions.tsv": {
+      "bytes": 292417,
+      "sha256": "ba6358aa93189c0dcf8913bb79489e4947f153ca24aad6d370954b9264d0dfd4"
+    },
+    "function-calls.tsv": {
+      "bytes": 203581,
+      "sha256": "7af2da9a59a13553f7b21dec1b9e90daca977e0012ec02db0eed77bdb0260231"
+    },
+    "functions-stats.tsv": {
+      "bytes": 95,
+      "sha256": "8670190499cc0f2ac07080e3e55f7fbcd598bcfee4056821c77deafc2e3b7309"
+    },
+    "final-slices.bin": {
+      "bytes": 833340,
+      "sha256": "10fd4c665e684f150d54e26de8d8ba417c4bac111ec3ea64150219b1909b14c7"
+    },
+    "final-slices.tsv": {
+      "bytes": 5223,
+      "sha256": "32c260ebabb4adc724c796252dc96696fdcaf2930dfcb43599c198fb54c7d249"
+    },
+    "remaining-small-gaps.tsv": {
+      "bytes": 42221,
+      "sha256": "e877173caf4bef3922c7692026cdeadbbe99643d66a6785dfd606c514672e096"
+    },
+    "coverage-final.tsv": {
+      "bytes": 436,
+      "sha256": "34599885b92ca11e46e9b0b2bdf9f5cc1b24e668f6e93c85c065f05d4dc26fd1"
+    }
+  }
+}

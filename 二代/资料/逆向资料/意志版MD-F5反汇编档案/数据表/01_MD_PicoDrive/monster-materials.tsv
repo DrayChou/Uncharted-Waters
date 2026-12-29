@@ -1,0 +1,5 @@
+monster_index	name	name_rom	material_id	material	product	merchant_possible
+0	海妖鮫人	0x3e347d	0x83	鮫人之淚	千年寶心丹	0
+1	巨型烏賊	0x3e3459	0x84	巨型墨囊	小還丹	1
+2	海怪飛龍	0x3e3462	0x85	海龍之膽	大還丹	1
+3	遠古巨鯨	0x3e346b	0x86	巨鯨油脂	鯨膏	1

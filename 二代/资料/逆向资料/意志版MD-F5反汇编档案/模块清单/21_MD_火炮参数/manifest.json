@@ -1,0 +1,88 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw": {
+    "full-names.bin": {
+      "offset": "0x1b1f3c",
+      "bytes": 36
+    },
+    "short-names.bin": {
+      "offset": "0x1b1f60",
+      "bytes": 36
+    },
+    "load-factor.bin": {
+      "offset": "0xc4b1e",
+      "bytes": 18
+    },
+    "range-field.bin": {
+      "offset": "0xc4b30",
+      "bytes": 18
+    },
+    "combat-factor.bin": {
+      "offset": "0xc4b44",
+      "bytes": 18
+    },
+    "unit-cost.bin": {
+      "offset": "0xc4b58",
+      "bytes": 18
+    },
+    "combat-weights.bin": {
+      "offset": "0xc4b6a",
+      "bytes": 30
+    }
+  },
+  "scope": "名称及说明按ROM取值，ID0为未装备。0x139BEE候选顺序6,5,4,3,2,1,7,8。0x139C96说明号前7项用0x465+ID，8号用0x58E。",
+  "ship": "0x139C72船型+6装炮上限，0x139DDA船槽+6当前门数，+8低4位为炮种。仅对状态位&0x30==0x10解析，空槽原值仍保留。0xDEB64载荷项=门数×load_factor整除10。当前船和满编参数不同不代表数据错误。",
+  "combat": "0x108AB6按炮种读取range_field和combat_factor，权重行一般为max(0,range_field-1)，6号另用第5行。五项为战斗结构偏移0x18..1C的初始化值，不等于最终伤害。",
+  "ports": "李光縉样本两个港口参数均来自读档RAM。数量基准=min(6,1+floor((field00+field04)/200))。0x139FB0 购买；主角126在35号港读取剧情变量0x78、0x7C，其他人物两值都>900且运气>80有额外随机分支。0xECB2A 补给，两值均>900另走8级分支。只测数值判断，不表示实际进店或成交。",
+  "tests": "隔离运行原始0x108AB6和0x139D54片段，9种编号×5种数量。110港分别运行购买及补给数值判断，样本没有两值均>900的港口。编号0和数量150包含边界测试，不推断实际可选。",
+  "files": {
+    "cannons.tsv": {
+      "bytes": 1329,
+      "sha256": "a89780605482d54c1f0ff380ce7015e6003a174e10aa28c9bd42be9e3900c7c3"
+    },
+    "combat-factor.bin": {
+      "bytes": 18,
+      "sha256": "2bac5be7e8f6a660a2ceef72e3bd904381619d7b9db2242372ceb434acadfcca"
+    },
+    "combat-weights.bin": {
+      "bytes": 30,
+      "sha256": "96e3694fbcfa3c381c1f3caa2fcba548c32a9994eb1c784536ff2338e201871a"
+    },
+    "fleet-cannons.tsv": {
+      "bytes": 9430,
+      "sha256": "c40b18408c3b2245d57d414961c347aa2a98f01d6708610a8ebea19de2f866f9"
+    },
+    "full-names.bin": {
+      "bytes": 36,
+      "sha256": "0a3776d2f9797eaa6fb3aaa5fef032cefc51f437fdde33ddd980b9728112bf85"
+    },
+    "load-factor.bin": {
+      "bytes": 18,
+      "sha256": "457b327de40acc11ccda1086fc8123a2af74cb041970d50dcb55d4932e50dab0"
+    },
+    "native-check.tsv": {
+      "bytes": 1320,
+      "sha256": "5b06e1231307ea8ecc764a5b5a4e999df605a7e274338016cdf178c99c8b88e2"
+    },
+    "ports-li.tsv": {
+      "bytes": 3642,
+      "sha256": "e692e496f863908aa8452503206f72641be7f0c11163cc657fe43a05f0a209c5"
+    },
+    "range-field.bin": {
+      "bytes": 18,
+      "sha256": "bf8e797ea9f7c9eb7dc21a364efd5e4b7f7989ec298b990915a01fb8a037d041"
+    },
+    "ship-cannons.tsv": {
+      "bytes": 116669,
+      "sha256": "c15574f00dcef5010f144aec9bad5563c2ad91d71f8779ea818dc09d6d4500e0"
+    },
+    "short-names.bin": {
+      "bytes": 36,
+      "sha256": "ffa683693ef91e6ee71246331da77c99a9101736b7dbc876885f4e94fa238f3b"
+    },
+    "unit-cost.bin": {
+      "bytes": 18,
+      "sha256": "419580472780e07e9ec9e9512aefed66fef1e0d4aa5262bce3cd49b5236947b5"
+    }
+  }
+}

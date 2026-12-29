@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample": "01_MD_PicoDrive/li-reloaded.ram；tavern-li.tsv 是当前样本，不是所有开局的固定喜好。",
+  "fields": "首个7字节块从0xFF053A开始。0xDE842返回块前4字节，程序+4..+10对应年龄、港口、好感、询问编码、递减计时、状态、具体礼物。询问编码常规分支低4位为对象分类，高4位为选择；FF等特殊值保留。",
+  "preference": "0x130424取状态bit4..5，对应消息0x195..198。0xECC8E从0xECCBC起17字节抽取具体礼物；12次原生调用覆盖全部17个编号。0x12FB16按物品名输出。",
+  "native-tests": "每行input_byte分别独立用于好感、计时、状态三次实验，不是一条人物记录。0x1304E2好感>80进入年龄回复；0x11DF94递减非0非FF值。0xF9CB6起两项计数用34个相同输入记录测试，gift为FF与17十六进制两组。",
+  "recruit-tests": "0xF4B96至0xF4C52前，未调用最终入队程序。同一RAM起点，D4=本局物品ID与255各测一次。delta列为扣除缺礼惩罚后的随机差。0x12F8D2检查有无指定道具；不代表完整招募事件实测。",
+  "templates": "程序基式0xBAB9A+12*row，提取1..33。0与34计算地址落在相邻数据，未当作普通模板。flags1e与raw1f不推断职业或技能名称。",
+  "files": {
+    "gift-pool.tsv": {
+      "bytes": 532,
+      "sha256": "ded9d090534edd1250a8d588a52638db3388a3d1026e6cf261c184c88a062c50"
+    },
+    "gift-pool.u8": {
+      "bytes": 17,
+      "sha256": "5ed632e3afa9e34bfdf0ca3a1991853ae75338f97d918175ccc9b572c26e224f"
+    },
+    "messages.tsv": {
+      "bytes": 4105,
+      "sha256": "43bbf4ee68759175899b1db10f60e00fae48a1e1792da2a3fcf9f0b2159f88c9"
+    },
+    "native-tests.tsv": {
+      "bytes": 9774,
+      "sha256": "33cfaf744cd1c87574058ba06fa8f05891fd42b3a9878225090c828cea3330f0"
+    },
+    "ram-check.tsv": {
+      "bytes": 668,
+      "sha256": "8c83c6a6c0c163066fb6ab39ba89574c48dcc9c9b27a9f91b3e15efa0243fdbe"
+    },
+    "recruit-templates.bin": {
+      "bytes": 396,
+      "sha256": "6690b27a7812d9f4ff9995cf69f5c3bdddb26eda6f86f9e21b6e74e525a0ecd0"
+    },
+    "recruit-templates.tsv": {
+      "bytes": 2997,
+      "sha256": "cd28d01dc2ef27d1a65a3d2d11e4e34a92796e4ce168e1df497e8dbf0b7f2184"
+    },
+    "recruit-tests.tsv": {
+      "bytes": 8281,
+      "sha256": "8748a75155a4a96c383ea11e3ac5a9c15dba1eed3f9ed4529563eb55af78469a"
+    },
+    "tavern-li.tsv": {
+      "bytes": 4982,
+      "sha256": "515888f2c891cd283b1fee6bd2c61791ded427001248e0d7d7be1f2228b8ea2b"
+    }
+  }
+}

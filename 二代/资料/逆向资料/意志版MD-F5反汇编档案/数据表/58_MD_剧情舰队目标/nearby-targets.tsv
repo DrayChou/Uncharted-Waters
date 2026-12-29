@@ -1,0 +1,53 @@
+﻿rom	address_index	action	target	kind	base_label	field29	immediate_fleet	same_index_expression
+0x26ac38	#10	7	0	actor	約翰	65	10	1
+0x26be82	V1	7	0	actor	約翰	65		1
+0x26d311	V1	7	0	actor	約翰	65		1
+0x26d348	#10	10	0	actor	約翰	65	10	1
+0x26d54f	V1	7	0	actor	約翰	65		1
+0x26d581	V1	10	0	actor	約翰	65		1
+0x26d5cc	#60	7	0	actor	約翰	65	60	1
+0x26e849	V1	7	1	actor	卡特琳娜	65		1
+0x2704ac	#60	7	1	actor	卡特琳娜	65	60	1
+0x270be0	V1	7	1	actor	卡特琳娜	65		1
+0x2712ab	V1	7	1	actor	卡特琳娜	65		1
+0x2717d7	V1	7	1	actor	卡特琳娜	65		1
+0x27196c	V1	7	1	actor	卡特琳娜	65		1
+0x27199e	V1	10	1	actor	卡特琳娜	65		1
+0x272ac2	#18	7	2	actor	奧托	65	18	1
+0x2734a9	#11	0	1	place	塞維利亞	65	11	1
+0x273b7a	V1	7	2	actor	奧托	65		1
+0x2744df	#60	7	2	actor	奧托	65	60	1
+0x278b8a	#10	7	5	actor	阿蘭	65	10	1
+0x278e04	#10	0	1	place	塞維利亞	0	10	1
+0x27c09c	V3		127	unknown		65		1
+0x27c1a0	V3	0		place				1
+0x27ca23	#71			unknown		65	71	1
+0x27cab2	#72			unknown		65	72	1
+0x27cf2f	V1	0	140	place	值賀	1	74	0
+0x27d03b	#71	0	100	place	應天		71	1
+0x27d05e	#72	0	100	place	應天		72	1
+0x27e9bd	V3	7	127	actor	李光縉	65		1
+0x27ed3b	V3	7	127	actor	李光縉	65		1
+0x27f0e6	V3	7	127	actor	李光縉	65		1
+0x282020	#60			unknown		65	60	1
+0x28ad04	#60			unknown		65	60	1
+0x28c573	#60			unknown		65	60	1
+0x28c6cc	#68			unknown		65	68	1
+0x28d473	#60			unknown		65	60	1
+0x28e621	#60			unknown		65	60	1
+0x28f33a	#60			unknown		65	60	1
+0x28f4b9	#10			unknown		65	10	1
+0x28f53c	V3			unknown		65		0
+0x28fb50	#60			unknown		65	60	1
+0x28fbc3	V0			unknown		65		0
+0x290866	#60			unknown		65	60	1
+0x291d21	#60			unknown		65	60	1
+0x293048	#60			unknown		65	60	1
+0x293671	#60			unknown		65	60	1
+0x293e4d	#60			unknown		65	60	1
+0x293ebe	V3			unknown		65		0
+0x294256	#60			unknown		65	60	1
+0x2943a7	#0			unknown		65	0	1
+0x294410	V3			unknown		65		0
+0x294484	V3			unknown		65		0
+0x29581e	#60			unknown		65	60	1

@@ -1,0 +1,6 @@
+﻿step	condition
+0	child +1F bit4 == 0
+1	(child +1D & 0x3F) >> 1 == current month byte FFAA25
+2	show message 0x6C6: 親愛的，孩子過生日，送點禮物吧
+3	collect eligible gift item IDs; selection UI returns item ID or -1
+4	confirmation; then native-tested routine F7AC0 consumes one item and applies growth

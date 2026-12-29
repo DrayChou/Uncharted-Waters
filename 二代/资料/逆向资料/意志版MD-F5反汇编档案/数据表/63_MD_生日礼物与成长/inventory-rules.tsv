@@ -1,0 +1,8 @@
+﻿step	action
+1	scan FF083F 120-byte inventory from index 0x77 down to 0
+2	on first match set that slot to 0xFF
+3	call F1816 (checksum/state maintenance; stubbed in isolation)
+4	scan remaining lower-index slots for duplicate item ID
+5	if duplicate remains: keep owned bit5 set
+6	if no duplicate remains: clear bit5 at FF6791+2*item
+7	apply child attribute effects and set +1F bit4 / +0x19 growth

@@ -1,0 +1,45 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "Purely static disassembly 0xF7BB4–0xF8360. No natural UI or native test for this module.",
+  "menus": "String arrays in ROM at 0xF8B94 etc are 32-bit pointers. Main count4, storage count3, personnel_default count3, personnel_alt count3, task count1 as passed to 0xE7944 at call sites.",
+  "flags": "FF8CB8 is pointer used as record A2 in this function. Fields referenced include +0x1C (bits 7-6 dispatch, bit0 event, bit1 butler), +0x24 (bit4 specialty auto-buy, high bits expansion counter), +0x20..+0x22 storage slots; exact semantic scope not fully proven. No field values inferred from raw disassembly alone.",
+  "limits": "Menu result mapping inferred directly from branch compares; two menu lists f8bb0/f8bbc selected in F7BB4 under conditions involving FF6B2F, FF0017, FF6B2C, protagonist id/flag and roster 174/175. UI function E7944 internals and downstream house storage routines F86CC/F895C/F82D4 not fully traced.",
+  "files": {
+    "branch-map.tsv": {
+      "bytes": 2200,
+      "sha256": "9f2c656c302492db90c8c838cffb906ba30f7382b45e731d4b2917ccb83b8767"
+    },
+    "child-branch.bin": {
+      "bytes": 258,
+      "sha256": "25303a3dacfb5f2b34a9a605f1c5755d35c008af3edd3a78ed15fe215384b0a5"
+    },
+    "house-state.bin": {
+      "bytes": 118,
+      "sha256": "2e190a68200e65f6fbdfa5407e7cecf8428d51cb92b97251f2350131cdba727b"
+    },
+    "main-menu.bin": {
+      "bytes": 320,
+      "sha256": "6a78340535fd02df32515134350b37d01100a13ac3d5f49baceaffabcea499d8"
+    },
+    "menu-strings.bin": {
+      "bytes": 56,
+      "sha256": "e37cf0e79f9b6c389947459bef0f8bc7dda47fad9a00a867a03def556bdd315a"
+    },
+    "menus.tsv": {
+      "bytes": 750,
+      "sha256": "4020dccdc20f8520ed846e009529f47ce7d41c77ef2ba01288eb0989244b5485"
+    },
+    "messages.tsv": {
+      "bytes": 1659,
+      "sha256": "82288ef15abcc25f1d35c0fbbbc2a0ef798f9869c22d306d46b8a41e525f1900"
+    },
+    "personnel.bin": {
+      "bytes": 212,
+      "sha256": "f2d964c795b36defad5cd908ef79dd23c2b61eef65462fa7032388eef3a7934b"
+    },
+    "storage.bin": {
+      "bytes": 278,
+      "sha256": "2b8fd741f653c7c1a52c04f9f9fe96d3a7106424d83d59dbafb9a1338fcbd4f3"
+    }
+  }
+}

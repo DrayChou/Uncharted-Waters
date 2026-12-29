@@ -1,0 +1,46 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "纯静态反汇编 0xF72AA–0xF8C00 中住宅记录/仓储相关程序（另参0xDE966/0xDE97E/0xDE874/0xDE886/0xDE8C0/0xDEA3C/0xDEAAA/0xEB870/0xEB8EC/0xEB978/0xEC484等辅助）；未做原生测试或自然UI执行。",
+  "scope": "66号住宅菜单的下游：0xF82D4取出存物、0xF86CC存放货物、0xF895C存放道具及0xF87D2/0xF87A6/0xF88EE/0xF8ACC/0xF8482/0xF8544/0xF85EA/0xF8650等辅助；0xF73FA倉位一覽显示。",
+  "house_record": "110个经济港记录位于0xFF110C+0x26*港(0..109)；DE966对>=0x6E的港返回ROM 0x1A7D6E/0x1A7D94(0x78与0x8C)占位地址，但未证明它们是有效记录。字段见house-record.tsv。",
+  "storage": "每港最多3个仓储槽：槽数=min(level,3)，每槽容量level<=2为50、level>=3为(level-2)*50；槽编号存(~统一ID)，数量存amount XOR槽地址低字节。货物按100件=1单位存，道具按件数存。规则见storage-rules.tsv，档位见capacity-by-level.tsv。",
+  "menus": "F824A(-1回主菜单): 0存放貨物→F86CC, 1存放道具→F895C, 2取出存物→F82D4；每次操作后回到F824A；主菜单0xF7F2E结果0进入F824A(66号menus.tsv)。",
+  "strings": "ui-strings.tsv按01_MD_PicoDrive/unicode-map.tsv解码内联文本；控制码0x1B按<1B:XXYY>保留。0x361/0x695/0x696/0x69E/0x6AB等系统消息见14号messages.tsv。",
+  "limits": [
+    "仅静态反汇编，无原生执行、自然UI或存档回读验证；分支是否自然可达未证明。",
+    "0xF72C4以0xFF1128起、步长0x20迭代110次计算校验和，与房屋记录步长0x26不一致；按反汇编记录，不推断意图。",
+    "level=0时槽号上限为-1(dbra下溢)；state!=3的住宅不进入仓储流程，level0且state3的自然情况未验证。",
+    "0xF8ACC去重写在0xFFD2A0，字表区仅0x64字节(50个word)，程序未显式检查上限；背包120格理论上可放更多不同可存物品，超限行为未验证。",
+    "F895C对0x6D/0x91..0x93存放扣到0时把属性值字节写成1并同步镜像，按反汇编记录，未验证设计意图。",
+    "F895C/F8482对0x1B..0x28许可证逐个调用0x11A8B2；F0CD8/F0A0A/F0E10/0x1267B6/0x11A8B2只按调用关系记录，未解释内部。",
+    "0xF8BCC的输入d0来源与0xFF08D6区域(a0+0x1E)数组语义未追清；FF8D64位标记的下游消费未追完。",
+    "0xF9056把10字节均值与ROM 0xA01559表比较，该地址超出4MiB镜像范围，未验证；房价/扩建与仓储的关系仅记录入口。",
+    "菜单文本解码依赖归档unicode-map.tsv；槽结构/容量/单位结论来自代码读数，未用模拟器内存断点复核。"
+  ],
+  "files": {
+    "house-record.tsv": {
+      "bytes": 1767,
+      "sha256": "d9e69ebda32af5aa82953448eacd732816f86b344731f763ea303e898791521e"
+    },
+    "capacity-by-level.tsv": {
+      "bytes": 571,
+      "sha256": "8c516942c1219d635afcdc4358bac9c26bd9978a0a37263dd885c0d9c7dd19fd"
+    },
+    "storage-rules.tsv": {
+      "bytes": 5615,
+      "sha256": "2aee42cba517c93eacc9ba620e9efa54f366915b1b6a33aa1e918ac52300a778"
+    },
+    "routines.tsv": {
+      "bytes": 4234,
+      "sha256": "d5140aeaaa034aa602a7f8da1f0d0f690a581d6a3c475ff4970e11836af0d78d"
+    },
+    "special-items.tsv": {
+      "bytes": 1244,
+      "sha256": "9597dd32508fdbf08a5391e07c95a0b6030f780a3564a21fda9a01d43ce39da1"
+    },
+    "ui-strings.tsv": {
+      "bytes": 1457,
+      "sha256": "49d46e3a1124096abd0ffd60de0e7a4510f31b62aa7d8e572b99d6a82fdfd605"
+    }
+  }
+}

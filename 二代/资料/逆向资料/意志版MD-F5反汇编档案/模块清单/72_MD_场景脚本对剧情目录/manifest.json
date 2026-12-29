@@ -1,0 +1,36 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "71号 script-blocks/script-streams/instructions + 69号 targets.tsv + 52号 native.tsv/calls.tsv + 43号 message-links.tsv；块/流归属按与71号相同的指针判定重算。",
+  "scope": "把133个脚本块、338条流与触发它们的D9目标及剧情文本调用点连成目录：块→子流/指令/操作码统计、块→剧情前/后文本、目标→块/流。",
+  "counts": {
+    "blocks_catalog": 133,
+    "streams_catalog": 340,
+    "block_text_links": 570,
+    "targets_catalog": 230
+  },
+  "limits": [
+    "仅静态关联；触发目标来自69号targets.tsv常量/RAM引用推导，不代表自然剧情一定执行这些目标或场景。",
+    "文本'前/后'沿用52号calls.tsv的物理顺序最近文本(previous/next)，不代表实际执行次序；文本按(group,id)从43号message-links.tsv回查。",
+    "部分脚本块来自14C214表0xBF2FE或14C288固定指向，无D9目标关联；部分块/流无引用目标或无文本链接(空白列)。",
+    "同一块/目标可能对应多个调用点与多段文本，block-text-links.tsv按(块,目标,组,前ID,后ID)聚合，未判定哪一段是主文本。",
+    "本目录不替代71号的指令级解码；参数语义与操作码含义仍按69-71号的静态结论。"
+  ],
+  "files": {
+    "blocks-catalog.tsv": {
+      "bytes": 21563,
+      "sha256": "63f85c04d9f85e03f5e33f742734718f2e9f3276f8689e6dbb46365032decd92"
+    },
+    "block-text-links.tsv": {
+      "bytes": 58757,
+      "sha256": "cffb478d2d66ceb08b5237f39bf9d2740ab3e48410e8f003578a8fa1b2a6f9b5"
+    },
+    "streams-catalog.tsv": {
+      "bytes": 63014,
+      "sha256": "4e1965464240fda139172b8a623667fd06e03825f1fc3e9fead5f5c5f60cf06c"
+    },
+    "targets-catalog.tsv": {
+      "bytes": 7808,
+      "sha256": "b91e3a2d2d88daf183fcc052cc58e8d1cb4e09527f9e6c24a122a0561d9058d8"
+    }
+  }
+}

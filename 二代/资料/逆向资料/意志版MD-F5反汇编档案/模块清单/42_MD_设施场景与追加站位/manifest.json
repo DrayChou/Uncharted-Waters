@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "18目录facility-access、27目录links、29目录layout-check。0x11A610选择0x118E3E，0x11A792普通入口D5沿用设施号；槽7在里斯本取7、其他地点取12；槽5先取5，0x136BA6返回0后可进入13。present仅表示有坐标，非实测到访。",
+  "unbound": "原26组D5=5图块缺口在两地图均无对应王宫设施。未断言剧情不可达，不改29目录原值。统计关联的2034条常规有坐标入口均无登记的超库项，不包含阶段13。",
+  "palace": "0x11A6E2按0xB9B6C起地点字节上限2选站位模板；0x11A75A与0xEF830引用第四组。0xBD338至0xBD3F8共23条+4个FFFF。0x119A58显示槽47起。阶段13为按原表静态推导，非每处均实测开放；selector 7F按0x1182C8选择。",
+  "files": {
+    "extra-positions.bin": {
+      "bytes": 192,
+      "sha256": "14e4139a8a36bff8e3422d85d5a868f330f4d77c098a242b9cc7b42198f727f2"
+    },
+    "extra-positions.tsv": {
+      "bytes": 634,
+      "sha256": "c9af7f4464e65b1268efaef47429cee78ea73a3fa656aeb4c296549e9cb3b1e2"
+    },
+    "facility-links.tsv": {
+      "bytes": 180398,
+      "sha256": "b17662931b6873246a387e84949280c44b497c8a0c9e2353d97a61131ad0a486"
+    },
+    "palace-stage13.tsv": {
+      "bytes": 542,
+      "sha256": "26473d03a98109a1ba4402f30ccc6aff8fd54948811ea3265fb247a2dc25982b"
+    },
+    "template-index.bin": {
+      "bytes": 145,
+      "sha256": "fd1e33d1ab0bc9096152d73cb9c2e2e7c28252c7473910b45010701f13ef658f"
+    },
+    "unbound-review.tsv": {
+      "bytes": 835,
+      "sha256": "3256bcd4e0bebeeff818fad7a4e7d87bc3a91d45bf7127ae4f28c58ecb2d11f3"
+    }
+  }
+}

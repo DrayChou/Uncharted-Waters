@@ -1,0 +1,5 @@
+﻿入口	名称	行为	证据/限制	范围
+0xF752C	住宅信息面板	参数=是否显示人员；DE966取本港住宅记录、DE944取港口记录；按0x3E4BCB等模板打印港口名/戶型%d/金额%d金塊/管家名/閑置等	字符串见66/68号ui-strings.tsv	0xF752C-0xF7638
+0xF763A	房价计算	见house-price-formula.tsv	0xF9056, 0xDE9B2, 表0xF76B8	0xF763A-0xF76B6
+0xF8BCC	管家薪资计算	扫描0xFF08B8起30项中值==d0的槽；取~byte(a0+0x1E)得n；薪资=n*10（若FF0813 bit4则再×10=×100）；未找到则返回原d0	d0来源未追清(a0+0x1E指向0xFF08D6起数组，语义未证)	0xF8BCC-0xF8BFF
+0xF7EE4	薪资检查	调0xF8BCC得d0，与word(rec+0)+word(rec+4)比较；不足显示0x693与0x6B0(阈值)	消息0x693,0x6B0	0xF7EDC-0xF7F22

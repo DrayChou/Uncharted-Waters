@@ -1,0 +1,13 @@
+﻿名称	起点	终点不含	字节数	bin_offset	说明
+icon-pointers.be24	0x1af7de	0x1afbcb	1005	bin+0	23号图标24位指针表(335×3B)
+graphics-pointers.be24	0x1afbcb	0x1b04c8	2301	bin+1005	15号图形24位指针表(767×3B)
+text-pointers.be24	0x1b04c8	0x1b193e	5238	bin+3306	14号文本24位指针表(1746×3B)
+markers-c595e.bin	0x0c595e	0x0c5d09	939	bin+8544	36号世界总览标记表(两套位置/分块)
+map-c5d0c-words.bin	0x0c5d0c	0x0c91fa	13550	bin+9483	总览/地图相关word表(0xC5D0C起0x2001..；0xC7ED4处为0x2200..；含0xC8802背包排序键;E8A58/E8A7E/E908E/E90D2/EC488引用)
+cba7a-misc-tables.bin	0x0cba7a	0x0d0bfa	20864	bin+23033	杂项表区(CBA7A 21B/CBA8F 3B记录/CBAB6 word/CBAC8字节索引/D06F2/D0B76；EC55E/EC66E/EC690/F3F6C/1496EA/12A2D6/12A52A引用)
+scene-12d16-data.bin	0x012d16	0x01639c	13958	bin+43897	低区场景/显示数据(0x12D16表被E520C引用;0x13F7E/0x141D6/0x144CE/0x1461E/0x1532E等被DCA2A/DB968引用)
+gfx-34afac-data.bin	0x348c30	0x34e65c	23084	bin+57855	图形压缩流区(0x34AFAC经pea(VRAM 0x4000)传0xE92AC VDP解压;0x159DF4/0x15A320)
+high-entropy-3142e9.bin	0x3142e9	0x321ed6	56301	bin+80939	未识别高熵数据(56,301B,熵7.85;未发现直接绝对引用)
+unidentified-0b03f5.bin	0x0b03f5	0x0b9110	36123	bin+137240	未识别数据(36,123B;无直接绝对引用)
+unidentified-09c7eb.bin	0x09c7eb	0x0a09fe	16915	bin+173363	未识别高熵数据(16,915B;无直接绝对引用)
+rom-tail-3fe000.bin	0x3fe000	0x400000	8192	bin+190278	ROM尾部8KB(高熵,末尾含0;无直接绝对引用)

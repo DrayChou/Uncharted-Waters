@@ -1,0 +1,109 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw_ranges": {
+    "attributes.bin": [
+      "0x1ae1d4",
+      304
+    ],
+    "categories.bin": [
+      "0x1b2088",
+      64
+    ],
+    "description-pointers.bin": [
+      "0x1b1d3c",
+      456
+    ],
+    "discovery-slices.bin": [
+      "0x1a707e",
+      167
+    ],
+    "discovery-display.bin": [
+      "0x1a7125",
+      167
+    ],
+    "item-display.bin": [
+      "0xbf0ae",
+      152
+    ],
+    "display-exceptions.bin": [
+      "0xbd7e8",
+      7
+    ]
+  },
+  "format": "图形表0x1AF7DE起335个大端24位地址，icons.tsv指向原压缩和解包数据。MD 4bpp，每图块8×8、32字节，高半字节在前，不预设最终调色板。",
+  "indices": "0–38船型展示(8×6块)；39–205发现物；206–314物品图标；315–323火炮；324–334船首像。后四类显示4×4块；其中发现物和物品解包960字节，保留末448个零字节。未引用切片仅表示152条物品表未直接指向。",
+  "calls": "0xE2370通用绘图，0x137292船型，0x133B8E及0x145A6E物品和发现物，0x13955C火炮，0x139404船首像。display_param为原始显示参数，不等于最终调色板。",
+  "attributes": "0x1AE1D4+2*i 对照 0xFF6790+2*i。第二字节低4位按0x133B7A分类，bit4装备、bit5持有。第一字节按类别解释，不通用。0x133BCA及0x133C04的攻防面板等级不是最终战斗伤害。field06_u16沿用原物品表。说明中的A2、A3、A5保留。",
+  "sample": "01_MD_PicoDrive/li-reloaded.ram",
+  "validation": "335条由PicoDrive运行0xDB150，并逐条与独立解包的消耗长度和内容对照。319条发现物与物品映射以0xE2534–0xE2570原程序计算索引及参数核验，未做全量实景显示验证。152条说明与ROM回读一致。",
+  "files": {
+    "attributes.bin": {
+      "bytes": 304,
+      "sha256": "26329bd828ad7ec8c2950cbe24e224dfe44ac8826a7af7152af8d7660844d43f"
+    },
+    "categories.bin": {
+      "bytes": 64,
+      "sha256": "a49c85a0164b63559e54299ceac50710ba05e7a9a947f41d4dd103fe92e70943"
+    },
+    "description-pointers.bin": {
+      "bytes": 456,
+      "sha256": "5ce4a42caa7a10336d530dd0c83baeda7fbb8e7ed45afab45bd266b8d122e1a4"
+    },
+    "descriptions.bin": {
+      "bytes": 8275,
+      "sha256": "f6a220f9ef4b3ec989260fa9e2a541bd2ee2fc13d3fa5ec077ebc83200edfb76"
+    },
+    "discovery-display.bin": {
+      "bytes": 167,
+      "sha256": "2a3bd17768351fb0586be1b655561b6070bf96753543f2b27c339c6149d2273b"
+    },
+    "discovery-slices.bin": {
+      "bytes": 167,
+      "sha256": "10641c2dc157ab4b7c288d6a1d4ab64214aecf39e0554567f722c82767ee5d20"
+    },
+    "display-exceptions.bin": {
+      "bytes": 7,
+      "sha256": "fa32ac7cbed12d4281b0d57f9f0fc3985bcc90cf8a451042e549679b4a0f97c8"
+    },
+    "equipment.tsv": {
+      "bytes": 6912,
+      "sha256": "8335e3dee6e5152a7112ae5cef83cb7379751ed940862d62ca0fe0b97dd4a2bd"
+    },
+    "icon-links.tsv": {
+      "bytes": 15307,
+      "sha256": "c4d5ea94da5aa766f0e0ba90c31b209c9c3f1961b58203d9ee6d00030c4f2068"
+    },
+    "icon-pointers.be24": {
+      "bytes": 1005,
+      "sha256": "8f046050abc62f766902c026e9f013e30dfab589bf666d5e42f6089340f20092"
+    },
+    "icons-packed.bin": {
+      "bytes": 118291,
+      "sha256": "beab74c56ffeb392de118c69051e5e55d9573e42551806908cee5c489993799b"
+    },
+    "icons.4bpp": {
+      "bytes": 335104,
+      "sha256": "d17a8857fb3495584db5726aec3cea85081c2a67f3cd94dfbbfb910d022055a4"
+    },
+    "icons.tsv": {
+      "bytes": 39797,
+      "sha256": "694ca9e609bf02152f4a9a659410329d0f66c64fe096bbc9e3d952abced58c64"
+    },
+    "item-details.tsv": {
+      "bytes": 25407,
+      "sha256": "53e237bb0318acb92480f8de28a34aff88712345a3f0af3ab952d4a650936aaa"
+    },
+    "item-display.bin": {
+      "bytes": 152,
+      "sha256": "53dc6424a0bb72c9ad33ce72fdccace2bbe8e311620d6e16500bbd058c3ba0e6"
+    },
+    "li-attributes.bin": {
+      "bytes": 304,
+      "sha256": "fd2432faab98f2e60110f99cdb9f2c8c22c87979d15dfc85a5c5e3dc4f954780"
+    },
+    "unused-item-slices.tsv": {
+      "bytes": 155,
+      "sha256": "d93ea95d045e3deea94140a28fc1212f010e817aad4f5648175b8b729f2b2087"
+    }
+  }
+}

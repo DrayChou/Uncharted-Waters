@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "inputs": [
+    "37_MD_声音驱动与音序/driver-z80.bin",
+    "44_MD_音乐运行采样/snapshots.bin",
+    "46_MD_音序指令与音色/events.tsv",
+    "46_MD_音序指令与音色/voices.bin"
+  ],
+  "control": "0x9EF: D0仅在+1C为空时记下下一地址；Dn第一次设置剩余次数和+1E出口，减1非零回跳。0xCB3: FD在余1时置零并跳+1E；0xCC8: FE将下一地址写+4。FF是否重启取决于驱动状态，本表止于首个动态FF或窗口尾。duration_sum为按驱动计数推算的音符时长总和，初值48，0以256计，不是秒。",
+  "voice": "0xB6A按通道号4走PSG分支，其他音乐通道走FM。按原调制寄存器排列1/3/2/4提取，TL为音色初值，非最终音量。+25h为非零标志，+26h参与音高加法。",
+  "verification": "state-check按同入口同槽同游标比对+1B计数、+1C回跳、+1E出口、+4重启和+6音色。match表示存在兼容状态，不证明时间顺序；different保留差异，not_rom不参与。control_match与voice_match分列。未模拟时钟、中断及无限重启。",
+  "files": {
+    "channels.tsv": {
+      "bytes": 25964,
+      "sha256": "ee039b201b13ed77770773f4eed66532ca6b3b329709ed55d15b5df61d08e0f0"
+    },
+    "differences.tsv": {
+      "bytes": 6322,
+      "sha256": "48a99422be41a4d90c8ab572ccf2e8d4255553e39a842a737341cc493bb99f7a"
+    },
+    "fm-operators.tsv": {
+      "bytes": 24858,
+      "sha256": "0351d7777ef3c65de65c7a9f5a30b463a895133bccb0e3630dab8fb7aa4f89f5"
+    },
+    "loop-events.tsv": {
+      "bytes": 49728,
+      "sha256": "da792aae8b2a461bb5e45274c366623bda8ed5831b2704f15a79d59ca4e68486"
+    },
+    "psg-fields.tsv": {
+      "bytes": 1292,
+      "sha256": "12fdd012895b87c183f23afad0bb008f42544593755da561881b849b41dfd4d7"
+    },
+    "state-check.tsv": {
+      "bytes": 170109,
+      "sha256": "c6e95dcb599f9de1c5ae9ca0a809d47b5361d5053c65442e0013a139f78b17a7"
+    },
+    "voice-fields.tsv": {
+      "bytes": 3582,
+      "sha256": "0f3dbd913cf074a22ceebb7cbbb550865b549f9c02538fb35fbcf649d237f80c"
+    },
+    "voice-use.tsv": {
+      "bytes": 42189,
+      "sha256": "5ccbbc263e6fad09106c4cc2c2d25e5317449c80c857ef4d8d2ac192f3b6447b"
+    }
+  },
+  "exceptions": "7次无D0的Dn均在26–47号的槽4，按驱动跳过，不推断意图。58条联合差异见differences.tsv，55条位于0–2采样帧。PSG表保留前6字节，word03与byte05仅在extended=1时由该分支读取。"
+}

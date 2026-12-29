@@ -1,0 +1,65 @@
+{
+  "source": "51目录20个FB、5个F3和3个E5。人物数据来自01目录li-reloaded.ram，主角127、舰队80及+1B=3为受控输入。172、173超出165名基础表，姓名留空。",
+  "join": "FB测试0前两槽占用、1仅末槽空、2全满、3已存在此人。FF08B8起30槽首个FF写入，不去重。成功置人物+1C=6、+1A/+1B复制主角、+14至17清零。全满时不写入。",
+  "leave": "F3均为人物128。case0身份6，1身份2且有船，2身份2无匹配船，3身份2有船但不在队列。首个同编号队列项置FF，人物+1A/+1B写FE，+1C清零，原身份2匹配船时调用DEB90后又写为6。",
+  "withdraw": "E5入口148B54，跳过主角船。字节C22C0008为AND.B +8(A4),D1；7030写的是D0。实验从148550入口D1=3F，槽0主角，槽1、2用表中值，槽3=10h，其余0，320组结果与逐槽累计AND后等于10h一致。removed按动态定义+4变FF判定。",
+  "limits": "PicoDrive临时ROM，跳过EE548、F0B90、F0C6C、EE582及EB6E8、F18C0、ECE10、F190C、EBA58、F0F80、EB7DC外围调用，未验证其寄存器影响、水手后处理或持久化。E5仅说明该受控条件，不外推完整自然撤船行为。",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "join.bin": [
+      "0x14793a",
+      "0x1479ba"
+    ],
+    "leave.bin": [
+      "0x148748",
+      "0x1487d6"
+    ],
+    "withdraw.bin": [
+      "0x148b54",
+      "0x148b9e"
+    ],
+    "remove-ship.bin": [
+      "0xdeb90",
+      "0xdec7e"
+    ]
+  },
+  "files": {
+    "context.tsv": {
+      "bytes": 2773,
+      "sha256": "b10a9e408405874f68978212e94da95f439a221dc993c59b8d74e2cf4fe05040"
+    },
+    "e5-native.tsv": {
+      "bytes": 2714,
+      "sha256": "17b8a5e87fb535c3fd1e107c0eb69afe52dfa786eab63c9ad79cd758809393ff"
+    },
+    "join.bin": {
+      "bytes": 128,
+      "sha256": "9e68542f0c88bb378fe2cb0412e07f6945ffd47962f982f997b826d7da0f3649"
+    },
+    "leave.bin": {
+      "bytes": 142,
+      "sha256": "c7cf7912dd4d6d483bf939c327d9bcc4833c800d3e3f999a454e2b1d552bb0c3"
+    },
+    "references.tsv": {
+      "bytes": 1222,
+      "sha256": "e72c91db68ea6bd26865563f4114171af57a52d5f2342bdf033bb5922408d6ba"
+    },
+    "removal-native.tsv": {
+      "bytes": 6135,
+      "sha256": "65e0096f3f43cf84431c8146b888ed7d6d55eeae834e22bd156e4d588659ee42"
+    },
+    "remove-ship.bin": {
+      "bytes": 238,
+      "sha256": "2fc36c8a755e03e567e8c665b7a2e433d3c7f02c91519a7725a54168fdb1eef0"
+    },
+    "roster-native.tsv": {
+      "bytes": 27338,
+      "sha256": "59edf587c8bab1558659931fcc1a51bc24ed20ef2e7eeedcae1ce13f95c71ac4"
+    },
+    "withdraw.bin": {
+      "bytes": 74,
+      "sha256": "222197215753f9f2a632afe97bef2ec4e1c46940fc1fa390d19ae64edf84a9ce"
+    }
+  }
+}

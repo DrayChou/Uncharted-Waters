@@ -1,0 +1,10 @@
+﻿step	rom	action
+0	0xF7C2A	test bit7 FF6B2F
+1	0xF7C2E–0xF7C62	if bit7 set: message 0x6CA through handler, no replacement; else message 0x6C8
+2	0xF7C76–0xF7CA2	scan FF08B8 for IDs 0xAE/0xAF, copy matches to FFD2A0, count D2
+3	0xF7CA4–0xF7CBA	prompt count with type 0xCC; -1 cancels/loops
+4	0xF7CC4–0xF7CE2	resolve selected ID by DE80C; message 0x6C9; confirm via DFD76; decline loops
+5	0xF7CE4–0xF7CEA	call EE548 on selected record
+6	0xF7CEC–0xF7D02	save old portrait word &8 and location FF0017 at FF6B2A/FF6B2C
+7	0xF7D04–0xF7D18	copy selected fields to current hero record FF8AE0; preserve +4..7,+17,+26..29
+8	0xF7D1E–0xF7D6C	call EE582,EEB74,EEB8E,1328B8,F4CA6, clear FF07EC, F197C,F682C, EAE9C(3908), set bit7 FF6B2F

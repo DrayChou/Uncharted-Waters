@@ -1,0 +1,46 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "baseline": "archive-v1.0 / b60313c0bf12739d9a543fa78ef66ba59f1f3b64",
+  "source": "37目录driver-z80.bin、38目录channels.tsv、44目录samples.tsv及原ROM。Z80 0D52按操作码分派，0D02起20个小端处理地址。00–5F三字节，60–BF单字节，C0–FF按表处理。",
+  "scope": "按通道逐指令线性解析到首个FF，不把参数中的FF当终点。D0–DF及FD循环控制不展开；FE记录重启位置，FF可停止或重启。channels.bin按通道重排，重叠区照录；非独立曲目或播放时长。49号槽3在Z80窗口末截断，槽4指向低地址；零地址不读取，51号不猜测。",
+  "voices": "F4按Z80 0B6A读取小端相对偏移，目标为指令起点加有符号偏移。按处理函数访问的0至38字节保留39字节音色窗口；按源地址去重，未把填充当音色。",
+  "checks": "逐槽对照44目录中有ROM映射的游标样本与指令起点；非ROM游标单独记录。不是完整音频或所有跳转实测。",
+  "files": {
+    "channels.bin": {
+      "bytes": 60616,
+      "sha256": "5055fe94346c234e96d6916534d93523182f61b5ab9abba061b1e0140914b65e"
+    },
+    "channels.tsv": {
+      "bytes": 28920,
+      "sha256": "89256c249a11e90b4dd176405fd463b896dba12e0a55891cb3d5bb4d93d63f84"
+    },
+    "cursor-check.tsv": {
+      "bytes": 102391,
+      "sha256": "c7e5c0792ee684092726ed2c4280fd4cc965cbbee3877a02e3e3cfb8c9f23c67"
+    },
+    "dispatch.le16": {
+      "bytes": 40,
+      "sha256": "06c4b74878e509424e3bc89f40405f728b0c2c91cf11907080d4dfcad448185d"
+    },
+    "events.tsv": {
+      "bytes": 1157228,
+      "sha256": "38d3f90b45bbf0383733e0f45d8a7f44c3ccdc2c8d383a33974b03bf83475309"
+    },
+    "opcodes.tsv": {
+      "bytes": 6036,
+      "sha256": "a3fa0b33f363efca3d3f7be6cfe661e1a55b13f1023886db7c4566be4f285dcd"
+    },
+    "overlaps.tsv": {
+      "bytes": 532,
+      "sha256": "bbb4623b6e20d55fdb09e586298ac6c0c76355a09116b12038077833508d2060"
+    },
+    "voices.bin": {
+      "bytes": 5070,
+      "sha256": "81feb4ea01771a3d3aee5d74e6661f06d078815896212106de122cbec19d7f44"
+    },
+    "voices.tsv": {
+      "bytes": 11454,
+      "sha256": "005623815e352f239737960a6a35adc0e622b7bb3e89967a81cd556970c42e47"
+    }
+  }
+}

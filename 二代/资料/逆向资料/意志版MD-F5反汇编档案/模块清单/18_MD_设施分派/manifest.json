@@ -1,0 +1,103 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw": {
+    "handlers.bin": [
+      "0x15fefe",
+      48
+    ],
+    "gates.bin": [
+      "0x1150da",
+      24
+    ],
+    "tavern.bin": [
+      "0x1a7f7e",
+      245
+    ],
+    "tavern-names.bin": [
+      "0x1b2c90",
+      144
+    ],
+    "tavern-lookup.bin": [
+      "0xbab82",
+      35
+    ],
+    "residents.bin": [
+      "0x1a8088",
+      126
+    ],
+    "resident-names.bin": [
+      "0x1b2c3c",
+      84
+    ],
+    "resident-handlers.bin": [
+      "0x16012a",
+      28
+    ],
+    "facility-music-candidates.bin": [
+      "0xbad4a",
+      12
+    ]
+  },
+  "scope": "slot 是 0x115B12 的入口编号；label 是依据分派程序、菜单和对话归纳的功能，不是逐字建筑名称。0x15FEFE 是内部互动分派表；槽5、7另有 0x11A5F6 特殊处理，房产0x17不属于12槽。",
+  "time": "time-gates.u8 偏移=(port_id*12+slot)*48+tick。FF A95B 时刻0..47，1=通过时间判断。隔离执行0x1150C4到0x115144，145×12×48全量对照。通过此项不等于设施存在或剧情允许进入，先检查present。",
+  "tavern": "基础记录地址按 0x1A7F7E+7*i，存档样本按 0xFF053A+7*i；首6字节一致，第7字节保留两份。35个姓名及另一个回退名小倩(0x1B2D1C)。0xBAB82查找值与0x130976按行加97的索引独立保存，不能混用。成就0xF9CC4只遍历前34行，不据此删行。",
+  "residents": "0xFF0640+6*i 是程序基指针，实际字段+4至+9。0xFF类型不强行对应港口。数据取自01_MD_PicoDrive/li-reloaded.ram。",
+  "files": {
+    "dispatch.tsv": {
+      "bytes": 1244,
+      "sha256": "adde909a7992613eb6b6aced1b7e875d265989b55cc387244bd6dd71000f5279"
+    },
+    "facility-access.tsv": {
+      "bytes": 624920,
+      "sha256": "52b04f0a9c7a0a5ec3b12a0d77d7fe1f56ab509b6e0b64d3a02e48b2d6dc18f0"
+    },
+    "facility-music-candidates.bin": {
+      "bytes": 12,
+      "sha256": "1a8174307818e913ca8703675cb52df4cbab1a7a2ca0850a4356b3aaefbd3732"
+    },
+    "gates.bin": {
+      "bytes": 24,
+      "sha256": "6dc361cda13ff8edcb377b4ad57351f272c3ab061f26d18f6e939531bbeb380e"
+    },
+    "handlers.bin": {
+      "bytes": 48,
+      "sha256": "e1aab30ed1552a7fcbc347570766d6a45ae1569adb0076a301cbd89978ca8b3e"
+    },
+    "resident-handlers.bin": {
+      "bytes": 28,
+      "sha256": "7004d4facfed6f90141ec2b7c50a64e3631f4ab875a8c0fa4a224a8fd8a4e5e7"
+    },
+    "resident-names.bin": {
+      "bytes": 84,
+      "sha256": "a62d6873d610add839ec68cc6407c8168b19befdba4f26cce9a859abb7b2ccff"
+    },
+    "residents.bin": {
+      "bytes": 126,
+      "sha256": "a88b161e466666c419d6a09d6fbe948a2f7d4642a957c75b8b090852ed5f6132"
+    },
+    "residents.tsv": {
+      "bytes": 1766,
+      "sha256": "146e28363b35430c8adcfd0a6b9866903bbd686ea7673e986176dfb402dfd9e2"
+    },
+    "tavern-lookup.bin": {
+      "bytes": 35,
+      "sha256": "5086faa1c7e9dd0b27a2594f7022b323b8619b4238c4ae46eeb54285e3987abc"
+    },
+    "tavern-names.bin": {
+      "bytes": 144,
+      "sha256": "0ee06ce8a3116a8dea6379a468ad00285c3bdaa09181d1ad651b96a6685bb60b"
+    },
+    "tavern.bin": {
+      "bytes": 245,
+      "sha256": "c09c36fc636c83ec8f1ced30b709fc327f166e9e05828ddee5184797823bb97e"
+    },
+    "tavern.tsv": {
+      "bytes": 3468,
+      "sha256": "bccba85675c633aea168de06d9ffb8d71b0a7502c7e38e442c9e3665d9355754"
+    },
+    "time-gates.u8": {
+      "bytes": 83520,
+      "sha256": "0cbddcdb89c249bbbb125349fef3d43abb88f38191eb45518761810c84ccdd56"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+﻿role	group	rom	lower	upper	count0	count1	count2
+attack	0	0xbc006	3	6	3	4	3
+attack	1	0xbc00a	6	7	6	2	2
+attack	2	0xbc00e	2	7	2	6	2
+attack	3	0xbc012	2	3	2	2	6
+defense	0	0xbc016	2	3	2	2	6
+defense	1	0xbc01a	2	7	2	6	2
+defense	2	0xbc01e	2	7	2	6	2
+defense	3	0xbc022	6	7	6	2	2

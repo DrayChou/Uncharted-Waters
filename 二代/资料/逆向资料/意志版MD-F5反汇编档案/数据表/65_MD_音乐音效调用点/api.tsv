@@ -1,0 +1,7 @@
+﻿address	role	notes
+0xDF1B2	music_request	reads one long stack arg; ids 21..23 use loop arg 0 instead of 30; id 22 calls DF0DE afterwards
+0xDF1F2	music_request_special	pushes loop arg 60 and forwards id to DF128; one immediate site id 18
+0xDF128	music_engine_entry	checks active state FFA53E, compares current music FF8E60, id <= 0x33; uses table at 0x200 and VDP/audio update
+0xDF220	sound_effect_request	accepts id < 11; reads 3-byte channel selectors at 0x266 and channel pointers
+0xF9DF6	sound_effect_wrapper	takes one arg, truncates to byte, pushes to DF220
+0xEAE9C	special_sound_call	single direct call from F7D5E with D0=0x3908; not analyzed

@@ -1,0 +1,45 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "MD=01–73各模块; DOS=05_DOS繁中/既有提取/tables; 外传=08_外传_交叉参考/tables; SFC=04_SFC_对照/*.txt；复用已有cross_validation/报告JSON。",
+  "scope": "跨版本资料对照目录：各版本数据族数量/结构清单(versions-inventory)、字段/记录布局对照(schema-compare)、精确同名统计(name-overlap-exact)、已有互证报告汇总(existing-cross-checks)、SFC文本文件清单。",
+  "counts": {
+    "inventory_rows": 28,
+    "schema_rows": 7,
+    "overlap_rows": 6,
+    "existing_cross_checks": 28,
+    "sfc_text_files": 6
+  },
+  "methods": {
+    "port_overlap": "集合精确同名(区分繁简)统计，未做繁简转换或译名归一；示例见name-overlap-exact.tsv。",
+    "name_overlap": "严格字符串相等，因此为实际同名的下限。"
+  },
+  "limits": [
+    "仅做目录/结构/数量与精确同名对照，未做逐字段数值映射或等价性证明；不同版本提取范围不同(如DOS船只仅25条已提取、外传船名表72条)。",
+    "繁简与译名差异未归一(未安装OpenCC等工具)，港口/物品/发现物同名数只作下限参考。",
+    "跨版本原提取文件(MD为v1.9F5修正2；DOS/外传为既有提取表)字段语义可能不同，如DOS价格/100单位、外传/ DOS GBK名与MD编码不同。",
+    "existing-cross-checks.tsv直接引用05/08原有JSON的报告字段与结论，未重新核对原始镜像/源数据。",
+    "SFC仅6个文本提取/译文文本，无结构化表可做字段级对照。"
+  ],
+  "files": {
+    "versions-inventory.tsv": {
+      "bytes": 4066,
+      "sha256": "2f465016f3c528b958337912c178fe46138db011dd3fc2d19577779bd8936cd1"
+    },
+    "schema-compare.tsv": {
+      "bytes": 2564,
+      "sha256": "1da0744e8e8ff124142faa7532d955aa8426ec96639fd862ab7b23542b001305"
+    },
+    "name-overlap-exact.tsv": {
+      "bytes": 1028,
+      "sha256": "d15f3a799504733e2ccef63e6b633bec5a9ed6e9c4ff386008957135f42448b4"
+    },
+    "existing-cross-checks.tsv": {
+      "bytes": 10085,
+      "sha256": "d7d766c318daa2d59bd71fe7b4377f3270271c61a58b58d8f434bf9a6e4757b0"
+    },
+    "sfc-text-files.tsv": {
+      "bytes": 515,
+      "sha256": "2141fa36d3d923a48fdbd886c539ef98c56e5d9637ac7d71a7fb75bb7b40874f"
+    }
+  }
+}

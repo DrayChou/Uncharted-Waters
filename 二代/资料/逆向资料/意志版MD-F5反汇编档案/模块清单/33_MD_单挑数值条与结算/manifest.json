@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "entry": "0x10F2BC入口设100；海战0x10F5A8在0或200时设100，0x10F638按D2选取比较对象，与FF8CC0不同也设100。不是每次入场都必然重置。FF741C为写入时同步的字节。",
+  "transition": "0x10EFF0的判定结果传给0x10E728。隔离执行0x10ECF0起计算，D6输入0–200，D7输入0–99，FF8B68=0增加、1减少，钳制0–200。跳过持久化、显示与等待，截取0x10D53E返回，终点判断直接输入目标值。40200组与独立计算一致，包含0和200起点的边界实验。非自然对局。",
+  "interpolation": "结果为0时不插值；否则N=min(16,4*(结果//8+1))。interpolation_hex为N+1个字节，floor((起点×(N-i)+终点×i)/N)，不是视频帧数。",
+  "bar": "0x10CE88–0x10CEE6，FFA92E=0时D4=值，D5=200-值，非0交换。25个大端图块字，C255–C25D。402次核对。",
+  "loop": "0x10EF54按回合低位切换；0x10F010检查端点。常规计数到20退出，FF0812 bit6置位或FF8E49=FB则绕过该计数限制。非端点退出不等于端点结算。",
+  "settlement": "隔离执行0x10F6DC–0x10F71E，status_after初值170，ship_word_after初值123，仅验证该段输入的作用。D2=0端点0/200写6/7；非0写7/6，但200且对象+15h高两位为40h时清关联船首字而不写状态。0x10F352先于该段执行，0x10F470可能因FF0813 bit4重置100。crew-native仅执行0x10F3D4–0x10F3E0，目标记录首字减min(50,原值)，不推定每场都扣50。",
+  "crosslink": "from-32.tsv按32目录native.tsv零基序号，从100起查本轮表，非重新运行完整战斗。",
+  "files": {
+    "bar-native.tsv": {
+      "bytes": 46004,
+      "sha256": "3e5627cef528a4abbdee6afc5944a521f717324134828534a8ab1181ce36f3b0"
+    },
+    "crew-native.tsv": {
+      "bytes": 85,
+      "sha256": "98a20774fd7121fccbaa91108478b753de8a61d8cbb8ddaaea65a38bf957cf88"
+    },
+    "from-32.tsv": {
+      "bytes": 20395,
+      "sha256": "5d139c9e60568dd6c171e4001de758fee8b2225e19599d5ee160fbd94eab5e2f"
+    },
+    "settle-native.tsv": {
+      "bytes": 1005,
+      "sha256": "99101425adfb37b168333197ee583e3a96e43d2768a3baac2acfef5c543d18cb"
+    },
+    "transition-native.tsv": {
+      "bytes": 1954016,
+      "sha256": "6e86013ca2e39d1dffd513f31e1e686243882267be62a87f56949f8aee3e5d49"
+    }
+  }
+}

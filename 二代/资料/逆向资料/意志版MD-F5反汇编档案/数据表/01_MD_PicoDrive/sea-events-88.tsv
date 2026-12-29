@@ -1,0 +1,89 @@
+map	index	rom	cell	x	y	type	event	script	nearest_record	dx	dy	material
+large	0	0xbe60e	245	1560	42	4	磷火	0xbea2e	迪克孫	228	-78	
+large	1	0xbe616	1217	3294	162	4	磷火	0xbea2e	科珀曼	110	-82	
+large	2	0xbe61e	1361	2442	190	8	鯨魚群	0xbeebc	科爾夫	83	-180	巨鯨油脂
+large	3	0xbe626	1424	3942	184	1	巨型烏賊	0xbece8	法爾維爾	-258	-196	巨型墨囊
+large	4	0xbe62e	2090	2654	284	1	巨型烏賊	0xbece8	諾姆	-30	-30	巨型墨囊
+large	5	0xbe636	2180	482	296	9	幽靈船	0xbeae8	奧斯陸	-5	-86	
+large	6	0xbe63e	2545	600	356	0	海妖	0xbeb92	斯德哥爾摩	12	-36	鮫人之淚
+large	7	0xbe646	3085	606	416	7	飛龍	0xbef1e	斯德哥爾摩	18	24	海龍之膽
+large	8	0xbe64e	3173	2716	410	8	鯨魚群	0xbee5c	諾姆	32	96	巨鯨油脂
+large	9	0xbe656	3431	274	456	7	飛龍	0xbef4a	都柏林	-20	-38	海龍之膽
+large	10	0xbe65e	3968	198	534	4	磷火	0xbea2e	都柏林	-96	40	
+large	11	0xbe666	4842	3910	632	0	海妖	0xbeb14	聖約翰	96	-112	鮫人之淚
+large	12	0xbe66e	4887	648	650	0	海妖	0xbebd2	薩洛尼卡	16	-36	鮫人之淚
+large	13	0xbe676	4948	2128	648	2	濃霧	0xbed80	北海道	80	-22	
+large	14	0xbe67e	5475	1816	728	7	飛龍	0xbef1e	漢城	-57	-9	海龍之膽
+large	15	0xbe686	6559	1900	880	3	魔鬼魚	0xbedae	首裏	3	-14	
+large	16	0xbe68e	6886	1126	926	5	火鳥	0xbec42	第烏	-26	8	
+large	17	0xbe696	7259	1428	968	6	龍卷風	0xbed26	加爾各答	26	6	
+large	18	0xbe69e	7336	3268	968	0	海妖	0xbeb54	聖[A5]芭芭拉	40	70	鮫人之淚
+large	19	0xbe6a6	7353	3676	962	6	龍卷風	0xbed62	哈瓦那	44	-42	
+large	20	0xbe6ae	7496	2790	984	4	磷火	0xbea2e	歐胡	-12	-12	
+large	21	0xbe6b6	7595	850	1026	5	火鳥	0xbecb8	馬沙華	-2	-30	
+large	22	0xbe6be	7707	3542	1026	6	龍卷風	0xbed08	韋拉克魯斯	70	-38	
+large	23	0xbe6c6	7791	1228	1052	1	巨型烏賊	0xbece8	果阿	-16	-20	巨型墨囊
+large	24	0xbe6ce	7934	346	1056	5	火鳥	0xbec70	廷巴克圖	38	-6	
+large	25	0xbe6d6	8006	2084	1074	6	龍卷風	0xbed44	關島	8	-2	
+large	26	0xbe6de	8078	3810	1076	9	幽靈船	0xbea62	聖多明哥	22	-6	
+large	27	0xbe6e6	8142	1024	1090	7	飛龍	0xbef4a	亞丁	108	8	海龍之膽
+large	28	0xbe6ee	8500	976	1136	4	磷火	0xbea2e	亞丁	60	54	
+large	29	0xbe6f6	8973	3688	1194	3	魔鬼魚	0xbedd4	卡塔赫納	-16	10	
+large	30	0xbe6fe	9014	352	1202	3	魔鬼魚	0xbedfc	聖約魯吉	28	8	
+large	31	0xbe706	9305	3004	1240	9	幽靈船	0xbeac2	塔希提島	176	-224	
+large	32	0xbe70e	9442	1986	1254	1	巨型烏賊	0xbece8	德那第	118	10	巨型墨囊
+large	33	0xbe716	9613	1762	1294	2	濃霧	0xbed80	婆羅乃	28	106	
+large	34	0xbe71e	10422	3906	1368	5	火鳥	0xbec10	卡宴	-88	84	
+large	35	0xbe726	11016	872	1476	2	濃霧	0xbed80	莫桑比克	30	8	
+large	36	0xbe72e	11493	3686	1518	2	濃霧	0xbed80	莫延多	-54	-38	
+large	37	0xbe736	11739	954	1578	8	鯨魚群	0xbeeea	塔馬塔夫	8	62	巨鯨油脂
+large	38	0xbe73e	12081	520	1618	4	磷火	0xbea2e	開普敦	-49	-103	
+large	39	0xbe746	12150	2176	1616	3	魔鬼魚	0xbed8e	季隆	119	-155	
+large	40	0xbe74e	13422	2470	1782	8	鯨魚群	0xbee30	惠靈頓	46	-40	巨鯨油脂
+large	41	0xbe756	13728	1170	1838	8	鯨魚群	0xbee90	凱爾蓋朗群島	0	-49	巨鯨油脂
+large	42	0xbe75e	15278	3794	2022	4	磷火	0xbea2e	火地島	34	-72	
+large	43	0xbe766	15985	3488	2120	9	幽靈船	0xbea98	火地島	-272	26	
+small	0	0xbe76e	32	780	21	4	磷火	0xbea2e	迪克孫	114	-39	
+small	1	0xbe776	320	1221	95	8	鯨魚群	0xbeebc	科爾夫	61	-105	巨鯨油脂
+small	2	0xbe77e	338	1647	81	4	磷火	0xbea2e	科珀曼	55	-41	
+small	3	0xbe786	352	1971	92	1	巨型烏賊	0xbece8	法爾維爾	-129	-98	巨型墨囊
+small	4	0xbe78e	505	1327	142	1	巨型烏賊	0xbece8	諾姆	-15	-14	巨型墨囊
+small	5	0xbe796	550	241	148	9	幽靈船	0xbeae8	奧斯陸	-1	-42	
+small	6	0xbe79e	642	300	178	0	海妖	0xbeb92	斯德哥爾摩	6	-18	鮫人之淚
+small	7	0xbe7a6	732	303	208	7	飛龍	0xbef1e	斯德哥爾摩	9	12	海龍之膽
+small	8	0xbe7ae	776	1358	205	8	鯨魚群	0xbee5c	諾姆	16	49	巨鯨油脂
+small	9	0xbe7b6	815	137	228	7	飛龍	0xbef4a	都柏林	-9	-19	海龍之膽
+small	10	0xbe7be	994	99	267	4	磷火	0xbea2e	都柏林	-47	20	
+small	11	0xbe7c6	1183	324	325	0	海妖	0xbebd2	薩洛尼卡	8	-19	鮫人之淚
+small	12	0xbe7ce	1214	1064	324	2	濃霧	0xbed80	北海道	44	-10	
+small	13	0xbe7d6	1251	1955	316	0	海妖	0xbeb14	聖約翰	49	-56	鮫人之淚
+small	14	0xbe7de	1387	908	364	7	飛龍	0xbef1e	漢城	-28	-4	海龍之膽
+small	15	0xbe7e6	1659	950	440	3	魔鬼魚	0xbedae	首裏	2	-6	
+small	16	0xbe7ee	1733	563	463	5	火鳥	0xbec42	第烏	-13	5	
+small	17	0xbe7f6	1829	714	484	6	龍卷風	0xbed26	加爾各答	14	4	
+small	18	0xbe7fe	1858	1395	492	4	磷火	0xbea2e	歐胡	-5	-6	
+small	19	0xbe806	1868	1634	484	0	海妖	0xbeb54	聖[A5]芭芭拉	20	36	鮫人之淚
+small	20	0xbe80e	1876	1838	481	6	龍卷風	0xbed62	哈瓦那	22	-21	
+small	21	0xbe816	1907	425	513	5	火鳥	0xbecb8	馬沙華	-1	-15	
+small	22	0xbe81e	1915	614	526	1	巨型烏賊	0xbece8	果阿	-8	-10	巨型墨囊
+small	23	0xbe826	1963	1771	513	6	龍卷風	0xbed08	韋拉克魯斯	35	-19	
+small	24	0xbe82e	1987	173	528	5	火鳥	0xbec70	廷巴克圖	19	-2	
+small	25	0xbe836	2001	512	545	7	飛龍	0xbef4a	亞丁	54	5	海龍之膽
+small	26	0xbe83e	2023	1042	537	6	龍卷風	0xbed44	關島	4	-1	
+small	27	0xbe846	2059	1905	538	9	幽靈船	0xbea62	聖多明哥	11	-2	
+small	28	0xbe84e	2090	488	568	4	磷火	0xbea2e	亞丁	30	28	
+small	29	0xbe856	2236	1844	597	3	魔鬼魚	0xbedd4	卡塔赫納	-8	5	
+small	30	0xbe85e	2257	176	601	3	魔鬼魚	0xbedfc	聖約魯吉	14	5	
+small	31	0xbe866	2312	1502	620	9	幽靈船	0xbeac2	塔希提島	88	-112	
+small	32	0xbe86e	2376	881	647	2	濃霧	0xbed80	安波那	-53	-5	
+small	33	0xbe876	2381	993	627	1	巨型烏賊	0xbece8	德那第	59	5	巨型墨囊
+small	34	0xbe87e	2601	1953	684	5	火鳥	0xbec10	卡宴	-43	42	
+small	35	0xbe886	2718	436	738	2	濃霧	0xbed80	莫桑比克	16	4	
+small	36	0xbe88e	2866	1843	759	2	濃霧	0xbed80	莫延多	-27	-19	
+small	37	0xbe896	2899	477	789	8	鯨魚群	0xbeeea	塔馬塔夫	5	31	巨鯨油脂
+small	38	0xbe89e	2980	260	809	4	磷火	0xbea2e	開普敦	-26	-51	
+small	39	0xbe8a6	3015	1088	808	3	魔鬼魚	0xbed8e	季隆	60	-76	
+small	40	0xbe8ae	3381	1235	891	8	鯨魚群	0xbee30	惠靈頓	25	-9	巨鯨油脂
+small	41	0xbe8b6	3444	585	919	8	鯨魚群	0xbee90	凱爾蓋朗群島	0	-24	巨鯨油脂
+small	42	0xbe8be	3859	1897	1011	4	磷火	0xbea2e	火地島	18	-36	
+small	43	0xbe8c6	4032	1744	1060	9	幽靈船	0xbea98	火地島	-135	13	

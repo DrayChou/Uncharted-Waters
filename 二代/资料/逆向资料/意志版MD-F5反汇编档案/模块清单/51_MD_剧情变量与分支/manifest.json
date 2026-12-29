@@ -1,0 +1,95 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "interpreter.bin": [
+      "0x147d46",
+      "0x148c68"
+    ],
+    "address-resolver.bin": [
+      "0x146ba6",
+      "0x146e38"
+    ],
+    "d9-table.be32": [
+      "0x16017e",
+      "0x1601a6"
+    ]
+  },
+  "native": "PicoDrive临时副本：以FF8EB0为指令，分别调用147E2C、14822E、148382，仅将1467D2错误提示换成记录标志。192×4组，PC初值32，变量表FF2000，标志FF3000，脚本FF4000，目标1234h。query测5号地点94，低位2的赋值、非法编码按错误分支标记。除零触发提示，记录返回后结果；非自然执行。",
+  "operands": "00–3F按位5:4目的、3:2来源、1:0操作。query按第二参数分派，通常写变量本身，0号另处理。40–7F操作由0x23掩码决定；间接取字节，移位量低3位。80–BF条件成立顺序继续，不成立跳到块基址+大端偏移；普通间接比较取字，AC和AD分别要求位0和1。实际剧情标志编号均小于128。",
+  "structure": "43目录337块，每块开头4字节条目，前2字节维持原值，后2字节块内偏移，FFFFFFFF结束。按解释器读取长度线性划分，非自然路径轨迹。F4取1参数而逻辑PC只加1；F2终止当前分支，F0/F1置换块/节标记。lengths.tsv为物理长度，未用编码不作自然执行保证。",
+  "checks": "1499条入口区间全量无间隙；4813条条件和FE目标均在本块指令起点。text-links为实际指令边界中的C8/C9/FA，逐组编号全覆盖；excluded保留旧字节搜索误命中。D9末参数FF时从16017E取指针，其余handler为对应分支。域标签按代码引用归纳，未验证每次实际索引或写入。",
+  "files": {
+    "address-dispatch.tsv": {
+      "bytes": 758,
+      "sha256": "3ac9da311e4f07ec4fc9072c32cb2f3c2c6b1579524748836d36cfbc260a0357"
+    },
+    "address-resolver.bin": {
+      "bytes": 658,
+      "sha256": "a965ad4d2ddeaf97294ecd7d667d56c3214bd6565379dd72688bd42a1e29f34c"
+    },
+    "address-uses.tsv": {
+      "bytes": 140884,
+      "sha256": "83bcd8d57869a48c525b35b50b7d35339f2cdc578b7e890049c20795b9b0e332"
+    },
+    "branches.tsv": {
+      "bytes": 239271,
+      "sha256": "d4bd8581de7216f59c54e8d1bb0ca4325b71b0114eab64e48908f329b604c2a4"
+    },
+    "d9-calls.tsv": {
+      "bytes": 156087,
+      "sha256": "27aaae7154fbc824e741dd1b5fb8bf7549fe5f4f0f3a36c8cc37d6d4adb87884"
+    },
+    "d9-table.be32": {
+      "bytes": 40,
+      "sha256": "d4417156adabd691818ee95b5d15deab522a75d8780790a44776c0fec5385b7d"
+    },
+    "entries.tsv": {
+      "bytes": 176190,
+      "sha256": "10645e599ce6a42d3b8f09fcde65cefc34da83d920bca40116e0f18e68b7a950"
+    },
+    "excluded.tsv": {
+      "bytes": 662,
+      "sha256": "dc8774457cbc206a1970e7167e10332371938fa4be9272e019d73cd5137b7920"
+    },
+    "flag-uses.tsv": {
+      "bytes": 73607,
+      "sha256": "da42ac64cfbbeb1843ba05eeed14ff1b5072d6347c42b0444cf4ab2b49c4b0ae"
+    },
+    "instructions.tsv": {
+      "bytes": 2789395,
+      "sha256": "be188013c9394646c50b99d8239ae2b3e7a1267001064ced0b2994f1f021379c"
+    },
+    "interpreter.bin": {
+      "bytes": 3874,
+      "sha256": "aa4bfb98439592bfcd26c22a5949d3d06dd923c7909c1741107e86887a8107ef"
+    },
+    "lengths.tsv": {
+      "bytes": 3540,
+      "sha256": "558b409da26b1de03c9ce2d494fa92578a2539dd29828d27d28aefb7872374a5"
+    },
+    "native.tsv": {
+      "bytes": 23480,
+      "sha256": "49a5c75110ce52aa1578fd546cf277cd65f59b73756c7fb807a8bfa4e7a1b524"
+    },
+    "opcodes.tsv": {
+      "bytes": 7177,
+      "sha256": "b021dc869b30fe903079d8169794ba0cc6bb76862a99f6df51640f3576267f25"
+    },
+    "profiles.tsv": {
+      "bytes": 80,
+      "sha256": "4b5d27ec552b24a8e4ba3b886dc562ccdef45e55c5c9d07160fb3ab57b52e102"
+    },
+    "query-dispatch.tsv": {
+      "bytes": 810,
+      "sha256": "f6e23d54bef529fde46f7590a33fe97bd489e1842168a106e7dcac9ee14a79a6"
+    },
+    "sound-links.tsv": {
+      "bytes": 10491,
+      "sha256": "89c68dfd65ad74bd7f1ad6a57b85aff2f9a58f960f348792053b4396137444f9"
+    },
+    "text-links.tsv": {
+      "bytes": 919488,
+      "sha256": "937287fbc27397b4f54b093a92dfeb7bbd210b811281a53df4d5af7ea315ed43"
+    }
+  }
+}

@@ -1,0 +1,2413 @@
+﻿group	section	block	entry	rom	opcode	destination	domain	index_kind	index	field	source
+0	0	0	0	0x264c86	D0	11	1	variable	0	14	FF07EC
+0	0	0	0	0x264c92	DC	9	2	literal	0	7	FF0015
+0	0	0	0	0x264c9e	D0	11	1	variable	10	0	FF07EC
+0	0	0	0	0x264ce6	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	0	0	0	0x264d2e	D0	10	14	variable	0	1	FF0812
+0	0	0	0	0x264d46	D0	11	1	variable	10	0	FF07EC
+0	0	0	1	0x264dde	D0	9	2	variable	0	7	FF0015
+0	0	0	1	0x264dea	D0	9	3	variable	10	31	FF4F80+32*i 人物
+0	0	0	2	0x264e33	DC	9	0	literal	6	6	FF06CC+36*i
+0	0	0	2	0x264e40	DC	9	2	literal	0	7	FF0015
+0	0	0	2	0x264e48	D0	11	1	variable	0	14	FF07EC
+0	0	0	2	0x264e5e	DC	9	2	literal	0	7	FF0015
+0	0	0	2	0x264e6a	D0	11	1	variable	0	14	FF07EC
+0	0	0	3	0x264f5d	D0	10	5	variable	11	5	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x264f7f	D0	10	5	variable	11	9	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x264f8f	D0	10	5	variable	11	6	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x264f9c	D0	10	5	variable	11	8	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x264fb3	DC	10	2	literal	0	7	FF0015
+0	0	0	3	0x264fbf	D0	10	3	variable	15	8	FF4F80+32*i 人物
+0	0	0	3	0x264fee	D0	10	5	variable	11	0	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x26504d	D0	10	5	variable	11	9	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x26505b	D0	10	3	variable	15	16	FF4F80+32*i 人物
+0	0	0	3	0x26509e	D0	10	5	variable	11	9	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x2650b9	D0	10	5	variable	11	10	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x2650c5	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	3	0x2650eb	D0	10	17	variable	15	0	FF0799/FF6788/1B2D20 物品
+0	0	0	3	0x2650fa	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	3	0x265112	D0	10	17	variable	15	9	FF0799/FF6788/1B2D20 物品
+0	0	0	3	0x265134	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	3	0x265150	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	3	0x265176	DC	10	17	literal	89	9	FF0799/FF6788/1B2D20 物品
+0	0	0	3	0x265184	DC	10	17	literal	89	10	FF0799/FF6788/1B2D20 物品
+0	0	0	3	0x26518c	D0	10	16	variable	12	6	FF65C5/1B4150/1B5BF0
+0	0	0	3	0x2651a7	D0	10	5	variable	11	6	1B2C90/FF0536 酒馆人物
+0	0	0	3	0x2651b7	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	3	0x2651e6	DC	10	2	literal	0	7	FF0015
+0	0	0	3	0x2651f2	D0	10	3	variable	15	8	FF4F80+32*i 人物
+0	0	0	3	0x265252	DC	10	17	literal	79	9	FF0799/FF6788/1B2D20 物品
+0	0	0	3	0x2652b8	D0	10	3	variable	15	18	FF4F80+32*i 人物
+0	0	0	3	0x2652cb	D0	10	3	variable	15	19	FF4F80+32*i 人物
+0	0	0	3	0x2652de	D0	10	3	variable	15	10	FF4F80+32*i 人物
+0	0	0	3	0x26530c	D0	10	3	variable	15	17	FF4F80+32*i 人物
+0	0	0	3	0x26531b	DC	10	0	literal	7	8	FF06CC+36*i
+0	0	0	3	0x265323	D0	10	5	variable	11	6	1B2C90/FF0536 酒馆人物
+0	0	0	4	0x26532e	D0	10	14	variable	0	1	FF0812
+0	0	0	4	0x26534a	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	4	0x265373	DC	9	13	literal	100	35	FF110C/1A8B50 港口
+0	0	0	4	0x265384	D0	9	7	variable	11	8	当前舰队船槽或FF087C
+0	0	0	4	0x265394	D0	9	9	variable	11	27	FF0A20+32*i 船只扩展
+0	0	0	4	0x2653b0	D0	9	7	variable	11	8	当前舰队船槽或FF087C
+0	0	0	4	0x2653d3	DC	9	2	literal	0	7	FF0015
+0	0	0	4	0x2653db	D0	9	3	variable	12	17	FF4F80+32*i 人物
+0	0	0	4	0x2653f8	D0	9	3	variable	12	16	FF4F80+32*i 人物
+0	0	0	4	0x265410	D0	9	3	variable	12	8	FF4F80+32*i 人物
+0	0	0	4	0x26546e	DC	11	13	literal	100	35	FF110C/1A8B50 港口
+0	0	0	4	0x265476	D0	10	14	variable	0	1	FF0812
+0	0	0	4	0x26548c	D0	10	6	variable	0	63	FF083C 物品槽偏移重映射
+0	0	0	4	0x2654ad	DC	11	17	literal	71	9	FF0799/FF6788/1B2D20 物品
+0	0	0	4	0x2654b5	DC	11	17	literal	70	9	FF0799/FF6788/1B2D20 物品
+0	0	0	5	0x2654d5	DC	9	2	literal	0	7	FF0015
+0	0	0	5	0x2654f3	D0	9	3	variable	7	0	FF4F80+32*i 人物
+0	0	0	5	0x26550e	D0	9	3	variable	7	24	FF4F80+32*i 人物
+0	0	0	5	0x26551b	D0	9	3	variable	7	29	FF4F80+32*i 人物
+0	0	0	5	0x265534	D0	9	3	variable	7	24	FF4F80+32*i 人物
+0	0	0	5	0x265540	D0	9	6	variable	0	3	FF083C 物品槽偏移重映射
+0	0	0	5	0x265558	D0	9	3	variable	7	10	FF4F80+32*i 人物
+0	0	0	5	0x26559a	D0	9	3	variable	7	22	FF4F80+32*i 人物
+0	0	0	5	0x2655a3	D0	9	3	variable	7	20	FF4F80+32*i 人物
+0	0	0	5	0x2655b1	D0	9	3	variable	7	8	FF4F80+32*i 人物
+0	0	0	5	0x2655b9	D0	9	3	variable	14	8	FF4F80+32*i 人物
+0	0	0	5	0x2655d6	D0	9	3	variable	7	29	FF4F80+32*i 人物
+0	0	0	5	0x2655e4	D0	9	5	variable	10	0	1B2C90/FF0536 酒馆人物
+0	0	0	5	0x265637	D0	9	14	variable	0	0	FF0812
+0	0	0	6	0x2656a8	DC	9	0	literal	6	6	FF06CC+36*i
+0	0	0	6	0x2656b5	DC	9	2	literal	0	7	FF0015
+0	0	0	6	0x2656bd	D0	11	1	variable	0	14	FF07EC
+0	0	0	6	0x2656c9	DC	9	2	literal	0	7	FF0015
+0	0	0	6	0x2656d5	D0	11	1	variable	10	0	FF07EC
+0	0	0	6	0x26570f	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	0	0	6	0x265739	D0	10	14	variable	0	1	FF0812
+0	0	0	6	0x265751	D0	11	1	variable	10	0	FF07EC
+0	0	0	6	0x265794	D0	12	14	variable	0	1	FF0812
+0	0	0	6	0x2657da	D0	12	16	variable	11	6	FF65C5/1B4150/1B5BF0
+0	0	0	6	0x265830	DC	12	2	literal	0	7	FF0015
+0	0	0	6	0x26583c	D0	12	3	variable	11	31	FF4F80+32*i 人物
+0	0	0	6	0x265853	D0	12	12	variable	41	8	1B44DA/1B5F7A/FF68B8 地点
+0	0	1	0	0x2658a4	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	0	1	0	0x2658a9	D0	46	12	variable	17	4	1B44DA/1B5F7A/FF68B8 地点
+0	0	2	0	0x2658ff	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	0	3	0	0x265952	D0	20	14	variable	0	1	FF0812
+0	0	3	0	0x26597e	D0	45	12	variable	17	4	1B44DA/1B5F7A/FF68B8 地点
+0	0	4	0	0x265adc	D0	20	14	variable	0	1	FF0812
+0	0	5	0	0x265c39	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	1	0	0	0x265c9b	D0	20	14	variable	0	1	FF0812
+0	1	0	0	0x265cb0	D0	11	13	variable	16	33	FF110C/1A8B50 港口
+0	1	0	0	0x265d4b	D0	45	12	variable	17	4	1B44DA/1B5F7A/FF68B8 地点
+0	1	1	0	0x265e00	D0	12	1	variable	11	0	FF07EC
+0	1	1	0	0x265e20	D0	10	14	variable	0	1	FF0812
+0	1	1	0	0x265e6d	DC	10	2	literal	0	7	FF0015
+0	1	1	0	0x265e79	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	1	1	0	0x265e97	D0	10	6	variable	0	3	FF083C 物品槽偏移重映射
+0	1	1	0	0x265ea7	D0	12	3	variable	11	28	FF4F80+32*i 人物
+0	1	1	0	0x265ec0	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	1	1	0	0x265eed	D0	45	12	variable	17	4	1B44DA/1B5F7A/FF68B8 地点
+0	1	1	0	0x265f2a	DC	10	2	literal	0	7	FF0015
+0	1	1	0	0x265f36	D0	12	3	variable	11	8	FF4F80+32*i 人物
+0	1	1	0	0x265f4c	D0	12	1	variable	11	0	FF07EC
+0	1	1	0	0x265f63	D0	10	14	variable	0	1	FF0812
+0	1	1	0	0x265fe4	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	1	1	0	0x266048	D0	12	1	variable	11	0	FF07EC
+0	2	0	0	0x26607a	D0	20	14	variable	0	1	FF0812
+0	2	0	0	0x2660dd	D0	10	13	variable	17	26	FF110C/1A8B50 港口
+0	2	0	0	0x266100	D0	10	13	variable	7	33	FF110C/1A8B50 港口
+0	2	1	0	0x2661f5	DC	10	2	literal	0	7	FF0015
+0	2	1	0	0x266201	D0	12	1	variable	11	0	FF07EC
+0	2	1	0	0x266221	D0	10	14	variable	0	1	FF0812
+0	2	1	0	0x26626e	DC	10	2	literal	0	7	FF0015
+0	2	1	0	0x26627a	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	2	1	0	0x266298	D0	10	6	variable	0	3	FF083C 物品槽偏移重映射
+0	2	1	0	0x2662a8	D0	12	3	variable	11	28	FF4F80+32*i 人物
+0	2	1	0	0x2662c1	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	2	1	0	0x266304	D0	12	1	variable	11	0	FF07EC
+0	2	1	0	0x266337	D0	10	14	variable	0	1	FF0812
+0	2	1	0	0x266382	D0	12	1	variable	11	0	FF07EC
+0	3	0	0	0x2663f4	D0	10	14	variable	0	1	FF0812
+0	3	0	0	0x26641d	DC	10	2	literal	0	7	FF0015
+0	3	0	0	0x266429	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	3	0	0	0x266447	D0	10	6	variable	0	3	FF083C 物品槽偏移重映射
+0	3	0	0	0x266457	D0	12	3	variable	11	28	FF4F80+32*i 人物
+0	3	0	0	0x266470	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	3	0	0	0x266492	DC	10	2	literal	0	7	FF0015
+0	3	0	0	0x26649e	D0	12	1	variable	11	0	FF07EC
+0	3	0	0	0x26650d	D0	12	1	variable	11	0	FF07EC
+0	3	0	0	0x266524	D0	10	14	variable	0	1	FF0812
+0	3	0	0	0x266566	D0	12	1	variable	11	0	FF07EC
+0	3	0	0	0x2665a9	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	3	0	0	0x2665b9	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+0	4	0	0	0x266605	D0	9	3	variable	60	26	FF4F80+32*i 人物
+0	4	0	0	0x266611	D0	9	8	variable	10	43	FF2160+144*i 舰队
+0	4	0	1	0x266644	D0	9	3	variable	60	26	FF4F80+32*i 人物
+0	4	0	2	0x2666c3	D0	10	14	variable	0	1	FF0812
+0	4	0	2	0x266710	DC	10	2	literal	0	7	FF0015
+0	4	0	2	0x26671c	D0	12	3	variable	11	22	FF4F80+32*i 人物
+0	4	0	2	0x26673a	D0	10	6	variable	0	3	FF083C 物品槽偏移重映射
+0	4	0	2	0x26674a	D0	12	3	variable	11	28	FF4F80+32*i 人物
+0	4	0	2	0x266763	D0	12	3	variable	11	22	FF4F80+32*i 人物
+0	4	0	2	0x266785	DC	10	2	literal	0	7	FF0015
+0	4	0	2	0x266791	D0	12	1	variable	0	2	FF07EC
+0	4	0	2	0x2667f2	D0	12	1	variable	0	2	FF07EC
+0	4	0	2	0x266809	D0	10	14	variable	0	1	FF0812
+0	4	0	2	0x266849	D0	12	1	variable	0	2	FF07EC
+0	5	0	0	0x266881	D0	20	14	variable	0	1	FF0812
+0	5	0	0	0x2668da	D0	45	3	variable	17	0	FF4F80+32*i 人物
+0	5	0	0	0x2668df	D0	46	3	variable	17	4	FF4F80+32*i 人物
+0	5	1	0	0x266975	DC	10	2	literal	0	7	FF0015
+0	5	1	0	0x2669d8	D0	12	1	variable	0	2	FF07EC
+0	5	1	0	0x2669f2	D0	12	1	variable	0	4	FF07EC
+0	5	1	0	0x266a12	D0	10	14	variable	0	1	FF0812
+0	5	1	0	0x266a4d	DC	10	2	literal	0	7	FF0015
+0	5	1	0	0x266a59	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	5	1	0	0x266a73	D0	12	3	variable	11	22	FF4F80+32*i 人物
+0	5	1	0	0x266a91	D0	10	6	variable	0	3	FF083C 物品槽偏移重映射
+0	5	1	0	0x266aa1	D0	12	3	variable	11	28	FF4F80+32*i 人物
+0	5	1	0	0x266aba	D0	12	3	variable	11	20	FF4F80+32*i 人物
+0	5	1	0	0x266ad0	D0	12	3	variable	11	22	FF4F80+32*i 人物
+0	5	1	0	0x266af2	D0	10	3	variable	17	27	FF4F80+32*i 人物
+0	5	1	0	0x266b75	D0	12	3	variable	11	8	FF4F80+32*i 人物
+0	5	1	0	0x266b8b	D0	12	1	variable	11	0	FF07EC
+0	5	1	0	0x266b9c	D0	45	3	variable	17	26	FF4F80+32*i 人物
+0	5	1	0	0x266bad	D0	45	3	variable	17	27	FF4F80+32*i 人物
+0	5	1	0	0x266bba	D0	45	3	variable	17	0	FF4F80+32*i 人物
+0	5	1	0	0x266bbf	D0	46	3	variable	17	4	FF4F80+32*i 人物
+0	5	1	0	0x266be9	D0	45	3	variable	17	0	FF4F80+32*i 人物
+0	5	1	0	0x266bee	D0	46	3	variable	17	4	FF4F80+32*i 人物
+0	5	1	0	0x266c20	D0	12	1	variable	0	2	FF07EC
+0	5	1	0	0x266c37	D0	12	1	variable	11	0	FF07EC
+0	5	1	0	0x266c64	D0	12	1	variable	0	2	FF07EC
+0	5	1	0	0x266c7b	D0	12	1	variable	11	0	FF07EC
+0	5	1	0	0x266c92	D0	10	14	variable	0	1	FF0812
+0	6	0	0	0x266cd6	DC	9	2	literal	0	7	FF0015
+0	6	0	0	0x266ce2	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	6	0	0	0x266ce7	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	6	0	0	0x266cef	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	6	1	0	0x266d1a	DC	9	2	literal	0	7	FF0015
+0	6	1	0	0x266d26	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	6	1	0	0x266d2b	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	6	1	0	0x266d33	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	6	1	0	0x266d41	DC	52	2	literal	0	7	FF0015
+0	6	1	0	0x266d4d	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	6	1	0	0x266dc7	D0	10	13	variable	7	33	FF110C/1A8B50 港口
+0	6	1	0	0x266e13	D0	12	1	variable	11	0	FF07EC
+0	6	1	0	0x266e39	D0	13	14	variable	0	1	FF0812
+0	6	1	0	0x266e4d	D0	12	1	variable	0	6	FF07EC
+0	6	1	0	0x266e69	D0	12	1	variable	0	14	FF07EC
+0	6	2	0	0x266eb7	DC	9	2	literal	0	7	FF0015
+0	6	2	0	0x266ec3	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	6	2	0	0x266ec8	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	6	2	0	0x266ed0	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	6	2	0	0x266ede	DC	52	2	literal	0	7	FF0015
+0	6	2	0	0x266eea	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	6	2	0	0x266f57	DC	10	2	literal	0	7	FF0015
+0	6	2	0	0x266f63	D0	12	1	variable	0	14	FF07EC
+0	6	2	0	0x266f97	D0	12	1	variable	11	0	FF07EC
+0	6	2	0	0x266fbd	D0	13	14	variable	0	1	FF0812
+0	6	2	0	0x266fd1	D0	12	1	variable	0	6	FF07EC
+0	6	2	0	0x266fed	D0	12	1	variable	0	14	FF07EC
+0	6	2	1	0x267024	DC	9	2	literal	0	7	FF0015
+0	6	2	1	0x267030	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	6	2	1	0x267038	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	6	2	1	0x267040	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	7	0	0	0x26707e	DC	9	2	literal	0	7	FF0015
+0	7	0	0	0x26708a	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	7	0	0	0x26708f	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	7	0	0	0x267097	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	7	1	0	0x2670c2	DC	9	2	literal	0	7	FF0015
+0	7	1	0	0x2670ce	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	7	1	0	0x2670d3	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	7	1	0	0x2670db	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	7	1	0	0x2670e9	DC	52	2	literal	0	7	FF0015
+0	7	1	0	0x2670f5	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	7	1	0	0x267146	D0	9	0	variable	18	10	FF06CC+36*i
+0	7	1	0	0x2671c0	D0	12	1	variable	11	0	FF07EC
+0	7	1	0	0x2671e6	D0	13	14	variable	0	1	FF0812
+0	7	1	0	0x2671fa	D0	12	1	variable	0	6	FF07EC
+0	7	1	0	0x267216	D0	12	1	variable	0	14	FF07EC
+0	7	2	0	0x267260	D0	9	0	variable	18	10	FF06CC+36*i
+0	7	2	0	0x26726c	DC	9	2	literal	0	7	FF0015
+0	7	2	0	0x267278	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	7	2	0	0x26727d	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	7	2	0	0x267285	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	7	2	0	0x267293	DC	52	2	literal	0	7	FF0015
+0	7	2	0	0x26729f	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	7	2	0	0x2672f8	DC	10	2	literal	0	7	FF0015
+0	7	2	0	0x267304	D0	12	1	variable	0	14	FF07EC
+0	7	2	0	0x267375	D0	12	1	variable	11	0	FF07EC
+0	7	2	0	0x26739b	D0	13	14	variable	0	1	FF0812
+0	7	2	0	0x2673af	D0	12	1	variable	0	6	FF07EC
+0	7	2	0	0x2673cb	D0	12	1	variable	0	14	FF07EC
+0	7	2	0	0x26747f	D0	10	0	variable	18	11	FF06CC+36*i
+0	7	2	0	0x26749d	D0	10	0	variable	9	11	FF06CC+36*i
+0	8	0	0	0x267524	DC	9	2	literal	0	7	FF0015
+0	8	0	0	0x267530	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	8	0	0	0x267535	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	8	0	0	0x26753d	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	8	1	0	0x267568	DC	9	2	literal	0	7	FF0015
+0	8	1	0	0x267574	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	8	1	0	0x267579	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	8	1	0	0x267581	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	8	1	0	0x26758f	DC	52	2	literal	0	7	FF0015
+0	8	1	0	0x26759b	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	8	1	0	0x2675ec	D0	9	0	variable	18	10	FF06CC+36*i
+0	8	1	0	0x267666	D0	12	1	variable	11	0	FF07EC
+0	8	1	0	0x26768c	D0	13	14	variable	0	1	FF0812
+0	8	1	0	0x2676a0	D0	12	1	variable	0	6	FF07EC
+0	8	1	0	0x2676bc	D0	12	1	variable	0	14	FF07EC
+0	8	2	0	0x267706	D0	9	0	variable	18	10	FF06CC+36*i
+0	8	2	0	0x267712	DC	9	2	literal	0	7	FF0015
+0	8	2	0	0x26771e	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	8	2	0	0x267723	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	8	2	0	0x26772b	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	8	2	0	0x267739	DC	52	2	literal	0	7	FF0015
+0	8	2	0	0x267745	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	8	2	0	0x26779e	DC	10	2	literal	0	7	FF0015
+0	8	2	0	0x2677aa	D0	12	1	variable	0	14	FF07EC
+0	8	2	0	0x26781b	D0	12	1	variable	11	0	FF07EC
+0	8	2	0	0x267841	D0	13	14	variable	0	1	FF0812
+0	8	2	0	0x267855	D0	12	1	variable	0	6	FF07EC
+0	8	2	0	0x267871	D0	12	1	variable	0	14	FF07EC
+0	8	2	0	0x267925	D0	10	0	variable	18	11	FF06CC+36*i
+0	8	2	0	0x267943	D0	10	0	variable	9	11	FF06CC+36*i
+0	9	0	0	0x2679ca	DC	9	2	literal	0	7	FF0015
+0	9	0	0	0x2679d6	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	9	0	0	0x2679db	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	9	0	0	0x2679e3	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	9	1	0	0x267a0e	DC	9	2	literal	0	7	FF0015
+0	9	1	0	0x267a1a	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	9	1	0	0x267a1f	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	9	1	0	0x267a27	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	9	1	0	0x267a35	DC	52	2	literal	0	7	FF0015
+0	9	1	0	0x267a41	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	9	1	0	0x267aa9	DC	9	2	literal	0	7	FF0015
+0	9	1	0	0x267ab5	D0	9	3	variable	11	31	FF4F80+32*i 人物
+0	9	1	0	0x267ad0	D0	11	12	variable	9	8	1B44DA/1B5F7A/FF68B8 地点
+0	9	1	0	0x267b2e	D0	12	1	variable	11	0	FF07EC
+0	9	1	0	0x267b54	D0	13	14	variable	0	1	FF0812
+0	9	1	0	0x267b68	D0	12	1	variable	0	6	FF07EC
+0	9	1	0	0x267b84	D0	12	1	variable	0	14	FF07EC
+0	9	2	0	0x267bce	DC	9	2	literal	0	7	FF0015
+0	9	2	0	0x267bda	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	9	2	0	0x267bdf	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	9	2	0	0x267be7	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	9	2	0	0x267bf5	DC	52	2	literal	0	7	FF0015
+0	9	2	0	0x267c01	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	9	2	0	0x267c4e	DC	9	2	literal	0	7	FF0015
+0	9	2	0	0x267c5a	D0	9	3	variable	11	31	FF4F80+32*i 人物
+0	9	2	0	0x267c71	D0	11	12	variable	9	8	1B44DA/1B5F7A/FF68B8 地点
+0	9	2	0	0x267c9c	DC	10	2	literal	0	7	FF0015
+0	9	2	0	0x267ca8	D0	12	1	variable	0	14	FF07EC
+0	9	2	0	0x267cd0	DC	10	2	literal	0	7	FF0015
+0	9	2	0	0x267cdc	D0	12	1	variable	0	14	FF07EC
+0	9	2	0	0x267d0c	D0	12	1	variable	11	0	FF07EC
+0	9	2	0	0x267d32	D0	13	14	variable	0	1	FF0812
+0	9	2	0	0x267d46	D0	12	1	variable	0	6	FF07EC
+0	9	2	0	0x267d62	D0	12	1	variable	0	14	FF07EC
+0	10	0	0	0x267d9b	DC	9	2	literal	0	7	FF0015
+0	10	0	0	0x267da7	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	10	0	0	0x267dac	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	10	0	0	0x267db4	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	10	1	0	0x267ddf	DC	9	2	literal	0	7	FF0015
+0	10	1	0	0x267deb	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	10	1	0	0x267df0	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	10	1	0	0x267df8	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	10	1	0	0x267e06	DC	52	2	literal	0	7	FF0015
+0	10	1	0	0x267e12	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	10	1	0	0x267e95	D0	12	1	variable	11	0	FF07EC
+0	10	1	0	0x267ebb	D0	13	14	variable	0	1	FF0812
+0	10	1	0	0x267ecf	D0	12	1	variable	0	6	FF07EC
+0	10	1	0	0x267eeb	D0	12	1	variable	0	14	FF07EC
+0	10	2	0	0x267f35	DC	9	2	literal	0	7	FF0015
+0	10	2	0	0x267f41	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	10	2	0	0x267f46	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	10	2	0	0x267f4e	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	10	2	0	0x267f5c	DC	52	2	literal	0	7	FF0015
+0	10	2	0	0x267f68	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	10	2	0	0x267fbd	D0	11	16	variable	9	6	FF65C5/1B4150/1B5BF0
+0	10	2	0	0x267fe4	D0	45	18	variable	9	0	FF8F00 发现物临时记录
+0	10	2	0	0x267fef	D0	11	16	variable	9	5	FF65C5/1B4150/1B5BF0
+0	10	2	0	0x268004	DC	10	2	literal	0	7	FF0015
+0	10	2	0	0x268010	D0	12	1	variable	0	14	FF07EC
+0	10	2	0	0x268056	D0	12	1	variable	11	0	FF07EC
+0	10	2	0	0x26807c	D0	13	14	variable	0	1	FF0812
+0	10	2	0	0x268090	D0	12	1	variable	0	6	FF07EC
+0	10	2	0	0x2680ac	D0	12	1	variable	0	14	FF07EC
+0	11	0	0	0x2680e5	DC	9	2	literal	0	7	FF0015
+0	11	0	0	0x2680f1	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	11	0	0	0x2680f6	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	11	0	0	0x2680fe	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	11	1	0	0x268129	DC	9	2	literal	0	7	FF0015
+0	11	1	0	0x268135	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	11	1	0	0x26813a	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	11	1	0	0x268142	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	11	1	0	0x268150	DC	52	2	literal	0	7	FF0015
+0	11	1	0	0x26815c	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	11	1	0	0x2681ad	D0	11	16	variable	9	6	FF65C5/1B4150/1B5BF0
+0	11	1	0	0x2681bc	D0	13	16	variable	9	4	FF65C5/1B4150/1B5BF0
+0	11	1	0	0x2681e0	D0	45	17	variable	18	0	FF0799/FF6788/1B2D20 物品
+0	11	1	0	0x268218	D0	12	1	variable	11	0	FF07EC
+0	11	1	0	0x26823e	D0	13	14	variable	0	1	FF0812
+0	11	1	0	0x268252	D0	12	1	variable	0	6	FF07EC
+0	11	1	0	0x26826e	D0	12	1	variable	0	14	FF07EC
+0	11	2	0	0x2682c0	DC	9	2	literal	0	7	FF0015
+0	11	2	0	0x2682cc	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	11	2	0	0x2682d1	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	11	2	0	0x2682d9	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	11	2	0	0x2682e7	DC	52	2	literal	0	7	FF0015
+0	11	2	0	0x2682f3	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	11	2	0	0x268340	D0	45	17	variable	18	0	FF0799/FF6788/1B2D20 物品
+0	11	2	0	0x268353	D0	11	6	variable	9	63	FF083C 物品槽偏移重映射
+0	11	2	0	0x268387	DC	10	2	literal	0	7	FF0015
+0	11	2	0	0x268393	D0	12	1	variable	0	14	FF07EC
+0	11	2	0	0x2683ae	D0	11	16	variable	9	4	FF65C5/1B4150/1B5BF0
+0	11	2	0	0x2683c5	D0	11	16	variable	9	6	FF65C5/1B4150/1B5BF0
+0	11	2	0	0x2683ec	D0	12	1	variable	11	0	FF07EC
+0	11	2	0	0x268412	D0	13	14	variable	0	1	FF0812
+0	11	2	0	0x268426	D0	12	1	variable	0	6	FF07EC
+0	11	2	0	0x268442	D0	12	1	variable	0	14	FF07EC
+0	12	0	0	0x26847b	DC	9	2	literal	0	7	FF0015
+0	12	0	0	0x268487	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	12	0	0	0x26848c	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	12	0	0	0x268494	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	12	1	0	0x2684c5	DC	9	2	literal	0	7	FF0015
+0	12	1	0	0x2684d1	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	12	1	0	0x2684d6	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	12	1	0	0x2684de	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	12	1	0	0x2684ec	DC	52	2	literal	0	7	FF0015
+0	12	1	0	0x2684f8	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	12	1	0	0x268545	D0	11	0	variable	9	2	FF06CC+36*i
+0	12	1	0	0x268618	D0	12	1	variable	11	0	FF07EC
+0	12	1	0	0x26863e	D0	13	14	variable	0	1	FF0812
+0	12	1	0	0x268652	D0	12	1	variable	0	6	FF07EC
+0	12	1	0	0x26866e	D0	12	1	variable	0	14	FF07EC
+0	12	2	0	0x2686c6	D0	9	3	variable	60	26	FF4F80+32*i 人物
+0	12	2	0	0x2686d2	D0	9	8	variable	10	43	FF2160+144*i 舰队
+0	12	2	1	0x2686f0	D0	9	3	variable	60	26	FF4F80+32*i 人物
+0	12	2	2	0x268716	DC	9	2	literal	0	7	FF0015
+0	12	2	2	0x268722	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	12	2	2	0x268727	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	12	2	2	0x26872f	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	12	2	2	0x26873d	DC	52	2	literal	0	7	FF0015
+0	12	2	2	0x268749	D0	54	3	variable	53	31	FF4F80+32*i 人物
+0	12	2	2	0x268808	D0	12	1	variable	11	0	FF07EC
+0	12	2	2	0x26882e	D0	13	14	variable	0	1	FF0812
+0	12	2	2	0x268842	D0	12	1	variable	0	6	FF07EC
+0	12	2	2	0x26885e	D0	12	1	variable	0	14	FF07EC
+0	12	2	2	0x26888a	DC	10	2	literal	0	7	FF0015
+0	12	2	2	0x268896	D0	12	1	variable	0	14	FF07EC
+0	13	0	0	0x2688c6	DC	9	2	literal	0	7	FF0015
+0	13	0	0	0x2688d2	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	13	0	0	0x2688d7	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	13	0	0	0x2688df	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	13	1	0	0x26890a	DC	9	2	literal	0	7	FF0015
+0	13	1	0	0x268916	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	13	1	0	0x26891b	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	13	1	0	0x268923	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	13	1	0	0x26899f	D0	12	1	variable	11	0	FF07EC
+0	13	1	0	0x2689c5	D0	13	14	variable	0	1	FF0812
+0	13	1	0	0x2689d9	D0	12	1	variable	0	6	FF07EC
+0	13	1	0	0x2689f5	D0	12	1	variable	0	14	FF07EC
+0	13	2	0	0x268a3e	DC	9	2	literal	0	7	FF0015
+0	13	2	0	0x268a4a	D0	11	3	variable	10	31	FF4F80+32*i 人物
+0	13	2	0	0x268a4f	D0	9	3	variable	10	26	FF4F80+32*i 人物
+0	13	2	0	0x268a57	D0	9	8	variable	10	38	FF2160+144*i 舰队
+0	13	2	0	0x268ac2	D0	11	6	variable	0	63	FF083C 物品槽偏移重映射
+0	13	2	0	0x268ae4	D0	13	17	variable	15	0	FF0799/FF6788/1B2D20 物品
+0	13	2	0	0x268afe	D0	11	6	variable	0	63	FF083C 物品槽偏移重映射
+0	13	2	0	0x268b16	D0	11	17	variable	15	9	FF0799/FF6788/1B2D20 物品
+0	13	2	0	0x268b4b	DC	10	2	literal	0	7	FF0015
+0	13	2	0	0x268b57	D0	12	1	variable	0	14	FF07EC
+0	13	2	0	0x268baa	D0	12	1	variable	11	0	FF07EC
+0	13	2	0	0x268bd0	D0	13	14	variable	0	1	FF0812
+0	13	2	0	0x268be4	D0	12	1	variable	0	6	FF07EC
+0	13	2	0	0x268c00	D0	12	1	variable	0	14	FF07EC
+0	14	0	1	0x268c5f	D0	9	3	variable	17	26	FF4F80+32*i 人物
+0	14	0	1	0x268c70	D0	9	3	variable	17	29	FF4F80+32*i 人物
+1	0	0	0	0x268dd5	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+1	0	0	0	0x268df9	DC	0	17	literal	52	9	FF0799/FF6788/1B2D20 物品
+1	0	0	1	0x269178	DC	0	5	literal	0	6	1B2C90/FF0536 酒馆人物
+1	0	0	1	0x269180	DC	0	5	literal	1	6	1B2C90/FF0536 酒馆人物
+1	0	0	3	0x269286	DC	0	3	literal	0	17	FF4F80+32*i 人物
+1	0	0	3	0x26928e	DC	0	0	literal	7	8	FF06CC+36*i
+1	0	0	3	0x269381	DC	0	12	literal	98	8	1B44DA/1B5F7A/FF68B8 地点
+1	0	0	3	0x26938f	DC	0	12	literal	99	8	1B44DA/1B5F7A/FF68B8 地点
+1	0	0	4	0x2693fa	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+1	0	0	4	0x269403	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+1	0	0	4	0x26940c	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+1	0	0	5	0x2695c3	DC	11	3	literal	70	28	FF4F80+32*i 人物
+1	0	0	5	0x2695e8	DC	0	3	literal	70	28	FF4F80+32*i 人物
+1	0	0	5	0x2695f0	DC	11	3	literal	69	28	FF4F80+32*i 人物
+1	0	0	5	0x26960b	DC	0	3	literal	69	28	FF4F80+32*i 人物
+1	0	0	7	0x26971f	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+1	0	0	7	0x269743	DC	0	17	literal	3	9	FF0799/FF6788/1B2D20 物品
+1	1	0	2	0x269939	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	1	0	2	0x26994d	DC	0	1	literal	0	0	FF07EC
+1	1	2	0	0x269f4f	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+1	1	2	0	0x269f83	DC	0	17	literal	12	9	FF0799/FF6788/1B2D20 物品
+1	1	2	0	0x269fc4	DC	0	3	literal	71	28	FF4F80+32*i 人物
+1	1	2	0	0x269fe7	DC	0	1	literal	0	0	FF07EC
+1	1	2	0	0x26a0a7	DC	0	3	literal	60	31	FF4F80+32*i 人物
+1	1	2	0	0x26a15f	DC	0	3	literal	60	26	FF4F80+32*i 人物
+1	1	2	0	0x26a167	DC	0	3	literal	60	27	FF4F80+32*i 人物
+1	1	2	0	0x26a16f	DC	0	3	literal	0	19	FF4F80+32*i 人物
+1	1	2	0	0x26a1be	DC	0	3	literal	71	8	FF4F80+32*i 人物
+1	1	2	1	0x26a1e5	DC	0	3	literal	71	28	FF4F80+32*i 人物
+1	1	2	1	0x26a258	D0	2	6	variable	0	3	FF083C 物品槽偏移重映射
+1	1	2	1	0x26a279	DC	0	3	literal	71	26	FF4F80+32*i 人物
+1	1	2	1	0x26a281	DC	0	3	literal	71	27	FF4F80+32*i 人物
+1	2	0	3	0x26a5ca	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	2	0	3	0x26a5de	DC	0	1	literal	0	0	FF07EC
+1	2	3	1	0x26ac06	DC	0	8	literal	0	0	FF2160+144*i 舰队
+1	2	3	1	0x26ac0b	DC	10	8	literal	10	0	FF2160+144*i 舰队
+1	2	3	1	0x26ac1c	DC	3	8	literal	10	27	FF2160+144*i 舰队
+1	2	3	1	0x26ac24	DC	3	8	literal	10	28	FF2160+144*i 舰队
+1	2	3	1	0x26ac2c	DC	3	8	literal	10	41	FF2160+144*i 舰队
+1	2	5	0	0x26aca5	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	2	5	0	0x26acde	DC	0	8	literal	10	42	FF2160+144*i 舰队
+1	2	5	0	0x26ace6	DC	0	3	literal	1	31	FF4F80+32*i 人物
+1	2	5	0	0x26acf8	DC	0	8	literal	10	41	FF2160+144*i 舰队
+1	2	5	0	0x26ad00	DC	3	3	literal	1	27	FF4F80+32*i 人物
+1	2	6	1	0x26aea8	DC	0	5	literal	1	9	1B2C90/FF0536 酒馆人物
+1	3	0	2	0x26b3d6	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	3	0	2	0x26b3ea	DC	0	1	literal	0	0	FF07EC
+1	3	1	5	0x26b490	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	3	1	5	0x26b4a4	DC	0	1	literal	0	0	FF07EC
+1	3	7	2	0x26be25	D0	2	14	variable	0	1	FF0812
+1	3	7	2	0x26be3d	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	3	7	2	0x26be4a	D0	2	8	variable	1	43	FF2160+144*i 舰队
+1	3	7	2	0x26be5c	D0	10	8	variable	1	0	FF2160+144*i 舰队
+1	3	7	2	0x26be6a	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	3	7	2	0x26be72	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	3	7	2	0x26be7a	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	3	9	2	0x26c0cb	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	3	9	2	0x26c0d8	D0	2	8	variable	1	43	FF2160+144*i 舰队
+1	3	10	2	0x26c189	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	3	10	2	0x26c196	D0	2	8	variable	1	43	FF2160+144*i 舰队
+1	3	11	0	0x26c218	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	3	11	0	0x26c225	D0	2	8	variable	1	43	FF2160+144*i 舰队
+1	3	11	0	0x26c23b	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	3	11	0	0x26c243	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	3	11	0	0x26c24b	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	3	12	3	0x26c371	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+1	3	12	3	0x26c386	D0	45	17	variable	1	0	FF0799/FF6788/1B2D20 物品
+1	3	12	3	0x26c3a8	DC	0	17	literal	98	9	FF0799/FF6788/1B2D20 物品
+1	3	13	2	0x26c55f	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+1	3	13	2	0x26c570	DC	0	17	literal	98	9	FF0799/FF6788/1B2D20 物品
+1	3	13	2	0x26c57e	DC	0	17	literal	44	9	FF0799/FF6788/1B2D20 物品
+1	3	13	2	0x26c5a3	DC	0	1	literal	0	0	FF07EC
+1	4	0	2	0x26c77a	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	4	0	2	0x26c78e	DC	0	1	literal	0	0	FF07EC
+1	4	0	2	0x26c829	DC	0	12	literal	98	8	1B44DA/1B5F7A/FF68B8 地点
+1	4	0	2	0x26c837	DC	0	12	literal	99	8	1B44DA/1B5F7A/FF68B8 地点
+1	4	1	3	0x26c95f	DC	0	3	literal	70	28	FF4F80+32*i 人物
+1	4	1	3	0x26c9fa	D0	2	6	variable	0	3	FF083C 物品槽偏移重映射
+1	4	1	3	0x26ca1b	DC	0	3	literal	70	26	FF4F80+32*i 人物
+1	4	1	3	0x26ca23	DC	0	3	literal	70	27	FF4F80+32*i 人物
+1	4	1	3	0x26ca2b	DC	0	1	literal	0	0	FF07EC
+1	5	0	3	0x26cb32	DC	0	3	literal	0	31	FF4F80+32*i 人物
+1	5	0	3	0x26cb46	DC	0	1	literal	0	0	FF07EC
+1	5	3	2	0x26cf51	D0	45	12	variable	0	4	1B44DA/1B5F7A/FF68B8 地点
+1	5	3	2	0x26cf6a	DC	0	3	literal	60	8	FF4F80+32*i 人物
+1	5	3	4	0x26d056	D0	45	12	variable	0	4	1B44DA/1B5F7A/FF68B8 地点
+1	5	4	2	0x26d2cb	DC	6	8	literal	0	0	FF2160+144*i 舰队
+1	5	4	2	0x26d2d9	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	5	4	2	0x26d2eb	D0	10	8	variable	1	0	FF2160+144*i 舰队
+1	5	4	2	0x26d2f9	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	4	2	0x26d301	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	4	2	0x26d309	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	4	2	0x26d31e	DC	10	8	literal	10	0	FF2160+144*i 舰队
+1	5	4	2	0x26d32c	DC	3	8	literal	10	27	FF2160+144*i 舰队
+1	5	4	2	0x26d334	DC	3	8	literal	10	28	FF2160+144*i 舰队
+1	5	4	2	0x26d33c	DC	3	8	literal	10	41	FF2160+144*i 舰队
+1	5	5	1	0x26d3f7	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	5	5	1	0x26d4f1	D0	2	14	variable	0	1	FF0812
+1	5	5	1	0x26d509	DC	8	8	literal	0	0	FF2160+144*i 舰队
+1	5	5	1	0x26d517	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	5	5	1	0x26d529	D0	10	8	variable	1	0	FF2160+144*i 舰队
+1	5	5	1	0x26d537	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	5	1	0x26d53f	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	5	1	0x26d547	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	5	1	0x26d55b	D0	10	8	variable	1	0	FF2160+144*i 舰队
+1	5	5	1	0x26d569	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	5	1	0x26d571	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	5	1	0x26d579	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	5	1	0x26d58e	DC	10	8	literal	10	0	FF2160+144*i 舰队
+1	5	5	1	0x26d5a2	DC	10	8	literal	60	0	FF2160+144*i 舰队
+1	5	5	1	0x26d5b0	DC	3	8	literal	60	27	FF2160+144*i 舰队
+1	5	5	1	0x26d5b8	DC	3	8	literal	60	28	FF2160+144*i 舰队
+1	5	5	1	0x26d5c0	DC	3	8	literal	60	41	FF2160+144*i 舰队
+1	5	6	0	0x26d5dd	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	5	6	0	0x26d695	DC	0	3	literal	0	10	FF4F80+32*i 人物
+1	5	6	0	0x26d6c3	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	5	6	0	0x26d6d8	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	0	0x26d6e0	D0	3	8	variable	1	40	FF2160+144*i 舰队
+1	5	6	0	0x26d6e8	D0	3	8	variable	1	42	FF2160+144*i 舰队
+1	5	6	0	0x26d6f0	D0	3	3	variable	0	28	FF4F80+32*i 人物
+1	5	6	0	0x26d6f8	D0	3	3	variable	0	27	FF4F80+32*i 人物
+1	5	6	0	0x26d70e	D0	3	8	variable	1	12	FF2160+144*i 舰队
+1	5	6	0	0x26d71a	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	6	0	0x26d722	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	6	0	0x26d72a	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	0	0x26d73d	DC	3	8	literal	10	12	FF2160+144*i 舰队
+1	5	6	0	0x26d749	DC	3	8	literal	10	27	FF2160+144*i 舰队
+1	5	6	0	0x26d751	DC	3	8	literal	10	28	FF2160+144*i 舰队
+1	5	6	0	0x26d759	DC	3	8	literal	10	41	FF2160+144*i 舰队
+1	5	6	0	0x26d761	DC	0	8	literal	60	41	FF2160+144*i 舰队
+1	5	6	0	0x26d7d6	DC	0	3	literal	0	10	FF4F80+32*i 人物
+1	5	6	0	0x26d804	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	5	6	0	0x26d819	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	0	0x26d821	D0	3	8	variable	1	40	FF2160+144*i 舰队
+1	5	6	0	0x26d829	D0	3	8	variable	1	42	FF2160+144*i 舰队
+1	5	6	0	0x26d831	D0	3	3	variable	0	28	FF4F80+32*i 人物
+1	5	6	0	0x26d839	D0	3	3	variable	0	27	FF4F80+32*i 人物
+1	5	6	0	0x26d84f	D0	3	8	variable	1	12	FF2160+144*i 舰队
+1	5	6	0	0x26d85b	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	6	0	0x26d863	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	6	0	0x26d86b	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	0	0x26d87e	DC	3	8	literal	10	12	FF2160+144*i 舰队
+1	5	6	0	0x26d88a	DC	3	8	literal	10	27	FF2160+144*i 舰队
+1	5	6	0	0x26d892	DC	3	8	literal	10	28	FF2160+144*i 舰队
+1	5	6	0	0x26d89a	DC	3	8	literal	10	41	FF2160+144*i 舰队
+1	5	6	0	0x26d8a2	DC	0	8	literal	60	41	FF2160+144*i 舰队
+1	5	6	1	0x26d8cc	D0	0	3	variable	60	26	FF4F80+32*i 人物
+1	5	6	1	0x26d983	D0	2	3	variable	0	26	FF4F80+32*i 人物
+1	5	6	1	0x26d998	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	1	0x26d9a0	D0	3	8	variable	1	40	FF2160+144*i 舰队
+1	5	6	1	0x26d9a8	D0	3	8	variable	1	42	FF2160+144*i 舰队
+1	5	6	1	0x26d9b0	D0	3	3	variable	0	28	FF4F80+32*i 人物
+1	5	6	1	0x26d9b8	D0	3	3	variable	0	27	FF4F80+32*i 人物
+1	5	6	1	0x26d9ce	D0	3	8	variable	1	12	FF2160+144*i 舰队
+1	5	6	1	0x26d9da	D0	3	8	variable	1	27	FF2160+144*i 舰队
+1	5	6	1	0x26d9e2	D0	3	8	variable	1	28	FF2160+144*i 舰队
+1	5	6	1	0x26d9ea	D0	3	8	variable	1	41	FF2160+144*i 舰队
+1	5	6	1	0x26d9fd	DC	3	8	literal	10	12	FF2160+144*i 舰队
+1	5	6	1	0x26da09	DC	3	8	literal	10	27	FF2160+144*i 舰队
+1	5	6	1	0x26da11	DC	3	8	literal	10	28	FF2160+144*i 舰队
+1	5	6	1	0x26da19	DC	3	8	literal	10	41	FF2160+144*i 舰队
+1	5	6	1	0x26da21	DC	0	8	literal	60	41	FF2160+144*i 舰队
+2	0	0	4	0x26dd5f	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+2	0	0	4	0x26dd83	DC	0	17	literal	15	9	FF0799/FF6788/1B2D20 物品
+2	0	1	5	0x26e485	DC	0	3	literal	72	28	FF4F80+32*i 人物
+2	0	1	5	0x26e494	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+2	0	1	5	0x26e49d	DC	0	7	literal	0	6	当前舰队船槽或FF087C
+2	0	1	5	0x26e4a5	DC	0	7	literal	0	8	当前舰队船槽或FF087C
+2	0	1	5	0x26e4b3	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+2	0	1	5	0x26e4bc	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+2	0	1	5	0x26e4c5	DC	0	9	literal	0	6	FF0A20+32*i 船只扩展
+2	0	1	5	0x26e4ce	DC	0	9	literal	0	22	FF0A20+32*i 船只扩展
+2	0	1	5	0x26e4e5	DC	0	9	literal	0	12	FF0A20+32*i 船只扩展
+2	0	1	5	0x26e4ee	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	0	1	5	0x26e508	DC	1	3	literal	1	26	FF4F80+32*i 人物
+2	0	1	5	0x26e510	D0	1	8	variable	0	43	FF2160+144*i 舰队
+2	0	1	5	0x26e518	DC	0	1	literal	1	6	FF07EC
+2	1	0	4	0x26e74a	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	1	0	4	0x26e759	DC	0	1	literal	1	0	FF07EC
+2	1	0	4	0x26e7f9	D0	2	14	variable	0	1	FF0812
+2	1	0	4	0x26e811	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	1	0	4	0x26e823	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	1	0	4	0x26e831	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	1	0	4	0x26e839	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	1	0	4	0x26e841	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	1	1	1	0x26e8b8	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	1	3	1	0x26e951	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	1	4	1	0x26eaa6	D0	2	14	variable	0	1	FF0812
+2	1	4	1	0x26eabe	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	1	4	1	0x26ead0	D0	11	8	variable	1	4	FF2160+144*i 舰队
+2	1	4	1	0x26eade	D0	3	8	variable	1	12	FF2160+144*i 舰队
+2	1	4	1	0x26eaea	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	1	4	1	0x26eaf2	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	1	4	1	0x26eafa	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	1	4	1	0x26eb0d	DC	0	6	literal	0	3	FF083C 物品槽偏移重映射
+2	1	5	0	0x26eb46	DC	0	6	literal	0	3	FF083C 物品槽偏移重映射
+2	2	0	5	0x26ebec	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	2	0	5	0x26ebfb	DC	0	1	literal	1	0	FF07EC
+2	2	1	1	0x26ed89	DC	0	1	literal	1	0	FF07EC
+2	3	0	2	0x26ee0c	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	3	0	2	0x26ee1b	DC	0	1	literal	1	0	FF07EC
+2	4	1	3	0x26f3ca	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	4	1	3	0x26f3d9	DC	0	1	literal	1	0	FF07EC
+2	4	2	3	0x26f50d	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+2	5	5	2	0x2703fa	DC	0	3	literal	60	8	FF4F80+32*i 人物
+2	5	5	2	0x270403	DC	0	3	literal	60	10	FF4F80+32*i 人物
+2	5	5	2	0x270435	DC	0	3	literal	60	18	FF4F80+32*i 人物
+2	5	5	2	0x27043d	DC	0	3	literal	60	19	FF4F80+32*i 人物
+2	5	5	2	0x270445	DC	0	3	literal	60	31	FF4F80+32*i 人物
+2	5	5	2	0x270462	D0	10	14	variable	0	1	FF0812
+2	5	5	2	0x27047a	DC	10	8	literal	60	0	FF2160+144*i 舰队
+2	5	5	2	0x270488	DC	1	8	literal	60	43	FF2160+144*i 舰队
+2	5	5	2	0x270490	DC	3	8	literal	60	27	FF2160+144*i 舰队
+2	5	5	2	0x270498	DC	3	8	literal	60	28	FF2160+144*i 舰队
+2	5	5	2	0x2704a0	DC	3	8	literal	60	41	FF2160+144*i 舰队
+2	5	6	3	0x270521	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	6	0	3	0x2705c5	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	6	0	3	0x2705d4	DC	0	1	literal	1	0	FF07EC
+2	6	1	2	0x270615	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	6	1	2	0x270626	D0	0	3	variable	60	8	FF4F80+32*i 人物
+2	6	3	2	0x270b90	D0	2	14	variable	0	1	FF0812
+2	6	3	2	0x270ba8	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	6	3	2	0x270bba	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	6	3	2	0x270bc8	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	6	3	2	0x270bd0	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	6	3	2	0x270bd8	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	6	4	2	0x270c15	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	6	5	0	0x270c73	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	6	5	0	0x270c85	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	6	5	0	0x270c8d	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	6	5	0	0x270c95	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	0	1	0x270eda	DC	0	3	literal	1	31	FF4F80+32*i 人物
+2	7	0	1	0x270ee9	DC	0	1	literal	1	0	FF07EC
+2	7	2	0	0x27125b	D0	2	14	variable	0	1	FF0812
+2	7	2	0	0x271273	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	2	0	0x271285	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	7	2	0	0x271293	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	2	0	0x27129b	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	2	0	0x2712a3	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	4	0	0x2715ab	DC	0	3	literal	60	8	FF4F80+32*i 人物
+2	7	5	0	0x271791	DC	6	8	literal	10	0	FF2160+144*i 舰队
+2	7	5	0	0x27179f	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	5	0	0x2717b1	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	7	5	0	0x2717bf	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	5	0	0x2717c7	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	5	0	0x2717cf	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	5	0	0x2717e4	DC	10	8	literal	0	0	FF2160+144*i 舰队
+2	7	5	0	0x2717f2	DC	3	8	literal	0	27	FF2160+144*i 舰队
+2	7	5	0	0x2717fa	DC	3	8	literal	0	28	FF2160+144*i 舰队
+2	7	5	0	0x271802	DC	3	8	literal	0	41	FF2160+144*i 舰队
+2	7	6	0	0x271814	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	7	6	0	0x27190e	D0	8	14	variable	0	1	FF0812
+2	7	6	0	0x271926	DC	8	8	literal	10	0	FF2160+144*i 舰队
+2	7	6	0	0x271934	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	6	0	0x271946	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	7	6	0	0x271954	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	6	0	0x27195c	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	6	0	0x271964	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	6	0	0x271978	D0	10	8	variable	1	0	FF2160+144*i 舰队
+2	7	6	0	0x271986	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	6	0	0x27198e	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	6	0	0x271996	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	6	0	0x2719ab	DC	10	8	literal	0	0	FF2160+144*i 舰队
+2	7	7	0	0x2719ce	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	7	7	0	0x271a30	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	7	0	0x271a45	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	0	0x271a4d	D0	3	8	variable	1	40	FF2160+144*i 舰队
+2	7	7	0	0x271a55	D0	3	8	variable	1	42	FF2160+144*i 舰队
+2	7	7	0	0x271a5d	D0	3	3	variable	0	28	FF4F80+32*i 人物
+2	7	7	0	0x271a65	D0	3	3	variable	0	27	FF4F80+32*i 人物
+2	7	7	0	0x271a7b	D0	3	8	variable	1	12	FF2160+144*i 舰队
+2	7	7	0	0x271a87	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	7	0	0x271a8f	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	7	0	0x271a97	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	0	0x271aaa	DC	3	8	literal	10	12	FF2160+144*i 舰队
+2	7	7	0	0x271ab6	DC	3	8	literal	10	27	FF2160+144*i 舰队
+2	7	7	0	0x271abe	DC	3	8	literal	10	28	FF2160+144*i 舰队
+2	7	7	0	0x271ac6	DC	3	8	literal	10	41	FF2160+144*i 舰队
+2	7	7	0	0x271ace	DC	0	8	literal	60	41	FF2160+144*i 舰队
+2	7	7	0	0x271b67	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	7	0	0x271b7c	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	0	0x271b84	D0	3	8	variable	1	40	FF2160+144*i 舰队
+2	7	7	0	0x271b8c	D0	3	8	variable	1	42	FF2160+144*i 舰队
+2	7	7	0	0x271b94	D0	3	3	variable	0	28	FF4F80+32*i 人物
+2	7	7	0	0x271b9c	D0	3	3	variable	0	27	FF4F80+32*i 人物
+2	7	7	0	0x271bb2	D0	3	8	variable	1	12	FF2160+144*i 舰队
+2	7	7	0	0x271bbe	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	7	0	0x271bc6	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	7	0	0x271bce	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	0	0x271be1	DC	3	8	literal	10	12	FF2160+144*i 舰队
+2	7	7	0	0x271bed	DC	3	8	literal	10	27	FF2160+144*i 舰队
+2	7	7	0	0x271bf5	DC	3	8	literal	10	28	FF2160+144*i 舰队
+2	7	7	0	0x271bfd	DC	3	8	literal	10	41	FF2160+144*i 舰队
+2	7	7	0	0x271c05	DC	0	8	literal	60	41	FF2160+144*i 舰队
+2	7	7	1	0x271caf	D0	0	3	variable	60	26	FF4F80+32*i 人物
+2	7	7	1	0x271d66	D0	2	3	variable	0	26	FF4F80+32*i 人物
+2	7	7	1	0x271d7b	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	1	0x271d83	D0	3	8	variable	1	40	FF2160+144*i 舰队
+2	7	7	1	0x271d8b	D0	3	8	variable	1	42	FF2160+144*i 舰队
+2	7	7	1	0x271d93	D0	3	3	variable	0	28	FF4F80+32*i 人物
+2	7	7	1	0x271d9b	D0	3	3	variable	0	27	FF4F80+32*i 人物
+2	7	7	1	0x271db1	D0	3	8	variable	1	12	FF2160+144*i 舰队
+2	7	7	1	0x271dbd	D0	3	8	variable	1	27	FF2160+144*i 舰队
+2	7	7	1	0x271dc5	D0	3	8	variable	1	28	FF2160+144*i 舰队
+2	7	7	1	0x271dcd	D0	3	8	variable	1	41	FF2160+144*i 舰队
+2	7	7	1	0x271de0	DC	3	8	literal	0	12	FF2160+144*i 舰队
+2	7	7	1	0x271dec	DC	3	8	literal	0	27	FF2160+144*i 舰队
+2	7	7	1	0x271df4	DC	3	8	literal	0	28	FF2160+144*i 舰队
+2	7	7	1	0x271dfc	DC	3	8	literal	0	41	FF2160+144*i 舰队
+2	7	7	1	0x271e04	DC	0	8	literal	60	41	FF2160+144*i 舰队
+3	0	0	0	0x271f35	D0	12	1	variable	0	14	FF07EC
+3	0	0	0	0x271f47	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+3	0	0	0	0x271f9b	DC	0	17	literal	1	9	FF0799/FF6788/1B2D20 物品
+3	0	0	0	0x271fa9	DC	0	17	literal	16	9	FF0799/FF6788/1B2D20 物品
+3	0	0	0	0x271fb7	DC	0	17	literal	32	9	FF0799/FF6788/1B2D20 物品
+3	0	0	1	0x2721ca	DC	0	3	literal	75	28	FF4F80+32*i 人物
+3	0	0	5	0x2722f8	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+3	0	0	5	0x272301	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+3	0	0	5	0x27230a	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+3	0	1	0	0x27237b	DC	0	12	literal	1	8	1B44DA/1B5F7A/FF68B8 地点
+3	0	2	7	0x272803	DC	0	7	literal	0	8	当前舰队船槽或FF087C
+3	0	2	7	0x272811	DC	0	10	literal	0	4	FF0F20/1AE3A2 船型
+3	0	2	7	0x272820	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+3	0	2	7	0x272829	DC	0	7	literal	0	6	当前舰队船槽或FF087C
+3	0	2	7	0x272831	DC	0	7	literal	0	2	当前舰队船槽或FF087C
+3	0	2	7	0x272839	DC	0	7	literal	0	3	当前舰队船槽或FF087C
+3	0	2	7	0x272841	DC	0	7	literal	0	8	当前舰队船槽或FF087C
+3	0	2	7	0x27284f	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+3	0	2	7	0x272858	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+3	0	2	7	0x272861	DC	0	9	literal	0	6	FF0A20+32*i 船只扩展
+3	0	3	0	0x27296b	DC	0	0	literal	1	22	FF06CC+36*i
+3	0	3	0	0x272979	DC	0	0	literal	3	20	FF06CC+36*i
+3	0	3	0	0x272987	DC	0	1	literal	0	0	FF07EC
+3	0	3	0	0x27299c	DC	0	1	literal	0	7	FF07EC
+3	1	0	3	0x272a88	DC	0	3	literal	2	26	FF4F80+32*i 人物
+3	1	0	3	0x272a90	D0	0	8	variable	1	0	FF2160+144*i 舰队
+3	1	0	3	0x272a95	DC	1	8	literal	18	0	FF2160+144*i 舰队
+3	1	0	3	0x272aa6	DC	3	8	literal	18	27	FF2160+144*i 舰队
+3	1	0	3	0x272aae	DC	3	8	literal	18	28	FF2160+144*i 舰队
+3	1	0	3	0x272ab6	DC	3	8	literal	18	41	FF2160+144*i 舰队
+3	1	1	0	0x272add	D0	0	3	variable	60	26	FF4F80+32*i 人物
+3	1	2	0	0x272b24	DC	0	8	literal	0	41	FF2160+144*i 舰队
+3	1	2	0	0x272b36	DC	0	1	literal	2	0	FF07EC
+3	2	0	4	0x272b73	DC	0	1	literal	2	0	FF07EC
+3	2	0	5	0x272b9e	DC	0	1	literal	2	0	FF07EC
+3	2	1	4	0x27301c	DC	0	1	literal	2	0	FF07EC
+3	3	0	0	0x2732de	DC	0	3	literal	2	31	FF4F80+32*i 人物
+3	3	0	0	0x2732f2	DC	0	1	literal	2	0	FF07EC
+3	3	0	0	0x273301	DC	3	8	literal	11	41	FF2160+144*i 舰队
+3	3	0	0	0x273467	D0	1	14	variable	0	1	FF0812
+3	3	0	0	0x27347f	DC	1	8	literal	11	0	FF2160+144*i 舰队
+3	3	0	0	0x27348d	DC	3	8	literal	11	27	FF2160+144*i 舰队
+3	3	0	0	0x273495	DC	3	8	literal	11	28	FF2160+144*i 舰队
+3	3	0	0	0x27349d	DC	3	8	literal	11	41	FF2160+144*i 舰队
+3	3	0	0	0x2734ab	DC	3	8	literal	11	33	FF2160+144*i 舰队
+3	3	0	0	0x2734b3	DC	3	8	literal	11	34	FF2160+144*i 舰队
+3	3	0	0	0x2734ce	DC	1	8	literal	11	42	FF2160+144*i 舰队
+3	3	0	0	0x2734da	D0	45	3	variable	2	4	FF4F80+32*i 人物
+3	3	0	0	0x2734df	D0	46	3	variable	2	0	FF4F80+32*i 人物
+3	3	0	2	0x2735ad	DC	0	3	literal	2	31	FF4F80+32*i 人物
+3	3	0	2	0x2735c1	DC	0	1	literal	2	0	FF07EC
+3	4	0	0	0x273615	DC	0	3	literal	2	31	FF4F80+32*i 人物
+3	4	0	0	0x273629	DC	0	1	literal	2	0	FF07EC
+3	4	1	1	0x273696	DC	0	1	literal	0	14	FF07EC
+3	4	1	2	0x273884	D0	2	14	variable	0	1	FF0812
+3	4	1	2	0x27389c	D0	2	3	variable	0	26	FF4F80+32*i 人物
+3	4	1	2	0x2738ae	D0	10	8	variable	1	0	FF2160+144*i 舰队
+3	4	1	2	0x2738b3	D0	11	8	variable	1	4	FF2160+144*i 舰队
+3	4	1	2	0x2738ca	D0	3	8	variable	1	12	FF2160+144*i 舰队
+3	4	1	2	0x2738d6	D0	3	8	variable	1	27	FF2160+144*i 舰队
+3	4	1	2	0x2738de	D0	3	8	variable	1	28	FF2160+144*i 舰队
+3	4	1	2	0x2738e6	D0	3	8	variable	1	41	FF2160+144*i 舰队
+3	4	2	1	0x27394b	D0	0	3	variable	60	26	FF4F80+32*i 人物
+3	4	3	0	0x27399a	D0	2	14	variable	0	1	FF0812
+3	4	3	0	0x2739b2	D0	2	3	variable	0	26	FF4F80+32*i 人物
+3	4	3	0	0x2739c4	D0	10	8	variable	1	0	FF2160+144*i 舰队
+3	4	3	0	0x2739c9	D0	11	8	variable	1	4	FF2160+144*i 舰队
+3	4	3	0	0x2739e0	D0	3	8	variable	1	12	FF2160+144*i 舰队
+3	4	3	0	0x2739ec	D0	3	8	variable	1	27	FF2160+144*i 舰队
+3	4	3	0	0x2739f4	D0	3	8	variable	1	28	FF2160+144*i 舰队
+3	4	3	0	0x2739fc	D0	3	8	variable	1	41	FF2160+144*i 舰队
+3	4	3	0	0x273a0f	DC	0	1	literal	2	0	FF07EC
+3	4	4	3	0x273ada	D0	0	3	variable	60	26	FF4F80+32*i 人物
+3	4	5	0	0x273b2a	D0	2	14	variable	0	1	FF0812
+3	4	5	0	0x273b42	D0	2	3	variable	0	26	FF4F80+32*i 人物
+3	4	5	0	0x273b54	D0	10	8	variable	1	0	FF2160+144*i 舰队
+3	4	5	0	0x273b62	D0	3	8	variable	1	27	FF2160+144*i 舰队
+3	4	5	0	0x273b6a	D0	3	8	variable	1	28	FF2160+144*i 舰队
+3	4	5	0	0x273b72	D0	3	8	variable	1	41	FF2160+144*i 舰队
+3	4	5	0	0x273b87	DC	0	1	literal	2	0	FF07EC
+3	4	6	1	0x273bcc	D0	0	3	variable	60	26	FF4F80+32*i 人物
+3	4	6	1	0x273ca6	D0	2	3	variable	0	26	FF4F80+32*i 人物
+3	4	6	1	0x273cb8	D0	3	8	variable	1	27	FF2160+144*i 舰队
+3	4	6	1	0x273cc0	D0	3	8	variable	1	28	FF2160+144*i 舰队
+3	4	6	1	0x273cc8	D0	3	8	variable	1	41	FF2160+144*i 舰队
+3	4	7	1	0x273cef	D0	0	3	variable	60	26	FF4F80+32*i 人物
+3	4	7	1	0x273d25	DC	0	3	literal	2	10	FF4F80+32*i 人物
+3	5	0	0	0x273d65	DC	0	3	literal	2	31	FF4F80+32*i 人物
+3	5	0	0	0x273d79	DC	0	1	literal	2	0	FF07EC
+3	5	1	3	0x273fef	DC	0	3	literal	60	8	FF4F80+32*i 人物
+3	5	1	3	0x273ffb	DC	0	3	literal	60	10	FF4F80+32*i 人物
+3	5	1	3	0x27402d	DC	0	3	literal	60	18	FF4F80+32*i 人物
+3	5	1	3	0x274035	DC	0	3	literal	60	19	FF4F80+32*i 人物
+3	5	1	3	0x27403d	DC	0	3	literal	60	31	FF4F80+32*i 人物
+3	5	1	3	0x27404e	DC	0	8	literal	60	43	FF2160+144*i 舰队
+3	5	2	6	0x274291	DC	0	3	literal	60	8	FF4F80+32*i 人物
+3	5	2	6	0x27429d	DC	0	3	literal	60	10	FF4F80+32*i 人物
+3	5	2	6	0x2742cf	DC	0	3	literal	60	18	FF4F80+32*i 人物
+3	5	2	6	0x2742d7	DC	0	3	literal	60	19	FF4F80+32*i 人物
+3	5	2	6	0x2742df	DC	0	3	literal	60	31	FF4F80+32*i 人物
+3	5	3	0	0x27449d	D0	10	14	variable	0	1	FF0812
+3	5	3	0	0x2744b5	DC	10	8	literal	60	0	FF2160+144*i 舰队
+3	5	3	0	0x2744c3	DC	3	8	literal	60	27	FF2160+144*i 舰队
+3	5	3	0	0x2744cb	DC	3	8	literal	60	28	FF2160+144*i 舰队
+3	5	3	0	0x2744d3	DC	3	8	literal	60	41	FF2160+144*i 舰队
+3	5	3	5	0x274561	DC	3	8	literal	60	41	FF2160+144*i 舰队
+3	5	3	7	0x2745aa	DC	0	3	literal	60	26	FF4F80+32*i 人物
+4	0	0	0	0x274833	DC	0	3	literal	77	28	FF4F80+32*i 人物
+4	0	0	0	0x274842	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+4	0	0	0	0x27484b	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+4	0	0	0	0x274854	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+4	0	0	0	0x27485d	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	0	0	0	0x27486b	DC	0	12	literal	97	8	1B44DA/1B5F7A/FF68B8 地点
+4	0	0	0	0x274879	DC	0	12	literal	98	8	1B44DA/1B5F7A/FF68B8 地点
+4	0	0	0	0x274887	DC	0	12	literal	99	8	1B44DA/1B5F7A/FF68B8 地点
+4	1	0	0	0x274a0e	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274a6c	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274a7a	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274a88	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274a96	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274aa4	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	1	0	0	0x274ab2	DC	0	1	literal	3	0	FF07EC
+4	1	0	1	0x274adf	DC	0	1	literal	3	0	FF07EC
+4	2	0	0	0x274c40	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274cf7	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274d05	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274d13	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274d21	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274d2f	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	2	0	0	0x274d3d	DC	0	1	literal	3	0	FF07EC
+4	2	0	1	0x274e23	DC	0	1	literal	3	0	FF07EC
+4	3	0	0	0x274e5b	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274eb9	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274ec7	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274ed5	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274ee3	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274ef1	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	3	0	0	0x274eff	DC	0	1	literal	3	0	FF07EC
+4	3	0	1	0x275034	DC	0	1	literal	3	0	FF07EC
+4	4	0	0	0x275074	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	0	0	0x2750d2	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	0	0	0x2750e0	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	4	0	0	0x2750ee	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	4	0	0	0x2750fc	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	4	0	0	0x27510a	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	4	0	0	0x275118	DC	0	1	literal	3	0	FF07EC
+4	4	0	1	0x2752d4	DC	0	1	literal	3	0	FF07EC
+4	4	1	0	0x27530a	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	1	0	0x275371	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	1	0	0x27537f	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	4	1	0	0x27538d	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	4	1	0	0x27539b	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	4	1	0	0x2753a9	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	4	1	0	0x2753b7	DC	0	1	literal	3	0	FF07EC
+4	4	1	1	0x275457	DC	0	12	literal	98	8	1B44DA/1B5F7A/FF68B8 地点
+4	4	1	1	0x275465	DC	0	12	literal	99	8	1B44DA/1B5F7A/FF68B8 地点
+4	4	2	0	0x27549e	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	2	0	0x275505	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	2	0	0x275513	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	4	2	0	0x275521	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	4	2	0	0x27552f	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	4	2	0	0x27553d	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	4	2	0	0x27554b	DC	0	1	literal	3	0	FF07EC
+4	4	3	0	0x27576b	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	3	0	0x2757d2	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	3	0	0x2757e0	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	4	3	0	0x2757ee	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	4	3	0	0x2757fc	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	4	3	0	0x27580a	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	4	3	0	0x275818	DC	0	1	literal	3	0	FF07EC
+4	4	3	1	0x27592d	DC	0	12	literal	97	8	1B44DA/1B5F7A/FF68B8 地点
+4	4	4	0	0x2759cf	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a2d	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a3b	DC	0	4	literal	5	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a49	DC	0	4	literal	6	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a57	DC	0	4	literal	7	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a65	DC	0	4	literal	8	8	1B2C3C/FF0640 住户
+4	4	4	0	0x275a73	DC	0	1	literal	3	0	FF07EC
+5	0	0	0	0x275c59	DC	0	3	literal	76	28	FF4F80+32*i 人物
+5	0	0	0	0x275c68	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+5	0	0	0	0x275c71	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+5	0	0	0	0x275c7a	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+5	0	0	0	0x275c83	DC	0	12	literal	0	8	1B44DA/1B5F7A/FF68B8 地点
+5	0	1	0	0x275f40	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+5	0	1	0	0x275f7a	DC	0	17	literal	21	9	FF0799/FF6788/1B2D20 物品
+5	0	1	0	0x275f88	DC	0	17	literal	24	9	FF0799/FF6788/1B2D20 物品
+5	0	1	0	0x275f96	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	1	0	0	0x2761bb	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	1	0	0	0x276202	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	1	0	0	0x276210	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	1	0	0	0x27621e	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	1	0	0	0x27622c	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	1	0	0	0x27623a	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	1	0	0	0x276248	DC	0	1	literal	4	0	FF07EC
+5	1	0	1	0x276286	D0	4	6	variable	2	63	FF083C 物品槽偏移重映射
+5	1	0	1	0x2763d3	D0	1	16	variable	0	6	FF65C5/1B4150/1B5BF0
+5	1	0	1	0x2763de	D0	3	16	variable	0	4	FF65C5/1B4150/1B5BF0
+5	1	0	1	0x2763fd	D0	1	16	variable	0	6	FF65C5/1B4150/1B5BF0
+5	1	0	1	0x276414	DC	0	17	literal	87	9	FF0799/FF6788/1B2D20 物品
+5	1	1	0	0x276430	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	1	1	0	0x276477	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	1	1	0	0x276485	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	1	1	0	0x276493	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	1	1	0	0x2764a1	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	1	1	0	0x2764af	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	1	1	0	0x2764bd	DC	0	1	literal	4	0	FF07EC
+5	1	1	1	0x2764ec	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	1	1	1	0x276552	DC	0	1	literal	4	0	FF07EC
+5	2	0	0	0x27658a	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	0	0	0x2765d1	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	0	0	0x2765df	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	2	0	0	0x2765ed	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	2	0	0	0x2765fb	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	2	0	0	0x276609	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	2	0	0	0x276617	DC	0	1	literal	4	0	FF07EC
+5	2	0	0	0x276642	DC	0	1	literal	4	0	FF07EC
+5	2	1	0	0x276781	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767b6	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767c4	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767d2	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767e0	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767ee	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	2	1	0	0x2767fc	DC	0	1	literal	4	0	FF07EC
+5	2	1	1	0x276841	D0	45	12	variable	18	4	1B44DA/1B5F7A/FF68B8 地点
+5	2	1	2	0x2768dd	DC	1	3	literal	4	10	FF4F80+32*i 人物
+5	2	1	2	0x276925	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+5	2	1	2	0x27695b	D0	45	12	variable	16	4	1B44DA/1B5F7A/FF68B8 地点
+5	2	1	2	0x2769d3	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	1	2	0x2769e4	D0	1	16	variable	0	6	FF65C5/1B4150/1B5BF0
+5	2	1	2	0x2769ef	D0	4	16	variable	0	4	FF65C5/1B4150/1B5BF0
+5	2	1	2	0x276a13	D0	6	16	variable	0	6	FF65C5/1B4150/1B5BF0
+5	2	1	2	0x276a29	DC	8	17	literal	88	8	FF0799/FF6788/1B2D20 物品
+5	2	1	2	0x276a31	DC	0	17	literal	88	9	FF0799/FF6788/1B2D20 物品
+5	2	2	0	0x276b2d	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276b62	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276b70	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276b7e	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276b8c	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276b9a	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	2	2	0	0x276ba8	DC	0	1	literal	4	0	FF07EC
+5	2	2	1	0x276bd8	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	2	1	0x276c39	DC	0	1	literal	4	0	FF07EC
+5	2	2	2	0x276c65	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	2	3	0x276cb5	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	2	4	0x276d14	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	2	5	0x276d7b	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	2	2	6	0x276dc5	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+5	3	0	0	0x276e12	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e59	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e67	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e75	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e83	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e91	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	3	0	0	0x276e9f	DC	0	1	literal	4	0	FF07EC
+5	3	0	1	0x276ec6	DC	0	1	literal	4	0	FF07EC
+5	3	1	0	0x276f57	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276f8c	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276f9a	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276fa8	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276fb6	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276fc4	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	3	1	0	0x276fd2	DC	0	1	literal	4	0	FF07EC
+5	3	2	0	0x277116	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	2	0	0x27714b	DC	0	4	literal	0	8	1B2C3C/FF0640 住户
+5	3	2	0	0x277159	DC	0	4	literal	1	8	1B2C3C/FF0640 住户
+5	3	2	0	0x277167	DC	0	4	literal	2	8	1B2C3C/FF0640 住户
+5	3	2	0	0x277175	DC	0	4	literal	3	8	1B2C3C/FF0640 住户
+5	3	2	0	0x277183	DC	0	4	literal	4	8	1B2C3C/FF0640 住户
+5	3	2	0	0x277191	DC	0	1	literal	4	0	FF07EC
+5	3	2	1	0x2771bb	D0	45	12	variable	0	4	1B44DA/1B5F7A/FF68B8 地点
+5	3	2	7	0x277459	D0	45	12	variable	0	4	1B44DA/1B5F7A/FF68B8 地点
+6	0	0	4	0x277798	DC	0	3	literal	78	28	FF4F80+32*i 人物
+6	0	1	0	0x277902	DC	0	5	literal	2	6	1B2C90/FF0536 酒馆人物
+6	0	1	5	0x277b7d	DC	0	6	literal	0	63	FF083C 物品槽偏移重映射
+6	0	1	5	0x277ba1	DC	0	17	literal	25	9	FF0799/FF6788/1B2D20 物品
+6	1	0	0	0x277e2a	DC	0	1	literal	0	14	FF07EC
+6	1	0	0	0x277f9e	DC	0	5	literal	2	6	1B2C90/FF0536 酒馆人物
+6	1	0	0	0x277fa6	DC	0	1	literal	5	0	FF07EC
+6	1	0	1	0x277fef	DC	0	1	literal	0	14	FF07EC
+6	1	0	1	0x2780b9	DC	0	1	literal	5	0	FF07EC
+6	1	0	1	0x2781c6	DC	0	1	literal	5	0	FF07EC
+6	1	0	2	0x27821a	DC	0	1	literal	0	14	FF07EC
+6	1	0	2	0x278326	DC	0	1	literal	5	0	FF07EC
+6	1	0	3	0x27836f	DC	0	1	literal	0	14	FF07EC
+6	1	0	3	0x27846b	DC	0	1	literal	5	0	FF07EC
+6	1	0	9	0x2784c4	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	1	0	9	0x2784db	DC	0	1	literal	0	14	FF07EC
+6	1	0	10	0x278546	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	1	0	10	0x278567	DC	0	1	literal	0	14	FF07EC
+6	1	1	3	0x27869b	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+6	1	1	3	0x278762	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+6	1	1	3	0x2787b5	DC	0	17	literal	37	9	FF0799/FF6788/1B2D20 物品
+6	2	1	0	0x278b4c	DC	0	3	literal	5	26	FF4F80+32*i 人物
+6	2	1	0	0x278b58	D0	0	8	variable	1	0	FF2160+144*i 舰队
+6	2	1	0	0x278b5d	DC	10	8	literal	10	0	FF2160+144*i 舰队
+6	2	1	0	0x278b6e	DC	3	8	literal	10	27	FF2160+144*i 舰队
+6	2	1	0	0x278b76	DC	3	8	literal	10	28	FF2160+144*i 舰队
+6	2	1	0	0x278b7e	DC	3	8	literal	10	41	FF2160+144*i 舰队
+6	2	2	0	0x278dc6	DC	0	3	literal	5	26	FF4F80+32*i 人物
+6	2	2	0	0x278dd2	D0	0	8	variable	1	0	FF2160+144*i 舰队
+6	2	2	0	0x278dd7	DC	10	8	literal	10	0	FF2160+144*i 舰队
+6	2	2	0	0x278de8	DC	3	8	literal	10	27	FF2160+144*i 舰队
+6	2	2	0	0x278df0	DC	3	8	literal	10	28	FF2160+144*i 舰队
+6	2	2	0	0x278df8	DC	3	8	literal	10	41	FF2160+144*i 舰队
+6	2	4	11	0x27933e	DC	0	1	literal	5	0	FF07EC
+6	3	0	12	0x279600	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	3	0	12	0x279623	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+6	3	3	11	0x279d67	DC	0	1	literal	5	0	FF07EC
+6	3	3	13	0x279f1c	DC	0	1	literal	5	0	FF07EC
+6	4	0	1	0x27a0a6	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	4	0	2	0x27a112	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	4	0	4	0x27a15c	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+6	4	0	4	0x27a1cc	DC	0	1	literal	5	0	FF07EC
+6	4	0	11	0x27a28a	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	4	0	11	0x27a2ad	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+6	5	0	11	0x27a421	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	5	0	11	0x27a438	DC	0	1	literal	5	0	FF07EC
+6	5	0	11	0x27a44c	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+6	5	0	12	0x27a4ad	DC	0	3	literal	5	31	FF4F80+32*i 人物
+6	5	0	12	0x27a4c4	DC	0	1	literal	5	0	FF07EC
+6	5	1	10	0x27a62f	DC	0	3	literal	5	31	FF4F80+32*i 人物
+7	0	0	0	0x27aeb9	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+7	0	0	0	0x27aec2	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+7	0	0	0	0x27aecb	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+7	0	0	0	0x27aed4	DC	0	9	literal	0	22	FF0A20+32*i 船只扩展
+7	0	0	0	0x27aeeb	DC	0	9	literal	0	12	FF0A20+32*i 船只扩展
+7	0	0	1	0x27b03d	DC	0	3	literal	128	28	FF4F80+32*i 人物
+7	0	0	1	0x27b054	DC	0	12	literal	100	8	1B44DA/1B5F7A/FF68B8 地点
+7	0	1	0	0x27b253	DC	0	3	literal	60	8	FF4F80+32*i 人物
+7	0	1	0	0x27b469	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	0	1	0	0x27b49c	DC	0	17	literal	49	9	FF0799/FF6788/1B2D20 物品
+7	0	1	2	0x27b4c9	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	0	1	2	0x27b53d	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	0	2	0	0x27b5d5	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	0	2	0	0x27b65c	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	0	2	2	0x27b90d	DC	0	3	literal	127	30	FF4F80+32*i 人物
+7	0	2	2	0x27b925	DC	0	4	literal	20	8	1B2C3C/FF0640 住户
+7	0	2	3	0x27b9b1	DC	1	13	literal	100	35	FF110C/1A8B50 港口
+7	0	2	3	0x27b9c2	DC	1	13	literal	100	35	FF110C/1A8B50 港口
+7	0	2	3	0x27ba87	DC	1	3	literal	127	26	FF4F80+32*i 人物
+7	0	2	3	0x27ba8f	D0	1	8	variable	0	43	FF2160+144*i 舰队
+7	0	2	4	0x27baa9	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	0	2	4	0x27bad7	DC	0	3	literal	128	28	FF4F80+32*i 人物
+7	0	2	4	0x27bb3d	DC	0	3	literal	128	28	FF4F80+32*i 人物
+7	0	2	4	0x27bb45	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	0	2	4	0x27bb4d	DC	0	3	literal	128	27	FF4F80+32*i 人物
+7	0	2	4	0x27bb5d	D0	2	6	variable	0	3	FF083C 物品槽偏移重映射
+7	0	2	5	0x27bbbc	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	0	2	5	0x27bc1b	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	0	3	0	0x27bce9	D0	2	14	variable	0	0	FF0812
+7	0	3	0	0x27bcfa	D0	2	14	variable	0	0	FF0812
+7	0	3	0	0x27bdcf	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	0	3	0	0x27bde8	D0	0	1	variable	0	13	FF07EC
+7	0	3	0	0x27be07	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	0	3	0	0x27be30	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	0	3	0	0x27be5f	DC	0	17	literal	27	9	FF0799/FF6788/1B2D20 物品
+7	0	3	0	0x27be76	DC	0	17	literal	28	9	FF0799/FF6788/1B2D20 物品
+7	1	0	0	0x27bf94	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	0	0	0x27bfbf	D0	1	13	variable	0	33	FF110C/1A8B50 港口
+7	1	0	0	0x27bfd4	D0	0	1	variable	0	0	FF07EC
+7	1	0	0	0x27bfdd	D0	0	14	variable	0	1	FF0812
+7	1	0	0	0x27c008	D0	0	1	variable	0	0	FF07EC
+7	1	0	0	0x27c026	D0	0	1	variable	0	2	FF07EC
+7	1	0	0	0x27c038	DC	0	3	literal	127	26	FF4F80+32*i 人物
+7	1	0	0	0x27c044	D0	0	8	variable	1	0	FF2160+144*i 舰队
+7	1	0	0	0x27c056	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	1	0	0	0x27c05e	D0	0	8	variable	3	42	FF2160+144*i 舰队
+7	1	0	0	0x27c066	D0	0	8	variable	3	27	FF2160+144*i 舰队
+7	1	0	0	0x27c06e	D0	0	8	variable	3	28	FF2160+144*i 舰队
+7	1	0	0	0x27c076	D0	0	8	variable	3	24	FF2160+144*i 舰队
+7	1	0	0	0x27c07e	D0	0	8	variable	3	25	FF2160+144*i 舰队
+7	1	0	0	0x27c086	D0	0	8	variable	3	41	FF2160+144*i 舰队
+7	1	0	0	0x27c08e	D0	0	8	variable	3	0	FF2160+144*i 舰队
+7	1	0	1	0x27c0aa	D0	0	3	variable	60	26	FF4F80+32*i 人物
+7	1	0	1	0x27c198	D0	0	8	variable	3	27	FF2160+144*i 舰队
+7	1	0	1	0x27c1e0	D0	0	8	variable	3	41	FF2160+144*i 舰队
+7	1	0	1	0x27c1e8	D0	0	3	variable	60	27	FF4F80+32*i 人物
+7	1	0	1	0x27c1f3	D0	0	8	variable	3	43	FF2160+144*i 舰队
+7	1	0	2	0x27c212	D0	0	3	variable	60	26	FF4F80+32*i 人物
+7	1	1	3	0x27c24a	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	1	4	0x27c2ab	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	1	5	0x27c305	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	2	0	0x27c3ee	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	2	0	0x27c426	D0	1	13	variable	0	33	FF110C/1A8B50 港口
+7	1	2	1	0x27c4a5	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	2	5	0x27c54e	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	3	0	0x27c593	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	3	1	0x27c73e	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	3	2	0x27c76a	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	3	6	0x27c88b	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	0	0x27c8d8	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	1	0x27c971	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	1	0x27c9bf	DC	50	3	literal	139	26	FF4F80+32*i 人物
+7	1	4	1	0x27c9c7	DC	50	8	literal	71	42	FF2160+144*i 舰队
+7	1	4	1	0x27c9d3	DC	0	3	literal	127	26	FF4F80+32*i 人物
+7	1	4	1	0x27c9db	D0	0	8	variable	1	0	FF2160+144*i 舰队
+7	1	4	1	0x27c9e9	DC	50	8	literal	71	27	FF2160+144*i 舰队
+7	1	4	1	0x27c9f1	DC	50	8	literal	71	28	FF2160+144*i 舰队
+7	1	4	1	0x27c9f9	DC	50	8	literal	71	0	FF2160+144*i 舰队
+7	1	4	1	0x27ca07	DC	50	8	literal	71	24	FF2160+144*i 舰队
+7	1	4	1	0x27ca0f	DC	50	8	literal	71	25	FF2160+144*i 舰队
+7	1	4	1	0x27ca17	DC	50	8	literal	71	41	FF2160+144*i 舰队
+7	1	4	1	0x27ca4e	DC	50	3	literal	140	26	FF4F80+32*i 人物
+7	1	4	1	0x27ca56	DC	50	8	literal	72	42	FF2160+144*i 舰队
+7	1	4	1	0x27ca62	DC	0	3	literal	127	26	FF4F80+32*i 人物
+7	1	4	1	0x27ca6a	D0	0	8	variable	1	0	FF2160+144*i 舰队
+7	1	4	1	0x27ca78	DC	50	8	literal	72	27	FF2160+144*i 舰队
+7	1	4	1	0x27ca80	DC	50	8	literal	72	28	FF2160+144*i 舰队
+7	1	4	1	0x27ca88	DC	50	8	literal	72	0	FF2160+144*i 舰队
+7	1	4	1	0x27ca96	DC	50	8	literal	72	24	FF2160+144*i 舰队
+7	1	4	1	0x27ca9e	DC	50	8	literal	72	25	FF2160+144*i 舰队
+7	1	4	1	0x27caa6	DC	50	8	literal	72	41	FF2160+144*i 舰队
+7	1	4	1	0x27caca	DC	0	3	literal	60	8	FF4F80+32*i 人物
+7	1	4	1	0x27cad7	DC	50	3	literal	60	26	FF4F80+32*i 人物
+7	1	4	1	0x27cadf	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	1	4	1	0x27caeb	D0	2	14	variable	0	1	FF0812
+7	1	4	1	0x27cb12	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	1	4	1	0x27cb47	D0	50	14	variable	0	1	FF0812
+7	1	4	1	0x27cb63	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	1	4	1	0x27cb68	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	1	4	1	0x27cb7f	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	1	4	1	0x27cb8b	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	1	4	1	0x27cb93	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	1	4	1	0x27cb9b	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	1	4	1	0x27cba9	DC	0	3	literal	142	8	FF4F80+32*i 人物
+7	1	4	1	0x27cbb6	DC	50	3	literal	142	26	FF4F80+32*i 人物
+7	1	4	1	0x27cbbe	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	1	4	1	0x27cbc6	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	1	4	1	0x27cbfb	D0	50	14	variable	0	1	FF0812
+7	1	4	1	0x27cc17	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	1	4	1	0x27cc1c	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	1	4	1	0x27cc33	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	1	4	1	0x27cc3f	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	1	4	1	0x27cc47	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	1	4	1	0x27cc4f	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	1	4	5	0x27cc5f	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	5	0x27ccd5	DC	0	8	literal	71	27	FF2160+144*i 舰队
+7	1	4	5	0x27ccdd	DC	0	8	literal	71	28	FF2160+144*i 舰队
+7	1	4	5	0x27cce5	DC	0	8	literal	72	27	FF2160+144*i 舰队
+7	1	4	5	0x27cced	DC	0	8	literal	72	28	FF2160+144*i 舰队
+7	1	4	6	0x27ccfc	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	6	0x27cd37	D0	0	3	variable	60	26	FF4F80+32*i 人物
+7	1	4	6	0x27cd51	DC	0	3	literal	60	8	FF4F80+32*i 人物
+7	1	4	6	0x27cd5e	DC	50	3	literal	60	26	FF4F80+32*i 人物
+7	1	4	6	0x27cd66	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	1	4	6	0x27cd72	D0	2	14	variable	0	1	FF0812
+7	1	4	6	0x27cd99	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	1	4	6	0x27cdce	D0	50	14	variable	0	1	FF0812
+7	1	4	6	0x27cdea	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	1	4	6	0x27cdef	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	1	4	6	0x27ce06	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	1	4	6	0x27ce12	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	1	4	6	0x27ce1a	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	1	4	6	0x27ce22	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	1	4	6	0x27ce30	DC	0	3	literal	142	8	FF4F80+32*i 人物
+7	1	4	6	0x27ce3d	DC	50	3	literal	142	26	FF4F80+32*i 人物
+7	1	4	6	0x27ce45	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	1	4	6	0x27ce4d	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	1	4	6	0x27ce8a	D0	50	14	variable	0	1	FF0812
+7	1	4	6	0x27cea6	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	1	4	6	0x27ceab	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	1	4	6	0x27cec2	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	1	4	6	0x27cece	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	1	4	6	0x27ced6	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	1	4	6	0x27cede	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	1	4	6	0x27cee9	DC	0	3	literal	60	26	FF4F80+32*i 人物
+7	1	4	6	0x27cefa	D0	50	8	variable	1	41	FF2160+144*i 舰队
+7	1	4	6	0x27cf02	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	1	4	6	0x27cf13	D0	50	8	variable	1	27	FF2160+144*i 舰队
+7	1	4	6	0x27cf1b	D0	50	8	variable	1	28	FF2160+144*i 舰队
+7	1	4	6	0x27cf23	D0	50	8	variable	1	41	FF2160+144*i 舰队
+7	1	4	6	0x27cf32	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	1	4	6	0x27cf4f	DC	0	3	literal	139	26	FF4F80+32*i 人物
+7	1	4	6	0x27cf60	D0	0	8	variable	1	27	FF2160+144*i 舰队
+7	1	4	6	0x27cf75	DC	0	3	literal	140	26	FF4F80+32*i 人物
+7	1	4	6	0x27cf82	D0	0	8	variable	1	27	FF2160+144*i 舰队
+7	1	4	7	0x27cf9f	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	4	7	0x27cff5	DC	0	3	literal	142	8	FF4F80+32*i 人物
+7	1	4	7	0x27cffe	DC	0	3	literal	142	27	FF4F80+32*i 人物
+7	1	4	7	0x27d006	DC	0	8	literal	74	41	FF2160+144*i 舰队
+7	1	4	7	0x27d00e	DC	0	8	literal	60	41	FF2160+144*i 舰队
+7	1	4	7	0x27d016	DC	0	3	literal	139	26	FF4F80+32*i 人物
+7	1	4	7	0x27d027	DC	0	8	literal	71	27	FF2160+144*i 舰队
+7	1	4	7	0x27d02f	DC	0	8	literal	71	28	FF2160+144*i 舰队
+7	1	4	7	0x27d03d	DC	0	3	literal	140	26	FF4F80+32*i 人物
+7	1	4	7	0x27d04a	DC	0	8	literal	72	27	FF2160+144*i 舰队
+7	1	4	7	0x27d052	DC	0	8	literal	72	28	FF2160+144*i 舰队
+7	1	4	8	0x27d06c	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	5	0	0x27d0e9	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	5	0	0x27d182	DC	0	3	literal	142	22	FF4F80+32*i 人物
+7	1	5	0	0x27d18b	DC	0	3	literal	142	20	FF4F80+32*i 人物
+7	1	5	0	0x27d194	D0	2	14	variable	0	0	FF0812
+7	1	5	0	0x27d1a5	D0	2	14	variable	0	0	FF0812
+7	1	5	0	0x27d1d6	DC	0	3	literal	142	27	FF4F80+32*i 人物
+7	1	5	1	0x27d282	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	5	1	0x27d2f5	D0	0	1	variable	0	14	FF07EC
+7	1	5	1	0x27d35f	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	1	5	1	0x27d3a7	DC	0	17	literal	103	9	FF0799/FF6788/1B2D20 物品
+7	1	5	1	0x27d3c0	D0	0	1	variable	0	14	FF07EC
+7	1	5	1	0x27d3ed	DC	1	3	literal	127	26	FF4F80+32*i 人物
+7	1	5	1	0x27d3f5	D0	1	8	variable	0	43	FF2160+144*i 舰队
+7	1	5	2	0x27d467	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	5	3	0x27d4fa	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	5	3	0x27d519	D0	1	12	variable	0	8	1B44DA/1B5F7A/FF68B8 地点
+7	1	5	7	0x27d538	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	6	3	0x27d574	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	6	3	0x27d5a3	D0	1	13	variable	0	33	FF110C/1A8B50 港口
+7	1	6	3	0x27d600	DC	0	3	literal	142	22	FF4F80+32*i 人物
+7	1	6	3	0x27d609	DC	0	3	literal	142	20	FF4F80+32*i 人物
+7	1	6	3	0x27d831	DC	1	3	literal	127	26	FF4F80+32*i 人物
+7	1	6	3	0x27d839	D0	1	8	variable	0	43	FF2160+144*i 舰队
+7	1	6	3	0x27d875	D0	2	14	variable	0	1	FF0812
+7	1	7	0	0x27d8bf	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	1	7	0	0x27d972	D0	0	1	variable	0	14	FF07EC
+7	1	7	4	0x27d9d3	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	0	0	0x27da11	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	0	4	0x27db3d	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	1	0	0x27db8e	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	1	0	0x27dbdd	DC	0	3	literal	142	22	FF4F80+32*i 人物
+7	2	1	0	0x27dbe6	DC	0	3	literal	142	20	FF4F80+32*i 人物
+7	2	1	0	0x27dbf3	DC	50	3	literal	142	26	FF4F80+32*i 人物
+7	2	1	0	0x27dbfb	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	2	1	0	0x27dc03	DC	50	3	literal	127	26	FF4F80+32*i 人物
+7	2	1	0	0x27dc0f	D0	50	8	variable	1	0	FF2160+144*i 舰队
+7	2	1	0	0x27dc21	D0	2	14	variable	0	1	FF0812
+7	2	1	0	0x27dc44	DC	0	8	literal	74	44	FF2160+144*i 舰队
+7	2	1	0	0x27dc79	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	2	1	0	0x27dc7e	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	2	1	0	0x27dc95	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	2	1	0	0x27dca1	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	2	1	0	0x27dca9	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	2	1	0	0x27dcb1	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	2	1	0	0x27dcbd	DC	50	3	literal	69	26	FF4F80+32*i 人物
+7	2	1	0	0x27dcc5	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	2	1	0	0x27dcd1	D0	2	14	variable	0	1	FF0812
+7	2	1	0	0x27dcf8	D0	0	8	variable	3	44	FF2160+144*i 舰队
+7	2	1	0	0x27dd1f	D0	50	8	variable	3	40	FF2160+144*i 舰队
+7	2	1	0	0x27dd27	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	2	1	0	0x27dd2c	D0	10	8	variable	3	4	FF2160+144*i 舰队
+7	2	1	0	0x27dd46	D0	50	8	variable	3	12	FF2160+144*i 舰队
+7	2	1	0	0x27dd52	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	2	1	0	0x27dd5a	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	2	1	0	0x27dd62	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	2	1	1	0x27dd74	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	1	2	0x27de08	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	1	4	0x27dec9	DC	0	3	literal	69	26	FF4F80+32*i 人物
+7	2	1	4	0x27deda	D0	0	8	variable	1	41	FF2160+144*i 舰队
+7	2	1	4	0x27dee2	DC	0	3	literal	69	26	FF4F80+32*i 人物
+7	2	1	4	0x27deea	DC	0	3	literal	69	27	FF4F80+32*i 人物
+7	2	1	4	0x27def2	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	2	1	4	0x27deff	D0	0	8	variable	1	27	FF2160+144*i 舰队
+7	2	1	5	0x27df0c	DC	0	3	literal	69	26	FF4F80+32*i 人物
+7	2	1	5	0x27df23	D0	0	8	variable	1	41	FF2160+144*i 舰队
+7	2	1	5	0x27df2b	DC	0	3	literal	69	26	FF4F80+32*i 人物
+7	2	1	5	0x27df33	DC	0	3	literal	69	27	FF4F80+32*i 人物
+7	2	1	5	0x27df3b	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	2	1	5	0x27df48	DC	0	3	literal	142	27	FF4F80+32*i 人物
+7	2	1	5	0x27df6d	D0	0	8	variable	1	27	FF2160+144*i 舰队
+7	2	1	9	0x27df7d	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	2	0	0x27e019	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	2	0	0x27e15e	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	2	2	0	0x27e18d	DC	0	17	literal	135	9	FF0799/FF6788/1B2D20 物品
+7	2	2	1	0x27e1c4	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	2	2	1	0x27e284	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	2	2	1	0x27e2f4	D0	3	6	variable	0	63	FF083C 物品槽偏移重映射
+7	2	2	1	0x27e310	DC	0	17	literal	135	9	FF0799/FF6788/1B2D20 物品
+7	2	2	1	0x27e33e	DC	0	17	literal	103	9	FF0799/FF6788/1B2D20 物品
+7	2	2	1	0x27e34e	D0	0	1	variable	0	14	FF07EC
+7	2	2	5	0x27e403	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	3	0	0	0x27e442	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	3	0	0	0x27e45e	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	3	0	0	0x27e49b	DC	0	17	literal	70	9	FF0799/FF6788/1B2D20 物品
+7	3	0	0	0x27e4ba	DC	0	3	literal	60	8	FF4F80+32*i 人物
+7	3	0	0	0x27e4c7	DC	50	3	literal	60	26	FF4F80+32*i 人物
+7	3	0	0	0x27e4cf	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	3	0	0	0x27e4db	D0	2	14	variable	0	1	FF0812
+7	3	0	0	0x27e502	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	3	0	0	0x27e537	D0	50	14	variable	0	1	FF0812
+7	3	0	0	0x27e553	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	3	0	0	0x27e561	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	3	0	0	0x27e569	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	3	0	0	0x27e571	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	3	0	1	0x27e581	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	3	0	1	0x27e65d	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	3	0	2	0x27e69b	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	3	0	2	0x27e6a8	D0	0	8	variable	1	41	FF2160+144*i 舰队
+7	3	0	2	0x27e6bf	DC	0	3	literal	142	26	FF4F80+32*i 人物
+7	3	0	2	0x27e6c7	DC	0	3	literal	142	27	FF4F80+32*i 人物
+7	3	0	4	0x27e6e6	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	3	0	4	0x27e6ff	DC	0	3	literal	128	27	FF4F80+32*i 人物
+7	3	0	5	0x27e70c	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	3	0	5	0x27e749	D0	2	14	variable	0	0	FF0812
+7	3	0	5	0x27e75a	D0	2	14	variable	0	0	FF0812
+7	3	0	5	0x27e814	D0	0	1	variable	0	2	FF07EC
+7	3	0	5	0x27e851	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	3	0	5	0x27e8a4	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	3	0	5	0x27e8b6	D0	0	1	variable	0	2	FF07EC
+7	3	0	5	0x27e8f9	D0	4	14	variable	0	1	FF0812
+7	3	0	5	0x27e930	DC	50	3	literal	128	26	FF4F80+32*i 人物
+7	3	0	5	0x27e938	D0	50	8	variable	3	43	FF2160+144*i 舰队
+7	3	0	5	0x27e940	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	3	0	5	0x27e948	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	3	0	5	0x27e97b	D0	50	14	variable	0	1	FF0812
+7	3	0	5	0x27e997	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	3	0	5	0x27e9a5	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	3	0	5	0x27e9ad	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	3	0	5	0x27e9b5	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	3	0	5	0x27e9ce	D0	0	1	variable	0	2	FF07EC
+7	3	0	5	0x27e9f6	DC	0	3	literal	142	22	FF4F80+32*i 人物
+7	3	0	5	0x27e9ff	DC	0	3	literal	142	20	FF4F80+32*i 人物
+7	3	1	1	0x27ea74	DC	0	3	literal	60	26	FF4F80+32*i 人物
+7	3	1	1	0x27ea84	DC	0	3	literal	60	27	FF4F80+32*i 人物
+7	3	1	1	0x27ea9d	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+7	3	1	1	0x27eac8	DC	0	17	literal	71	9	FF0799/FF6788/1B2D20 物品
+7	3	1	3	0x27eb00	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	3	1	3	0x27eb19	DC	0	3	literal	128	27	FF4F80+32*i 人物
+7	3	1	4	0x27eb26	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	3	1	4	0x27ebcc	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	3	1	4	0x27ec22	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	3	1	4	0x27ec34	D0	0	1	variable	0	2	FF07EC
+7	3	1	4	0x27ec77	D0	4	14	variable	0	1	FF0812
+7	3	1	4	0x27ecae	DC	50	3	literal	128	26	FF4F80+32*i 人物
+7	3	1	4	0x27ecb6	D0	50	8	variable	3	43	FF2160+144*i 舰队
+7	3	1	4	0x27ecbe	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	3	1	4	0x27ecc6	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	3	1	4	0x27ecf9	D0	50	14	variable	0	1	FF0812
+7	3	1	4	0x27ed15	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	3	1	4	0x27ed23	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	3	1	4	0x27ed2b	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	3	1	4	0x27ed33	D0	50	8	variable	3	41	FF2160+144*i 舰队
+7	4	0	0	0x27ed65	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	4	0	0	0x27ed79	D0	0	14	variable	0	1	FF0812
+7	4	0	0	0x27edc2	D0	0	1	variable	0	14	FF07EC
+7	4	0	1	0x27edf4	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	4	0	1	0x27ee08	D0	0	14	variable	0	1	FF0812
+7	4	0	2	0x27ee46	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	4	0	2	0x27ee62	D0	0	14	variable	0	1	FF0812
+7	4	0	4	0x27eeab	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	4	0	4	0x27eec4	DC	0	3	literal	128	27	FF4F80+32*i 人物
+7	4	0	5	0x27eed1	DC	0	3	literal	127	31	FF4F80+32*i 人物
+7	4	0	5	0x27ef77	DC	0	3	literal	127	8	FF4F80+32*i 人物
+7	4	0	5	0x27efcd	DC	0	3	literal	128	26	FF4F80+32*i 人物
+7	4	0	5	0x27efdf	D0	0	1	variable	0	2	FF07EC
+7	4	0	5	0x27f022	D0	4	14	variable	0	1	FF0812
+7	4	0	5	0x27f059	DC	50	3	literal	128	26	FF4F80+32*i 人物
+7	4	0	5	0x27f061	D0	50	8	variable	3	43	FF2160+144*i 舰队
+7	4	0	5	0x27f069	D0	50	8	variable	3	42	FF2160+144*i 舰队
+7	4	0	5	0x27f071	D0	50	8	variable	3	44	FF2160+144*i 舰队
+7	4	0	5	0x27f0a4	D0	50	14	variable	0	1	FF0812
+7	4	0	5	0x27f0c0	D0	50	8	variable	3	0	FF2160+144*i 舰队
+7	4	0	5	0x27f0ce	D0	50	8	variable	3	27	FF2160+144*i 舰队
+7	4	0	5	0x27f0d6	D0	50	8	variable	3	28	FF2160+144*i 舰队
+7	4	0	5	0x27f0de	D0	50	8	variable	3	41	FF2160+144*i 舰队
+8	0	0	0	0x27f17d	DC	0	4	literal	18	4	1B2C3C/FF0640 住户
+8	0	0	0	0x27f185	DC	0	4	literal	6	4	1B2C3C/FF0640 住户
+8	0	0	1	0x27f3fd	DC	0	5	literal	5	15	1B2C90/FF0536 酒馆人物
+8	0	0	1	0x27f748	DC	0	3	literal	131	28	FF4F80+32*i 人物
+8	0	0	7	0x27ffb6	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+8	0	0	7	0x27ffbf	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+8	0	0	7	0x27ffc8	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+8	0	0	7	0x27ffd1	DC	0	7	literal	0	2	当前舰队船槽或FF087C
+8	0	0	7	0x280049	DC	50	16	literal	104	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x28005b	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x28006d	DC	50	16	literal	145	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x28007f	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x280091	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800a3	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800b5	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800c7	DC	50	16	literal	68	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800d9	DC	50	16	literal	141	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800eb	DC	50	16	literal	61	6	FF65C5/1B4150/1B5BF0
+8	0	0	7	0x2800fd	DC	0	12	literal	27	8	1B44DA/1B5F7A/FF68B8 地点
+8	0	1	6	0x2804fa	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	0	1	6	0x280528	DC	0	17	literal	21	9	FF0799/FF6788/1B2D20 物品
+8	0	1	7	0x2805b6	DC	0	3	literal	131	17	FF4F80+32*i 人物
+8	0	1	7	0x2805c4	DC	0	3	literal	125	17	FF4F80+32*i 人物
+8	0	1	7	0x2805e2	DC	1	0	literal	7	8	FF06CC+36*i
+8	0	1	8	0x28061b	D0	0	9	variable	2	27	FF0A20+32*i 船只扩展
+8	0	1	8	0x28063d	D0	0	9	variable	2	8	FF0A20+32*i 船只扩展
+8	1	0	1	0x280aa3	DC	0	4	literal	18	8	1B2C3C/FF0640 住户
+8	1	0	1	0x280ac7	D0	1	4	variable	0	8	1B2C3C/FF0640 住户
+8	1	0	1	0x280b7c	DC	0	3	literal	125	30	FF4F80+32*i 人物
+8	1	0	1	0x280ba7	DC	0	3	literal	125	30	FF4F80+32*i 人物
+8	1	1	3	0x280e68	DC	0	12	literal	27	8	1B44DA/1B5F7A/FF68B8 地点
+8	1	2	6	0x281055	D0	1	4	variable	0	8	1B2C3C/FF0640 住户
+8	1	3	2	0x281253	D0	1	4	variable	0	8	1B2C3C/FF0640 住户
+8	1	3	2	0x2812ea	DC	50	16	literal	104	6	FF65C5/1B4150/1B5BF0
+8	1	3	4	0x281347	D0	1	4	variable	0	8	1B2C3C/FF0640 住户
+8	2	0	3	0x281501	DC	50	16	literal	104	6	FF65C5/1B4150/1B5BF0
+8	2	0	3	0x28156c	DC	50	1	literal	0	0	FF07EC
+8	2	0	3	0x281591	DC	50	16	literal	104	6	FF65C5/1B4150/1B5BF0
+8	3	0	3	0x2816bc	DC	50	1	literal	0	0	FF07EC
+8	3	1	3	0x2818d3	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	3	2	0	0x281952	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	3	2	1	0x2819d2	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	3	2	2	0x281cfc	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	3	2	2	0x281d77	DC	50	1	literal	0	0	FF07EC
+8	3	2	2	0x281d9c	DC	50	16	literal	144	6	FF65C5/1B4150/1B5BF0
+8	3	3	2	0x281f47	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	3	3	2	0x281f50	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	3	3	2	0x281f61	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	3	3	2	0x281f93	DC	50	3	literal	60	30	FF4F80+32*i 人物
+8	3	3	2	0x281f9b	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	3	3	2	0x281fa3	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	3	3	2	0x281fab	DC	50	3	literal	60	26	FF4F80+32*i 人物
+8	3	3	2	0x281fb3	DC	50	3	literal	60	24	FF4F80+32*i 人物
+8	3	3	2	0x281fc4	DC	0	3	literal	125	26	FF4F80+32*i 人物
+8	3	3	2	0x281fd0	D0	0	8	variable	3	0	FF2160+144*i 舰队
+8	3	3	2	0x281fde	DC	50	8	literal	60	43	FF2160+144*i 舰队
+8	3	3	2	0x281fe6	DC	50	8	literal	60	27	FF2160+144*i 舰队
+8	3	3	2	0x281fee	DC	50	8	literal	60	28	FF2160+144*i 舰队
+8	3	3	2	0x281ff6	DC	50	8	literal	60	0	FF2160+144*i 舰队
+8	3	3	2	0x282004	DC	50	8	literal	60	24	FF2160+144*i 舰队
+8	3	3	2	0x28200c	DC	50	8	literal	60	25	FF2160+144*i 舰队
+8	3	3	2	0x282014	DC	50	8	literal	60	41	FF2160+144*i 舰队
+8	3	3	3	0x282162	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	3	3	3	0x282170	DC	50	8	literal	60	41	FF2160+144*i 舰队
+8	3	3	3	0x282178	DC	3	3	literal	60	27	FF4F80+32*i 人物
+8	3	4	2	0x282274	DC	50	1	literal	0	0	FF07EC
+8	4	0	0	0x28237e	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	4	0	0	0x28239c	DC	0	17	literal	43	9	FF0799/FF6788/1B2D20 物品
+8	4	0	2	0x282468	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	4	0	2	0x282488	DC	0	17	literal	42	9	FF0799/FF6788/1B2D20 物品
+8	4	0	2	0x2824b5	DC	50	16	literal	145	6	FF65C5/1B4150/1B5BF0
+8	4	1	0	0x282530	DC	50	1	literal	0	14	FF07EC
+8	4	1	0	0x2825d2	DC	50	16	literal	145	6	FF65C5/1B4150/1B5BF0
+8	4	1	1	0x28267b	DC	50	1	literal	0	14	FF07EC
+8	4	1	2	0x2826c8	DC	50	1	literal	0	14	FF07EC
+8	4	1	3	0x2826fd	DC	50	1	literal	0	14	FF07EC
+8	4	1	4	0x28273e	DC	50	1	literal	0	14	FF07EC
+8	4	1	5	0x282773	DC	50	1	literal	0	14	FF07EC
+8	4	1	6	0x2827eb	DC	50	1	literal	0	14	FF07EC
+8	4	1	7	0x28288d	DC	50	1	literal	0	14	FF07EC
+8	4	1	8	0x2828f0	DC	50	1	literal	0	14	FF07EC
+8	4	1	9	0x282932	DC	50	16	literal	145	6	FF65C5/1B4150/1B5BF0
+8	4	1	9	0x282992	DC	50	1	literal	0	0	FF07EC
+8	4	1	9	0x2829b7	DC	50	16	literal	145	6	FF65C5/1B4150/1B5BF0
+8	4	1	10	0x2829cd	DC	50	1	literal	0	0	FF07EC
+8	5	2	2	0x282c44	DC	0	3	literal	125	26	FF4F80+32*i 人物
+8	5	2	2	0x282c50	D0	0	8	variable	3	0	FF2160+144*i 舰队
+8	5	2	2	0x282c72	D0	10	14	variable	0	1	FF0812
+8	5	3	8	0x283095	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	5	3	8	0x28309e	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	5	3	8	0x2830af	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	5	3	8	0x2830e1	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	5	3	8	0x2830e9	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	5	4	0	0x28346e	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	5	4	2	0x283532	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	5	4	2	0x28353b	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	5	4	2	0x28354c	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	5	4	2	0x28357e	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	5	4	2	0x283586	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	5	4	2	0x2835c0	DC	50	3	literal	60	20	FF4F80+32*i 人物
+8	5	4	2	0x2835c8	DC	50	3	literal	60	22	FF4F80+32*i 人物
+8	5	4	2	0x2835d0	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	5	4	2	0x2835d9	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	5	4	2	0x2835f3	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	5	4	2	0x283625	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	5	4	2	0x28362d	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	5	5	0	0x2838a0	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	5	5	1	0x2839b0	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	5	5	1	0x283a21	DC	50	1	literal	0	0	FF07EC
+8	5	5	1	0x283a46	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	5	5	1	0x283abb	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	5	5	1	0x283b1a	DC	50	1	literal	0	0	FF07EC
+8	5	5	1	0x283b3f	DC	50	16	literal	128	6	FF65C5/1B4150/1B5BF0
+8	6	0	2	0x283c6d	DC	0	4	literal	9	8	1B2C3C/FF0640 住户
+8	6	0	3	0x283cbf	DC	50	1	literal	0	0	FF07EC
+8	6	1	1	0x283dff	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	6	1	1	0x283e28	DC	0	17	literal	41	9	FF0799/FF6788/1B2D20 物品
+8	6	2	2	0x2842a5	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	6	2	2	0x2842cc	DC	0	17	literal	118	9	FF0799/FF6788/1B2D20 物品
+8	7	0	2	0x284442	DC	50	1	literal	0	0	FF07EC
+8	7	2	0	0x284641	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	1	0x28475e	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	1	0x2847c3	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	1	0x2847d5	DC	50	1	literal	0	0	FF07EC
+8	7	2	2	0x2847fc	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	3	0x2848d6	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	3	0x2849e5	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	7	2	3	0x284a57	DC	50	16	literal	146	6	FF65C5/1B4150/1B5BF0
+8	8	0	2	0x284ba5	DC	50	1	literal	0	0	FF07EC
+8	8	4	0	0x2854c7	D0	0	19	variable	18	0	1B2A4C+4*i
+8	8	4	2	0x2856d4	D0	1	19	variable	18	0	1B2A4C+4*i
+8	8	4	2	0x28590a	D0	1	19	variable	18	0	1B2A4C+4*i
+8	8	4	2	0x285989	D0	1	19	variable	18	0	1B2A4C+4*i
+8	9	0	2	0x285bab	DC	50	1	literal	0	0	FF07EC
+8	10	0	3	0x286a6f	DC	50	1	literal	0	0	FF07EC
+8	10	3	3	0x2871db	DC	50	16	literal	141	6	FF65C5/1B4150/1B5BF0
+8	10	4	3	0x28740d	DC	50	16	literal	141	6	FF65C5/1B4150/1B5BF0
+8	10	4	4	0x2874a8	DC	50	16	literal	141	6	FF65C5/1B4150/1B5BF0
+8	10	4	5	0x2874e8	DC	50	16	literal	141	6	FF65C5/1B4150/1B5BF0
+8	10	7	0	0x287657	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	10	7	2	0x287709	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	10	7	2	0x28776e	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	10	7	2	0x287780	DC	50	1	literal	0	0	FF07EC
+8	10	7	3	0x2877ab	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	10	7	3	0x287849	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	10	7	3	0x287870	DC	0	17	literal	119	9	FF0799/FF6788/1B2D20 物品
+8	10	7	3	0x2878d1	DC	50	16	literal	142	6	FF65C5/1B4150/1B5BF0
+8	11	0	3	0x2879b8	DC	50	1	literal	0	0	FF07EC
+8	11	1	3	0x287b43	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	11	2	0	0x287bb5	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	11	2	1	0x287c41	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	11	2	2	0x287c89	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	11	2	2	0x287cf4	DC	50	1	literal	0	0	FF07EC
+8	11	2	2	0x287d19	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	11	2	4	0x287d66	DC	50	16	literal	143	6	FF65C5/1B4150/1B5BF0
+8	12	2	3	0x28845c	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	12	2	3	0x288465	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	12	2	3	0x288476	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	12	2	3	0x2884a8	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	12	2	3	0x2884b0	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	12	2	4	0x288712	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	12	2	4	0x28871b	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	12	2	4	0x288735	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	12	2	4	0x288770	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	12	2	4	0x288778	DC	50	3	literal	60	19	FF4F80+32*i 人物
+8	12	3	2	0x288951	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+8	12	3	2	0x288978	DC	0	17	literal	120	9	FF0799/FF6788/1B2D20 物品
+8	12	3	3	0x288ae6	DC	50	16	literal	68	6	FF65C5/1B4150/1B5BF0
+8	12	4	8	0x2890df	DC	50	16	literal	68	6	FF65C5/1B4150/1B5BF0
+8	12	7	1	0x28983a	DC	50	3	literal	60	8	FF4F80+32*i 人物
+8	12	7	1	0x289843	DC	50	3	literal	60	31	FF4F80+32*i 人物
+8	12	7	1	0x289854	DC	50	3	literal	60	10	FF4F80+32*i 人物
+8	12	7	1	0x289886	DC	50	3	literal	60	18	FF4F80+32*i 人物
+8	12	7	1	0x28988e	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	0	0	0	0x289b51	DC	0	4	literal	18	4	1B2C3C/FF0640 住户
+9	0	0	0	0x289b59	DC	0	4	literal	6	4	1B2C3C/FF0640 住户
+9	0	0	0	0x289b61	DC	0	12	literal	4	8	1B44DA/1B5F7A/FF68B8 地点
+9	0	0	3	0x289e62	DC	0	3	literal	133	28	FF4F80+32*i 人物
+9	0	0	3	0x289f2a	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	0	1	2	0x28a287	DC	4	7	literal	0	0	当前舰队船槽或FF087C
+9	0	1	2	0x28a290	DC	4	7	literal	0	6	当前舰队船槽或FF087C
+9	0	1	2	0x28a298	DC	4	7	literal	0	8	当前舰队船槽或FF087C
+9	0	1	2	0x28a2a6	DC	4	9	literal	0	0	FF0A20+32*i 船只扩展
+9	0	1	2	0x28a2af	DC	4	9	literal	0	2	FF0A20+32*i 船只扩展
+9	0	1	2	0x28a2b8	DC	4	9	literal	0	6	FF0A20+32*i 船只扩展
+9	0	1	3	0x28a368	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	0	1	3	0x28a3a0	DC	0	17	literal	42	9	FF0799/FF6788/1B2D20 物品
+9	0	1	4	0x28a40f	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	0	1	4	0x28a436	DC	0	17	literal	7	9	FF0799/FF6788/1B2D20 物品
+9	1	0	1	0x28a58a	DC	50	1	literal	1	0	FF07EC
+9	2	0	1	0x28a808	DC	50	1	literal	1	0	FF07EC
+9	2	2	1	0x28a957	DC	0	5	literal	9	15	1B2C90/FF0536 酒馆人物
+9	2	2	1	0x28aa95	DC	0	5	literal	9	15	1B2C90/FF0536 酒馆人物
+9	3	0	1	0x28ab92	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	3	0	1	0x28aba0	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	3	0	1	0x28abb4	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	3	0	1	0x28abbd	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	3	0	1	0x28abef	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	3	0	1	0x28abf7	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	3	0	1	0x28abff	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	3	0	1	0x28ac07	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	3	0	1	0x28ac0f	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	3	0	1	0x28ac24	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	3	0	1	0x28ac39	DC	51	11	literal	9	1	FFFFC8 船型详细参数缓存
+9	3	0	1	0x28ac4a	DC	51	11	literal	9	2	FFFFC8 船型详细参数缓存
+9	3	0	1	0x28ac55	DC	51	11	literal	9	3	FFFFC8 船型详细参数缓存
+9	3	0	1	0x28ac67	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	3	0	1	0x28ac97	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	3	0	1	0x28ac9f	DC	0	8	literal	60	33	FF2160+144*i 舰队
+9	3	0	1	0x28aca7	DC	0	8	literal	60	34	FF2160+144*i 舰队
+9	3	0	1	0x28acb4	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	3	0	1	0x28acbc	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	3	0	1	0x28acca	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	3	0	1	0x28acd2	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	3	0	1	0x28acda	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	3	0	1	0x28ace8	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	3	0	1	0x28acf0	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	3	0	1	0x28acf8	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	3	2	2	0x28adb7	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	3	2	2	0x28ae04	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	3	2	2	0x28ae12	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	3	2	2	0x28ae1a	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	3	2	2	0x28ae22	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	3	2	2	0x28ae2a	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	3	2	2	0x28ae32	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	3	2	2	0x28ae3a	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	3	2	2	0x28ae4a	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	3	2	2	0x28ae71	DC	0	17	literal	121	9	FF0799/FF6788/1B2D20 物品
+9	3	2	2	0x28ae8e	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	3	2	2	0x28aeb5	DC	0	17	literal	122	9	FF0799/FF6788/1B2D20 物品
+9	4	0	1	0x28af1d	DC	50	1	literal	0	14	FF07EC
+9	4	0	1	0x28af39	D0	1	14	variable	0	1	FF0812
+9	4	0	1	0x28b01c	DC	50	1	literal	0	14	FF07EC
+9	5	0	1	0x28b073	DC	50	1	literal	1	0	FF07EC
+9	5	0	1	0x28b0e9	DC	50	1	literal	0	14	FF07EC
+9	5	0	1	0x28b13e	DC	50	1	literal	0	14	FF07EC
+9	5	0	1	0x28b157	D0	1	14	variable	0	1	FF0812
+9	5	0	1	0x28b23a	DC	50	1	literal	0	14	FF07EC
+9	5	2	1	0x28b40c	DC	50	1	literal	0	14	FF07EC
+9	5	2	1	0x28b46a	DC	50	1	literal	0	14	FF07EC
+9	5	2	1	0x28b483	D0	1	14	variable	0	1	FF0812
+9	5	2	1	0x28b566	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28b809	DC	0	1	literal	1	0	FF07EC
+9	5	3	2	0x28b82f	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28b87b	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28b894	D0	1	14	variable	0	1	FF0812
+9	5	3	2	0x28b977	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28b9aa	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28b9ff	DC	50	1	literal	0	14	FF07EC
+9	5	3	2	0x28bae2	DC	50	1	literal	0	14	FF07EC
+9	6	1	1	0x28bc8d	DC	50	1	literal	0	14	FF07EC
+9	6	1	1	0x28bce2	DC	50	1	literal	0	14	FF07EC
+9	6	1	1	0x28bcfb	D0	1	14	variable	0	1	FF0812
+9	6	1	1	0x28bdde	DC	50	1	literal	0	14	FF07EC
+9	6	1	4	0x28bf94	DC	50	1	literal	0	14	FF07EC
+9	6	1	4	0x28bfe9	DC	50	1	literal	0	14	FF07EC
+9	6	1	4	0x28c002	D0	1	14	variable	0	1	FF0812
+9	6	1	4	0x28c0e5	DC	50	1	literal	0	14	FF07EC
+9	6	1	7	0x28c37e	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	6	1	7	0x28c38c	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	6	1	7	0x28c395	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	6	1	7	0x28c3a9	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	6	1	7	0x28c3db	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	6	1	7	0x28c3e3	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	6	1	7	0x28c3eb	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	6	1	7	0x28c3f3	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	6	1	7	0x28c404	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	6	1	7	0x28c40c	DC	50	8	literal	68	43	FF2160+144*i 舰队
+9	6	1	7	0x28c414	DC	50	3	literal	74	26	FF4F80+32*i 人物
+9	6	1	7	0x28c420	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	6	1	7	0x28c435	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c446	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c451	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c463	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	6	1	7	0x28c49b	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	6	1	7	0x28c4b0	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c4c1	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c4cc	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c4de	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	6	1	7	0x28c511	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	6	1	7	0x28c521	D0	50	14	variable	0	1	FF0812
+9	6	1	7	0x28c539	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	6	1	7	0x28c541	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	6	1	7	0x28c549	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	6	1	7	0x28c557	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	6	1	7	0x28c55f	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	6	1	7	0x28c567	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	6	1	7	0x28c579	DC	50	8	literal	68	44	FF2160+144*i 舰队
+9	6	1	7	0x28c58e	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c59f	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c5aa	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c5bc	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	6	1	7	0x28c5f4	DC	50	8	literal	68	44	FF2160+144*i 舰队
+9	6	1	7	0x28c609	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c61a	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c625	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	6	1	7	0x28c637	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	6	1	7	0x28c672	D0	50	14	variable	0	1	FF0812
+9	6	1	7	0x28c68a	DC	50	8	literal	68	42	FF2160+144*i 舰队
+9	6	1	7	0x28c692	DC	50	8	literal	68	27	FF2160+144*i 舰队
+9	6	1	7	0x28c69a	DC	50	8	literal	68	28	FF2160+144*i 舰队
+9	6	1	7	0x28c6a2	DC	50	8	literal	68	0	FF2160+144*i 舰队
+9	6	1	7	0x28c6b0	DC	50	8	literal	68	24	FF2160+144*i 舰队
+9	6	1	7	0x28c6b8	DC	50	8	literal	68	25	FF2160+144*i 舰队
+9	6	1	7	0x28c6c0	DC	50	8	literal	68	41	FF2160+144*i 舰队
+9	6	1	10	0x28c713	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	6	1	10	0x28c721	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	6	1	10	0x28c729	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	6	1	10	0x28c731	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	6	1	10	0x28c739	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	6	1	10	0x28c742	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	6	1	10	0x28c74a	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	6	1	10	0x28c752	DC	50	3	literal	74	31	FF4F80+32*i 人物
+9	6	1	10	0x28c766	DC	50	8	literal	68	41	FF2160+144*i 舰队
+9	6	1	10	0x28c76e	DC	50	8	literal	68	42	FF2160+144*i 舰队
+9	6	1	10	0x28c776	DC	50	8	literal	68	40	FF2160+144*i 舰队
+9	6	1	10	0x28c77f	DC	3	3	literal	74	27	FF4F80+32*i 人物
+9	6	1	10	0x28c787	DC	50	3	literal	74	26	FF4F80+32*i 人物
+9	6	1	10	0x28c7d6	DC	0	1	literal	1	0	FF07EC
+9	6	1	10	0x28c7fc	DC	50	1	literal	0	14	FF07EC
+9	6	1	10	0x28c848	DC	50	1	literal	0	14	FF07EC
+9	6	1	10	0x28c861	D0	1	14	variable	0	1	FF0812
+9	6	1	10	0x28c944	DC	50	1	literal	0	14	FF07EC
+9	6	1	10	0x28c99a	DC	50	1	literal	0	14	FF07EC
+9	6	1	10	0x28c9ef	DC	50	1	literal	0	14	FF07EC
+9	6	1	10	0x28cad2	DC	50	1	literal	0	14	FF07EC
+9	6	1	13	0x28cc16	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	6	1	13	0x28cc22	DC	0	3	literal	74	26	FF4F80+32*i 人物
+9	6	1	13	0x28cc64	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	6	1	13	0x28cc72	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	6	1	13	0x28cc7a	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	6	1	13	0x28cc82	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	6	1	13	0x28cc8a	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	6	1	13	0x28cc93	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	6	1	13	0x28cc9b	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	6	1	13	0x28cca3	DC	50	3	literal	74	31	FF4F80+32*i 人物
+9	6	1	13	0x28ccb7	DC	50	8	literal	68	41	FF2160+144*i 舰队
+9	6	1	13	0x28ccbf	DC	50	8	literal	68	42	FF2160+144*i 舰队
+9	6	1	13	0x28ccc7	DC	50	8	literal	68	40	FF2160+144*i 舰队
+9	6	1	13	0x28ccd0	DC	3	3	literal	74	27	FF4F80+32*i 人物
+9	6	1	13	0x28ccd8	DC	50	3	literal	74	26	FF4F80+32*i 人物
+9	6	1	13	0x28cd04	DC	50	3	literal	74	31	FF4F80+32*i 人物
+9	6	1	13	0x28cd18	DC	50	8	literal	68	41	FF2160+144*i 舰队
+9	6	1	13	0x28cd20	DC	50	8	literal	68	42	FF2160+144*i 舰队
+9	6	1	13	0x28cd28	DC	50	8	literal	68	40	FF2160+144*i 舰队
+9	6	1	13	0x28cd31	DC	3	3	literal	74	27	FF4F80+32*i 人物
+9	6	1	13	0x28cd39	DC	50	3	literal	74	26	FF4F80+32*i 人物
+9	6	1	13	0x28cd83	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	6	1	13	0x28cd91	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	6	1	13	0x28cd99	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	6	1	13	0x28cda1	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	6	1	13	0x28cda9	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	6	1	13	0x28cdb2	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	6	1	13	0x28cdba	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	6	1	13	0x28cdc2	DC	50	3	literal	74	31	FF4F80+32*i 人物
+9	6	1	13	0x28cdd6	DC	50	8	literal	68	41	FF2160+144*i 舰队
+9	6	1	13	0x28cdde	DC	50	8	literal	68	42	FF2160+144*i 舰队
+9	6	1	13	0x28cde6	DC	50	8	literal	68	40	FF2160+144*i 舰队
+9	6	1	13	0x28cdef	DC	3	3	literal	74	27	FF4F80+32*i 人物
+9	6	1	13	0x28cdf7	DC	50	3	literal	74	26	FF4F80+32*i 人物
+9	7	1	1	0x28cf08	DC	50	1	literal	0	14	FF07EC
+9	7	1	1	0x28cf5d	DC	50	1	literal	0	14	FF07EC
+9	7	1	1	0x28cf76	D0	1	14	variable	0	1	FF0812
+9	7	1	1	0x28d059	DC	50	1	literal	0	14	FF07EC
+9	7	1	4	0x28d216	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	7	1	4	0x28d224	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	7	1	4	0x28d22c	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	7	1	4	0x28d234	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	7	1	4	0x28d23c	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	7	1	4	0x28d245	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	7	1	4	0x28d24d	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	7	1	4	0x28d28e	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	7	1	4	0x28d29c	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	7	1	4	0x28d2a5	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	7	1	4	0x28d2b9	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	7	1	4	0x28d2eb	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	7	1	4	0x28d2f3	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	7	1	4	0x28d2fb	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	7	1	4	0x28d303	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	7	1	4	0x28d314	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	7	1	4	0x28d320	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	7	1	4	0x28d335	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d346	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d351	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d363	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	7	1	4	0x28d39b	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	7	1	4	0x28d3b0	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d3c1	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d3cc	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	7	1	4	0x28d3de	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	7	1	4	0x28d419	D0	50	14	variable	0	1	FF0812
+9	7	1	4	0x28d431	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	7	1	4	0x28d439	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	7	1	4	0x28d441	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	7	1	4	0x28d449	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	7	1	4	0x28d457	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	7	1	4	0x28d45f	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	7	1	4	0x28d467	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	7	1	7	0x28d4bd	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	7	1	7	0x28d4cb	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	7	1	7	0x28d4d3	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	7	1	7	0x28d4db	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	7	1	7	0x28d4e3	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	7	1	7	0x28d4ec	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	7	1	7	0x28d4f4	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	7	1	7	0x28d532	DC	0	1	literal	1	0	FF07EC
+9	7	1	7	0x28d563	DC	50	1	literal	0	14	FF07EC
+9	7	1	7	0x28d5af	DC	50	1	literal	0	14	FF07EC
+9	7	1	7	0x28d5c8	D0	1	14	variable	0	1	FF0812
+9	7	1	7	0x28d6ab	DC	50	1	literal	0	14	FF07EC
+9	7	1	7	0x28d6ea	DC	50	1	literal	0	14	FF07EC
+9	7	1	7	0x28d73f	DC	50	1	literal	0	14	FF07EC
+9	7	1	7	0x28d822	DC	50	1	literal	0	14	FF07EC
+9	7	1	10	0x28d8c8	D0	0	3	variable	60	26	FF4F80+32*i 人物
+9	7	1	10	0x28d8eb	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	7	1	10	0x28d8f9	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	7	1	10	0x28d901	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	7	1	10	0x28d909	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	7	1	10	0x28d911	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	7	1	10	0x28d91a	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	7	1	10	0x28d922	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	8	1	2	0x28dc87	DC	50	1	literal	0	14	FF07EC
+9	8	1	2	0x28dcdc	DC	50	1	literal	0	14	FF07EC
+9	8	1	2	0x28dcf5	D0	1	14	variable	0	1	FF0812
+9	8	1	2	0x28ddd8	DC	50	1	literal	0	14	FF07EC
+9	8	2	0	0x28de88	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	8	2	0	0x28deaf	DC	0	17	literal	110	9	FF0799/FF6788/1B2D20 物品
+9	8	2	0	0x28df72	DC	50	1	literal	0	14	FF07EC
+9	8	2	1	0x28e092	DC	50	1	literal	0	14	FF07EC
+9	8	2	1	0x28e0e7	DC	50	1	literal	0	14	FF07EC
+9	8	2	1	0x28e100	D0	1	14	variable	0	1	FF0812
+9	8	2	1	0x28e1e3	DC	50	1	literal	0	14	FF07EC
+9	9	2	1	0x28e3c7	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	9	2	1	0x28e3d5	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	9	2	1	0x28e3dd	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	9	2	1	0x28e3e5	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	9	2	1	0x28e3ed	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	9	2	1	0x28e3f6	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	9	2	1	0x28e3fe	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	9	2	2	0x28e442	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	9	2	2	0x28e450	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	9	2	2	0x28e459	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	9	2	2	0x28e46d	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	9	2	2	0x28e49f	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	9	2	2	0x28e4a7	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	9	2	2	0x28e4af	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	9	2	2	0x28e4b7	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	9	2	2	0x28e4c8	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	9	2	2	0x28e4d4	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	9	2	2	0x28e4e9	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e4fa	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e505	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e517	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	9	2	2	0x28e54f	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	9	2	2	0x28e564	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e575	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e580	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	9	2	2	0x28e592	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	9	2	2	0x28e5c5	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	9	2	2	0x28e5d1	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	9	2	2	0x28e5d9	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	9	2	2	0x28e5e7	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	9	2	2	0x28e5ef	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	9	2	2	0x28e5f7	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	9	2	2	0x28e605	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	9	2	2	0x28e60d	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	9	2	2	0x28e615	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	9	2	2	0x28e632	DC	50	1	literal	0	14	FF07EC
+9	9	2	2	0x28e687	DC	50	1	literal	0	14	FF07EC
+9	9	2	2	0x28e6a0	D0	1	14	variable	0	1	FF0812
+9	9	2	2	0x28e783	DC	50	1	literal	0	14	FF07EC
+9	10	0	1	0x28e86c	DC	50	1	literal	1	0	FF07EC
+9	10	0	1	0x28e8a3	DC	50	1	literal	0	14	FF07EC
+9	10	0	1	0x28e8f8	DC	50	1	literal	0	14	FF07EC
+9	10	0	1	0x28e911	D0	1	14	variable	0	1	FF0812
+9	10	0	1	0x28e9f4	DC	50	1	literal	0	14	FF07EC
+9	10	1	1	0x28eba0	DC	50	1	literal	0	14	FF07EC
+9	10	1	1	0x28ebf5	DC	50	1	literal	0	14	FF07EC
+9	10	1	1	0x28ec0e	D0	1	14	variable	0	1	FF0812
+9	10	1	1	0x28ecf1	DC	50	1	literal	0	14	FF07EC
+9	10	2	6	0x28f15d	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	10	2	6	0x28f16b	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	10	2	6	0x28f174	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	10	2	6	0x28f188	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	10	2	6	0x28f1ba	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	10	2	6	0x28f1c2	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	10	2	6	0x28f1ca	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	10	2	6	0x28f1d2	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	10	2	6	0x28f1e3	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	10	2	6	0x28f1ef	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	10	2	6	0x28f204	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f215	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f220	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f232	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	2	6	0x28f26a	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	10	2	6	0x28f27f	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f290	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f29b	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f2ad	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	2	6	0x28f2e8	D0	50	14	variable	0	1	FF0812
+9	10	2	6	0x28f300	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	10	2	6	0x28f308	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	10	2	6	0x28f310	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	10	2	6	0x28f31e	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	10	2	6	0x28f326	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	10	2	6	0x28f32e	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	10	2	6	0x28f33c	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	10	2	6	0x28f344	DC	0	8	literal	60	4	FF2160+144*i 舰队
+9	10	2	6	0x28f352	DC	50	8	literal	10	43	FF2160+144*i 舰队
+9	10	2	6	0x28f35a	DC	50	3	literal	2	26	FF4F80+32*i 人物
+9	10	2	6	0x28f366	DC	50	8	literal	10	44	FF2160+144*i 舰队
+9	10	2	6	0x28f37b	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f38c	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f397	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f3a9	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	2	6	0x28f3e1	DC	50	8	literal	10	44	FF2160+144*i 舰队
+9	10	2	6	0x28f3f6	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f407	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f412	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	10	2	6	0x28f424	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	2	6	0x28f45f	D0	50	14	variable	0	1	FF0812
+9	10	2	6	0x28f477	DC	50	8	literal	10	42	FF2160+144*i 舰队
+9	10	2	6	0x28f47f	DC	50	8	literal	10	27	FF2160+144*i 舰队
+9	10	2	6	0x28f487	DC	50	8	literal	10	28	FF2160+144*i 舰队
+9	10	2	6	0x28f48f	DC	50	8	literal	10	0	FF2160+144*i 舰队
+9	10	2	6	0x28f49d	DC	50	8	literal	10	24	FF2160+144*i 舰队
+9	10	2	6	0x28f4a5	DC	50	8	literal	10	25	FF2160+144*i 舰队
+9	10	2	6	0x28f4ad	DC	50	8	literal	10	41	FF2160+144*i 舰队
+9	10	2	6	0x28f4cf	D0	50	14	variable	0	1	FF0812
+9	10	2	6	0x28f4f3	D0	4	8	variable	3	41	FF2160+144*i 舰队
+9	10	2	6	0x28f503	D0	50	8	variable	3	27	FF2160+144*i 舰队
+9	10	2	6	0x28f50b	D0	50	8	variable	3	28	FF2160+144*i 舰队
+9	10	2	6	0x28f513	D0	50	8	variable	3	0	FF2160+144*i 舰队
+9	10	2	6	0x28f521	D0	50	8	variable	3	24	FF2160+144*i 舰队
+9	10	2	6	0x28f529	D0	50	8	variable	3	25	FF2160+144*i 舰队
+9	10	2	6	0x28f531	D0	50	8	variable	3	41	FF2160+144*i 舰队
+9	10	2	6	0x28f53e	D0	0	8	variable	3	4	FF2160+144*i 舰队
+9	10	3	1	0x28f578	D0	0	3	variable	60	26	FF4F80+32*i 人物
+9	10	3	1	0x28f5f7	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	10	3	1	0x28f605	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	10	3	1	0x28f60d	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	10	3	1	0x28f615	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	10	3	1	0x28f61d	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	10	3	1	0x28f626	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	10	3	1	0x28f62e	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	10	3	1	0x28f636	DC	50	3	literal	2	31	FF4F80+32*i 人物
+9	10	3	1	0x28f64a	DC	50	8	literal	10	41	FF2160+144*i 舰队
+9	10	3	1	0x28f652	DC	50	8	literal	10	42	FF2160+144*i 舰队
+9	10	3	1	0x28f65a	DC	50	8	literal	10	40	FF2160+144*i 舰队
+9	10	3	1	0x28f663	DC	3	3	literal	2	27	FF4F80+32*i 人物
+9	10	3	1	0x28f66b	DC	50	3	literal	2	26	FF4F80+32*i 人物
+9	10	3	1	0x28f677	D0	3	8	variable	1	27	FF2160+144*i 舰队
+9	10	3	1	0x28f67f	D0	3	8	variable	1	28	FF2160+144*i 舰队
+9	10	3	1	0x28f687	D0	3	8	variable	1	41	FF2160+144*i 舰队
+9	10	6	3	0x28f962	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	10	6	3	0x28f970	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	10	6	3	0x28f979	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	10	6	3	0x28f98d	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	10	6	3	0x28f9bf	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	10	6	3	0x28f9c7	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	10	6	3	0x28f9cf	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	10	6	3	0x28f9d7	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	10	6	3	0x28f9e8	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	10	6	3	0x28f9f4	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	10	6	3	0x28fa09	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28fa1a	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28fa25	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28fa37	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	6	3	0x28fa6f	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	10	6	3	0x28fa84	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28fa95	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28faa0	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	10	6	3	0x28fab2	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	10	6	3	0x28fae5	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	10	6	3	0x28faf9	D0	50	14	variable	0	1	FF0812
+9	10	6	3	0x28fb11	D0	0	8	variable	3	4	FF2160+144*i 舰队
+9	10	6	3	0x28fb16	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	10	6	3	0x28fb1e	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	10	6	3	0x28fb26	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	10	6	3	0x28fb34	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	10	6	3	0x28fb3c	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	10	6	3	0x28fb44	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	10	6	3	0x28fb62	D0	50	14	variable	0	1	FF0812
+9	10	6	3	0x28fb7a	D0	4	8	variable	0	41	FF2160+144*i 舰队
+9	10	6	3	0x28fb8a	D0	50	8	variable	0	27	FF2160+144*i 舰队
+9	10	6	3	0x28fb92	D0	50	8	variable	0	28	FF2160+144*i 舰队
+9	10	6	3	0x28fb9a	D0	50	8	variable	0	0	FF2160+144*i 舰队
+9	10	6	3	0x28fba8	D0	50	8	variable	0	24	FF2160+144*i 舰队
+9	10	6	3	0x28fbb0	D0	50	8	variable	0	25	FF2160+144*i 舰队
+9	10	6	3	0x28fbb8	D0	50	8	variable	0	41	FF2160+144*i 舰队
+9	11	1	2	0x28fdd7	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	11	1	2	0x28fde5	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	11	1	2	0x28fded	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	11	1	2	0x28fdf5	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	11	1	2	0x28fdfd	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	11	1	2	0x28fe06	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	11	1	2	0x28fe0e	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	11	1	2	0x28feb6	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	11	1	2	0x28fec4	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	11	1	2	0x28fecc	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	11	1	2	0x28fed4	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	11	1	2	0x28fedc	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	11	1	2	0x28fee5	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	11	1	2	0x28feed	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	11	1	3	0x28ff97	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	11	1	3	0x28ffa5	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	11	1	3	0x28ffad	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	11	1	3	0x28ffb5	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	11	1	3	0x28ffbd	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	11	1	3	0x28ffc6	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	11	1	3	0x28ffce	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	11	1	3	0x28ffda	D0	3	8	variable	1	27	FF2160+144*i 舰队
+9	11	1	3	0x28ffe2	D0	3	8	variable	1	28	FF2160+144*i 舰队
+9	11	1	3	0x28ffea	D0	3	8	variable	1	41	FF2160+144*i 舰队
+9	11	4	2	0x290702	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	11	4	2	0x290710	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	11	4	2	0x290719	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	11	4	2	0x29072d	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	11	4	2	0x29075f	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	11	4	2	0x290767	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	11	4	2	0x29076f	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	11	4	2	0x290777	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	11	4	2	0x29077f	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	11	4	2	0x290794	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	11	4	2	0x2907a9	DC	51	11	literal	17	1	FFFFC8 船型详细参数缓存
+9	11	4	2	0x2907ba	DC	51	11	literal	17	2	FFFFC8 船型详细参数缓存
+9	11	4	2	0x2907c5	DC	51	11	literal	17	3	FFFFC8 船型详细参数缓存
+9	11	4	2	0x2907d7	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	11	4	2	0x29080a	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	11	4	2	0x290816	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	11	4	2	0x29081e	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	11	4	2	0x29082c	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	11	4	2	0x290834	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	11	4	2	0x29083c	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	11	4	2	0x29084a	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	11	4	2	0x290852	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	11	4	2	0x29085a	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	11	4	5	0x2908d8	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	11	4	5	0x290904	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	11	4	5	0x290927	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	11	4	5	0x29094e	DC	0	17	literal	11	9	FF0799/FF6788/1B2D20 物品
+9	11	4	5	0x2909c5	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	11	4	5	0x2909e0	D0	0	17	variable	5	0	FF0799/FF6788/1B2D20 物品
+9	11	4	5	0x2909f7	DC	0	17	literal	111	9	FF0799/FF6788/1B2D20 物品
+9	11	4	5	0x290aa9	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	11	4	5	0x290ac4	D0	0	17	variable	5	0	FF0799/FF6788/1B2D20 物品
+9	11	4	5	0x290adb	DC	0	17	literal	111	9	FF0799/FF6788/1B2D20 物品
+9	11	4	5	0x290b0b	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	11	4	5	0x290b19	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	11	4	5	0x290b21	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	11	4	5	0x290b29	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	11	4	5	0x290b31	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	11	4	5	0x290b3a	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	11	4	5	0x290b42	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	11	5	1	0x290bc9	D0	0	7	variable	2	8	当前舰队船槽或FF087C
+9	11	5	2	0x290c83	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	11	5	2	0x290ca3	DC	0	17	literal	111	9	FF0799/FF6788/1B2D20 物品
+9	12	0	0	0x290df5	DC	0	1	literal	1	0	FF07EC
+9	12	0	1	0x290e52	DC	0	1	literal	1	0	FF07EC
+9	12	1	1	0x290ef7	DC	50	1	literal	0	14	FF07EC
+9	12	1	5	0x29105f	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	12	1	5	0x29107f	DC	0	17	literal	111	9	FF0799/FF6788/1B2D20 物品
+9	13	0	1	0x2911c9	DC	50	1	literal	0	14	FF07EC
+9	13	0	1	0x291292	DC	50	1	literal	0	14	FF07EC
+9	13	0	1	0x2912ab	D0	1	14	variable	0	1	FF0812
+9	13	0	1	0x291385	DC	50	1	literal	0	14	FF07EC
+9	13	0	1	0x2913dd	DC	50	1	literal	0	14	FF07EC
+9	13	0	2	0x291410	DC	50	1	literal	0	14	FF07EC
+9	14	0	1	0x29146a	DC	50	1	literal	1	0	FF07EC
+9	14	0	1	0x2914a6	DC	50	1	literal	0	14	FF07EC
+9	14	2	4	0x291870	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	14	2	4	0x29187e	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	14	2	4	0x291887	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	14	2	4	0x29189b	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	14	2	4	0x2918cd	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	14	2	4	0x2918d5	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	14	2	4	0x291969	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	14	2	4	0x291b38	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	14	2	4	0x291b46	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	14	2	4	0x291b4f	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	14	2	4	0x291b63	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	14	2	4	0x291b95	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	14	2	4	0x291b9d	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	14	2	4	0x291ba5	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	14	2	4	0x291bad	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	14	2	4	0x291bb5	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	14	2	4	0x291bca	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	14	2	4	0x291bdf	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291bf0	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291bfb	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291c0d	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	14	2	4	0x291c45	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	14	2	4	0x291c5a	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291c6b	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291c76	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	14	2	4	0x291c88	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	14	2	4	0x291cbb	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	14	2	4	0x291ccf	D0	50	14	variable	0	1	FF0812
+9	14	2	4	0x291ce7	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	14	2	4	0x291cef	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	14	2	4	0x291cf7	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	14	2	4	0x291d05	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	14	2	4	0x291d0d	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	14	2	4	0x291d15	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	14	3	2	0x291ea3	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	14	3	2	0x291eee	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	14	3	2	0x291efc	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	14	3	2	0x291f04	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	14	3	2	0x291f0c	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	14	3	2	0x291f14	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	14	3	2	0x291f1d	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	14	3	2	0x291f25	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	15	0	0	0x29210c	DC	0	3	literal	134	28	FF4F80+32*i 人物
+9	15	0	0	0x29225a	D0	2	6	variable	0	3	FF083C 物品槽偏移重映射
+9	15	0	0	0x292278	DC	0	3	literal	134	26	FF4F80+32*i 人物
+9	15	0	0	0x292280	DC	0	3	literal	134	27	FF4F80+32*i 人物
+9	15	0	0	0x292438	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	15	0	0	0x292446	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	15	0	0	0x29244f	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	15	0	0	0x292463	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	15	0	0	0x292495	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	15	0	0	0x29249d	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	15	0	0	0x2924a5	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	15	0	0	0x29255d	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	15	0	0	0x292759	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	15	0	0	0x292767	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	15	0	0	0x292770	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	15	0	0	0x292784	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	15	0	0	0x2927b6	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	15	0	0	0x2927be	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	15	0	0	0x2927c6	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	15	0	0	0x2928b2	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	15	0	1	0x2928c9	DC	0	3	literal	134	28	FF4F80+32*i 人物
+9	16	0	1	0x292931	DC	50	1	literal	1	0	FF07EC
+9	16	1	1	0x2929a4	DC	1	4	literal	18	8	1B2C3C/FF0640 住户
+9	16	2	1	0x292a40	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	16	2	1	0x292a7c	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	2	1	0x292aa3	DC	0	17	literal	116	8	FF0799/FF6788/1B2D20 物品
+9	16	2	1	0x292aab	DC	0	17	literal	116	9	FF0799/FF6788/1B2D20 物品
+9	16	2	1	0x292ae4	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	16	2	1	0x292b00	DC	1	4	literal	18	8	1B2C3C/FF0640 住户
+9	16	2	1	0x292c8e	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	16	2	4	0x292d40	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	16	2	4	0x292dcd	DC	50	16	literal	19	6	FF65C5/1B4150/1B5BF0
+9	16	3	2	0x292e69	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	16	3	2	0x292e77	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	16	3	2	0x292e80	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	16	3	2	0x292e94	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	16	3	2	0x292ec6	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	16	3	2	0x292ece	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	16	3	2	0x292ed6	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	16	3	2	0x292ede	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	16	3	2	0x292ee6	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	16	3	2	0x292efb	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	16	3	2	0x292f10	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292f21	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292f2c	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292f3e	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	16	3	2	0x292f76	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	16	3	2	0x292f8b	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292f9c	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292fa7	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	16	3	2	0x292fb9	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	16	3	2	0x292fec	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	16	3	2	0x292ff8	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	16	3	2	0x293000	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	16	3	2	0x29300e	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	16	3	2	0x293016	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	16	3	2	0x29301e	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	16	3	2	0x29302c	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	16	3	2	0x293034	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	16	3	2	0x29303c	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	16	4	3	0x2930dc	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	16	4	3	0x293104	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	16	4	3	0x293112	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	16	4	3	0x29311a	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	16	4	3	0x293122	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	16	4	3	0x29312a	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	16	4	3	0x293133	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	16	4	3	0x29313f	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	16	5	3	0x293244	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	5	3	0x293263	DC	0	17	literal	116	9	FF0799/FF6788/1B2D20 物品
+9	16	5	3	0x293279	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	5	3	0x293294	D0	0	17	variable	5	0	FF0799/FF6788/1B2D20 物品
+9	16	5	3	0x2932ab	DC	0	17	literal	112	9	FF0799/FF6788/1B2D20 物品
+9	16	6	1	0x2933e7	DC	1	4	literal	4	8	1B2C3C/FF0640 住户
+9	16	6	3	0x293488	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	16	6	3	0x293496	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	16	6	3	0x29349f	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	16	6	3	0x2934b3	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	16	6	3	0x2934e5	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	16	6	3	0x2934ed	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	16	6	3	0x2934f5	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	16	6	3	0x2934fd	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	16	6	3	0x293505	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	16	6	3	0x29351a	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	16	6	3	0x29352f	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	16	6	3	0x293540	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	16	6	3	0x29354b	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	16	6	3	0x29355d	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	16	6	3	0x293595	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	16	6	3	0x2935aa	DC	51	11	literal	9	1	FFFFC8 船型详细参数缓存
+9	16	6	3	0x2935bb	DC	51	11	literal	9	2	FFFFC8 船型详细参数缓存
+9	16	6	3	0x2935c6	DC	51	11	literal	9	3	FFFFC8 船型详细参数缓存
+9	16	6	3	0x2935d8	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	16	6	3	0x29360b	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	16	6	3	0x29361f	D0	50	14	variable	0	1	FF0812
+9	16	6	3	0x293637	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	16	6	3	0x29363f	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	16	6	3	0x293647	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	16	6	3	0x293655	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	16	6	3	0x29365d	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	16	6	3	0x293665	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	16	8	2	0x293717	DC	0	3	literal	60	26	FF4F80+32*i 人物
+9	16	8	2	0x293746	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	8	2	0x293761	D0	0	17	variable	5	0	FF0799/FF6788/1B2D20 物品
+9	16	8	2	0x293778	DC	0	17	literal	113	9	FF0799/FF6788/1B2D20 物品
+9	16	8	2	0x2937b1	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	16	8	2	0x2937bf	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	16	8	2	0x2937c7	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	16	8	2	0x2937cf	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	16	8	2	0x2937d7	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	16	8	2	0x2937e0	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	16	8	2	0x2937e8	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	16	9	1	0x293889	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	9	1	0x2938a7	DC	0	17	literal	112	9	FF0799/FF6788/1B2D20 物品
+9	16	9	1	0x2938bd	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	9	1	0x2938db	DC	0	17	literal	113	9	FF0799/FF6788/1B2D20 物品
+9	16	9	2	0x2939dc	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	16	9	2	0x293a03	DC	0	17	literal	117	8	FF0799/FF6788/1B2D20 物品
+9	16	9	2	0x293a0b	DC	0	17	literal	117	9	FF0799/FF6788/1B2D20 物品
+9	16	9	3	0x293af4	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	16	9	3	0x293b02	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	16	9	3	0x293b0b	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	16	9	3	0x293b1f	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	16	9	3	0x293b51	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	16	9	3	0x293b59	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	16	9	3	0x293b61	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	16	9	3	0x293c61	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	17	0	1	0x293cca	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	17	0	1	0x293cd2	DC	51	3	literal	2	0	FF4F80+32*i 人物
+9	17	0	1	0x293cd7	DC	50	3	literal	60	0	FF4F80+32*i 人物
+9	17	0	1	0x293cf4	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	17	0	1	0x293cfc	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	17	0	1	0x293d08	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	17	0	1	0x293d1d	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293d2e	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293d39	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293d4b	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	17	0	1	0x293d83	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	17	0	1	0x293d98	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293da9	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293db4	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	17	0	1	0x293dc6	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	17	0	1	0x293dfd	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	17	0	1	0x293e05	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	17	0	1	0x293e13	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	17	0	1	0x293e1b	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	17	0	1	0x293e23	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	17	0	1	0x293e31	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	17	0	1	0x293e39	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	17	0	1	0x293e41	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	17	0	1	0x293e4f	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	17	0	1	0x293e5f	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	17	0	1	0x293e67	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	17	0	1	0x293e75	D0	4	8	variable	3	41	FF2160+144*i 舰队
+9	17	0	1	0x293e85	D0	50	8	variable	3	27	FF2160+144*i 舰队
+9	17	0	1	0x293e8d	D0	50	8	variable	3	28	FF2160+144*i 舰队
+9	17	0	1	0x293e95	D0	50	8	variable	3	0	FF2160+144*i 舰队
+9	17	0	1	0x293ea3	D0	50	8	variable	3	24	FF2160+144*i 舰队
+9	17	0	1	0x293eab	D0	50	8	variable	3	25	FF2160+144*i 舰队
+9	17	0	1	0x293eb3	D0	50	8	variable	3	41	FF2160+144*i 舰队
+9	17	2	1	0x293f72	D0	0	3	variable	60	26	FF4F80+32*i 人物
+9	17	2	1	0x294002	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	17	2	1	0x294010	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	17	2	1	0x294018	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	17	2	1	0x294020	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	17	2	1	0x294028	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	17	2	1	0x294031	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	17	2	1	0x294039	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	17	2	1	0x294045	D0	0	8	variable	3	27	FF2160+144*i 舰队
+9	17	2	1	0x29404d	D0	0	8	variable	3	28	FF2160+144*i 舰队
+9	17	2	1	0x294055	D0	0	8	variable	3	41	FF2160+144*i 舰队
+9	18	0	0	0x29407f	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	18	0	0	0x29408d	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	18	0	0	0x294096	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	18	0	0	0x2940aa	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	18	0	0	0x2940dc	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	18	0	0	0x2940e4	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	18	0	0	0x2940ec	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	18	0	0	0x2940f4	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	18	0	0	0x294105	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	18	0	0	0x294111	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	18	0	0	0x294126	DC	51	11	literal	20	1	FFFFC8 船型详细参数缓存
+9	18	0	0	0x294137	DC	51	11	literal	20	2	FFFFC8 船型详细参数缓存
+9	18	0	0	0x294142	DC	51	11	literal	20	3	FFFFC8 船型详细参数缓存
+9	18	0	0	0x294154	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	18	0	0	0x29418c	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	18	0	0	0x2941a1	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	18	0	0	0x2941b2	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	18	0	0	0x2941bd	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	18	0	0	0x2941cf	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	18	0	0	0x294206	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	18	0	0	0x29420e	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	18	0	0	0x29421c	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	18	0	0	0x294224	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	18	0	0	0x29422c	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	18	0	0	0x29423a	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	18	0	0	0x294242	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	18	0	0	0x29424a	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	18	0	0	0x294258	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	18	0	0	0x294260	DC	50	3	literal	0	26	FF4F80+32*i 人物
+9	18	0	0	0x29426c	DC	50	8	literal	0	44	FF2160+144*i 舰队
+9	18	0	0	0x294281	DC	51	11	literal	10	1	FFFFC8 船型详细参数缓存
+9	18	0	0	0x294292	DC	51	11	literal	10	2	FFFFC8 船型详细参数缓存
+9	18	0	0	0x29429d	DC	51	11	literal	10	3	FFFFC8 船型详细参数缓存
+9	18	0	0	0x2942af	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	18	0	0	0x2942e7	DC	50	8	literal	0	44	FF2160+144*i 舰队
+9	18	0	0	0x2942fc	DC	51	11	literal	19	1	FFFFC8 船型详细参数缓存
+9	18	0	0	0x29430d	DC	51	11	literal	19	2	FFFFC8 船型详细参数缓存
+9	18	0	0	0x294318	DC	51	11	literal	19	3	FFFFC8 船型详细参数缓存
+9	18	0	0	0x29432a	D0	51	10	variable	52	6	FF0F20/1AE3A2 船型
+9	18	0	0	0x29435d	DC	50	8	literal	0	42	FF2160+144*i 舰队
+9	18	0	0	0x29436d	DC	50	8	literal	0	27	FF2160+144*i 舰队
+9	18	0	0	0x294375	DC	50	8	literal	0	28	FF2160+144*i 舰队
+9	18	0	0	0x29437d	DC	50	8	literal	0	0	FF2160+144*i 舰队
+9	18	0	0	0x29438b	DC	50	8	literal	0	24	FF2160+144*i 舰队
+9	18	0	0	0x294393	DC	50	8	literal	0	25	FF2160+144*i 舰队
+9	18	0	0	0x29439b	DC	50	8	literal	0	41	FF2160+144*i 舰队
+9	18	0	0	0x2943b1	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	18	0	0	0x2943b9	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	18	0	0	0x2943c7	D0	4	8	variable	3	41	FF2160+144*i 舰队
+9	18	0	0	0x2943d7	D0	50	8	variable	3	27	FF2160+144*i 舰队
+9	18	0	0	0x2943df	D0	50	8	variable	3	28	FF2160+144*i 舰队
+9	18	0	0	0x2943e7	D0	50	8	variable	3	0	FF2160+144*i 舰队
+9	18	0	0	0x2943f5	D0	50	8	variable	3	24	FF2160+144*i 舰队
+9	18	0	0	0x2943fd	D0	50	8	variable	3	25	FF2160+144*i 舰队
+9	18	0	0	0x294405	D0	50	8	variable	3	41	FF2160+144*i 舰队
+9	18	0	0	0x294425	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	18	0	0	0x29442d	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	18	0	0	0x29443b	D0	4	8	variable	3	41	FF2160+144*i 舰队
+9	18	0	0	0x29444b	D0	50	8	variable	3	27	FF2160+144*i 舰队
+9	18	0	0	0x294453	D0	50	8	variable	3	28	FF2160+144*i 舰队
+9	18	0	0	0x29445b	D0	50	8	variable	3	0	FF2160+144*i 舰队
+9	18	0	0	0x294469	D0	50	8	variable	3	24	FF2160+144*i 舰队
+9	18	0	0	0x294471	D0	50	8	variable	3	25	FF2160+144*i 舰队
+9	18	0	0	0x294479	D0	50	8	variable	3	41	FF2160+144*i 舰队
+9	18	2	1	0x29454f	D0	0	3	variable	60	26	FF4F80+32*i 人物
+9	18	2	1	0x2945b4	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	18	2	1	0x2945c2	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	18	2	1	0x2945ca	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	18	2	1	0x2945d2	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	18	2	1	0x2945da	DC	50	8	literal	60	40	FF2160+144*i 舰队
+9	18	2	1	0x2945e3	DC	3	3	literal	60	27	FF4F80+32*i 人物
+9	18	2	1	0x2945eb	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	18	2	1	0x2945f3	DC	50	3	literal	0	31	FF4F80+32*i 人物
+9	18	2	1	0x294607	DC	50	8	literal	0	41	FF2160+144*i 舰队
+9	18	2	1	0x29460f	DC	50	8	literal	0	42	FF2160+144*i 舰队
+9	18	2	1	0x294617	DC	50	8	literal	0	40	FF2160+144*i 舰队
+9	18	2	1	0x294620	DC	3	3	literal	0	27	FF4F80+32*i 人物
+9	18	2	1	0x294628	DC	50	3	literal	0	26	FF4F80+32*i 人物
+9	18	2	1	0x294638	D0	2	3	variable	0	26	FF4F80+32*i 人物
+9	18	2	1	0x29464a	D0	3	8	variable	1	27	FF2160+144*i 舰队
+9	18	2	1	0x294652	D0	3	8	variable	1	28	FF2160+144*i 舰队
+9	18	2	1	0x29465a	D0	3	8	variable	1	41	FF2160+144*i 舰队
+9	18	2	1	0x29466c	D0	3	8	variable	1	27	FF2160+144*i 舰队
+9	18	2	1	0x294674	D0	3	8	variable	1	28	FF2160+144*i 舰队
+9	18	2	1	0x29467c	D0	3	8	variable	1	41	FF2160+144*i 舰队
+9	19	1	2	0x294950	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	19	1	2	0x294967	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	19	1	2	0x294986	DC	0	17	literal	117	9	FF0799/FF6788/1B2D20 物品
+9	19	1	2	0x29499c	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	19	1	2	0x2949b7	D0	0	17	variable	5	0	FF0799/FF6788/1B2D20 物品
+9	19	1	2	0x2949ce	DC	0	17	literal	114	9	FF0799/FF6788/1B2D20 物品
+9	19	2	2	0x294bc5	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	19	2	2	0x294bd3	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	19	2	2	0x294bdc	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	19	2	2	0x294bf0	DC	50	3	literal	60	10	FF4F80+32*i 人物
+9	19	2	2	0x294c22	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	19	2	2	0x294c2a	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	19	2	2	0x294c32	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	19	2	2	0x294daf	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	19	2	2	0x294dd6	DC	0	17	literal	115	9	FF0799/FF6788/1B2D20 物品
+9	19	2	2	0x294e39	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	20	0	2	0x294ef0	DC	50	1	literal	1	0	FF07EC
+9	20	2	3	0x295108	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	20	2	3	0x29512e	D0	2	6	variable	0	63	FF083C 物品槽偏移重映射
+9	20	5	1	0x295516	D0	0	7	variable	2	8	当前舰队船槽或FF087C
+9	20	5	2	0x2955a0	D0	50	14	variable	0	1	FF0812
+9	20	5	3	0x2955cc	DC	1	3	literal	60	26	FF4F80+32*i 人物
+9	20	5	4	0x295657	DC	50	8	literal	60	41	FF2160+144*i 舰队
+9	20	5	4	0x295664	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	20	5	4	0x295671	DC	0	3	literal	126	26	FF4F80+32*i 人物
+9	20	5	4	0x295679	D0	0	8	variable	1	0	FF2160+144*i 舰队
+9	20	5	4	0x29569b	D0	50	14	variable	0	1	FF0812
+9	20	5	4	0x2956cf	DC	50	8	literal	60	43	FF2160+144*i 舰队
+9	20	5	4	0x2956dd	DC	50	3	literal	60	8	FF4F80+32*i 人物
+9	20	5	4	0x2956e6	DC	50	3	literal	60	31	FF4F80+32*i 人物
+9	20	5	4	0x2956fa	DC	50	3	literal	60	18	FF4F80+32*i 人物
+9	20	5	4	0x295702	DC	50	3	literal	60	19	FF4F80+32*i 人物
+9	20	5	4	0x29570a	DC	50	3	literal	60	26	FF4F80+32*i 人物
+9	20	5	4	0x295712	DC	50	3	literal	60	24	FF4F80+32*i 人物
+9	20	5	4	0x295723	DC	50	3	literal	60	30	FF4F80+32*i 人物
+9	20	5	4	0x29573b	D0	50	14	variable	0	1	FF0812
+9	20	5	4	0x29575b	D0	0	10	variable	1	4	FF0F20/1AE3A2 船型
+9	20	5	4	0x295763	D0	0	10	variable	1	5	FF0F20/1AE3A2 船型
+9	20	5	4	0x29576b	D0	0	10	variable	1	6	FF0F20/1AE3A2 船型
+9	20	5	4	0x295773	D0	0	10	variable	1	8	FF0F20/1AE3A2 船型
+9	20	5	4	0x29577f	DC	50	8	literal	60	44	FF2160+144*i 舰队
+9	20	5	4	0x2957b8	DC	50	8	literal	60	42	FF2160+144*i 舰队
+9	20	5	4	0x2957cc	D0	50	14	variable	0	1	FF0812
+9	20	5	4	0x2957e4	DC	50	8	literal	60	27	FF2160+144*i 舰队
+9	20	5	4	0x2957ec	DC	50	8	literal	60	28	FF2160+144*i 舰队
+9	20	5	4	0x2957f4	DC	50	8	literal	60	0	FF2160+144*i 舰队
+9	20	5	4	0x295802	DC	50	8	literal	60	24	FF2160+144*i 舰队
+9	20	5	4	0x29580a	DC	50	8	literal	60	25	FF2160+144*i 舰队
+9	20	5	4	0x295812	DC	50	8	literal	60	41	FF2160+144*i 舰队
+10	0	0	1	0x2958af	D0	0	2	variable	0	7	FF0015
+10	0	0	1	0x2958bb	D0	0	3	variable	1	8	FF4F80+32*i 人物
+10	0	0	1	0x2958e8	DC	0	7	literal	0	0	当前舰队船槽或FF087C
+10	0	0	1	0x2958f1	DC	0	9	literal	0	0	FF0A20+32*i 船只扩展
+10	0	0	1	0x2958fa	DC	0	9	literal	0	2	FF0A20+32*i 船只扩展
+10	0	0	1	0x295903	DC	0	9	literal	0	4	FF0A20+32*i 船只扩展
+10	0	0	1	0x29590d	D0	2	6	variable	0	92	FF083C 物品槽偏移重映射
+10	0	0	1	0x295916	DC	0	17	literal	42	9	FF0799/FF6788/1B2D20 物品

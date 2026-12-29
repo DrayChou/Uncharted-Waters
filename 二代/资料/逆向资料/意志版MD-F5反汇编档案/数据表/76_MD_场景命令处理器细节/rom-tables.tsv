@@ -1,0 +1,13 @@
+﻿地址	类型	原始HEX	dword值	引用程序	说明
+0x0bf16e	byte表(BF16E+idx)	000202040000fffe		0x14A468	tile偏移索引，*4加到槽tile基数
+0x0bf172	word	0000		0x14A582	24帧动画增量A(0)
+0x0bf174	word	fffe		0x14A582	增量B(-2)
+0x0bf176	word	0000		0x14A582	增量C(0)
+0x0bf178	word	0002		0x14A582	增量D(+2)
+0x0bf17a	byte表	00020204		0x14B198	tile偏移索引
+0x0bf17e	byte表	00020204		0x14B21A	方向码→tile偏移索引
+0x0bf182	byte表	00020204		0x14B4FA	方向/帧→tile偏移索引
+0x0bf186	word表	0002000000030001		0x14B7DE	帧参数变换表(按d7取word)
+0x0bf18e	word表	0001000300000002		0x14B93A	候选类型序列(最多4次尝试)
+0x0bf146	4×long RAM指针	00ffc10000ffc24000ffc38000ffc4c0	0xffc100;0xffc240;0xffc380;0xffc4c0	0x14A192/0x14A1BA	网格基址FFC100/FFC240/FFC380/FFC4C0；每行0x14单元
+0x0bf166	word表	0000001300150028		0x14A1BA	类型偏移加数(按类型*2取word)

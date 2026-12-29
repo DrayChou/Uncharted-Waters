@@ -1,0 +1,5 @@
+﻿src_rom	header	rows	row_bytes	decoded_bytes	source_slice_bytes	bin_offset	对应patches行校验
+0x30f560	0x2fd00202	2	64	128	132	bin+0	2/2
+0x30f5e4	0x7b210204	4	64	256	260	bin+132	4/4
+0x30f6e8	0x6f8c0202	2	64	128	132	bin+392	2/2
+0x30f76c	0x07330401	1	128	128	132	bin+524	1/1

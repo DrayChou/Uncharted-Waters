@@ -1,0 +1,34 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "70号脚本块/流候选 + 14AE96(通用)/14BCA6(槽7)解释器操作数长度(由0x14A62A/0x14A9F0/0x14AA8E/0x14AAE0/0x14AB5C/0x14ABAA/0x14AD32/0x14ADD4/0x14BC2E/0x14BC6A反汇编得出) + ROM 0x80000–0xC8000常量。",
+  "scope": "把69/70号候选指针重新分为脚本块(0x20字节=8个dword指针，允许前导0)与字节流，并按操作码长度完整解码每条流为指令序列；校验终止字节。",
+  "counts": {
+    "blocks": 133,
+    "streams_candidate": 340,
+    "streams_decoded": 338,
+    "streams_unparsed": 2,
+    "instructions": 1988,
+    "generic_streams": 331,
+    "slot7_streams": 7,
+    "termination_byte_counts": {
+      "0x45": 337,
+      "0xff": 1
+    }
+  },
+  "operand_lengths": "0x43=1;0x4A=4/5(0x6F)/6(0x70);0x4B=3;0x4C=2;0x4D=3/4(0x6F,0x75)/5(0x70,0x71);0x52=3;0x54=4;0x57=3;'S'=1;槽7:0x21=2,0x4B=2,0x57=3。",
+  "limits": [
+    "静态解码，无原生执行/播放验证；操作数含义按处理器代码读取字段归纳，'?'类未定义字节未解释。",
+    "终止判定：遇到非处理字节(通常0x45 'E'，也有0xFF等)即视为停止；不处理字节可能是结束标记或填充。",
+    "脚本块判定=8个dword均为0或0x80000–0xC7FFF指针且至少1个指针；0xBF1B2/0xC4BB0等非脚本数据由69号ROM数据引用带入，已列入unparsed.tsv。",
+    "槽7解释器14BCA6仅支持0x21/0x4B/0x57/0x53/0x45；按此解码的7条流归slot7，0x4B操作数按槽7专用1字节处理。",
+    "0x4D变长操作数按14A62A分支枚举，未覆盖所有异常子码；0x4A子码0x6F在原码中读取1字节槽号但本表按字节显示。",
+    "instructions.tsv中的参数说明为字节级读法，非最终语义/自然效果证明。"
+  ],
+  "files": {
+    "script-blocks.tsv": "013034bed10ee6a271c48728d15c75e3901ddfe6e430b1c187b5689c0f2806f3",
+    "script-streams.tsv": "c57d3f8b2de8a1508d5ccb1123b4d0586f4199157dbb179c425913216a485316",
+    "instructions.tsv": "fa5b624de4cfbb228ba504e9fa5a9fbbee49cae0071119e84479e958c85faa45",
+    "unparsed.tsv": "612c9d5cecbea3e3734e0142f5622e5e5db9b9ab83865da0c586dfac463cb912",
+    "opcode-counts.tsv": "2f780793324f6308f76a3ee7cd868ff8338dd4140fbde84be5987507b6990ca0"
+  }
+}

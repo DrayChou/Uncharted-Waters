@@ -1,0 +1,6 @@
+﻿标记	id	说明	来源
+id9-zero-duration	9	编号9两条零时长事件未单独观测到有效倒计时，已核验传输字节(48号manifest)	48/manifest.json
+candidate-only		48号call-candidates.tsv共90条调用候选(音频/绝对地址/单挑A3路径)，未作正式命名	48/call-candidates.tsv
+samples		48号samples.tsv共2970行采样(每ID一次90采样×3槽×11组?)；enabled按Z80 0x1019高3位，不等于此刻发声	48/samples.tsv
+no-constant-calls		65号effect-usage仅7个ID有常量调用记录(1,4,5,6,7,8,9)；其余ID无静态常量调用或仅动态/间接	65/effect-usage.tsv
+fx-voices		37 voices.tsv 33行对应33通道槽；37 sfx.tsv 11组	37

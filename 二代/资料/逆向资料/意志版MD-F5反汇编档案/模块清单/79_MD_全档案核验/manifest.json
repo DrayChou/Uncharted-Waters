@@ -1,0 +1,36 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "对磁盘01–78目录逐文件SHA-256、各模块manifest.files条目、00_索引的归档总账_01至76与MD字段索引_01至76做一致性核验(核验发生在77/78索引快照生成前)。",
+  "scope": "全档案完整性核验：78个模块目录的manifest文件条目核对、磁盘文件/字节/去重SHA统计、既有总账与字段索引对照、不符明细(应为空)。",
+  "counts": {
+    "modules_checked": 78,
+    "disk_files_01_78": 6852,
+    "disk_bytes_01_78": 359146641,
+    "distinct_sha_01_78": 5808,
+    "manifest_entries_checked": 569,
+    "mismatches": 0
+  },
+  "limits": [
+    "核验对象为01–78模块(建于77/78索引快照之前)；79号自身与最终01至79索引快照由提交后的Git回读校验确认。",
+    "仅核对文件完整性/哈希/索引路径集合与模块manifest条目，不复核语义结论；08外传无标准files表，仅按磁盘文件与总账核对。",
+    "部分manifest.files值为纯sha256字符串(13/14/71号)，按sha核对字节数由总账另行覆盖。"
+  ],
+  "files": {
+    "module-checks.tsv": {
+      "bytes": 3132,
+      "sha256": "cce6d61ff30299cd332afc8cf9cd949872a40074e3422265784e075c01b8c1cc"
+    },
+    "mismatches.tsv": {
+      "bytes": 38,
+      "sha256": "5ca8febd09907938b9dcb174c84473c455a1606981cc8a6c6a90e81aa044c2f1"
+    },
+    "disk-summary.tsv": {
+      "bytes": 232,
+      "sha256": "06dcf86e74636cdf02cd63b27a7b60e2078dc58197a96e53d7027deff5a397b5"
+    },
+    "checks.tsv": {
+      "bytes": 431,
+      "sha256": "52a252257243376addadfa12accd8f3fa67c8404dd9dca133a38cd2103f58b6e"
+    }
+  }
+}

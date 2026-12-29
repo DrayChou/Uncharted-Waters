@@ -1,0 +1,76 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "raw_ranges": {
+    "tavern-selectors.bin": [
+      "0xba50a",
+      35
+    ],
+    "place-pairs.bin": [
+      "0xba4f0",
+      26
+    ],
+    "six-places.bin": [
+      "0xbd2ce",
+      6
+    ],
+    "six-selectors.bin": [
+      "0xbd2aa",
+      36
+    ],
+    "group-starts.bin": [
+      "0xbad56",
+      26
+    ],
+    "group-pointers.bin": [
+      "0x1af052",
+      52
+    ]
+  },
+  "scope": "以27_MD_室内布局/links.tsv的有效基础配置枚举地点、D5及模式，读取01_MD_PicoDrive/li-reloaded.ram中的状态。不是实际到访、站位或自然出现概率。FF空槽不进入links-li。",
+  "dispatch": "0x118856–0x1189C4首槽覆盖在外部按静态分支计算，0x11836E执行资源选择。选择编号与人物ID无等价关系。资源编号连接24_MD_城镇人物精灵/sprites.tsv。0x7E在0x118490选择六项，所有可能输入分开保存。0x7F经0x118254按D5分派，fallback为返回0后按地点组选图，非空。",
+  "tavern": "0x118D50顺序检查35条，要求地点相同且标记为FF或(flags&48h)=08h。首个合格项还受主角+1F位4及记录位0限制。tavern.tsv为静态35条，links-li的tavern:N才是该样本命中。place-rules.tsv含D5=13静态分支，未计入0–12枚举。",
+  "validation": "PicoDrive临时副本：保留原分派及酒馆查询，0xDE5C6以指定0–5替代抽签，0x118384将末端解包改为捕获源指针和解析后选择号。非随机行random_input=0未参与选择。3849次均与独立查表一致，最终指针回查24目录图形SHA。重复地址无法由指针单独区分，resource_index按静态索引写入。",
+  "files": {
+    "group-pointers.bin": {
+      "bytes": 52,
+      "sha256": "e5acdc326f2f64b6434079f8251a7888939a7f87d537a15c2bf321602a7d80b9"
+    },
+    "group-starts.bin": {
+      "bytes": 26,
+      "sha256": "729ac02705d54f4abfddf61180d1d50384855664d362a131b566dda09d018617"
+    },
+    "links-li.tsv": {
+      "bytes": 141040,
+      "sha256": "118393b7234477b0ec3b696d91133e85f1723c6fbfbb6c0008918733d34bbc4f"
+    },
+    "native.tsv": {
+      "bytes": 119567,
+      "sha256": "e14aaa1cc5a49968887a2d21a03273e9b5bce3fe8b3f71a609b57ee06b5951c5"
+    },
+    "place-pairs.bin": {
+      "bytes": 26,
+      "sha256": "46beacf9b401272b34a0bc257a2a9945681384b6fc37ad4f53dccdf744361cf1"
+    },
+    "place-rules.tsv": {
+      "bytes": 1591,
+      "sha256": "0f501a3ac901b9b5012e085ca4785748b83f64dc1efe26ca0afaa25aae0dc2b5"
+    },
+    "six-places.bin": {
+      "bytes": 6,
+      "sha256": "040550f5e9176d8a45902e7101e39c1b350f0249cb04b127db2d5b1147af6513"
+    },
+    "six-selectors.bin": {
+      "bytes": 36,
+      "sha256": "3598c5aee324933ed28b623a93daeca595e60f42ca2ff7816d84c34d7a332797"
+    },
+    "tavern-selectors.bin": {
+      "bytes": 35,
+      "sha256": "11f6db0beee3e7f01e17b7552fed05a17817a6a3582e8c04f066ff2c7703d25c"
+    },
+    "tavern.tsv": {
+      "bytes": 1438,
+      "sha256": "04727711be515faf5da9929c4796046cd7cbe6e95f9accae9ae7b61e7cf2850d"
+    }
+  }
+}

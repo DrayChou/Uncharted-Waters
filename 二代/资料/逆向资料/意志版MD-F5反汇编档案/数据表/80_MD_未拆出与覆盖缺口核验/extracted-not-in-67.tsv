@@ -1,0 +1,6 @@
+﻿项目	ROM区间/地址	字节	说明	来源
+20_MD_舰队编制/fleets-rom.bin	0x1a9ba4	11808	20号舰队基础表(ROM切片已归档)；67号未从该模块提取区间，导致0x1a9ba4–0x1ac9c4显示为未知	20_MD_舰队编制/manifest.json
+16_MD_城镇图块/banks.tsv src_rom(18)	0x2f5d28–0x36c6ae	解压后共135168	18个bank起点中17个落在67号未知区间(0x2f5d28–0x321ed6、0x36a098–0x36cae4等)；tiles.4bpp(解码输出)已归档，但压缩源切片/长度未提取	16_MD_城镇图块/banks.tsv
+16_MD_城镇图块/patches.tsv(9行)	0x30f560–0x30f76c	每行64/128(解码)	补丁源区落在0x30ed5c–0x3136fe未知区间；patches.4bpp已归档为解码图，压缩源未单独切片	16_MD_城镇图块/patches.tsv
+10_MD_F5原表/剧情/1B1F04_direct_pointer_range.bin	0x1b1f04–0x1b3218	4884	历史直接扫描宽区间(含非文本/与物品表重叠)，67号列为候选宽区间未计入严格覆盖	10_MD_F5原表/原表索引.tsv
+10_MD_F5原表/剧情/3E2000_extended_text_range.bin	0x3e2000–0x3fe000	114688	历史候选扫描宽范围；其中0x3e42c6–0x3fdaa7已被14号1746条文本覆盖，边缘0x3e2000–0x3e42c6(8902B)、0x3fdaa7–0x3fe000(1369B)仍未归类	10_MD_F5原表/原表索引.tsv

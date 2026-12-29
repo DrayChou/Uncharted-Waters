@@ -1,0 +1,20 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "inputs": "43目录no-c8.tsv及337块范围，49目录分派表。每条按内容类别筛选组内唯一C9或FA+单字节参数+大端消息号候选。",
+  "verification": "PicoDrive从0x148550读取原指令参数，组号+22放FF8E78，原偏移表放FFA464。C9执行0x147C02，0x146A84处截获变量及行数，逐条核对FF74AC行指针和FF74CC内容。FA在0x1477CA旁路船只分配，接入测试目标，执行0x1478E0–0x147924原始船名复制。核对脚本游标及PC各增加到指令起点+4。未执行实际选项或船只变更。",
+  "limits": "all-links中C8是43目录候选，其余为本次隔离核对；不是全剧情流程覆盖或唯一引用证明。旧清单不覆盖。",
+  "files": {
+    "all-links.tsv": {
+      "bytes": 851313,
+      "sha256": "d4c6d4ba252a74c92039fecdbbbb8264cc082293bbe5a320e1eded3fa3d88701"
+    },
+    "options.tsv": {
+      "bytes": 2548,
+      "sha256": "92a3d5f436e119c4eb9a7de244e33adaf715c6b4d79e95e71836c4c9c671fe66"
+    },
+    "resolved.tsv": {
+      "bytes": 2758,
+      "sha256": "a4d88531ecd33b87efbcc435dbb5d20646b49231aee414fc4e8999a5d657f0c7"
+    }
+  }
+}

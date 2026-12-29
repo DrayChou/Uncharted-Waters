@@ -1,0 +1,18 @@
+﻿group	section	block	entry	rom	instruction	action	goods_var	value_var	preceding	previous_rom	previous_text
+0	1	0	0	0x265d2d	ee0a	capacity		10	402113		
+0	1	0	0	0x265d90	e21213	load	18	19	c7	0x265d8c	那好，趕快裝船吧。
+0	1	1	0	0x265fdb	e3120a	count	18	10	0c0a0000	0x265f99	已經超過預定期限了。
+0	1	1	0	0x265fe1	e3120b	remove_from_var	18	11	000b13	0x265f99	已經超過預定期限了。
+0	2	1	0	0x2661d4	e3120a	count	18	10	0c0a0000		
+0	2	1	0	0x2661da	e3120b	remove_from_var	18	11	000b13		
+0	6	2	0	0x266f3b	e3120f	count	18	15	0c0f0000		
+0	6	2	0	0x266f41	e3120b	remove_from_var	18	11	000b13		
+8	8	2	0	0x284dec	e3120f	count	18	15	0c0f0000	0x284de4	回來了，累了吧？
+8	8	2	1	0x284ee6	e3120f	count	18	15	0c0f0000		
+8	8	2	1	0x284eec	e31201	remove_from_var	18	1	000113		
+8	8	3	0	0x284fa3	e3120f	count	18	15	0c0f0000		
+8	8	3	2	0x285137	e3120f	count	18	15	0c0f0000		
+8	8	3	2	0x28513d	e31201	remove_from_var	18	1	000113		
+8	8	4	0	0x28549c	e3120f	count	18	15	0c0f0000	0x285494	你回來了，$n。\n航海順利嗎？
+8	8	4	2	0x2856a4	e3120f	count	18	15	0c0f0000		
+8	8	4	2	0x2856aa	e31201	remove_from_var	18	1	000113		

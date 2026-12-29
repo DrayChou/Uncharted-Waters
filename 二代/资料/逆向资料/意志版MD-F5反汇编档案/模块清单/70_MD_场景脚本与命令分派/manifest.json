@@ -1,0 +1,47 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "静态反汇编 0x14A62A–0x14AE94、0x14AE96–0x14BD14(解释器/命令处理器/表0x14AED0与0x14BD54) + 继续使用52/69号目标数据；脚本块/流地址来自69号targets.tsv中0x80000–0xC8000的常量与ROM表0xBF2FE/0xBF31A。",
+  "scope": "港町场景脚本格式与两级分派：场景脚本块(0x20字节=8个dword子流指针，装入FF8C88)→字节码流由14AE96解释(操作码0x43..0x57)→写入FF8BE8的8个0x14字节命令槽(0..6循环；槽7=FF8C74走14BCA6专用解释器)→14BD14按命令操作码0x4A..0x57调处理器。",
+  "script_format": "脚本块由14BE2C(模式0,ptr)用DE2C6把0x20字节复制到FF8C88；14BE2C(模式1)遍历8个指针：首字节0x53('S')则指针+1，否则清0(用于到同步点/结束后的推进)。子流字节码以0x45('E')或0x53('S')作结束/暂停标记。",
+  "command_slots": "FF8BE8起8个命令槽，每个0x14字节：+0 state、+1 opcode、+2..+0x13 操作数。14BD14处理槽0..6；槽7(0xFF8C74)单独用14BCA6(支持0x21/0x57/0x4B/0x53/0x45)。",
+  "counts": {
+    "script_blocks": 113,
+    "script_streams": 336,
+    "script_opcodes": 21,
+    "command_opcodes": 14
+  },
+  "limits": [
+    "仅静态分析，无原生执行；命令行为按处理器代码与读写字段归纳，未逐字段证明全部语义。",
+    "字节码流操作码0x44,0x46–0x49,0x4E–0x51,0x55,0x56在14AE96分派中落在默认返回0；0x45('E')/0x53('S')作为结束/同步标记由14BE2C与流自身配合，未逐一验证所有流。",
+    "script-streams.tsv只给前32字节与首字节说明，未做完整反汇编/反编译；操作数长度随子码变化(如0x4D)未完整建模。",
+    "script-blocks.tsv/streams.tsv由69号目标常量与表0xBF2FE/0xBF31A推导：判定块=首dword为0x80000–0xC7FFF指针且8个dword均为0或该范围指针；可能存在非脚本数据被纳入或流内嵌指针未被单独识别。",
+    "命令槽字段表来自处理器读取偏移的归纳，'+0x02..+0x0A随操作码含义不同'，'+0x0B..+0x13未见处理器使用'不等于永远为0。",
+    "0x14B93A/14B7DE等内部随机/寻路细节未完全解释；未验证自然场景中每个脚本是否可达。"
+  ],
+  "files": {
+    "script-opcodes.tsv": {
+      "bytes": 2076,
+      "sha256": "7b33480996bee7a34c8a63640ba0a44c34f10f7ebd1960538eff418d759b91ed"
+    },
+    "command-opcodes.tsv": {
+      "bytes": 1740,
+      "sha256": "293bbb0f4760e502bf24607f647b1c6eecdcfc0406822b0d14361afa7fb2f4ce"
+    },
+    "command-slot-ff8be8.tsv": {
+      "bytes": 1388,
+      "sha256": "4b3a495bfd71723251590878c7085aa95fe8a225fb40458d83537418029a980a"
+    },
+    "script-blocks.tsv": {
+      "bytes": 15623,
+      "sha256": "361949b6d0bfd8d59a7b5a0e8ad5a651d06a8b9beafca91bea2efe0f2e502358"
+    },
+    "script-streams.tsv": {
+      "bytes": 63041,
+      "sha256": "f63fddd54b00a7adea1377cf51233bb545ff1ea77aa02a051cb3b3e9ab69b3b0"
+    },
+    "slot7-interpreter.tsv": {
+      "bytes": 354,
+      "sha256": "a0afbf2200c27d99078def33614fe2f52aaca82b93583b5c40e66f11aee35df3"
+    }
+  }
+}

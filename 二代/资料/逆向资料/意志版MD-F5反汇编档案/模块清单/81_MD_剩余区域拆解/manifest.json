@@ -1,0 +1,125 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "静态逆向 0x37529A–0x3E2000(中文字体/拼音系统)、16号tile/patch源、20号舰队表、67号unknown.tsv，capstone M68K线性反汇编；无原生执行。",
+  "font_system": {
+    "range": "0x37529a–0x3e2000 (445,798B, 占ROM 10.63%)",
+    "finding": "并非未提取资源，而是中文补丁的字体与文本辅助系统：0x3752EC偏移字符串表、0x375332拼音/查表、0x376706/0x376F06半宽8×8字形表(各128×16B)、0x377706/0x3AC4C6两张16×16汉字字形表(6766/6873字×32B)。",
+    "decoder": "0xDD964计算汉字字形索引/选表，0xDD9CA处理半宽码，0xDD846按8字节块 XOR((1<<d4)+d4+7) 后每2bit还原2像素；本文以二值掩码提取(每图块8字节行掩码,32B记录→4图块)。",
+    "verified": "字形位图案可辨认为汉字/半宽字符形状；解码仅二值掩码不还原调色板nibble(FF7498/0x8D68/0xDD942运行时决定)。"
+  },
+  "counts": {
+    "font_decoded_glyphs_table1": 6766,
+    "font_decoded_glyphs_table2": 6873,
+    "font_tail_bytes": 26,
+    "halfwidth_glyphs": 256,
+    "bank_sources": 18,
+    "bank_xor_verified": 12,
+    "patch_sources": 4,
+    "patch_rows_verified": "9/9(patches.tsv行sha与解码匹配)",
+    "unknown_all_bytes": 1465347,
+    "unknown_intervals": 2165,
+    "resolved_unknown_bytes": 562572,
+    "remaining_unknown_bytes": 902775,
+    "code_regions": 12,
+    "code_disasm_rows": 156834,
+    "data_regions_listed": 23
+  },
+  "limits": [
+    "本模块为静态提取/反汇编：字形解码只保留二值形状(未复现运行时配色nibble)，2×2图块排布按输出顺序；拼音表/偏移字符串表只做区域切片，未逐条解析全部记录语义。",
+    "16号图块中12个0xDB434 bank用XOR解码逐字节验证=tiles.4bpp；bank3(0xDB514)与5个0xE9452压缩bank只提取压缩源切片(边界=相邻源起点/未知区尾)，未实现其解码器验证。",
+    "5个0xE9452 bank切片按排序相邻源起点差(总和精确铺满0x36a098–0x36cae4未知区)，但未独立解压核对tiles.4bpp。",
+    "code-disasm.tsv是对67号代码候选缺口(按rts/link密度启发式)的线性反汇编，包含内嵌数据/跳转表可能的错位，非函数级完整程序证明。",
+    "unknown-all.bin为67号全部2,165个未知区间按ROM顺序拼接(1,465,347B)，坐标映射见unknown-map.tsv；其中全部字节现已在归档内可直接读取。",
+    "remaining-unknown.tsv只是把本模块已识别范围从67号未知中扣除后的剩余；仍未包含语义验证/动态验证。"
+  ],
+  "files": {
+    "header.bin": {
+      "bytes": 74,
+      "sha256": "7e604c10036f6d45f3e2549fc56aba45e00dd752dff64f579da226d1e98a5f75"
+    },
+    "char-list.bin": {
+      "bytes": 8,
+      "sha256": "00f725c10fb5567e2236822fcf793f626717f69eecfd10bd3c6e850f4c68ab0a"
+    },
+    "offset-strings.bin": {
+      "bytes": 70,
+      "sha256": "10eec4ead914100e9a75d0ce3e5ee44b2331b3bf40ef06bcf93fad8010a1ca30"
+    },
+    "pinyin-table.bin": {
+      "bytes": 5076,
+      "sha256": "d6967ec4c3d2162431a1ff48a7b2b32f3f5f917771dab363ad3c645286ada680"
+    },
+    "font-half-a-decoded.bin": {
+      "bytes": 2048,
+      "sha256": "d2c9ac1c41802acbe1a6e806486f229b66f81f52ee5c568429a6d15f8e056ab3"
+    },
+    "font-half-b-decoded.bin": {
+      "bytes": 2048,
+      "sha256": "ad93f5ef5751e16fdef2238c081b90bbe0e545336b7a85e2bdc138e8f1adb9c5"
+    },
+    "font-glyphs-1-decoded.bin": {
+      "bytes": 216512,
+      "sha256": "a50b848d71169e3de7716eb249f79924e697d1e58534170486d883678c5b4759"
+    },
+    "font-glyphs-2-decoded.bin": {
+      "bytes": 219936,
+      "sha256": "9da7bd714e8f2e46ce93f0f0cb4f62d13a68a0bcd101eb6d443419700d227033"
+    },
+    "font-tail.bin": {
+      "bytes": 26,
+      "sha256": "a20cf59aebcf0aad9e5cfde08af53ba35e0565583e853190153ceab0ecdf4b51"
+    },
+    "font-layout.tsv": {
+      "bytes": 1281,
+      "sha256": "7e5c439c9bad89c5dc78a8ebac5c409b96f77073e0555ac63acb17ef4484a354"
+    },
+    "font-guide.tsv": {
+      "bytes": 1059,
+      "sha256": "5f4a967b23f938e08d948c19d0be9be1d5a4ffdb5cd42a4f95534a17d9544f96"
+    },
+    "bank-sources.bin": {
+      "bytes": 106362,
+      "sha256": "b0f88243a1cdba1494dc5c4347c5efd691709c61d4ab8fcec9496a46faa87078"
+    },
+    "bank-sources.tsv": {
+      "bytes": 1643,
+      "sha256": "6d1cb9b1ba993be4493ced5b8c0af3824dd5074cd65ea3d04d2c024de54e9bc9"
+    },
+    "patch-sources.bin": {
+      "bytes": 656,
+      "sha256": "5ebc3eb7298963f11228de33fd36e977d4a2ecf1376fce940d1926887b6bbcf0"
+    },
+    "patch-sources.tsv": {
+      "bytes": 279,
+      "sha256": "67492728483daafa53fce2abdbdba09b3c2b5349ab3a5c85144974844741d799"
+    },
+    "unknown-all.bin": {
+      "bytes": 1465347,
+      "sha256": "cd81efd767f2aaf794dad81349795eee800d704bfdcf5876e73f8b4ca6e4f672"
+    },
+    "unknown-map.tsv": {
+      "bytes": 130249,
+      "sha256": "4eed5054ab25bdd5756cf4b889f0c212eb0f8c02f76b8f2ea08924f0ede0544c"
+    },
+    "remaining-unknown.tsv": {
+      "bytes": 43680,
+      "sha256": "6e42a84a1ccb6c3b87ae3de45dc7f97c363f02f7078ebd1f6a9b85986e21deff"
+    },
+    "resolved-summary.tsv": {
+      "bytes": 184,
+      "sha256": "a38741b37e51945bc1f7c39ccc73306c8979bc6445fe59fc585b5994709e8261"
+    },
+    "code-regions.tsv": {
+      "bytes": 532,
+      "sha256": "c6d00e1cb4275c4d49ce097c6951acdcaeb55638cb336ed0c7727f20cf5f7e94"
+    },
+    "code-disasm.tsv": {
+      "bytes": 6327269,
+      "sha256": "7513f6be999730384fdb9aa9017262ce0f6a0adb4bde4977ddac33641edd2d64"
+    },
+    "data-regions.tsv": {
+      "bytes": 2774,
+      "sha256": "cb6e10178a270d75bb135baacf699da373eeeb07cc14b4cc6a71e1fb2d44261e"
+    }
+  }
+}

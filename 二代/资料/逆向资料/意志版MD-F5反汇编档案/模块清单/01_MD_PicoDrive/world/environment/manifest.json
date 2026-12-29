@@ -1,0 +1,57 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "游戏函数 0x129FB6 的两字节环境采样结果，不是船只最终运动量或逐日随机天气。",
+  "source_tables": {
+    "wind_A": "0x0C45AA",
+    "wind_B": "0x0C476C",
+    "current_C": "0x0C492E",
+    "overrides": "0x0C4AF0"
+  },
+  "layout": "原表均为30列×15行，每格1字节。zone_id=y24*90+x24；x24、y24为小地图坐标整除24或大地图坐标整除48，table_cell=(y24//3)*30+x24//3。覆盖基础地图，不含额外缓存行。",
+  "fields": "第一、第二输出分别参与0xFF001A、0xFF001B更新。lo=bit0..2、mid=bit3..5、hi=bit6..7。风、流为工作名称，未标实际方向、单位及全部高位语义。",
+  "profiles": {
+    "init": "按0x128538选择指针，不代表任意存档及整月实时值。month0=0..11，3..8选A，其他选B。timer_nonzero表示0xFF6B2E是否非零。",
+    "li_pointer": "5份RAM样本均为month0=4、B、C、timer=0。保持这些参数遍历全部位置，并非实船航行。与init同月timer0相比，第一输出3348格不同，第二输出相同。"
+  },
+  "sampling": "首表低3位在计时非零且非0时先减1。month0=0..3与前450字节、8..11与后450字节合并，低3位平均向上取整，中3位平均向下取整，0..3再将中3位加4模8。month0=3按init会读0x0C43E8，未认定该区为独立环境表。第二表在0..2、9..11整字节加1。special-zones中首输出OR 0x80，次输出高两位置为second_high。",
+  "binary": "每位置两字节，先first后second。init文件按month0、zone_id递增，li文件仅month0=4。monthly-index.tsv内偏移针对相应timer文件。",
+  "validation": "隔离PicoDrive原生采样：init两种尺寸各97200组，相同zone结果一致，li_pointer大图4050组；独立计算逐字节核对。",
+  "files": {
+    "monthly-index.tsv": {
+      "bytes": 2341,
+      "sha256": "06a40f4b8649f26c839c06afff9999df107895e69ef20162ab092ecb977bd9b1"
+    },
+    "native-init-timer0.bin": {
+      "bytes": 97200,
+      "sha256": "51310f9d248b868385c2dbdd108633feef324b19d9b7fb6a60881a0822577568"
+    },
+    "native-init-timer1.bin": {
+      "bytes": 97200,
+      "sha256": "72c27d8d263e99608ba6838ff08a5b7cd4a943e41c65f522078569692472ed5f"
+    },
+    "native-li-m04.bin": {
+      "bytes": 8100,
+      "sha256": "98ca1f86d4159f6c4224e3f8b2e94ba80e2c977a49b28dc4aa311236d750ed8e"
+    },
+    "observed-pointers.tsv": {
+      "bytes": 639,
+      "sha256": "326d2ff18661dff7acf4a0dac0c417928cfaf2c725017594ed4af163452b19ac"
+    },
+    "raw-fields.tsv": {
+      "bytes": 46973,
+      "sha256": "88c6095510f6f9a8ab320548b52fb3dc3d0c39d323fddb518f60b5fc5af68c9c"
+    },
+    "samples.tsv": {
+      "bytes": 3354118,
+      "sha256": "3ffc6dc9c5b8691af0fd329eddcec2577b2945227bed10062696f52ae10e6a55"
+    },
+    "special-zones.tsv": {
+      "bytes": 138,
+      "sha256": "1f7b756e4b3436bf937859222a13751060dd360ea26f57053aab7299cc960662"
+    },
+    "zone-index.tsv": {
+      "bytes": 136707,
+      "sha256": "f10466aea7f05761648ebfb9bb49ee1823d83796b1b15ebf5978189f054ca891"
+    }
+  }
+}

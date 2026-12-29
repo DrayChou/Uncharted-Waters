@@ -1,0 +1,5 @@
+﻿检查项	期望/索引数	实际数	索引多出	磁盘多出/不符
+ledger-01至76	6840	6840	0	0
+md-index-01至76(排除08/10/11/12旧TSV)	402	402	0	0
+md-index-excluded-legacy-tsv	0	4	08_外传_交叉参考/tables/zword_sweep_export.tsv;10_MD_F5原表/原表索引.tsv;11_英文研究_LFS实体/核验.tsv;12_外传_既有资源/来源.tsv	非MD模块表,原MD字段索引未收录,属正常
+module-manifest-checks	78	569	0	0

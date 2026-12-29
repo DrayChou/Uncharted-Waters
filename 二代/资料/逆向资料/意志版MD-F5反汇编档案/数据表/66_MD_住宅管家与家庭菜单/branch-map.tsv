@@ -1,0 +1,25 @@
+﻿program_rom	condition	result_rom	action
+F7D7A	(FF8CB8->record +0x1C >> 6) == 0	F7DC0	call 112C9E,126FFE,E1EAE; return 0
+F7D7A	top bits == 1	F7D88	call E5194, show ROM string 3FCD19; return
+F7D7A	top bits == 2	F7DA6	show system message 0x3A5; return
+F7D7A	top bits == 3	F7DD6	enter resident/house interaction
+F7DD6	record +1C bit0 == 1	F7DDE	call F72B4; clear bit0; call F72AA; show 0x69B
+F7E06	(record +24 >> 5) != 0	F7E10	show 0x682 with month count
+F7E2C	record +1C bit1 == 0	F7E36	ask 0x68F to appoint butler; yes -> collect candidates F8B46
+F7E58	candidate count 0	F7DA6	show 0x690 crew cannot act as butler
+F7E9C	selected butler candidate -> DE80C	F7EA6	person +1C=7; person +1B=current location; set record +1C bit1; show 0x692
+F7EDC	compare value vs record +0 and +4 sum	F7F1A	if value >= sum show 0x691; else show 0x693 and 0x6B0 with threshold
+F7F2E	main menu selection: -1	F7DC0	cancel / return
+F7F2E	main menu selection == 3 (休息)	F7F52	set FF001D, FF0019 flags; music id16; call E177? see disasm; call F778C; return 1
+F7F2E	main menu selection == 0 (倉管)	F824A	storage interaction loop
+F7F2E	main menu selection == 2 (人事)	F8170	personnel/family interaction
+F7F2E	main menu selection == 1 (任務)	F7FA0	specialty purchase submenu (f8bc8)
+F824A	storage menu result -1	F7F2E	return to main menu
+F824A	storage result 0 (存放貨物)	F82BA	call F86CC; repeat storage menu
+F824A	storage result 1 (存放道具)	F82C6	call F895C; repeat storage menu
+F824A	storage result 2 (取出存物)	F82CE	call F82D4; repeat storage menu
+F8170	family state check nonzero	F806E	enter child birth/growth/join/retirement branch
+F806E	child +1D bit7 initially 0	F8076	set +1D bit7; check F79BC: message 0x6C0 or 0x6C1; clear +5/+6; if age=0 set age=1; call F79E6
+F8098	child +1D bit7 already set	F809E	F79BC not ready -> 0x6C2; age<15 -> 0x6C3; age>=15 and confirmed -> FB via 14793A; if roster full -> 0x6C5; success -> 0x6C4
+F7FA0	specialty menu selected/confirmed	F7FBE	check current port via DE97E; show 0x6A6 if invalid; otherwise 0x6A7/0x6A8 and set/clear +24 bit4; show 0x6A9
+F824A	daily status checks	F827E	OR flags FF8D64 based on checks; storage manager action

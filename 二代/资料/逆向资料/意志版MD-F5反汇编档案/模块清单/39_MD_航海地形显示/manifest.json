@@ -1,0 +1,29 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "inputs": "01_MD_PicoDrive/world/small.u8、large.u8及25目录vram-4000.4bpp。未合并剧情覆盖或动态显存更新。",
+  "format": "以0xFA216的40×30初始显示路径展开为全图行优先BE16，宽2160/4320，高1080/2160。tile-use按当前基础库记录，不代表最终调色板或动画。",
+  "logic": "0xF9E08：00取上右下左邻格>=30h的四位掩码，0改15，否则加分带×16；80h加分带，其余直接使用。0xF9E8E按y//24或48取0xBA792，值<=4则加1否则9减该值，再限制最大2。0xFA188颜色选择按y+1，BC–CB取0，D0–DF取2，其余取表值低位+1。bands保留最后一行y+1触及的相邻字。",
+  "checks": "临时ROM调用0xFA216至0xFA2BA，横向拼接72列缓存，逐窗口比较1200个显示字。抽样含分带边界、横向接缝和首末行，非全部实景。",
+  "files": {
+    "bands.be16": {
+      "bytes": 92,
+      "sha256": "eea91ee1ee2c260a344e8b9bfc5cae9ae1cafdf282db1b7bcd7f90bcd40c31b8"
+    },
+    "large.be16": {
+      "bytes": 18662400,
+      "sha256": "21d2292bb49d3b0401048ef085f4dcfd467aae2763f8d5202560108c5e440db4"
+    },
+    "native-windows.tsv": {
+      "bytes": 14920,
+      "sha256": "70165d7777367afc25d213865901ad11c4e7ec113848feffbc4d151762bfdf37"
+    },
+    "small.be16": {
+      "bytes": 4665600,
+      "sha256": "8ea9931add2c9bbdc0e5e241dcbf4b01d589aec70e7a9db669c7c48be07bbf8e"
+    },
+    "tile-use.tsv": {
+      "bytes": 44103,
+      "sha256": "2463d21a381f7d5d1446245e3d711ca691cb3bfd2a629f2211ee6e24b6cea062"
+    }
+  }
+}

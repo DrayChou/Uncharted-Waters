@@ -1,0 +1,5 @@
+﻿category	item_byte_used	divisor	target_offsets	operation	cap	always_after
+10	attr value byte (FF6790+2*id)	5	+0E..+11	add floor(value/5) to each	100	+1F bit4=1; +19=min(100,+19+10)
+11	attr value byte	10	+0A..+0D	add floor(value/10) to each	100	+1F bit4=1; +19=min(100,+19+10)
+6	item definition +6 word	1000	+12	add floor(word/1000)	100	+1F bit4=1; +19=min(100,+19+10)
+other	item definition +6 word	1000	+13	add floor(word/1000)	100	+1F bit4=1; +19=min(100,+19+10)

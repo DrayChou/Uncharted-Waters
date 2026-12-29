@@ -1,0 +1,8 @@
+﻿phase	operation	detail
+0	clear FF0014; FFA53C += 1	always
+1	addq.w #1, FFA53C	counter 99 to 100 in native test
+2	loop person IDs 0..175 at FF4F80 stride 32	skip if both name pointer low24 are zero
+3	IDs 0..173 increment +0x18 age if record has a name	includes 172/173 if present
+4	IDs 174/175 clear +0x1F bit4; if date +4 low24 +300 <= currentDate then increment age	currentDate from 13B2A6 in D1
+5	age wrap: +0x18 becomes 0; if +0x1E bit5 already set write FF; set +0x1E bit5	observed both states
+6	loop 35 tavern rows FF0536 stride7; increment +4 if != FF	de842 returns base for arg0

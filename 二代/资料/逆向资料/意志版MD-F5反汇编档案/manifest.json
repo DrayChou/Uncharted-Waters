@@ -1,0 +1,3300 @@
+{
+  "source_repo": "E:/Games/大航海时代2_资料汇总",
+  "source_commit": "9167b8fce6c7b79f9555bdee0e296e5ddfd77b39",
+  "source_tag": "archive-v1.18",
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "counts": {
+    "files": 657,
+    "bytes": 18917506,
+    "reports_md": 132,
+    "data_tsv": 440,
+    "module_manifests": 78
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3960,
+      "sha256": "0dff8ccae82afee829d26d00ad71a9d0d5d95e3186b67634fa995c3ea09b43f4"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/BizHawk动态抓取实验报告.md",
+      "bytes": 5111,
+      "sha256": "98e21c66fa0cc91164026aaa2900eb14fa6e4fe7a676ac7f351500a009de53e7"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/MD大航海时代2_动态调试方案.md",
+      "bytes": 8263,
+      "sha256": "1b0b5e737d17f169db5343022770e705dcdab478c67e22a86e30950a215fe661"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/MD大航海时代2_文本逆向可行性报告.md",
+      "bytes": 15748,
+      "sha256": "1121c714bdf8871174565e4c8dda4f18daa3c882e308e0e93c60dcdb2beb795e"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/MD意志版文本解密调查报告.md",
+      "bytes": 6896,
+      "sha256": "f0da8cafd50f2ea448d1fdd556b626db830a933b4c46904cc6dfbf7fdf908e09"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/动态抓取最终结论.md",
+      "bytes": 6265,
+      "sha256": "6f55b0df97e8964aa3261b8690384d15b07b2aef256e231cbbe754c297273e17"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/大航海时代2_MD版文本解密最终报告.md",
+      "bytes": 15510,
+      "sha256": "8a5897036bfdeddea06f34df30bdff0f51b78cd51784c62992f7bc68eff83493"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/最终综合报告.md",
+      "bytes": 8412,
+      "sha256": "235266396809f03d978316b8a84626b425c2f62219188c546b229026a4b8c235"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/码表获取行动指南.md",
+      "bytes": 7096,
+      "sha256": "baa2be6640fd6d4e6efb6e419a0332f26743e64d2203e636674894b69ce75ad8"
+    },
+    {
+      "path": "报告/02_MD_早期资料/报告/项目归档索引.md",
+      "bytes": 9980,
+      "sha256": "9e4b39500bd4c0ce9ffdeb14342dbccddee74e729582b3a4860ad1a961ef062c"
+    },
+    {
+      "path": "报告/04_SFC_对照/大航海时代2_剧情攻略素材.md",
+      "bytes": 262250,
+      "sha256": "89eda1c4b35803ed7d34b0ddb27aeb841b63a8ed59ab7b0b2a8e67bb45b66598"
+    },
+    {
+      "path": "报告/05_DOS繁中/既有提取/ASSET_EXTRACTION_REPORT.md",
+      "bytes": 35624,
+      "sha256": "fd5da51d68254862feecaa9740b9f4bf18bbc73f96032b8f3892ac765e06bb7c"
+    },
+    {
+      "path": "报告/05_DOS繁中/既有提取/CROSS_VALIDATION_REPORT.md",
+      "bytes": 17202,
+      "sha256": "6a057fac59e554d718210e7d1b9c54d30709c8fd2eede7135b0364ff6d9f3f85"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/CLAUDE.md",
+      "bytes": 10260,
+      "sha256": "aa62b3c10e94608540cdd2621c9026d7ab9901bd36b977d3dd4220957ee60eb1"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/PHASE2_PROGRESS.md",
+      "bytes": 4744,
+      "sha256": "bb613e912bb010d94ec083b3b4b8be2fd603740cf0146773cc94dba3d0dd48b8"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/README.md",
+      "bytes": 535,
+      "sha256": "f46ab77fc65a422cd189004863c012708489e7dd83b7e30cc08c58358457e486"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/REVERSE_ENGINEERING_NOTES.md",
+      "bytes": 7247,
+      "sha256": "c9d12ab00aadedd7ac586fda539b92dbb05b15b06780bbe5682e9179ca5619d0"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/SNDT_JOAO_EDGE_VALIDATION.md",
+      "bytes": 2973,
+      "sha256": "ac4baeba6fac84f10a58ac6c7a74289682bfbc1d4fa041e6d97b51201c0dc968"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/SNDT_JOAO_OPENING_TOPOLOGY_V1.md",
+      "bytes": 913,
+      "sha256": "d56227f8b47ec715251c1880a6fbb15f99147a52c61f08d062755bf5543ee339"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/SNDT_MOTIF_REPORT.md",
+      "bytes": 5260,
+      "sha256": "cc82328c937ba3592ba5bfe8c9bbdd040cce2f4e45b8fc2489ed097c54036174"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/SNDT_OPCODE_TABLE.md",
+      "bytes": 5976,
+      "sha256": "8496a0dc57c9d7a88c6383c313e519fa4005b4d1fa567c6f2f18ac4dc8a65a2d"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/archive/SNDT_TOPOLOGY_STATIC_REPORT.md",
+      "bytes": 5693,
+      "sha256": "8ca46a396d866204b6ac33cb4fcd9e4fab4dc511acd3b87ec75689bb651fb787"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/ARTICLE_AI_REVERSE_ENGINEERING_DAHS2.md",
+      "bytes": 9603,
+      "sha256": "27585c8cdfac452358b2e1d65d2a799aafe0a445cd52c241ea0290a3cf68af57"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/DEMO_TABLES.md",
+      "bytes": 25163,
+      "sha256": "f2d300deb77ffa093558e569d954f17fca865761afa3337b6428fc31cd3e7a92"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/LEGACY_DESIGN_WISDOM.md",
+      "bytes": 2460,
+      "sha256": "6bdd24410f83afff0aa4b8cd55aeb70538463ac25b636df8d7315d2b55e4bbc9"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/PHASE1_DATA_TABLES.md",
+      "bytes": 4388,
+      "sha256": "bbc1c1b3ef9d6d92e5a914e0ba7d0ea0356e04584e04bb70efd9569b5d761c30"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/PHASE3_DESIGN_DOC.md",
+      "bytes": 9110,
+      "sha256": "64e93a9a7c5550ea807c7747c9a334bab5b4931ac7ab07d72e8df8e06e4f5034"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/PHASE4_MVP_SPEC.md",
+      "bytes": 4227,
+      "sha256": "7c4ddddbda15a946e1ac6852a8c2c2a72b6c06164c346a88190c7057d7b49254"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/PORTS_CATALOG.md",
+      "bytes": 6255,
+      "sha256": "6730a5e28e64d88fa85fa43bdecf8b38735d289ee937b8fcb9dfcfa332790d4a"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/RESEARCH_PURPOSE.md",
+      "bytes": 3870,
+      "sha256": "36ac2b0ba54edeb464be0a8bbd074101139390936853220ce494be873f171d04"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/RESEARCH_WORKFLOW.md",
+      "bytes": 4774,
+      "sha256": "d6cc68fbd7816f81b65f549b927a170a2ae1ca24317bf15967b9032b1cbfb5d0"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/SAMPLE_SLICE_SNR1_JOHN_FARRELL.md",
+      "bytes": 2471,
+      "sha256": "22bd871efcc1b4e40b5273867ca907799d14785bf0b89811848a7f5435234831"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/TOPOLOGY_RE_PROPOSAL.md",
+      "bytes": 25290,
+      "sha256": "364f49568dbd5b70006ff9ab49f462fa1a78ca5ca09d36ce8093cc1d0042d9dc"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/游戏逻辑说明.md",
+      "bytes": 348351,
+      "sha256": "fccf56ac20f608033701eacb7f626a82b9ffea15c0e276b221051e2e6efed95c"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/docs/解出的游戏文本.md",
+      "bytes": 339307,
+      "sha256": "d3d81bd769823396b3fe237326030d9669b018564ea8d97f44cac32d71bc91cf"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/event_overlap_brief_v1.md",
+      "bytes": 5457,
+      "sha256": "133604a302a8740d2bc71f9827d297b50fb58a5430c59b5d4957caea2916e035"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/event_overlap_graph_v1.md",
+      "bytes": 3461,
+      "sha256": "b0fbb17c1202783f9afdfee7a06ed1666012bf8a5205bc6969ac816a8cf9d300"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/event_script_bridge_v1.md",
+      "bytes": 13520,
+      "sha256": "f406b80767d4d3128b50c36ee57e3b14d08149f3b64cc48bdd6e24b492250022"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/event_text_index_v1.md",
+      "bytes": 5559,
+      "sha256": "54af8c0316db83a50ea7368835ba211b02506503b033d9b852e63879b937b372"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/game_topology_report.md",
+      "bytes": 4570,
+      "sha256": "0b9131a029d839c1c876e39e3fe8262b571f3848b81f46635a96b7e23a79acdc"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/line_bridge_matrix_v1.md",
+      "bytes": 1783,
+      "sha256": "2fc10ea774852403e94a9c32a427099278dba581fe3b895203e288954c47760f"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/game_topology/overlap_bridge_table_v1.md",
+      "bytes": 674,
+      "sha256": "456797e8b629161a269117dc2d219b082bef5f983f764daa204d013973da9189"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/joao_control_candidates.md",
+      "bytes": 22783,
+      "sha256": "dcba2ea0f623e7d67ddd52c6e964c81c8496effec0b2ebab2d87cfe931df0bc2"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/joao_control_disasm.md",
+      "bytes": 13087,
+      "sha256": "a3723804916926aadd2929b1790d28d35cc84f3592987fe3fb555d23ecee9914"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/joao_control_edges.md",
+      "bytes": 13778,
+      "sha256": "f812785757d02599353dcad2aa4f9f2ed41b7351335f2fd2f94316339cdeae8f"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/joao_gap_patterns.md",
+      "bytes": 3079,
+      "sha256": "7a416579c62653b4a5de87f3db3cb8b75225bef7705d75faef4625a5e8aa7929"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/joao_opening_gaps.md",
+      "bytes": 25525,
+      "sha256": "ddee8111a20003c564b44caa8f086a5c1a7bad37b19c158b3fcf8599232c4470"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_cc_roles.md",
+      "bytes": 20345,
+      "sha256": "3a47357e20825844da99bc18aec7fa164607ece53592438b2960de413193d205"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_disasm_partial.md",
+      "bytes": 107717,
+      "sha256": "fe72f6289377aadf25b94aba66bf4c27869690d6fb6e1de0be7ac987b5ba4332"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_motif_records.md",
+      "bytes": 4889,
+      "sha256": "f9fe8e9863c24e507967d1be7efc80e319f6591c840b13b97b5b8bac5668d46a"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_motif_text_map.md",
+      "bytes": 9411,
+      "sha256": "075e8e00bce7a00412b2b2638c145bcd068470498706fb05e716b6a5bba179a3"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_motifs.md",
+      "bytes": 2641,
+      "sha256": "bdd8d96ec428c5881e206211d0b04a8817c342c55c6a280c23c56e105f315f52"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_selector_roles.md",
+      "bytes": 20619,
+      "sha256": "b4e229a11d3668f3dd8ec022bc843d73756d79afc0caad0dc9b1ca1b05e8de29"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_analysis/sndt_short_text_motifs.md",
+      "bytes": 4586,
+      "sha256": "1ee8382e32128db35ab56d80cf0e0e971cc154a55d05b4a0c41febb1f2360c83"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_lab/patch_notes.md",
+      "bytes": 819,
+      "sha256": "e14e1009423bf63a8d3040d767fec5a6bdda237df54a91123efd9aabfbd346b1"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_lab/patch_notes_snr1_c0s0.md",
+      "bytes": 820,
+      "sha256": "4a28eb6fe1fce544f18b7c23b1323fe27066620a6834d8b1a0629c5e38994037"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_lab/patch_notes_snr4_c0s0.md",
+      "bytes": 819,
+      "sha256": "e14e1009423bf63a8d3040d767fec5a6bdda237df54a91123efd9aabfbd346b1"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_topology/joao_opening_topology.md",
+      "bytes": 34839,
+      "sha256": "c795b5c839aeea5f6d6dc7b29ff8ce8bd3cca0f368458a56c1e75a6cad8609af"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_topology/sndt_script_index_v1.md",
+      "bytes": 4797,
+      "sha256": "c1ccae8f0143697d33e23efad0f83fb4de6ee5cdf1c6654e599b62d2c24f87ac"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/output/sndt_topology/sndt_text_refs.md",
+      "bytes": 112709,
+      "sha256": "ac99b97266a85a3c11e6c8e7da61a83c4bfd7021e703a9ad44758de9d366f2d7"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/README.md",
+      "bytes": 6711,
+      "sha256": "8df4a61c1effa90822da32c7d699550458b8afe37f9c6c448a9545663b407338"
+    },
+    {
+      "path": "报告/06_中文研究/sea2/ROADMAP.md",
+      "bytes": 10113,
+      "sha256": "bcdd558048c193b1b51182d0b38a9e9ebfb3cc77e14dbe0b8aaafe8c016d2620"
+    },
+    {
+      "path": "报告/06_中文研究/旧参考/uncharted-waters-2-research.md",
+      "bytes": 1835,
+      "sha256": "227c0e5c6856310da8df586e1a22e2f4a26ba2c4a9c27ee0945bd828db077fd5"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/dialog-system/open-questions.md",
+      "bytes": 9963,
+      "sha256": "9b7883934a569191b8b0ace82042e2d9750018aa7eb04cc9e624dd966832d993"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/dialog-system/README.md",
+      "bytes": 40898,
+      "sha256": "9adcf41b2213846195ac873d77e1beb3baed934925c439d682563c91811bbe46"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/QUEST_RESEARCH.md",
+      "bytes": 852,
+      "sha256": "2e03d624ac9bf648d9cbf4a65331c275ff96d32d79f9a23b265baec0fc452be9"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/README.md",
+      "bytes": 10047,
+      "sha256": "28f57fc1d319ccf82b40ceca6ac3ef7793e88ca973bcb93e88cf8061b8d44285"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/REVERSE_ENGINEERING.md",
+      "bytes": 89387,
+      "sha256": "d31bcfaadbeec8973a8dd8b556dd6ae9528bb51ccdc28b455498bd5cf21c6741"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/at-sea.md",
+      "bytes": 127649,
+      "sha256": "6f95771ae597f6e01421adb34632a609672c8a67aceffc0208e271158b404066"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/buildings.md",
+      "bytes": 197412,
+      "sha256": "ffeb8c8a2e18ba1a987487303bccb39fbe22c1b9ad62a5bd54f7461eb03f46ca"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/dueling.md",
+      "bytes": 20740,
+      "sha256": "304752d6e6e522ee1cf43ff9e846a73e1659a10821d3433632d7642147b2882a"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/ending.md",
+      "bytes": 7790,
+      "sha256": "6e5a30048fb52bcf0cc84488aa865350327df5cf4f85a9b8fc6de43dba17e79f"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/fame/adventure-fame.md",
+      "bytes": 17540,
+      "sha256": "f5a1ad659c0cb1ac5ae09ccb66661fd547562270557ceb3f0e754631fcb3d19e"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/fame/piracy-fame.md",
+      "bytes": 8856,
+      "sha256": "5fde6b0edddfdc0c29c03d06301ddcee55406a75360e8ee077e0d0d3ae7be5a8"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/fame/trade-fame.md",
+      "bytes": 7849,
+      "sha256": "e7493e044ef33d55acc0255ce9b4a35af1be8e959b87fcb504dd66375c76ca01"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/fleet-info.md",
+      "bytes": 30134,
+      "sha256": "349cc0decfa5057b192f8b6cec0144131473094c961a16f703535cea93e27364"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/fleets.md",
+      "bytes": 31425,
+      "sha256": "f7482288ad4aa0e0517e9ec1664b49387768cc574ceea4d16255dccc468d5610"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/friendship.md",
+      "bytes": 38035,
+      "sha256": "4399960e57704050180bef8cce4c8960779fc6dccf031896e4972933cbe79db7"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/leftovers.md",
+      "bytes": 42695,
+      "sha256": "c1169407615bc3a8a603f3d3ab612698752398ff953d995680336386ed068f7c"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/levels.md",
+      "bytes": 9098,
+      "sha256": "510388e733b52c5635eab0cce24e3f5fb695a9050957f2e4f7488dca3f5a6a94"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/naval-battle.md",
+      "bytes": 100261,
+      "sha256": "2cb04653b0ebe2488686a052c632e0b9aa00a315847491f5c6482ebb79322fc8"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/npc/fleet-navigation.md",
+      "bytes": 27733,
+      "sha256": "20071fef7bb464e3f3025fc93a06c71c3fdd64b5596f1b7249e3e0d1f2f8a075"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/npc/fleet-objectives.md",
+      "bytes": 59366,
+      "sha256": "e8d78c46c9bc1da80d84e9d5f7a376bbec5c519c43fce01105c976ee5196073f"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/opening.md",
+      "bytes": 19304,
+      "sha256": "ff309e6fb427ded54f96a7a7049377fce52a790e00e55cd3b5200403e2a27605"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/pictures.md",
+      "bytes": 8121,
+      "sha256": "b5a3103efccbeba659e634d94653d3402cd5838ef9cbae44fee3a62bd10dc9a7"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/port-walking.md",
+      "bytes": 11232,
+      "sha256": "45f29e2fff5e9537ffd9ec434639339439c3ca72064e71cf3eb1bf04d8b83d7f"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/ports.md",
+      "bytes": 73924,
+      "sha256": "e83ea73c2edf3e8e330136df1a3d0d894f3c06f5af472bb09422001c4861dd25"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/sailors.md",
+      "bytes": 50516,
+      "sha256": "7ade201192170a910e23b433d2d96403573a5e76804baaf684817f64a8ee1002"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/ships.md",
+      "bytes": 36953,
+      "sha256": "470d5ff64772ca61edaa5ef898ed34f01b27803355f68bf550589a5ad25c1064"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/sound-effects.md",
+      "bytes": 13984,
+      "sha256": "4a86c8881768e18789458be300f6e7b325f753d66207fe01bfee333af7233b0e"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/sphere-of-influence.md",
+      "bytes": 15338,
+      "sha256": "751c356b5fbb593bf8c28ac6c52203cfff010819298065b040dfdee5fb448990"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/stats.md",
+      "bytes": 12234,
+      "sha256": "a6c5279f9d747a4160e69ef1923aeb17ac365bd4d41304ef7f174644379eb72d"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/ali-vezas.md",
+      "bytes": 42411,
+      "sha256": "17fe039fa35a10ca804f137198cdb721b293114e5ae1da004ee17f99c3e064b6"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/catalina-erantzo.md",
+      "bytes": 59289,
+      "sha256": "f9c81474c6f852b262b0bad3c81b3aaec2dcc7660166cdfb6bf3d2cc8fc969b8"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/common-quests-and-royal-missions.md",
+      "bytes": 42623,
+      "sha256": "404624f4b7160c945a93a1437c8f685a61538a05ec7a084dd886594aab332369"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/ernst-von-bohr.md",
+      "bytes": 31967,
+      "sha256": "c403531462bd4461ba4777817ef07d40ac0e870c24c4a64dd784ca7c02685b51"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/joao-franco.md",
+      "bytes": 71554,
+      "sha256": "3a60f21021c5dd2f5d48d4ed7c205589a5df177200e90e0602a272b60a66c2e7"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/otto-baynes.md",
+      "bytes": 43923,
+      "sha256": "d59bba74d2ed17d5397ce051740b2d335c173358177f48afc3701b63ca87d3b5"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/pietro-conti.md",
+      "bytes": 34460,
+      "sha256": "145ed6c1a2adbaceea8d18fb2b64b1ec910e885180e406397b73d93e66ae68d3"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/README.md",
+      "bytes": 2718,
+      "sha256": "a94900b6324e414681cadf49b3b4af1db424318472bcf33e042974277c03977a"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/storylines/royal-missions.md",
+      "bytes": 24273,
+      "sha256": "11f8ddccfe4e285e938b6c31eecc53ebddab26fbc4cfb7d5a7a22e79adb81e72"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/title-menu.md",
+      "bytes": 16468,
+      "sha256": "062dc54775fde134b0a08c88df5981c0647150f47cd3ab893bcde4a265e85279"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/townspeople.md",
+      "bytes": 13028,
+      "sha256": "89e5361b2494d25649f519b307ecc4e86b2edf7a4a2b3c9577369b71e03faceb"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/game-details/waitresses.md",
+      "bytes": 15349,
+      "sha256": "0e06ca32b235388284d183382c813aad74eac1581fd93efd7e02f9e82e1872d7"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/music/README.md",
+      "bytes": 373,
+      "sha256": "021669268f10b8aa07c384c762c3cf2f089480481d0fb05f3f98198ebc093ee7"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/README.md",
+      "bytes": 2003,
+      "sha256": "07329d7eb5210aa386f6a25d88c8b4f4dd0796bde92fea648687285bb65dd32e"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/save-editor/README.md",
+      "bytes": 2551,
+      "sha256": "d510be35ebcefcf0a9ab628a31967a2c72d23926556bab0129d4de77ceb37fd2"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/scripts/art/README.md",
+      "bytes": 418,
+      "sha256": "158835efdb6425583e660a77689b5b8f0cddf3229fcc94283e5f9dd50f29edea"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/scripts/ls11/README.md",
+      "bytes": 948,
+      "sha256": "1992bcd4e45ec88fe4b60a3f8bb311a020cb6b3ad6dbac78eb43e82bf7ed7e35"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/scripts/portraits-items-discoveries/README.md",
+      "bytes": 593,
+      "sha256": "854e4250a0d7e4c2fbff1bfccc559c43d6111135fd71127b0728e8e6a01027d1"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/scripts/ships/README.md",
+      "bytes": 2206,
+      "sha256": "106b87a530c56760b0e2661d96f9f9a7a20c535812d3078f71abded2fbd56e85"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/strategy/gambling.md",
+      "bytes": 776,
+      "sha256": "f171cea164b9c6a8d273d6c73e3cf11756ccac83a03ca0dff053bcf593629a65"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/strategy/luck.md",
+      "bytes": 1522,
+      "sha256": "d094f5ad060ddf8b5ef7665db6691e89c30a03803ac0b6bf0f841adbf6015fa4"
+    },
+    {
+      "path": "报告/07_英文研究/uncharted-waters-2-research-main/strategy/trading.md",
+      "bytes": 24589,
+      "sha256": "444a14888fb43a3425d6de7c0f4d5bbe09504e103516044802adbca9261f051c"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/EXTRACTION_REPORT.md",
+      "bytes": 27379,
+      "sha256": "c0943dcf4f36691b50f53b1035e34729409015b24c6283b6df52b3800e1a37eb"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/INDEX.md",
+      "bytes": 12179,
+      "sha256": "95d51b9412318a5ed7af5ffdddeac86eaae3a8328e7d01788ad9a05cbddd600f"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/README.md",
+      "bytes": 6000,
+      "sha256": "7fba6aa6b14859a0b9ae56be4588fe75468cea73f2e68ad00d385f1651d2fb57"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/story/scenario_flow.md",
+      "bytes": 61429,
+      "sha256": "4cee9e3f8b260f509eb9844f2060f2ab4cac294220aba08fe65e295040d77f94"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/story/sndt_dialog.md",
+      "bytes": 290985,
+      "sha256": "dbf77fd666b893d9c2ae605bc4fecc9097b45045bbee776cd4e258cd3c50ca82"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/story/sndt_disasm.md",
+      "bytes": 454,
+      "sha256": "fe639b4c9e5a621c288bfb82ec50c7ecd9a83b50076c01a2d95d11869b95d9c8"
+    },
+    {
+      "path": "报告/08_外传_交叉参考/tables/EXE_REVERSE_ENGINEERING_REPORT.md",
+      "bytes": 3218,
+      "sha256": "373e55cec4050251a761bc54ce50dd3591df3086b8204a40dd99d14d6ac86ac6"
+    },
+    {
+      "path": "报告/09_旧归档/00_项目说明.md",
+      "bytes": 8058,
+      "sha256": "32cd25af178c124ca8ed30fd220269bd904330d9ce9bde216526b51f42b260e5"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/BizHawk动态抓取实验报告.md",
+      "bytes": 5111,
+      "sha256": "98e21c66fa0cc91164026aaa2900eb14fa6e4fe7a676ac7f351500a009de53e7"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/MD大航海时代2_动态调试方案.md",
+      "bytes": 8263,
+      "sha256": "1b0b5e737d17f169db5343022770e705dcdab478c67e22a86e30950a215fe661"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/MD大航海时代2_文本逆向可行性报告.md",
+      "bytes": 15748,
+      "sha256": "1121c714bdf8871174565e4c8dda4f18daa3c882e308e0e93c60dcdb2beb795e"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/MD意志版文本解密调查报告.md",
+      "bytes": 6896,
+      "sha256": "f0da8cafd50f2ea448d1fdd556b626db830a933b4c46904cc6dfbf7fdf908e09"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/动态抓取最终结论.md",
+      "bytes": 6265,
+      "sha256": "6f55b0df97e8964aa3261b8690384d15b07b2aef256e231cbbe754c297273e17"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/大航海时代2_MD版文本解密最终报告.md",
+      "bytes": 15510,
+      "sha256": "8a5897036bfdeddea06f34df30bdff0f51b78cd51784c62992f7bc68eff83493"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/最终综合报告.md",
+      "bytes": 8412,
+      "sha256": "235266396809f03d978316b8a84626b425c2f62219188c546b229026a4b8c235"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/码表获取行动指南.md",
+      "bytes": 7096,
+      "sha256": "baa2be6640fd6d4e6efb6e419a0332f26743e64d2203e636674894b69ce75ad8"
+    },
+    {
+      "path": "报告/09_旧归档/01_报告文档/项目归档索引.md",
+      "bytes": 9980,
+      "sha256": "9e4b39500bd4c0ce9ffdeb14342dbccddee74e729582b3a4860ad1a961ef062c"
+    },
+    {
+      "path": "报告/09_旧归档/06_SFC素材/大航海时代2_剧情攻略素材.md",
+      "bytes": 262250,
+      "sha256": "89eda1c4b35803ed7d34b0ddb27aeb841b63a8ed59ab7b0b2a8e67bb45b66598"
+    },
+    {
+      "path": "报告/09_旧归档/07_工具/README.md",
+      "bytes": 768,
+      "sha256": "622b08e28e3e8f0d85534de285536d49c5d1d0ba9b1f59b265b4b242d74c8571"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/achievement-ships-3.tsv",
+      "bytes": 239,
+      "sha256": "0cea6e1e53c189a82569bc04bd0731177c141246a07b78af687ade8638e88876"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/achievement-star-18.tsv",
+      "bytes": 1308,
+      "sha256": "fac0ce7be239e838e151de8b41b8f1b4f6c14ae60266da76c19b97deaa7cc17b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/alchemy-costs.tsv",
+      "bytes": 22748,
+      "sha256": "c3fb8349aee52f4846eeccc2943092c0c9179b78f651e5a5095d3644eca5cf03"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/alchemy-recipes.tsv",
+      "bytes": 189,
+      "sha256": "2d595868c467292a340f2266befca70c9f49bbe1d9a0b241596f0ae9ed42dc0c"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/buy-li-1100.tsv",
+      "bytes": 46663,
+      "sha256": "d7772be61d4fb4437f29bce2a900b546d908f9ee61e4aed6db7d18e412ab2a1c"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/control-counts.tsv",
+      "bytes": 307,
+      "sha256": "ff73e13c3fe8470fe91b0aa7b002269e6967a0f3d74d8d8eaae69d9939659b11"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/direct-index-1b.tsv",
+      "bytes": 51740,
+      "sha256": "2e7825812496e3fba55b00b804e8b6cff3a5912d009a760f26b30593c04ad208"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/discoveries-167.tsv",
+      "bytes": 32234,
+      "sha256": "f6a10a8ed3706764fe1072fbf5904ae42a08a27b91cf777127b7d6daaca19449"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/discoveries-extra-16.tsv",
+      "bytes": 3184,
+      "sha256": "9aa3da02b084db8298bda2ea5fd560fdf0ca1df0c3f3470d8568285ebf622ac5"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/discoveries-li6000-70.tsv",
+      "bytes": 17256,
+      "sha256": "cc56e574309c875846c7d1ea92f7999eefdd3dc5b12d3d423b2fee573ba2891d"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/east-4port-spreads.tsv",
+      "bytes": 4593,
+      "sha256": "16294b09b3b51d705b97aa0580b523ca224514859b244b62045e7d380fad7acc"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/east-4port-stock-check.tsv",
+      "bytes": 5732,
+      "sha256": "147d166717ad4ccf8bc85320b04bfddd22c055c01cd8454a51b0da972e36cd68"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/glyphs.tsv",
+      "bytes": 7600,
+      "sha256": "996486c4eae4c58632f08a6d08fab9f8aa261917ae095b5ccd505dfa9d462288"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/housing-li-estimates.tsv",
+      "bytes": 5706,
+      "sha256": "86cac9267138ea8addaa9e31784249a284517ccd04ef14da42817b90d642874a"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/hunter-prices.tsv",
+      "bytes": 53130,
+      "sha256": "1be54d679d837341bf620668713d720df9d73d4971bf5f7ba2f7db7183f78d0c"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/items-152.tsv",
+      "bytes": 10234,
+      "sha256": "b09aec95943e38d605a18d05257839ababe962b222293d570d598143fda956f3"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/li-attributes.tsv",
+      "bytes": 318,
+      "sha256": "f6192d83e62f49304b614b3aebe4139eb651160326917e4b2f84e88ac8b17e4b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/li-branch-probes.tsv",
+      "bytes": 3068,
+      "sha256": "ba894a3c894d606f2d410ca523d59a8893db2076d6d9835d2c04ce7788857347"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/li-flag39.tsv",
+      "bytes": 675,
+      "sha256": "209fe46306e46b208767eea8f87cc9f4a90c5b96376f33d8cf1e41fd412492d0"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/li-rescue-entries.tsv",
+      "bytes": 997,
+      "sha256": "ad49a5b92490a02f2e46d5ccd75788b774e187bf2c7a8511dae452d1149735ba"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/market-impact-check.tsv",
+      "bytes": 851,
+      "sha256": "46e0be69da645c85f8b2f4972b1cabb989343c8a7078e7f35a8b001653e31139"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/market-stock-li-1100.tsv",
+      "bytes": 46101,
+      "sha256": "cbeb4cc592fefd5cbf989dab3673024e8afafde76e7365001b3de77f90095b4d"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/monster-materials.tsv",
+      "bytes": 299,
+      "sha256": "3aa24c6ea75b9ffe42252725cafbabcd8e12f22321aa2dfc7bc71c000a2f40b8"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/monster-spots-34.tsv",
+      "bytes": 2842,
+      "sha256": "b6c9bf0c4f05b8c98d292028f284de481efd0de639d64c09a79368d0a83fcc9b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/navigation-events.tsv",
+      "bytes": 10105,
+      "sha256": "bedb7117ca2fea18b3594be801d61b8cdf4d77adf7043c14af213bb7eb3147c0"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/navigation-ports.tsv",
+      "bytes": 27583,
+      "sha256": "20330a6fedcb67dc2a51735f7b325acd985fcab85bce3b4563485fbd0e357fe1"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/navigation-village-candidates.tsv",
+      "bytes": 36766,
+      "sha256": "ed0dccd1891435ee2b06b6d743177dbbb5452b752985b90b7c2f0188f52624dc"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/navigation-villages-li6000.tsv",
+      "bytes": 17085,
+      "sha256": "7819c76250bb279f82c78419635b8172d6ac0757751b9edc8d22dd9cfa1f2185"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/people-165-base.tsv",
+      "bytes": 22346,
+      "sha256": "a02a9f4d6ae7179a179381784be25e4e43006da94c93df52a6f38fe5d8a0a867"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/pill-breakthrough-check.tsv",
+      "bytes": 875,
+      "sha256": "40be984ff23c27fdd94419299913f558e2fc7db90288abf711dd7ceeec9be9cf"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/port-economy-li.tsv",
+      "bytes": 31980,
+      "sha256": "cca1c4da7a6656c3e41da7a4a13ef0d339bf1af3fc5ff4610d3c5dd1e7f2430b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/port-name-pairs.tsv",
+      "bytes": 5950,
+      "sha256": "1861cca820e5c1530e42d753ff324c4ca588c024644213cc017410dda1522d6b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/ports-145-coordinates.tsv",
+      "bytes": 5942,
+      "sha256": "b9267c358366fde207b2ba29197caab2ebd7d8f9659bb029d64d208a5c55489a"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/quanzhou-procurement-check.tsv",
+      "bytes": 378,
+      "sha256": "53c8d0b9ba3b433b85863dda879b56099c0b936e05545e69680dedd0a8f209bf"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/quanzhou-tax-check.tsv",
+      "bytes": 2763,
+      "sha256": "202313b1e391a07ff72bfecba28963465153eb71f1def935dc9c7c745030647d"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/samples.tsv",
+      "bytes": 705,
+      "sha256": "987e1687b799977d527ac42ce2ce68809432eb3f0a124dce2650a30dcea727a7"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/sea-events-88.tsv",
+      "bytes": 6519,
+      "sha256": "74e55bf38e598794c73ea240706621e387360c6a8d80b4b4a5d83c3cd253dde8"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/sell-fresh-li-8800.tsv",
+      "bytes": 283281,
+      "sha256": "2d74c87215cfe97f979beb4c210f60feb2e5ea89f198ac803b45684a86cf7f64"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/ship-types-39.tsv",
+      "bytes": 6881,
+      "sha256": "29357dac3557c217061cb35eb751681ebafa5943a6067c2febc16e0471d07285"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/shipyard-formula-check.tsv",
+      "bytes": 201,
+      "sha256": "f018fb4f0a62374e06756eb4a29f2c34ff2594a235318be6bb4703a82e0db9ae"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/simsun-exact.tsv",
+      "bytes": 68777,
+      "sha256": "8eb9b1efbca08d501e5c15f8a7231a4ea4c2ff17bf9939bf7b45080421986f02"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/sndt-groups.tsv",
+      "bytes": 444,
+      "sha256": "28384cc01c2f7eb9dc4d0037e4c7cda5a4a8a850096eb1c33cb0b554df362e10"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/speaker-index.tsv",
+      "bytes": 3133,
+      "sha256": "73de9e61d4fed001e2a02aa4d40dcac98d83be81e7e4f679def05003078a907b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/srm-li-discoveries.tsv",
+      "bytes": 5119,
+      "sha256": "d2b51110af4ca7b7729af16fa9c01492acb5111eb04a9c55d37f7c07807230b7"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/srm-li-treasure.tsv",
+      "bytes": 745,
+      "sha256": "ae547328a280a456647b26f788bbda3c53d8aa54b4f9f22d080bebd682ab7d3b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/srm-roundtrip.tsv",
+      "bytes": 202,
+      "sha256": "6ff77ce092fd5e3ee324b4ff80e862782f54d7e2847597192ad4abe3c830ed73"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/talisman-thresholds.tsv",
+      "bytes": 102,
+      "sha256": "878a57912f9fe4597103a4d76f06e22328e8e6e398997764fb4612e8cc25741b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-goods-80.tsv",
+      "bytes": 5276,
+      "sha256": "50a8f0e31156bc6283f1047b71f862b23674c5340b135d2d956ad5625cfdd4a0"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-quanzhou-3900.tsv",
+      "bytes": 8523,
+      "sha256": "da469117f150729a1171ce167596f1a64a2c8e8d400c595401224af3787f0bb8"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-quanzhou-70.tsv",
+      "bytes": 7758,
+      "sha256": "bd0254eb29428a1f3d29b646560e1b391a6c62061633b2f1f4fab5f4bfeeeaf2"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-roundtrip-3900.tsv",
+      "bytes": 456898,
+      "sha256": "4ed6abdbb6fda176749750a6e51a5ab5f860b90c76e4a51ccce93fe7c74d6c7a"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-roundtrip-70.tsv",
+      "bytes": 421862,
+      "sha256": "400def841d190493be9e7d00f73a4c93c67b4136c28419d3d642fd9d6fa8c09d"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-ship-capacity-best.tsv",
+      "bytes": 4158,
+      "sha256": "16b57d6cc48db7e60a33accf33590fb4629c489d3419c762341015273e6d1697"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-regional-list.tsv",
+      "bytes": 2995,
+      "sha256": "74b295bae30d5df89429fdf60f9a976ee2522b1ec4a3a9601c2d3f2bac076e56"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-regions-13.tsv",
+      "bytes": 6387,
+      "sha256": "8e1ccf109cfe55e81de589b2bad378e1a1a8ab7ebe84159d40e51966d8bfa121"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/treasure-maps-li6000.tsv",
+      "bytes": 1101,
+      "sha256": "da49bc082bcfc6e65d0bd2317f51d3ed166f65649df135c0b665007f6b5e25d7"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/treasure-ship-items.tsv",
+      "bytes": 309,
+      "sha256": "16c39e3de9de1c15a861dcdb67a7d62ad99d570bd120958e2148a5daee1bb383"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/unicode-map.tsv",
+      "bytes": 109319,
+      "sha256": "087893f58e6595ceaac01b12045ef17d1a1b4477d1cc581408ac2f9a26027900"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/unicode-symbols-supplement.tsv",
+      "bytes": 230,
+      "sha256": "01dc7a589326a9393792c3ed3be2309b02a1a7d2624ebf9eb8f32b0dc34c7b37"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/village-starts-check.tsv",
+      "bytes": 872,
+      "sha256": "020a8f08216c7a65668a01a8a317cd83f134e2ff0f535e7b67a1ea0e9c74af7d"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/anchors.tsv",
+      "bytes": 25942,
+      "sha256": "b9940e8ae2cc390eb1de82dffd98457dcc0c87b7cdb75c79cb19ad1b863f843e"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/monthly-index.tsv",
+      "bytes": 2341,
+      "sha256": "06a40f4b8649f26c839c06afff9999df107895e69ef20162ab092ecb977bd9b1"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/observed-pointers.tsv",
+      "bytes": 639,
+      "sha256": "326d2ff18661dff7acf4a0dac0c417928cfaf2c725017594ed4af163452b19ac"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/raw-fields.tsv",
+      "bytes": 46973,
+      "sha256": "88c6095510f6f9a8ab320548b52fb3dc3d0c39d323fddb518f60b5fc5af68c9c"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/special-zones.tsv",
+      "bytes": 138,
+      "sha256": "1f7b756e4b3436bf937859222a13751060dd360ea26f57053aab7299cc960662"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/zone-index.tsv",
+      "bytes": 136707,
+      "sha256": "f10466aea7f05761648ebfb9bb49ee1823d83796b1b15ebf5978189f054ca891"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/overrides.tsv",
+      "bytes": 821,
+      "sha256": "3b5c77b0d1194a02bd2f75add9511422665f0616183a7d4004b9e8bd01c02272"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/site-crosscheck.tsv",
+      "bytes": 196,
+      "sha256": "3cf0ee410cbf6a3e65f9599dd8360c16ae3dc5eec38822c014f81d739185bc30"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/terrain/anchor-footprints.tsv",
+      "bytes": 45724,
+      "sha256": "1936c4562cce6f243526155972e940378f356e18b79241e6e720329c7531a04b"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/terrain/marker-exceptions.tsv",
+      "bytes": 238,
+      "sha256": "93d440bb3b9878f72140d2ffe31cd2743cac1c47010add3c984e0f4e32e4ea11"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/terrain/override-cells.tsv",
+      "bytes": 3179,
+      "sha256": "81497831e2e11f590d4ec86aa12d8748c5bafca4d7d2ee3bb054feb32cf38c96"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/terrain/override-combinations.tsv",
+      "bytes": 292,
+      "sha256": "3b8e125ea1dbc42aeea12d92a0b7798e192d97f74f071118419b518277e14e72"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/terrain/tile-classes.tsv",
+      "bytes": 10575,
+      "sha256": "94754258fb92c974d14bec77d687701b5a604db7c72f0ce6e47626f134556040"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/tiles.tsv",
+      "bytes": 6805,
+      "sha256": "0dba196fd13c46ec39dddb95af7c4a5d4f076fa938608dff9e54db71dd24dfdc"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/wuxing-port-check.tsv",
+      "bytes": 230,
+      "sha256": "4364282eb54cdf3e1f9d8afef55b011e4e2c8f386d7669f7464bd44cb44a962a"
+    },
+    {
+      "path": "数据表/10_MD_F5原表/原表索引.tsv",
+      "bytes": 10878,
+      "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
+    },
+    {
+      "path": "数据表/11_英文研究_LFS实体/核验.tsv",
+      "bytes": 25252,
+      "sha256": "2f7053234e3ecbe9c55d61fb2e922f8bc08b6e4f0816bcaadc26949695c846e9"
+    },
+    {
+      "path": "数据表/12_外传_既有资源/来源.tsv",
+      "bytes": 443281,
+      "sha256": "1dc14ff8f82bb21b42bcba19f55b90c27ed17d01c8d3d80ba6a9061daf4de4ba"
+    },
+    {
+      "path": "数据表/13_MD_显存图块/blocks.tsv",
+      "bytes": 372924,
+      "sha256": "a495dbe770733e3ca293b7aecbd09dc18701ad29fb031d187f18aeda0a50adfa"
+    },
+    {
+      "path": "数据表/13_MD_显存图块/frames.tsv",
+      "bytes": 7821,
+      "sha256": "3d83398f6dff5f8ad28cd2dece2760d051e8f29faa7ed68c568eec5c33416f8b"
+    },
+    {
+      "path": "数据表/14_MD_系统文本/direct-calls.tsv",
+      "bytes": 20038,
+      "sha256": "4859ac796a45541c8315bb5d0e6931931af12698f5c4798444dfe9b18d737597"
+    },
+    {
+      "path": "数据表/14_MD_系统文本/messages.tsv",
+      "bytes": 278835,
+      "sha256": "1c870f0f7d50deb0d258e6480080a6ce3c96eecb117878d077638439b9672aac"
+    },
+    {
+      "path": "数据表/14_MD_系统文本/unmapped-tokens.tsv",
+      "bytes": 187,
+      "sha256": "a4cc8a93dad0e86984e4c6e6aa931cbd9ac32ccafb839e96cd3658bde8076b33"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/packed.tsv",
+      "bytes": 61868,
+      "sha256": "4200c3b21af188cb4fc94b483dca0767fff70eb0d79e2fdd77755573985eab11"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/parts-packed.tsv",
+      "bytes": 23585,
+      "sha256": "46cc8a30669eddd765fb07f7e4a8afff7b6807d2933907fdc21b71115a47bd94"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/parts.tsv",
+      "bytes": 30311,
+      "sha256": "1cb76f879c89352f78aee3c7d1a9732e689868fb04b3bd2be6a9deaa217083f2"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/people.tsv",
+      "bytes": 8359,
+      "sha256": "19071a1bbb741bb3fca8ab5a27ae2b5ffcf391b3940e2313d97bc787bddf00bc"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/resources.tsv",
+      "bytes": 78316,
+      "sha256": "c9d84261b75a6eb22eceee547277411be68e2ecb9c6395f1f37725e328c24ae7"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/screen-colors.tsv",
+      "bytes": 2261,
+      "sha256": "3d1926c63deb876fb88b3c7a27b369f38f581bee72939968d566521d71c34cb3"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/town-index.tsv",
+      "bytes": 16061,
+      "sha256": "87f4820b8df35442d0b2444cbd973c5152bcc8607a8e1701bad7555588e7e2a4"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/town-palettes.tsv",
+      "bytes": 38695,
+      "sha256": "582646adfdbfedd8dbf336e8b01a95171211a4e794623eb24c1cfb4e6792a5de"
+    },
+    {
+      "path": "数据表/15_MD_图形资源/vram-matches.tsv",
+      "bytes": 5169,
+      "sha256": "9489e470bb06d00f77c2fcad4e6d3852bcaa62ee8c817b1474f539bd659d8509"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/bank-links.tsv",
+      "bytes": 13471,
+      "sha256": "422ba4c52766bb33eadac2bd45c704cdfed6ae6b848ebee6c14f698aed86004e"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/banks.tsv",
+      "bytes": 2160,
+      "sha256": "03a9c9b06ac98161f7ac97aed2f9f50bb801c22b6cfe2dc16352ee8e7c3a481b"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/patches.tsv",
+      "bytes": 894,
+      "sha256": "4a72b1025d6d867dc41fccd634e275b9491486cbfca7089bbb841378f9e83500"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/priority-rules.tsv",
+      "bytes": 5996,
+      "sha256": "82e9bce09d4e6434a7f40682fbe4a16b0426e77416b9392ea579be6794707c8d"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/quanzhou-check.tsv",
+      "bytes": 1127,
+      "sha256": "b9c226f1ad87a6f2b790c7d4c34c70ab4bf422ca8c82d68b5a81779f88a6490e"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/tile-index.tsv",
+      "bytes": 348527,
+      "sha256": "1b6f12d4d819a751fe245abb094cb04db1059f39e435831acf83d8ea88d5798e"
+    },
+    {
+      "path": "数据表/16_MD_城镇图块/town-layers.tsv",
+      "bytes": 50417,
+      "sha256": "08f450f63e0822fd132ef9f988d7ac2ab86117fea7252b78786ee14fcbc82813"
+    },
+    {
+      "path": "数据表/17_MD_城镇设施与房产/facility-slots.tsv",
+      "bytes": 159396,
+      "sha256": "b024c2bb85a3a30148b9980482513e90265fa332022209521e5af31c412eee79"
+    },
+    {
+      "path": "数据表/17_MD_城镇设施与房产/house-anchors.tsv",
+      "bytes": 4426,
+      "sha256": "12cbec29c52ec48b6a7b037e55c0990c33074d37d4bd7187c1ae6d4b46975a7f"
+    },
+    {
+      "path": "数据表/17_MD_城镇设施与房产/housing-states.tsv",
+      "bytes": 366097,
+      "sha256": "ee5cb9e6beea0d06c9098bec2d60ea2eca8f748e172be7035b73f65064db4953"
+    },
+    {
+      "path": "数据表/17_MD_城镇设施与房产/special-targets.tsv",
+      "bytes": 276,
+      "sha256": "43afcbceab0ccbcd49004ddcb56fbaad6b1d54e6e7799260438ec4972c678491"
+    },
+    {
+      "path": "数据表/18_MD_设施分派/dispatch.tsv",
+      "bytes": 1244,
+      "sha256": "adde909a7992613eb6b6aced1b7e875d265989b55cc387244bd6dd71000f5279"
+    },
+    {
+      "path": "数据表/18_MD_设施分派/residents.tsv",
+      "bytes": 1766,
+      "sha256": "146e28363b35430c8adcfd0a6b9866903bbd686ea7673e986176dfb402dfd9e2"
+    },
+    {
+      "path": "数据表/18_MD_设施分派/tavern.tsv",
+      "bytes": 3468,
+      "sha256": "bccba85675c633aea168de06d9ffb8d71b0a7502c7e38e442c9e3665d9355754"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/gift-pool.tsv",
+      "bytes": 532,
+      "sha256": "ded9d090534edd1250a8d588a52638db3388a3d1026e6cf261c184c88a062c50"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/messages.tsv",
+      "bytes": 4105,
+      "sha256": "43bbf4ee68759175899b1db10f60e00fae48a1e1792da2a3fcf9f0b2159f88c9"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/native-tests.tsv",
+      "bytes": 9774,
+      "sha256": "33cfaf744cd1c87574058ba06fa8f05891fd42b3a9878225090c828cea3330f0"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/ram-check.tsv",
+      "bytes": 668,
+      "sha256": "8c83c6a6c0c163066fb6ab39ba89574c48dcc9c9b27a9f91b3e15efa0243fdbe"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/recruit-templates.tsv",
+      "bytes": 2997,
+      "sha256": "cd28d01dc2ef27d1a65a3d2d11e4e34a92796e4ce168e1df497e8dbf0b7f2184"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/recruit-tests.tsv",
+      "bytes": 8281,
+      "sha256": "8748a75155a4a96c383ea11e3ac5a9c15dba1eed3f9ed4529563eb55af78469a"
+    },
+    {
+      "path": "数据表/19_MD_酒馆人物/tavern-li.tsv",
+      "bytes": 4982,
+      "sha256": "515888f2c891cd283b1fee6bd2c61791ded427001248e0d7d7be1f2228b8ea2b"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/fleets.tsv",
+      "bytes": 47251,
+      "sha256": "1a8b47950096517a11f1bb43754021992805a68730a66789e47f87e55c8c927e"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/native-address-check.tsv",
+      "bytes": 9852,
+      "sha256": "630959671e1534a5ef5f3b7a2d0d91cdd8c6bb442e180e7d3458204cb7ce8e4e"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/people-links.tsv",
+      "bytes": 19143,
+      "sha256": "667d10591b94cb712aa5a294e3705a076b3b835ec232b6a90bd167dd191eb8f7"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/rom-li-diff.tsv",
+      "bytes": 38717,
+      "sha256": "b25465b4fcb2f5394f0c2e3580f17e21716cf79e426893055f5b974f7b3c8c5b"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/ship-field-differences.tsv",
+      "bytes": 1910,
+      "sha256": "03be53d4d136b9af6459ec7b45010c5623d96515810d81e7c476f002366e6271"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/ship-slots.tsv",
+      "bytes": 164998,
+      "sha256": "c23fac66bd353f570a9837f3c4a3c5e6dc9f06b7ae18e10b7ff80b3a4c364b02"
+    },
+    {
+      "path": "数据表/20_MD_舰队编制/snapshots.tsv",
+      "bytes": 2323,
+      "sha256": "eaed3674347db05828e080750771f7182865c3c01f5112e546b97b9ae71350af"
+    },
+    {
+      "path": "数据表/21_MD_火炮参数/cannons.tsv",
+      "bytes": 1329,
+      "sha256": "a89780605482d54c1f0ff380ce7015e6003a174e10aa28c9bd42be9e3900c7c3"
+    },
+    {
+      "path": "数据表/21_MD_火炮参数/fleet-cannons.tsv",
+      "bytes": 9430,
+      "sha256": "c40b18408c3b2245d57d414961c347aa2a98f01d6708610a8ebea19de2f866f9"
+    },
+    {
+      "path": "数据表/21_MD_火炮参数/native-check.tsv",
+      "bytes": 1320,
+      "sha256": "5b06e1231307ea8ecc764a5b5a4e999df605a7e274338016cdf178c99c8b88e2"
+    },
+    {
+      "path": "数据表/21_MD_火炮参数/ports-li.tsv",
+      "bytes": 3642,
+      "sha256": "e692e496f863908aa8452503206f72641be7f0c11163cc657fe43a05f0a209c5"
+    },
+    {
+      "path": "数据表/21_MD_火炮参数/ship-cannons.tsv",
+      "bytes": 116669,
+      "sha256": "c15574f00dcef5010f144aec9bad5563c2ad91d71f8779ea818dc09d6d4500e0"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/figureheads.tsv",
+      "bytes": 400,
+      "sha256": "ed595991a621f36f7508d3f5e89430f0ff2e6320721cf7a8004ec8e35bddea6f"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/groups.tsv",
+      "bytes": 10036,
+      "sha256": "5ed5ceb5961fae8d06abe832a9b1388e8816a3e7234781bc28cda9b83548eda2"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/material-native.tsv",
+      "bytes": 3096,
+      "sha256": "d6cb08c6167ff6d8983e127500d0a4213e1ce1c52b7d59834ba0bf0a73e60e1f"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/materials.tsv",
+      "bytes": 242,
+      "sha256": "35f4a80c712e44c30ea959e483b20fb91f7121861db0ed785c937c504c002767"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/models.tsv",
+      "bytes": 4805,
+      "sha256": "aafb3bd0c4b82828a1b64538bd9562ee820c8092d0fd686c8e6e4e8012e21704"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/new-port-models.tsv",
+      "bytes": 28333,
+      "sha256": "00b4eca87f6ca5a86f7d7b3966b0d22d8cd7e350db1c48485af02c7411f9432d"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/ports-li.tsv",
+      "bytes": 4793,
+      "sha256": "6eb19048f4321637f156416ded60839ee31f57c1ba2145e98096bcce252fa436"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/used-cache.tsv",
+      "bytes": 1238,
+      "sha256": "ce62e789c7b1894636d2e9b654988cea70ee02f5a79adc425073738058f0d2ac"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/used-exclusion.tsv",
+      "bytes": 439,
+      "sha256": "0a1c7b7bbca4cf8d189eef3273391f6fc65bb66233f14a0ffbea78624eab97bf"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/used-native.tsv",
+      "bytes": 37724,
+      "sha256": "f62a9305f5be1a883c99209f9f2caeca670a44823e0f5738e691c32c29374d27"
+    },
+    {
+      "path": "数据表/22_MD_船厂与船首像/used-pools.tsv",
+      "bytes": 4651,
+      "sha256": "dca74f4854ee1612547cbf8749a5970f4b3e1525399bb58568e81981fe38dc05"
+    },
+    {
+      "path": "数据表/23_MD_物品与图标/equipment.tsv",
+      "bytes": 6912,
+      "sha256": "8335e3dee6e5152a7112ae5cef83cb7379751ed940862d62ca0fe0b97dd4a2bd"
+    },
+    {
+      "path": "数据表/23_MD_物品与图标/icon-links.tsv",
+      "bytes": 15307,
+      "sha256": "c4d5ea94da5aa766f0e0ba90c31b209c9c3f1961b58203d9ee6d00030c4f2068"
+    },
+    {
+      "path": "数据表/23_MD_物品与图标/icons.tsv",
+      "bytes": 39797,
+      "sha256": "694ca9e609bf02152f4a9a659410329d0f66c64fe096bbc9e3d952abced58c64"
+    },
+    {
+      "path": "数据表/23_MD_物品与图标/item-details.tsv",
+      "bytes": 25407,
+      "sha256": "53e237bb0318acb92480f8de28a34aff88712345a3f0af3ab952d4a650936aaa"
+    },
+    {
+      "path": "数据表/23_MD_物品与图标/unused-item-slices.tsv",
+      "bytes": 155,
+      "sha256": "d93ea95d045e3deea94140a28fc1212f010e817aad4f5648175b8b729f2b2087"
+    },
+    {
+      "path": "数据表/24_MD_城镇人物精灵/frames.tsv",
+      "bytes": 87168,
+      "sha256": "e708abd49ba5a74bd3e6e7b09b1cb180ef663c355c22aad1e7cb5f319886b536"
+    },
+    {
+      "path": "数据表/24_MD_城镇人物精灵/sprite-check.tsv",
+      "bytes": 43335,
+      "sha256": "c73bfb7472bfbe9eb5b17e98d76e9ae02c0190466c590338d559ae3cc935c5cb"
+    },
+    {
+      "path": "数据表/24_MD_城镇人物精灵/sprites.tsv",
+      "bytes": 19205,
+      "sha256": "6f2bcb4e8d8ed5f7758ff205bd19c1cf728482a6598e5ab8120d5c71baf2a70d"
+    },
+    {
+      "path": "数据表/24_MD_城镇人物精灵/town-links.tsv",
+      "bytes": 6063,
+      "sha256": "15b0e34498ab9eed6653f7568077206135d5b4e1140a954d96b7bcacd1cc6a2d"
+    },
+    {
+      "path": "数据表/24_MD_城镇人物精灵/vram-check.tsv",
+      "bytes": 3661,
+      "sha256": "88a314e49186b0855206cf856f53b3439691bf5a6e420056817a344cc98bb755"
+    },
+    {
+      "path": "数据表/25_MD_舰船方向与海战精灵/battle-native.tsv",
+      "bytes": 32608,
+      "sha256": "f65cf1e740446611f0ddc801026a8ceb504dbcd5ae33ad775e943f579b846b72"
+    },
+    {
+      "path": "数据表/25_MD_舰船方向与海战精灵/resources.tsv",
+      "bytes": 3841,
+      "sha256": "8a1285b97592bd83f4394a19ec4c504c9a435a5aa72865e02d7ac4a19fa4bac7"
+    },
+    {
+      "path": "数据表/25_MD_舰船方向与海战精灵/sailing-frames.tsv",
+      "bytes": 9548,
+      "sha256": "1b5a0126c7c2a004e3663a62056365a511e71fb505118a9a114cd4dca6f56be1"
+    },
+    {
+      "path": "数据表/25_MD_舰船方向与海战精灵/sailing-links.tsv",
+      "bytes": 21259,
+      "sha256": "e8090db0befb91568b12b63c8e8b9d1c7cd81640cc0db632845e51e3de19978c"
+    },
+    {
+      "path": "数据表/25_MD_舰船方向与海战精灵/sailing-native.tsv",
+      "bytes": 37883,
+      "sha256": "55a7c18cbdc457ecb8ee7dcd1f01153ab24a42e3f65e2490c20deb8fbdec7ef5"
+    },
+    {
+      "path": "数据表/26_MD_海战效果与场景/effect-frames.tsv",
+      "bytes": 2620,
+      "sha256": "1453c638d16434cd6708a96372c5d3920e836e7ab04f9516cbea9ec0cdea45c1"
+    },
+    {
+      "path": "数据表/26_MD_海战效果与场景/effect-sequences.tsv",
+      "bytes": 1663,
+      "sha256": "a84ecfc56321aea89b3d22111d30f538b31455577880a8b9ca1ab55f9bf8b065"
+    },
+    {
+      "path": "数据表/26_MD_海战效果与场景/resources.tsv",
+      "bytes": 5459,
+      "sha256": "7923873c345c10cf24a9e43035439d54a6354bba4043c8acdd08f82d8446d553"
+    },
+    {
+      "path": "数据表/26_MD_海战效果与场景/scene-native.tsv",
+      "bytes": 57430,
+      "sha256": "03c297aafe191717b1850dccbe61269dc61fac8e3a1da785d61c1bd2f7ecc579"
+    },
+    {
+      "path": "数据表/27_MD_室内布局/layouts.tsv",
+      "bytes": 27360,
+      "sha256": "fe6fbd2435fdabdf5d3908d9799be38cd203162b1173f1c368fe097b41fab2bd"
+    },
+    {
+      "path": "数据表/27_MD_室内布局/links.tsv",
+      "bytes": 88141,
+      "sha256": "5d95dac63cb9914199ddcba3ffcb3ab5d54a171f947467b2f5259e2b0596220d"
+    },
+    {
+      "path": "数据表/27_MD_室内布局/npc-slots.tsv",
+      "bytes": 14908,
+      "sha256": "022edcb6d7cc709fbb7c9ef5a6c8202971e072f03ed262f4bd37c43f3b7fd27a"
+    },
+    {
+      "path": "数据表/27_MD_室内布局/planes.tsv",
+      "bytes": 25691,
+      "sha256": "853528ab8d3b8d09517267f3c64389e3eb77e7d1456b29234430791807cc95ca"
+    },
+    {
+      "path": "数据表/28_MD_室内人物分派/links-li.tsv",
+      "bytes": 141040,
+      "sha256": "118393b7234477b0ec3b696d91133e85f1723c6fbfbb6c0008918733d34bbc4f"
+    },
+    {
+      "path": "数据表/28_MD_室内人物分派/native.tsv",
+      "bytes": 119567,
+      "sha256": "e14aaa1cc5a49968887a2d21a03273e9b5bce3fe8b3f71a609b57ee06b5951c5"
+    },
+    {
+      "path": "数据表/28_MD_室内人物分派/place-rules.tsv",
+      "bytes": 1591,
+      "sha256": "0f501a3ac901b9b5012e085ca4785748b83f64dc1efe26ca0afaa25aae0dc2b5"
+    },
+    {
+      "path": "数据表/28_MD_室内人物分派/tavern.tsv",
+      "bytes": 1438,
+      "sha256": "04727711be515faf5da9929c4796046cd7cbe6e95f9accae9ae7b61e7cf2850d"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/colors.tsv",
+      "bytes": 6907,
+      "sha256": "7905734bc90eae5db94056f305729aa5c2808110a27aba8e3b2d13f6a291b7c2"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/layout-check.tsv",
+      "bytes": 80434,
+      "sha256": "4d3eb0cecb2f9423503bfd357b76e8ca8ff2946679c04c300a2e0be54ee5620e"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/native.tsv",
+      "bytes": 184234,
+      "sha256": "3e41134eea17168a3c9bc96675aa74a63ed60d2ac64d69d2886a75ceba82f07c"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/pairs.tsv",
+      "bytes": 142,
+      "sha256": "dbbc14408890e5584984d8b99888cf26ae2261f2c595e240ae63cda7e75542bf"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/tail-samples.tsv",
+      "bytes": 6764,
+      "sha256": "2158a8ee974416d0957c2fe079a8ef230ce04e5a74e5efa091afbf0f13668427"
+    },
+    {
+      "path": "数据表/29_MD_室内调色板/usage.tsv",
+      "bytes": 22060,
+      "sha256": "b9e8c2b6367872ee415faab9cf11ee6f0a3755d69561a05bbc8e4a1788f144ba"
+    },
+    {
+      "path": "数据表/30_MD_室内人物站位/motion-native.tsv",
+      "bytes": 3031,
+      "sha256": "386c117b9c951d9d626011e7bfed500d8e3e445eb1026df4f8ac903075b34cff"
+    },
+    {
+      "path": "数据表/30_MD_室内人物站位/native-li.tsv",
+      "bytes": 352692,
+      "sha256": "8804f32a18844e978b3e6318162dfa2e47efc005e019f5648be10571147b52d1"
+    },
+    {
+      "path": "数据表/30_MD_室内人物站位/npc-li.tsv",
+      "bytes": 373498,
+      "sha256": "17cb303650e3a9ad451fcf5fe27b988b1d23266ea342fcd38a8b4e68f24ef04c"
+    },
+    {
+      "path": "数据表/30_MD_室内人物站位/positions.tsv",
+      "bytes": 10017,
+      "sha256": "ab4cf553cc42985c40816296157b8de8aac39d6174e08674eda7210a666dc81f"
+    },
+    {
+      "path": "数据表/31_MD_单挑人物与装备/actors-li.tsv",
+      "bytes": 9246,
+      "sha256": "238581d75764041faf74084d50c1d8a07d2bcadcf4fc7b907a30f00bd3dda14a"
+    },
+    {
+      "path": "数据表/31_MD_单挑人物与装备/equipment-native.tsv",
+      "bytes": 5193,
+      "sha256": "ca855e96063e43cdd2a61c69630baee855777216d4e8ecd2217e26ec99cb6478"
+    },
+    {
+      "path": "数据表/31_MD_单挑人物与装备/portrait-rules.tsv",
+      "bytes": 1411,
+      "sha256": "1ef88d03eb74037aa894eddb944a51686113a5b382258cb90724b1d1956437d1"
+    },
+    {
+      "path": "数据表/31_MD_单挑人物与装备/resources.tsv",
+      "bytes": 29566,
+      "sha256": "177a13b66f7a148c3e102961386e72da8470a04e9445f55c1afc32959c63c61d"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/card-layouts.tsv",
+      "bytes": 744,
+      "sha256": "c5f1f3da8b906c5ef79132cd17c0288c03e1936b0612870be9bf3613c79ab18e"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/command-frames.tsv",
+      "bytes": 307,
+      "sha256": "0317566d1cee765d7d1769137cf7d6496e7215a3586a877fec31a5eced6f48ed"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/matchup.tsv",
+      "bytes": 356,
+      "sha256": "024c9a0109b6a8fc19dd737c46f3832cd2d079b6f5951daea7f48e13315e2a83"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/native.tsv",
+      "bytes": 39822,
+      "sha256": "25c38b8cf162d64702c3fff07a37935bf6c08f68dd149eb8eb5238f771ff6739"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/offsets.tsv",
+      "bytes": 611,
+      "sha256": "ce29415281b201e8398661a7e62912f0323d3ea20931d48f03434a9a89f6e3e7"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/profiles.tsv",
+      "bytes": 189,
+      "sha256": "9de96af7b743a2aebf4bce2bda649f1c6b1586157f1371c0eecee15cc0e385a1"
+    },
+    {
+      "path": "数据表/32_MD_单挑攻防判定/weapon-coeff.tsv",
+      "bytes": 436,
+      "sha256": "1a8eac3d4ce42ee439377d6d9389ba200d5849c26b0a3e291913dc81d1ba3f69"
+    },
+    {
+      "path": "数据表/33_MD_单挑数值条与结算/bar-native.tsv",
+      "bytes": 46004,
+      "sha256": "3e5627cef528a4abbdee6afc5944a521f717324134828534a8ab1181ce36f3b0"
+    },
+    {
+      "path": "数据表/33_MD_单挑数值条与结算/crew-native.tsv",
+      "bytes": 85,
+      "sha256": "98a20774fd7121fccbaa91108478b753de8a61d8cbb8ddaaea65a38bf957cf88"
+    },
+    {
+      "path": "数据表/33_MD_单挑数值条与结算/from-32.tsv",
+      "bytes": 20395,
+      "sha256": "5d139c9e60568dd6c171e4001de758fee8b2225e19599d5ee160fbd94eab5e2f"
+    },
+    {
+      "path": "数据表/33_MD_单挑数值条与结算/settle-native.tsv",
+      "bytes": 1005,
+      "sha256": "99101425adfb37b168333197ee583e3a96e43d2768a3baac2acfef5c543d18cb"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/auto.tsv",
+      "bytes": 387,
+      "sha256": "a459316e6e814ff24669075cb74b10a7937d0318b52466d29510e9a2841f076c"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/hands.tsv",
+      "bytes": 159,
+      "sha256": "071ec264b48642dce6046b2e6fd9eea01d0f3db27a19e5e4b8a973cf142b2a5d"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/initial.tsv",
+      "bytes": 285,
+      "sha256": "077008bb32ff0bdc873f10a248fb015cba83c54d971f1da49ccceae5d3e25e39"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/opponent.tsv",
+      "bytes": 42325,
+      "sha256": "7b94a0a86081066a16ed37d2233b564409094a39971c28aad0e0ebe372baf0b2"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/refill.tsv",
+      "bytes": 6161,
+      "sha256": "e35a0d56c92eb9260a4d505d75cb5a98115bf1bd1c3d22e9f4f7cb9ed6a490dc"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/special-native.tsv",
+      "bytes": 2712,
+      "sha256": "2ed4b35e1ca95d971e8632e23c495d313ade99d370305b5516db74a75c617160"
+    },
+    {
+      "path": "数据表/34_MD_单挑发牌与选牌/thresholds.tsv",
+      "bytes": 280,
+      "sha256": "13e7f6b9aeb5c6116083f8fd7798ce22cff10cd729503abcce80279367505fd7"
+    },
+    {
+      "path": "数据表/35_MD_单挑经验与成长/native.tsv",
+      "bytes": 36374,
+      "sha256": "123963bf93ae2ac0fc4bd82b599984972751ddb4f13f5691d7e3d1ca6d131ff7"
+    },
+    {
+      "path": "数据表/36_MD_世界总览图/chunks.tsv",
+      "bytes": 3185,
+      "sha256": "2e97635ce4ec3ceeb634d530ad096fdbb48e789b2ff3447ea0aab620a5a060bf"
+    },
+    {
+      "path": "数据表/36_MD_世界总览图/markers.tsv",
+      "bytes": 12323,
+      "sha256": "44ba6b8a0ed767b54508281e4ece15b4aa0588104a4561930f71a7aa4d8c8507"
+    },
+    {
+      "path": "数据表/37_MD_声音驱动与音序/call-candidates.tsv",
+      "bytes": 827,
+      "sha256": "8ea220d97e07b9e560ae9f776317736648175dfd0c78080f09334ebb752f3a2a"
+    },
+    {
+      "path": "数据表/37_MD_声音驱动与音序/music.tsv",
+      "bytes": 3610,
+      "sha256": "6585f5b7664d789844a6754f804e653c387221b451dc77070cb43057cf8843c3"
+    },
+    {
+      "path": "数据表/37_MD_声音驱动与音序/sfx.tsv",
+      "bytes": 1364,
+      "sha256": "eb8b1e26d8c881c92fe57932b75bbbc48b98ca40739df9c89cf4b96030c391ed"
+    },
+    {
+      "path": "数据表/37_MD_声音驱动与音序/voices.tsv",
+      "bytes": 2016,
+      "sha256": "7c400b571e4a3dc8987da64209aec1aa011e156a9b0eec4f868daea753eebb1d"
+    },
+    {
+      "path": "数据表/38_MD_音序通道/channels.tsv",
+      "bytes": 13715,
+      "sha256": "e1939169da5745b26a98ac06ceb54e72c6100ec54d70227f7604d94ca85486a1"
+    },
+    {
+      "path": "数据表/38_MD_音序通道/native.tsv",
+      "bytes": 10338,
+      "sha256": "a86553c8f530f33a50c0fd1fec72990867cfb89d9f85976dce898aaedd78b323"
+    },
+    {
+      "path": "数据表/38_MD_音序通道/segments.tsv",
+      "bytes": 28272,
+      "sha256": "6347fbce301780a00f9ccca9fc50b43502c7af870ed4c172f9bfbce68c3dbe8b"
+    },
+    {
+      "path": "数据表/39_MD_航海地形显示/native-windows.tsv",
+      "bytes": 14920,
+      "sha256": "70165d7777367afc25d213865901ad11c4e7ec113848feffbc4d151762bfdf37"
+    },
+    {
+      "path": "数据表/39_MD_航海地形显示/tile-use.tsv",
+      "bytes": 44103,
+      "sha256": "2463d21a381f7d5d1446245e3d711ca691cb3bfd2a629f2211ee6e24b6cea062"
+    },
+    {
+      "path": "数据表/40_MD_单挑背景与卡面/backgrounds.tsv",
+      "bytes": 160,
+      "sha256": "5c9ff318135ffbdb9b97eb52d6ddddee482b58810b0ff4b5e2072c87c9473fa6"
+    },
+    {
+      "path": "数据表/40_MD_单挑背景与卡面/cards.tsv",
+      "bytes": 5564,
+      "sha256": "296c7d2450202e12ee3b0842e1e4e4d473aba13bb8fc3a715f7cbff1fa4e60ee"
+    },
+    {
+      "path": "数据表/40_MD_单挑背景与卡面/resources.tsv",
+      "bytes": 1212,
+      "sha256": "8311a04ba6de5c0912276fb851fbd0705b5f70a7275453837e13108f8a8d3b80"
+    },
+    {
+      "path": "数据表/41_MD_海洋动画与色带/palette-index.tsv",
+      "bytes": 2455,
+      "sha256": "7020c3d16b312e2570315a4c0fddfbea6e440a9108bf5f2f06f1f5f293f90982"
+    },
+    {
+      "path": "数据表/41_MD_海洋动画与色带/palette-native.tsv",
+      "bytes": 92754,
+      "sha256": "e912211c9f5e923b925d596da312a057c6de1726bd2669937aff7f6e3387f583"
+    },
+    {
+      "path": "数据表/41_MD_海洋动画与色带/wave-native.tsv",
+      "bytes": 383,
+      "sha256": "945972b64a746f14f9caf8ae444539b1b1f199c8be324832d0df8a53d4d5d7dc"
+    },
+    {
+      "path": "数据表/42_MD_设施场景与追加站位/extra-positions.tsv",
+      "bytes": 634,
+      "sha256": "c9af7f4464e65b1268efaef47429cee78ea73a3fa656aeb4c296549e9cb3b1e2"
+    },
+    {
+      "path": "数据表/42_MD_设施场景与追加站位/facility-links.tsv",
+      "bytes": 180398,
+      "sha256": "b17662931b6873246a387e84949280c44b497c8a0c9e2353d97a61131ad0a486"
+    },
+    {
+      "path": "数据表/42_MD_设施场景与追加站位/palace-stage13.tsv",
+      "bytes": 542,
+      "sha256": "26473d03a98109a1ba4402f30ccc6aff8fd54948811ea3265fb247a2dc25982b"
+    },
+    {
+      "path": "数据表/42_MD_设施场景与追加站位/unbound-review.tsv",
+      "bytes": 835,
+      "sha256": "3256bcd4e0bebeeff818fad7a4e7d87bc3a91d45bf7127ae4f28c58ecb2d11f3"
+    },
+    {
+      "path": "数据表/43_MD_剧情区段与文本关联/blocks.tsv",
+      "bytes": 36329,
+      "sha256": "998e1c4f6fbfd61e5ab3983e0c75b50813eb40daf69afdbc3daf65bb21e112e7"
+    },
+    {
+      "path": "数据表/43_MD_剧情区段与文本关联/no-c8.tsv",
+      "bytes": 1620,
+      "sha256": "0e77387a81737a3cb271b8949be6ac62f8a698e494950c9060ed72cc72aa536d"
+    },
+    {
+      "path": "数据表/43_MD_剧情区段与文本关联/sections.tsv",
+      "bytes": 9350,
+      "sha256": "7620ad58863bd731e88de2e0e249ac1f4130e681487a4682e177c558e6063e0c"
+    },
+    {
+      "path": "数据表/44_MD_音乐运行采样/observed.tsv",
+      "bytes": 7882,
+      "sha256": "45a60a2dad19382a015adadaeb1c36df9bf14fdaaa5d8dd30a307dace20d4436"
+    },
+    {
+      "path": "数据表/44_MD_音乐运行采样/samples.tsv",
+      "bytes": 139549,
+      "sha256": "65ef2a9969e2530b04535947dc49c4856acd090722cc885f709b60682d1b65b1"
+    },
+    {
+      "path": "数据表/45_MD_五行丹判定与非凡写入/native.tsv",
+      "bytes": 52696,
+      "sha256": "c8e7d3d9c1bc17aca25b1f90bde457aa3b914c5447a098b364bbb8b9d2aff662"
+    },
+    {
+      "path": "数据表/45_MD_五行丹判定与非凡写入/snapshot.tsv",
+      "bytes": 18151,
+      "sha256": "c66f5ceeb8baceda020cd666d197ec6b3c1ef5abe400639a8e294a28c86c612c"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/channels.tsv",
+      "bytes": 28920,
+      "sha256": "89256c249a11e90b4dd176405fd463b896dba12e0a55891cb3d5bb4d93d63f84"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/cursor-check.tsv",
+      "bytes": 102391,
+      "sha256": "c7e5c0792ee684092726ed2c4280fd4cc965cbbee3877a02e3e3cfb8c9f23c67"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/opcodes.tsv",
+      "bytes": 6036,
+      "sha256": "a3fa0b33f363efca3d3f7be6cfe661e1a55b13f1023886db7c4566be4f285dcd"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/overlaps.tsv",
+      "bytes": 532,
+      "sha256": "bbb4623b6e20d55fdb09e586298ac6c0c76355a09116b12038077833508d2060"
+    },
+    {
+      "path": "数据表/46_MD_音序指令与音色/voices.tsv",
+      "bytes": 11454,
+      "sha256": "005623815e352f239737960a6a35adc0e622b7bb3e89967a81cd556970c42e47"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/channels.tsv",
+      "bytes": 25964,
+      "sha256": "ee039b201b13ed77770773f4eed66532ca6b3b329709ed55d15b5df61d08e0f0"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/differences.tsv",
+      "bytes": 6322,
+      "sha256": "48a99422be41a4d90c8ab572ccf2e8d4255553e39a842a737341cc493bb99f7a"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/fm-operators.tsv",
+      "bytes": 24858,
+      "sha256": "0351d7777ef3c65de65c7a9f5a30b463a895133bccb0e3630dab8fb7aa4f89f5"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/loop-events.tsv",
+      "bytes": 49728,
+      "sha256": "da792aae8b2a461bb5e45274c366623bda8ed5831b2704f15a79d59ca4e68486"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/psg-fields.tsv",
+      "bytes": 1292,
+      "sha256": "12fdd012895b87c183f23afad0bb008f42544593755da561881b849b41dfd4d7"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/state-check.tsv",
+      "bytes": 170109,
+      "sha256": "c6e95dcb599f9de1c5ae9ca0a809d47b5361d5053c65442e0013a139f78b17a7"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/voice-fields.tsv",
+      "bytes": 3582,
+      "sha256": "0f3dbd913cf074a22ceebb7cbbb550865b549f9c02538fb35fbcf649d237f80c"
+    },
+    {
+      "path": "数据表/47_MD_音序循环与音色字段/voice-use.tsv",
+      "bytes": 42189,
+      "sha256": "5ccbbc263e6fad09106c4cc2c2d25e5317449c80c857ef4d8d2ac192f3b6447b"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/call-candidates.tsv",
+      "bytes": 5912,
+      "sha256": "6ff5fa43d5457b4e7f3226cddda2b0ab58bf9ff17c2151549d8aed00e3dd0977"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/channels.tsv",
+      "bytes": 1076,
+      "sha256": "0f90caa319857b5498870603cfef5a5be6b447be8efd47be1fefcbac70cd2975"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/events.tsv",
+      "bytes": 2154,
+      "sha256": "4b9fb62ad95a69fde54c5c38031941d75bb82c6e7239259042751b9419a94555"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/fm-operators.tsv",
+      "bytes": 2284,
+      "sha256": "62fb24cf55e6678a77590ba8c06b98de859861ee88630d6d7885574c8ef09d2c"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/observed.tsv",
+      "bytes": 634,
+      "sha256": "87ba160bf22deb908563066280ade3bd816138717808dd5199ab256ad039bea5"
+    },
+    {
+      "path": "数据表/48_MD_音效通道与事件/samples.tsv",
+      "bytes": 80705,
+      "sha256": "31cd367fd1169712e7d485f7c0dcfc2d637b9e76e096657fc56041bb38d593fc"
+    },
+    {
+      "path": "数据表/49_MD_剧情分派与声音指令/dispatch.tsv",
+      "bytes": 3369,
+      "sha256": "ad7aaafcbd65e52a4d7329d1d2d7c7d596ccd9bf8ea3dd71f896f334bc81db58"
+    },
+    {
+      "path": "数据表/49_MD_剧情分派与声音指令/native.tsv",
+      "bytes": 8648,
+      "sha256": "973f3af88a325aab1d4255b43f34214bb34a665ca891c9b6783d37366df20b8e"
+    },
+    {
+      "path": "数据表/49_MD_剧情分派与声音指令/script-candidates.tsv",
+      "bytes": 18893,
+      "sha256": "5fbc55566f9a73e398b005a05e9fb46e73ebcf8a43681d3e781491be8addb19d"
+    },
+    {
+      "path": "数据表/50_MD_剧情选项与船名/options.tsv",
+      "bytes": 2548,
+      "sha256": "92a3d5f436e119c4eb9a7de244e33adaf715c6b4d79e95e71836c4c9c671fe66"
+    },
+    {
+      "path": "数据表/50_MD_剧情选项与船名/resolved.tsv",
+      "bytes": 2758,
+      "sha256": "a4d88531ecd33b87efbcc435dbb5d20646b49231aee414fc4e8999a5d657f0c7"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/address-dispatch.tsv",
+      "bytes": 758,
+      "sha256": "3ac9da311e4f07ec4fc9072c32cb2f3c2c6b1579524748836d36cfbc260a0357"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/address-uses.tsv",
+      "bytes": 140884,
+      "sha256": "83bcd8d57869a48c525b35b50b7d35339f2cdc578b7e890049c20795b9b0e332"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/branches.tsv",
+      "bytes": 239271,
+      "sha256": "d4bd8581de7216f59c54e8d1bb0ca4325b71b0114eab64e48908f329b604c2a4"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/d9-calls.tsv",
+      "bytes": 156087,
+      "sha256": "27aaae7154fbc824e741dd1b5fb8bf7549fe5f4f0f3a36c8cc37d6d4adb87884"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/entries.tsv",
+      "bytes": 176190,
+      "sha256": "10645e599ce6a42d3b8f09fcde65cefc34da83d920bca40116e0f18e68b7a950"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/excluded.tsv",
+      "bytes": 662,
+      "sha256": "dc8774457cbc206a1970e7167e10332371938fa4be9272e019d73cd5137b7920"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/flag-uses.tsv",
+      "bytes": 73607,
+      "sha256": "da42ac64cfbbeb1843ba05eeed14ff1b5072d6347c42b0444cf4ab2b49c4b0ae"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/lengths.tsv",
+      "bytes": 3540,
+      "sha256": "558b409da26b1de03c9ce2d494fa92578a2539dd29828d27d28aefb7872374a5"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/native.tsv",
+      "bytes": 23480,
+      "sha256": "49a5c75110ce52aa1578fd546cf277cd65f59b73756c7fb807a8bfa4e7a1b524"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/opcodes.tsv",
+      "bytes": 7177,
+      "sha256": "b021dc869b30fe903079d8169794ba0cc6bb76862a99f6df51640f3576267f25"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/profiles.tsv",
+      "bytes": 80,
+      "sha256": "4b5d27ec552b24a8e4ba3b886dc562ccdef45e55c5c9d07160fb3ab57b52e102"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/query-dispatch.tsv",
+      "bytes": 810,
+      "sha256": "f6e23d54bef529fde46f7590a33fe97bd489e1842168a106e7dcac9ee14a79a6"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/sound-links.tsv",
+      "bytes": 10491,
+      "sha256": "89c68dfd65ad74bd7f1ad6a57b85aff2f9a58f960f348792053b4396137444f9"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/calls.tsv",
+      "bytes": 222494,
+      "sha256": "64627713fd4dc4b0d97028ecac4b61aea208cdfd7820a19d69157d0b0c18b199"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/callsites.tsv",
+      "bytes": 86176,
+      "sha256": "6a6fe7faae1700054574b6b745b96f191ab36deb3ac62425c80af7b0a21fafe6"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/name-changes.tsv",
+      "bytes": 3207,
+      "sha256": "4c3bf4c7b0a113e1d9c2e50d2a832542db462270514e227cce7ce1d0c4731720"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/names.tsv",
+      "bytes": 3324,
+      "sha256": "7e0285a35f41b80b3966818fd606387ac1380b24a5001a81d87076caa1d8df28"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/native.tsv",
+      "bytes": 50337,
+      "sha256": "62dd07f9afcabac45fff62ca051b10f51116b341c99fd0f9f1f24e0559566bec"
+    },
+    {
+      "path": "数据表/52_MD_剧情D9二级分派/routine-prefix.tsv",
+      "bytes": 31563,
+      "sha256": "2073d9affa0bc2f579c2af610d2b8316a7579141366c26bbdb6fae7328703d71"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/actor-diff.tsv",
+      "bytes": 14934,
+      "sha256": "a44c7ad7216fb8823a34672ae966d2e2e8edcf0309df8aebd185a8ffcd06a376"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/attributes.tsv",
+      "bytes": 4333,
+      "sha256": "630551f4878f007f24a84843d174bb135dab0a10a5bed43cfb17b224aa3de425"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/context.tsv",
+      "bytes": 5140,
+      "sha256": "85920e8845219026523029065cc67f7d38b0389feb0d7fa472c59f826c60e612"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/sequences.tsv",
+      "bytes": 10018,
+      "sha256": "7407d2f449f932cbff5a635ab35049e4d1b12e498a7692293a15119960c119d9"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/ships.tsv",
+      "bytes": 1428,
+      "sha256": "e13589e82eb15ef107507205b5f859653da44b35e82c45b0853d393bac45007d"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/steps.tsv",
+      "bytes": 36018,
+      "sha256": "81aac6b0e45338930cac7c0e7fd1161d4e3c52650e92c5118a0b88c47d1782bd"
+    },
+    {
+      "path": "数据表/53_MD_剧情人物与舰队改写/writes.tsv",
+      "bytes": 12835,
+      "sha256": "01edd0ff893cafb1eb44f4d48fd32bfa378853e39af621efef399f8b8162b14e"
+    },
+    {
+      "path": "数据表/54_MD_剧情物品读写/inventory.tsv",
+      "bytes": 4183,
+      "sha256": "3e27a4db3c56974f09ec3a14a489c3e4d89f247bbc3c7c08092b944791f42db0"
+    },
+    {
+      "path": "数据表/54_MD_剧情物品读写/items.tsv",
+      "bytes": 2215,
+      "sha256": "b8c02bcb3c171dfbede8a630d12635c120c5a241b479afdac01e74ef163ae5df"
+    },
+    {
+      "path": "数据表/54_MD_剧情物品读写/native.tsv",
+      "bytes": 13710,
+      "sha256": "c4529cfe96344f47aeea5266050e2390a670b2077b11db0e99a4bde98f916e9d"
+    },
+    {
+      "path": "数据表/54_MD_剧情物品读写/references.tsv",
+      "bytes": 16155,
+      "sha256": "53836c54e46cda9145927ad6bed0ac9729430d9407f81aa2903a3e45c2839ce0"
+    },
+    {
+      "path": "数据表/55_MD_剧情资金与选择结果/native.tsv",
+      "bytes": 27281,
+      "sha256": "e48eded8e3c9e442e790f9a68fd25ad6cd2408af429ececca2c2720410d4c260"
+    },
+    {
+      "path": "数据表/55_MD_剧情资金与选择结果/operations.tsv",
+      "bytes": 22814,
+      "sha256": "7fff9dce3cabf50a81b367ad9f940a8a092e6ab7ec4c30b1d3d84253f047f1f4"
+    },
+    {
+      "path": "数据表/55_MD_剧情资金与选择结果/prompt-masks.tsv",
+      "bytes": 1802,
+      "sha256": "05c13c6f6cbc551bc5acea364bc0c61129edbf6c221d7dc7f27e277bb23cef1e"
+    },
+    {
+      "path": "数据表/56_MD_剧情单挑与分支/comparisons.tsv",
+      "bytes": 3270,
+      "sha256": "02ed01a3127b309464678c504d9ac83fdca1e7a9dd7e77400dda6cc26de7cbfd"
+    },
+    {
+      "path": "数据表/56_MD_剧情单挑与分支/duels.tsv",
+      "bytes": 2806,
+      "sha256": "70b7d522cb25d65aaf50cd00fde9ca926f2dfbd8b670a128469c726aa547b167"
+    },
+    {
+      "path": "数据表/56_MD_剧情单挑与分支/participants.tsv",
+      "bytes": 2941,
+      "sha256": "d74b29bf4e25378bc91441950cd2d78eda93eed7fdb2b94dba5a70fd4e72439f"
+    },
+    {
+      "path": "数据表/56_MD_剧情单挑与分支/ranges.tsv",
+      "bytes": 1930,
+      "sha256": "c0bce5e8359587337a2536c4e06c0df0f5e0b353122765c8e0474868df722055"
+    },
+    {
+      "path": "数据表/57_MD_剧情装卸与货舱/native.tsv",
+      "bytes": 149648,
+      "sha256": "b4ba69a8d876cf25aeb31d6954b3c0bad0d7df0424893488dea8851be251b0a0"
+    },
+    {
+      "path": "数据表/57_MD_剧情装卸与货舱/references.tsv",
+      "bytes": 1152,
+      "sha256": "c5e16eabf704a109e1f05bcfbbfc31e46e0f492d91fb122f6d4646d3c08d16e0"
+    },
+    {
+      "path": "数据表/57_MD_剧情装卸与货舱/ships.tsv",
+      "bytes": 28314,
+      "sha256": "90b0baeec92689470bd9f38f5a5d6cc12c7dd74813d7cd5f6dc0e2f884ebe5e4"
+    },
+    {
+      "path": "数据表/58_MD_剧情舰队目标/native.tsv",
+      "bytes": 227902,
+      "sha256": "9722be07fa6275e94090d852a4931a54a83d6633b689867697953432b60ce52a"
+    },
+    {
+      "path": "数据表/58_MD_剧情舰队目标/nearby-targets.tsv",
+      "bytes": 1976,
+      "sha256": "1c57b8e6ba8bd1d5d4cfaa23d07e1872d26e0d45eca3228de22199c1a9dad789"
+    },
+    {
+      "path": "数据表/58_MD_剧情舰队目标/references.tsv",
+      "bytes": 7940,
+      "sha256": "68002df7ee986fbb1349c2c4f8cfdd3a6310fd8856c23b3f0b76ec64734b7985"
+    },
+    {
+      "path": "数据表/59_MD_剧情船只交付/create.tsv",
+      "bytes": 7824,
+      "sha256": "58043b8d9fae9828009652c11fde43cd8e47e026c90d1a6c7a6ba09a3630a9cc"
+    },
+    {
+      "path": "数据表/59_MD_剧情船只交付/handover.tsv",
+      "bytes": 5846,
+      "sha256": "726ad7eef9682283f53f4a22216aeac69ffd349a0278549516861bb44a4783af"
+    },
+    {
+      "path": "数据表/59_MD_剧情船只交付/ship-links.tsv",
+      "bytes": 1886,
+      "sha256": "0ee8d4b215f9c1bb144d1f476e3302fe886d65599c4bdf92362ed5659f5d84f3"
+    },
+    {
+      "path": "数据表/59_MD_剧情船只交付/steps.tsv",
+      "bytes": 23289,
+      "sha256": "466a45f4fe6290ff7ddc8e509fc166a4e2d72e230eedc26eb6902c1b075a24ca"
+    },
+    {
+      "path": "数据表/60_MD_剧情入队离队与撤船/context.tsv",
+      "bytes": 2773,
+      "sha256": "b10a9e408405874f68978212e94da95f439a221dc993c59b8d74e2cf4fe05040"
+    },
+    {
+      "path": "数据表/60_MD_剧情入队离队与撤船/e5-native.tsv",
+      "bytes": 2714,
+      "sha256": "17b8a5e87fb535c3fd1e107c0eb69afe52dfa786eab63c9ad79cd758809393ff"
+    },
+    {
+      "path": "数据表/60_MD_剧情入队离队与撤船/references.tsv",
+      "bytes": 1222,
+      "sha256": "e72c91db68ea6bd26865563f4114171af57a52d5f2342bdf033bb5922408d6ba"
+    },
+    {
+      "path": "数据表/60_MD_剧情入队离队与撤船/removal-native.tsv",
+      "bytes": 6135,
+      "sha256": "65e0096f3f43cf84431c8146b888ed7d6d55eeae834e22bd156e4d588659ee42"
+    },
+    {
+      "path": "数据表/60_MD_剧情入队离队与撤船/roster-native.tsv",
+      "bytes": 27338,
+      "sha256": "59edf587c8bab1558659931fcc1a51bc24ed20ef2e7eeedcae1ce13f95c71ac4"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/duel-result.tsv",
+      "bytes": 7040,
+      "sha256": "d9acc0e820999f47de75220b7b140e70ee12e10153bb880a6ee9952149acb370"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/event-gates.tsv",
+      "bytes": 1224,
+      "sha256": "bff1ac72976f3c8ad5784c07ce5e55f815743d1b84ef9a0206e3e5f1256304d5"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/event.tsv",
+      "bytes": 4290,
+      "sha256": "eaa31b86de494bfc9d5cfa58f00ef366b06a27ce60b1f9fb04f0fbabb738f12e"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/inheritance.tsv",
+      "bytes": 36954,
+      "sha256": "cf96efe7373b582c43270e96b92678f1759edc65998b3841bbd4e694b64a9094"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/names.tsv",
+      "bytes": 253,
+      "sha256": "f58fed3293e2273ba40449e2a775da55fa5f8936487dcf53c9a47924af63d31a"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/parents.tsv",
+      "bytes": 2880,
+      "sha256": "6923b9b60cdc8691bd9bf8bbbdd12d327b51f44e8dc1f160efa0b04518154416"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/slots.tsv",
+      "bytes": 1870,
+      "sha256": "4d005064173e80ac049b93e4341a204126b6862584fccafd7c32fa3257bebb1f"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/time.tsv",
+      "bytes": 292,
+      "sha256": "34261d9b4716e090b6c4df3fc266d058ca066711524fa5238045fb928c9e1732"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/training.tsv",
+      "bytes": 2423,
+      "sha256": "f71a01eba5eda8713558f193a67798072b897be0382a3ebf27f528100c109afc"
+    },
+    {
+      "path": "数据表/61_MD_扩展人物与子女生成/xiaoqian.tsv",
+      "bytes": 1166,
+      "sha256": "6b983a800818913879b27166fd17c363123be34ae842419a0353907bd2faca8f"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/accessor.tsv",
+      "bytes": 4262,
+      "sha256": "5460b05c8c5e0ac11a033e65d8e1832a6e08f784001e9f7d5547efd0ed7a5a94"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/candidate-list.tsv",
+      "bytes": 752,
+      "sha256": "0e472098d216b61eca8a7de393c2785671cd01e6c421dcf0c36f2acfaa62e269"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/heir-fields.tsv",
+      "bytes": 153,
+      "sha256": "9f1f9c7257ab57287056d2498d30362848f31fb77d938f4ae309d0a4ca9f6481"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/heir-steps.tsv",
+      "bytes": 748,
+      "sha256": "9e02b4d3387b0461e1477576f5efd10d82aec9299dc1c5f39581f8ced879665c"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/scratch-layout.tsv",
+      "bytes": 859,
+      "sha256": "2a9073e0f4d42587a5c33b67541c47f55acdc158792f2da1eb8669d9618897a3"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/temp-names.tsv",
+      "bytes": 656,
+      "sha256": "f1a444d80f8869129b9538d2ca0228ba802550a9f492a368a4b442675d6abaa5"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/temp-native.tsv",
+      "bytes": 696,
+      "sha256": "df352b7423f2407294771b61f75b047a7a449c1835895cf7973bdd15bb9cb87b"
+    },
+    {
+      "path": "数据表/62_MD_临时人物与继承人/temp-templates.tsv",
+      "bytes": 769,
+      "sha256": "417e278b5dc7143dc2aff611b156701b0ccb603eb0d46c0bbe470951cf1a89db"
+    },
+    {
+      "path": "数据表/63_MD_生日礼物与成长/effects.tsv",
+      "bytes": 472,
+      "sha256": "da05f1f4d862aa9c990820fb3f59e71de085b2cf48f86b6abacdd88b7ccee16f"
+    },
+    {
+      "path": "数据表/63_MD_生日礼物与成长/gift-filter.tsv",
+      "bytes": 271,
+      "sha256": "88e575d35feb2c903800adae2f888d4e32e3b0fbdbf7ed9f093da2158c2f944d"
+    },
+    {
+      "path": "数据表/63_MD_生日礼物与成长/inventory-rules.tsv",
+      "bytes": 405,
+      "sha256": "709f3fd7f99374139485fae9030bfe5d9aa2d8395f2e2bb3a8f21ca6306b20ce"
+    },
+    {
+      "path": "数据表/63_MD_生日礼物与成长/native.tsv",
+      "bytes": 1776,
+      "sha256": "e15b225c8ad8d2c1701016753d7d7b69ff409f9ed2ce31a54e20f3e765e1c616"
+    },
+    {
+      "path": "数据表/63_MD_生日礼物与成长/trigger.tsv",
+      "bytes": 324,
+      "sha256": "444be266871ea59a3a7685e143692ca5d85d8d148a5b0f5a1b4f26d25a2b3d28"
+    },
+    {
+      "path": "数据表/64_MD_年度年龄推进/caller.tsv",
+      "bytes": 220,
+      "sha256": "ba46b783d4b51dd561458abd38ea612d60375d4dbd15b5a515e002c56f9c1f36"
+    },
+    {
+      "path": "数据表/64_MD_年度年龄推进/changed-people.tsv",
+      "bytes": 5384,
+      "sha256": "50a304a9ca91f4acd7eb156a1688f2a494cff25f8662075b8ad091a23038b2b3"
+    },
+    {
+      "path": "数据表/64_MD_年度年龄推进/key-cases.tsv",
+      "bytes": 251,
+      "sha256": "bfa59eea0454ba3d42903810f3a18cb8d5cc247e256f104b05d73436c7a1c664"
+    },
+    {
+      "path": "数据表/64_MD_年度年龄推进/rules.tsv",
+      "bytes": 597,
+      "sha256": "b1b9ed09c6dc970f36978aa62b7b4ec513f18a3a2db0349670c0ed97ae7d2f69"
+    },
+    {
+      "path": "数据表/64_MD_年度年龄推进/tavern.tsv",
+      "bytes": 371,
+      "sha256": "dcf948d753fca6b17cbd1f4e65b4e04d8aeffe8dc0f8ad88f042606c359f08e4"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/api.tsv",
+      "bytes": 658,
+      "sha256": "ec6310d4f6308e717834801d1e1d55ac21ae32d2320cb08ed42cd2734fb0702b"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/constant-calls.tsv",
+      "bytes": 2409,
+      "sha256": "f1f1c2152a41d35023ffbea6253fa695347d5bf4bf1465f2bae288adb6a2f9f2"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/effect-calls.tsv",
+      "bytes": 4902,
+      "sha256": "9a12287d2f4b721fdb78e6d10235f8466b87aec57574d2d61f9fee56bde9977e"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/effect-usage.tsv",
+      "bytes": 625,
+      "sha256": "fde0ca4c38bec1af67df980318689100b3d9c94fc4b4fd52127020f9ae8df5f7"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/music-calls.tsv",
+      "bytes": 2154,
+      "sha256": "64a2d862c81a29a86be338a5f2f872411470cb4193cff8e46c73c4644fcf9bab"
+    },
+    {
+      "path": "数据表/65_MD_音乐音效调用点/music-usage.tsv",
+      "bytes": 333,
+      "sha256": "e1d583383c73e8238439a9196c380ac9636dfc4475da53ea188a910ebb3b5ef6"
+    },
+    {
+      "path": "数据表/66_MD_住宅管家与家庭菜单/branch-map.tsv",
+      "bytes": 2200,
+      "sha256": "9f2c656c302492db90c8c838cffb906ba30f7382b45e731d4b2917ccb83b8767"
+    },
+    {
+      "path": "数据表/66_MD_住宅管家与家庭菜单/menus.tsv",
+      "bytes": 750,
+      "sha256": "4020dccdc20f8520ed846e009529f47ce7d41c77ef2ba01288eb0989244b5485"
+    },
+    {
+      "path": "数据表/66_MD_住宅管家与家庭菜单/messages.tsv",
+      "bytes": 1659,
+      "sha256": "82288ef15abcc25f1d35c0fbbbc2a0ef798f9869c22d306d46b8a41e525f1900"
+    },
+    {
+      "path": "数据表/67_MD_ROM地址覆盖/coverage.tsv",
+      "bytes": 194603,
+      "sha256": "96d7addf471a69f2e78538ca672bd391c240b76aed89fbba47daa8edc5c08600"
+    },
+    {
+      "path": "数据表/67_MD_ROM地址覆盖/summary.tsv",
+      "bytes": 288,
+      "sha256": "8e4004d9d7c55eb27f10980876f931582cb7286dcadd9a259bbf3f5802df3c21"
+    },
+    {
+      "path": "数据表/67_MD_ROM地址覆盖/unknown.tsv",
+      "bytes": 93601,
+      "sha256": "1f1986abdefc4c3b621dad47c1840521c8bcbd26324fa2bf69273cbc9f57425e"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/capacity-by-level.tsv",
+      "bytes": 571,
+      "sha256": "8c516942c1219d635afcdc4358bac9c26bd9978a0a37263dd885c0d9c7dd19fd"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/house-record.tsv",
+      "bytes": 1767,
+      "sha256": "d9e69ebda32af5aa82953448eacd732816f86b344731f763ea303e898791521e"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/routines.tsv",
+      "bytes": 4234,
+      "sha256": "d5140aeaaa034aa602a7f8da1f0d0f690a581d6a3c475ff4970e11836af0d78d"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/special-items.tsv",
+      "bytes": 1244,
+      "sha256": "9597dd32508fdbf08a5391e07c95a0b6030f780a3564a21fda9a01d43ce39da1"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/storage-rules.tsv",
+      "bytes": 5615,
+      "sha256": "2aee42cba517c93eacc9ba620e9efa54f366915b1b6a33aa1e918ac52300a778"
+    },
+    {
+      "path": "数据表/68_MD_住宅记录与仓储操作/ui-strings.tsv",
+      "bytes": 1457,
+      "sha256": "49d46e3a1124096abd0ffd60de0e7a4510f31b62aa7d8e572b99d6a82fdfd605"
+    },
+    {
+      "path": "数据表/69_MD_剧情D9目标与场景例程/families.tsv",
+      "bytes": 4223,
+      "sha256": "f468c41bc6eb46c497853f5a1373bc33506bad87960a0a1ecaab26b5fb1654d5"
+    },
+    {
+      "path": "数据表/69_MD_剧情D9目标与场景例程/shared-routines.tsv",
+      "bytes": 13346,
+      "sha256": "a2e38dbd6e90336101d50b4acd7d9eee49d6047fe2074e6b06cd40cfb759a0fa"
+    },
+    {
+      "path": "数据表/69_MD_剧情D9目标与场景例程/signatures.tsv",
+      "bytes": 4014,
+      "sha256": "d87e2de949771cea051ac9dc3e732f38e29f929262742f8374e17580bc70121f"
+    },
+    {
+      "path": "数据表/69_MD_剧情D9目标与场景例程/targets.tsv",
+      "bytes": 114172,
+      "sha256": "1b1321319e50dd119007c126f7105896bc1b973ab35e37c8e7f7941e17cc3a80"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/command-opcodes.tsv",
+      "bytes": 1740,
+      "sha256": "293bbb0f4760e502bf24607f647b1c6eecdcfc0406822b0d14361afa7fb2f4ce"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/command-slot-ff8be8.tsv",
+      "bytes": 1388,
+      "sha256": "4b3a495bfd71723251590878c7085aa95fe8a225fb40458d83537418029a980a"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/script-blocks.tsv",
+      "bytes": 15623,
+      "sha256": "361949b6d0bfd8d59a7b5a0e8ad5a651d06a8b9beafca91bea2efe0f2e502358"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/script-opcodes.tsv",
+      "bytes": 2076,
+      "sha256": "7b33480996bee7a34c8a63640ba0a44c34f10f7ebd1960538eff418d759b91ed"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/script-streams.tsv",
+      "bytes": 63041,
+      "sha256": "f63fddd54b00a7adea1377cf51233bb545ff1ea77aa02a051cb3b3e9ab69b3b0"
+    },
+    {
+      "path": "数据表/70_MD_场景脚本与命令分派/slot7-interpreter.tsv",
+      "bytes": 354,
+      "sha256": "a0afbf2200c27d99078def33614fe2f52aaca82b93583b5c40e66f11aee35df3"
+    },
+    {
+      "path": "数据表/71_MD_场景脚本反编译/instructions.tsv",
+      "bytes": 116436,
+      "sha256": "fa5b624de4cfbb228ba504e9fa5a9fbbee49cae0071119e84479e958c85faa45"
+    },
+    {
+      "path": "数据表/71_MD_场景脚本反编译/opcode-counts.tsv",
+      "bytes": 424,
+      "sha256": "2f780793324f6308f76a3ee7cd868ff8338dd4140fbde84be5987507b6990ca0"
+    },
+    {
+      "path": "数据表/71_MD_场景脚本反编译/script-blocks.tsv",
+      "bytes": 9810,
+      "sha256": "013034bed10ee6a271c48728d15c75e3901ddfe6e430b1c187b5689c0f2806f3"
+    },
+    {
+      "path": "数据表/71_MD_场景脚本反编译/script-streams.tsv",
+      "bytes": 25019,
+      "sha256": "c57d3f8b2de8a1508d5ccb1123b4d0586f4199157dbb179c425913216a485316"
+    },
+    {
+      "path": "数据表/71_MD_场景脚本反编译/unparsed.tsv",
+      "bytes": 294,
+      "sha256": "612c9d5cecbea3e3734e0142f5622e5e5db9b9ab83865da0c586dfac463cb912"
+    },
+    {
+      "path": "数据表/72_MD_场景脚本对剧情目录/block-text-links.tsv",
+      "bytes": 58757,
+      "sha256": "cffb478d2d66ceb08b5237f39bf9d2740ab3e48410e8f003578a8fa1b2a6f9b5"
+    },
+    {
+      "path": "数据表/72_MD_场景脚本对剧情目录/blocks-catalog.tsv",
+      "bytes": 21563,
+      "sha256": "63f85c04d9f85e03f5e33f742734718f2e9f3276f8689e6dbb46365032decd92"
+    },
+    {
+      "path": "数据表/72_MD_场景脚本对剧情目录/streams-catalog.tsv",
+      "bytes": 63014,
+      "sha256": "4e1965464240fda139172b8a623667fd06e03825f1fc3e9fead5f5c5f60cf06c"
+    },
+    {
+      "path": "数据表/72_MD_场景脚本对剧情目录/targets-catalog.tsv",
+      "bytes": 7808,
+      "sha256": "b91e3a2d2d88daf183fcc052cc58e8d1cb4e09527f9e6c24a122a0561d9058d8"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/anomalies.tsv",
+      "bytes": 2003,
+      "sha256": "9614c05ea6cc567e23fb253451d4a8b330fb89be091fcaaea9d1c33ddb1e813a"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/calls.tsv",
+      "bytes": 2121,
+      "sha256": "ce59dbf8e9112fc2b57050203b0054daf172f3933fc38b6de10ead53a7858cd7"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/overlaps.tsv",
+      "bytes": 509,
+      "sha256": "527abe9cfe283759d14b0b0c88d80e4b30a7927988e757fff8b5e35f18a85df4"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/track-channels.tsv",
+      "bytes": 64570,
+      "sha256": "b6a83cfe99dd80a13020cb668ae3350dd2e6aad3f3b5e301360bac77db111f53"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/tracks.tsv",
+      "bytes": 11499,
+      "sha256": "fcb4c2b5a74789d3ba4eab24cef72395cb8f3cd49e29d466e735c622d3895d0d"
+    },
+    {
+      "path": "数据表/73_MD_音乐曲目通道目录/usage.tsv",
+      "bytes": 321,
+      "sha256": "0d3a75b8a544861e2311fde47bebe5ef351f2232b0eb3148b94959692cc52e53"
+    },
+    {
+      "path": "数据表/74_MD_跨版本对照目录/existing-cross-checks.tsv",
+      "bytes": 10085,
+      "sha256": "d7d766c318daa2d59bd71fe7b4377f3270271c61a58b58d8f434bf9a6e4757b0"
+    },
+    {
+      "path": "数据表/74_MD_跨版本对照目录/name-overlap-exact.tsv",
+      "bytes": 1028,
+      "sha256": "d15f3a799504733e2ccef63e6b633bec5a9ed6e9c4ff386008957135f42448b4"
+    },
+    {
+      "path": "数据表/74_MD_跨版本对照目录/schema-compare.tsv",
+      "bytes": 2564,
+      "sha256": "1da0744e8e8ff124142faa7532d955aa8426ec96639fd862ab7b23542b001305"
+    },
+    {
+      "path": "数据表/74_MD_跨版本对照目录/sfc-text-files.tsv",
+      "bytes": 515,
+      "sha256": "2141fa36d3d923a48fdbd886c539ef98c56e5d9637ac7d71a7fb75bb7b40874f"
+    },
+    {
+      "path": "数据表/74_MD_跨版本对照目录/versions-inventory.tsv",
+      "bytes": 4066,
+      "sha256": "2f465016f3c528b958337912c178fe46138db011dd3fc2d19577779bd8936cd1"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/anomalies.tsv",
+      "bytes": 675,
+      "sha256": "9c7d48b8c3cddd7a300fc8d925ce3d4c4bf0c1d7fdfb78e9ef8d18c5365a3c38"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx-calls.tsv",
+      "bytes": 4826,
+      "sha256": "9c1903dfe7bbf6ac5825f7c219d700d31c36c98599476f4f2e65bf8f7f294b39"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx-channels.tsv",
+      "bytes": 1877,
+      "sha256": "62e777ff56566d190609b9ac51ab93aeae5657121127c45ad1fe7064e062a50e"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx-events.tsv",
+      "bytes": 2089,
+      "sha256": "6d66fa2d6a6aef7459e50971fda1349c98794b0d9adccc49949387054516b92a"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx-fm-operators.tsv",
+      "bytes": 2243,
+      "sha256": "4bbcf3fa320e0d1c2dc843812455de95de4219eb6a91a3f12f8c94674cfe141f"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx-usage.tsv",
+      "bytes": 617,
+      "sha256": "892362d45241e86809075c79b700662b7c64e56dba833aec50de9e694e8f36e5"
+    },
+    {
+      "path": "数据表/75_MD_音效通道与事件目录/sfx.tsv",
+      "bytes": 1006,
+      "sha256": "d5bc86620b8483689bf12dca5e9ea0cf39439f9615cd65f19b9daf77dea363e0"
+    },
+    {
+      "path": "数据表/76_MD_场景命令处理器细节/command-behavior.tsv",
+      "bytes": 2146,
+      "sha256": "eec51b6131efb4d7c378cc58dd5a66742a217536a6e30b2d26431b3a92ce9907"
+    },
+    {
+      "path": "数据表/76_MD_场景命令处理器细节/command-fields.tsv",
+      "bytes": 3692,
+      "sha256": "823296b77956af01837074d31ac5f19134f3fa1f4ceb47297ac039401ac44bca"
+    },
+    {
+      "path": "数据表/76_MD_场景命令处理器细节/helpers.tsv",
+      "bytes": 2371,
+      "sha256": "450c86b065ccd621f1b44681a44c05239694b5338a7b7ec132a6ce51fe77ab6b"
+    },
+    {
+      "path": "数据表/76_MD_场景命令处理器细节/rom-tables.tsv",
+      "bytes": 923,
+      "sha256": "2a6aa14c03c0461a130a227e12cc3b68944b2bfae9d59eb5fabc495e2817e16f"
+    },
+    {
+      "path": "数据表/76_MD_场景命令处理器细节/slot-ffa964.tsv",
+      "bytes": 587,
+      "sha256": "1054e1f7cdf35641d69fb0a9998c934b8525cc09bc8c1a3fdff89fa4c0dc05f8"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/auto-buy.tsv",
+      "bytes": 1255,
+      "sha256": "cbf04135e84066c2265ce3cb149285b033fd4c47b17a6ac5649e7d1e16ccf2c1"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/house-display-salary.tsv",
+      "bytes": 765,
+      "sha256": "e36f514fc9f718e7f73db3aeb68048a9078cf613c06a202bde2642af57109577"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/house-messages.tsv",
+      "bytes": 4072,
+      "sha256": "883a2003761cb38e794324be74c754e96b2297271f31c75afcfab7a6cd548684"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/house-price-formula.tsv",
+      "bytes": 738,
+      "sha256": "556473f4c6c108b48cbf70b60af7790fd6bda9a71006f24fb33281924e1dd3eb"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/monthly-house-tick.tsv",
+      "bytes": 2335,
+      "sha256": "8cb2e56f8117d93ff6a8713542e5d93a91c4e7cec0925e5df8d28a13c63ddd7a"
+    },
+    {
+      "path": "数据表/77_MD_住宅月度结算与价格代购/price-factor-table.tsv",
+      "bytes": 738,
+      "sha256": "b6c0d4d39a69e0a726bf769873b439da9af8a2cd389d657f6aeeeeea2231372c"
+    },
+    {
+      "path": "数据表/78_MD_名称繁简归一匹配/near-matches.tsv",
+      "bytes": 18016,
+      "sha256": "4c45b9131e5cd927da6f7c5c2d5abfeee195591e037ef35f4285049fe538de9f"
+    },
+    {
+      "path": "数据表/78_MD_名称繁简归一匹配/normalized-matches.tsv",
+      "bytes": 13871,
+      "sha256": "ea834399080acc5f15bee4911797134c9d10c263249a88f5d0fb778528e028a2"
+    },
+    {
+      "path": "数据表/78_MD_名称繁简归一匹配/normalized-overlap.tsv",
+      "bytes": 848,
+      "sha256": "deca37a141ada405d2e1fcfcbca42fb3f8ebfe8eef1d031892ce2853d78f1722"
+    },
+    {
+      "path": "数据表/78_MD_名称繁简归一匹配/t2s-map.tsv",
+      "bytes": 10524,
+      "sha256": "39605ff6b67d51fe6f2d953979f24c0aa82fd6ba4532f5d1d653c5aa5d6b5d04"
+    },
+    {
+      "path": "数据表/79_MD_全档案核验/checks.tsv",
+      "bytes": 431,
+      "sha256": "52a252257243376addadfa12accd8f3fa67c8404dd9dca133a38cd2103f58b6e"
+    },
+    {
+      "path": "数据表/79_MD_全档案核验/disk-summary.tsv",
+      "bytes": 232,
+      "sha256": "06dcf86e74636cdf02cd63b27a7b60e2078dc58197a96e53d7027deff5a397b5"
+    },
+    {
+      "path": "数据表/79_MD_全档案核验/mismatches.tsv",
+      "bytes": 38,
+      "sha256": "5ca8febd09907938b9dcb174c84473c455a1606981cc8a6c6a90e81aa044c2f1"
+    },
+    {
+      "path": "数据表/79_MD_全档案核验/module-checks.tsv",
+      "bytes": 3132,
+      "sha256": "cce6d61ff30299cd332afc8cf9cd949872a40074e3422265784e075c01b8c1cc"
+    },
+    {
+      "path": "数据表/80_MD_未拆出与覆盖缺口核验/extracted-not-in-67.tsv",
+      "bytes": 1242,
+      "sha256": "6f6cdb5e49f407766826e46994b2ebba02ce6f74a49568f2cb87a13bef0435f5"
+    },
+    {
+      "path": "数据表/80_MD_未拆出与覆盖缺口核验/historical-pending.tsv",
+      "bytes": 3783,
+      "sha256": "df96dc9706766452ca31a1dd98265a497313e7d8c937961e8cd88551c5140c75"
+    },
+    {
+      "path": "数据表/80_MD_未拆出与覆盖缺口核验/module-leftovers.tsv",
+      "bytes": 2631,
+      "sha256": "01c3aac505d07312eb09a787f459abfc94e1c665792aaf22f00423a35cb36ee7"
+    },
+    {
+      "path": "数据表/80_MD_未拆出与覆盖缺口核验/not-extracted-summary.tsv",
+      "bytes": 4046,
+      "sha256": "90a2fd6caa98601eb4518da876dca311ea6d54a7045a314e78464c08f3510475"
+    },
+    {
+      "path": "数据表/80_MD_未拆出与覆盖缺口核验/unknown-gaps.tsv",
+      "bytes": 4911,
+      "sha256": "046955e6f42ba67a98df77d8ef4bfb1d9cf7e9805ec7d9dcd17749ba0322264f"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/bank-sources.tsv",
+      "bytes": 1643,
+      "sha256": "6d1cb9b1ba993be4493ced5b8c0af3824dd5074cd65ea3d04d2c024de54e9bc9"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/code-regions.tsv",
+      "bytes": 532,
+      "sha256": "c6d00e1cb4275c4d49ce097c6951acdcaeb55638cb336ed0c7727f20cf5f7e94"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/data-regions.tsv",
+      "bytes": 2774,
+      "sha256": "cb6e10178a270d75bb135baacf699da373eeeb07cc14b4cc6a71e1fb2d44261e"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/font-guide.tsv",
+      "bytes": 1059,
+      "sha256": "5f4a967b23f938e08d948c19d0be9be1d5a4ffdb5cd42a4f95534a17d9544f96"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/font-layout.tsv",
+      "bytes": 1281,
+      "sha256": "7e5c439c9bad89c5dc78a8ebac5c409b96f77073e0555ac63acb17ef4484a354"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/patch-sources.tsv",
+      "bytes": 279,
+      "sha256": "67492728483daafa53fce2abdbdba09b3c2b5349ab3a5c85144974844741d799"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/remaining-unknown.tsv",
+      "bytes": 43680,
+      "sha256": "6e42a84a1ccb6c3b87ae3de45dc7f97c363f02f7078ebd1f6a9b85986e21deff"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/resolved-summary.tsv",
+      "bytes": 184,
+      "sha256": "a38741b37e51945bc1f7c39ccc73306c8979bc6445fe59fc585b5994709e8261"
+    },
+    {
+      "path": "数据表/81_MD_剩余区域拆解/unknown-map.tsv",
+      "bytes": 130249,
+      "sha256": "4eed5054ab25bdd5756cf4b889f0c212eb0f8c02f76b8f2ea08924f0ede0544c"
+    },
+    {
+      "path": "数据表/82_MD_剩余区域二阶段/code-function-candidates.tsv",
+      "bytes": 149164,
+      "sha256": "19fc421d6c0acc277ecb4849724bafe584e08890c098c1d44787b41fc3d55350"
+    },
+    {
+      "path": "数据表/82_MD_剩余区域二阶段/coverage-summary.tsv",
+      "bytes": 374,
+      "sha256": "63d576bd71d31e87ca54d4e697d1284799d8578e76bafa3613520e12fe578020"
+    },
+    {
+      "path": "数据表/82_MD_剩余区域二阶段/data-slices.tsv",
+      "bytes": 4957,
+      "sha256": "d35e4532fa2dddd935ee4f7bca63e6fa748963a5eccbe342cfffea048eadeb0e"
+    },
+    {
+      "path": "数据表/82_MD_剩余区域二阶段/raw-rom-slices.tsv",
+      "bytes": 18049,
+      "sha256": "af2273179b0cfbe43ca0e30cdb4fdc5422bb16a10e184c0d7d894e004f278ffa"
+    },
+    {
+      "path": "数据表/82_MD_剩余区域二阶段/region-notes.tsv",
+      "bytes": 4722,
+      "sha256": "0721e3e78c03a4398947c6204d73c1a743e25b488ef45b3cbcffade3f525fc9c"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/coverage-final.tsv",
+      "bytes": 436,
+      "sha256": "34599885b92ca11e46e9b0b2bdf9f5cc1b24e668f6e93c85c065f05d4dc26fd1"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/final-slices.tsv",
+      "bytes": 5223,
+      "sha256": "32c260ebabb4adc724c796252dc96696fdcaf2930dfcb43599c198fb54c7d249"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/function-calls.tsv",
+      "bytes": 203581,
+      "sha256": "7af2da9a59a13553f7b21dec1b9e90daca977e0012ec02db0eed77bdb0260231"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/functions-stats.tsv",
+      "bytes": 95,
+      "sha256": "8670190499cc0f2ac07080e3e55f7fbcd598bcfee4056821c77deafc2e3b7309"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/functions.tsv",
+      "bytes": 292417,
+      "sha256": "ba6358aa93189c0dcf8913bb79489e4947f153ca24aad6d370954b9264d0dfd4"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/pointer-tables.tsv",
+      "bytes": 770,
+      "sha256": "dea2dca49bb73018aac03fdf59dc628386eb9844234fa8fe6a3226b682118026"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/raw-slices-all.tsv",
+      "bytes": 16262,
+      "sha256": "eade867b35cebb514fe19e48de679a8507bfbe796932089c72cad8de41999273"
+    },
+    {
+      "path": "数据表/83_MD_剩余区域最终拆解/remaining-small-gaps.tsv",
+      "bytes": 42221,
+      "sha256": "e877173caf4bef3922c7692026cdeadbbe99643d66a6785dfd606c514672e096"
+    },
+    {
+      "path": "数据表/84_MD_剩余细部拆解收尾/coverage-final-v2.tsv",
+      "bytes": 244,
+      "sha256": "d1df27998ca56be57210c46d9730365658d74b0828437d487a743e0a2bef74c6"
+    },
+    {
+      "path": "数据表/84_MD_剩余细部拆解收尾/extracted-tables.tsv",
+      "bytes": 1553,
+      "sha256": "e91fc8d665be622d30b314c8472d07dceb79d06a068235d6f254c4309b8c5cdf"
+    },
+    {
+      "path": "数据表/84_MD_剩余细部拆解收尾/overrides-spans.tsv",
+      "bytes": 467,
+      "sha256": "0802e261ab8d00436cca86e7f4ab056ba1eab50a5485701ef4fad2a3e4785a8f"
+    },
+    {
+      "path": "数据表/84_MD_剩余细部拆解收尾/region-analysis.tsv",
+      "bytes": 1831,
+      "sha256": "88b9ce2ca4ebc8fb432932f97a492591bedb84bd55d6780a5cad06e77d0eba98"
+    },
+    {
+      "path": "数据表/84_MD_剩余细部拆解收尾/remaining-unresolved.tsv",
+      "bytes": 1460,
+      "sha256": "1805c73a59ed62354799d02210e3f77ebf64e59ca7cffd8f21739af01f5d0d1a"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/classification-final.tsv",
+      "bytes": 330,
+      "sha256": "c492a2b5601983ac74de30765a09b785063c5249bbaa1872955a93c8c971378e"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/function-calls-all.tsv",
+      "bytes": 270932,
+      "sha256": "3e33356b478fe1e55b6ac09ffa708b1160d394258265730fe9ef6aa3a57b1cb9"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/functions-annotated.tsv",
+      "bytes": 345809,
+      "sha256": "572d1594a63e085a6c37a963b1f9958f2fac521ce6e443091e0a729b31eefad8"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/helper-dictionary.tsv",
+      "bytes": 2318,
+      "sha256": "db6512ed79183220b8ba1d8ca4fe90c26e9f4013f2ec0a8daa83fd739d5ee71f"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/helper-usage.tsv",
+      "bytes": 3410,
+      "sha256": "0bf86e55740550822f24563015d2690c3d54273e2c9fedee1f2968b5021acd59"
+    },
+    {
+      "path": "数据表/85_MD_代码语义注解与R2代码拆解/r2-code-disasm.tsv",
+      "bytes": 293926,
+      "sha256": "df6c086b791248ccf66f962b5f80da3aefedfee50295b1ed94079c03928b0344"
+    },
+    {
+      "path": "未收录大TSV.tsv",
+      "bytes": 1159,
+      "sha256": "1e427896a33d3694f7ed3e4cf792b2ebf37a0bb328a7de4a99417a13eb4df1a3"
+    },
+    {
+      "path": "未收录统计.tsv",
+      "bytes": 11660,
+      "sha256": "54a430907e194396ecf1c7877b6520495142a663bce58764b56de09574ee2d41"
+    },
+    {
+      "path": "模块清单/01_MD_PicoDrive/world/environment/manifest.json",
+      "bytes": 3195,
+      "sha256": "6a52ba0066672d82fb1eebeb63a95c40be46adb816803f1b871b27ae6d8683b5"
+    },
+    {
+      "path": "模块清单/01_MD_PicoDrive/world/manifest.json",
+      "bytes": 3479,
+      "sha256": "6a52efedb56098ba3c8e68c6c2800e31be67d2f491534f23d8200d4449ec1f67"
+    },
+    {
+      "path": "模块清单/01_MD_PicoDrive/world/terrain/manifest.json",
+      "bytes": 2853,
+      "sha256": "48b211717886d961bb7042cd2dbd44a0e28f2a0a2671b5367cac75264a2f978d"
+    },
+    {
+      "path": "模块清单/06_中文研究/sea2/output/sndt_lab/manifest.json",
+      "bytes": 537,
+      "sha256": "04c52f1f0f8a857119b225f863f7dbe9d91bee8d69e2952b36fe9a904f3f11c4"
+    },
+    {
+      "path": "模块清单/08_外传_交叉参考/manifest.json",
+      "bytes": 234173,
+      "sha256": "8ac847f99bf1dc4819a3def1c3f890a5dc0d88d0f3a2a91d4ff421d85a10ed70"
+    },
+    {
+      "path": "模块清单/13_MD_显存图块/manifest.json",
+      "bytes": 883,
+      "sha256": "cb9bcdaf16793e6de1bd953457814b3a85a13ed11d151fd57a931d895c3dfbb8"
+    },
+    {
+      "path": "模块清单/14_MD_系统文本/manifest.json",
+      "bytes": 1107,
+      "sha256": "7af9c3429d725483286b28f8b0ccc54ea9aa708d21c94bfd48da2b4c3af7ea0b"
+    },
+    {
+      "path": "模块清单/15_MD_图形资源/manifest.json",
+      "bytes": 4439,
+      "sha256": "6912982aa73a2cb2fa00a74e2d6320ae0b4e47e9828715dc37ede59ef0619b57"
+    },
+    {
+      "path": "模块清单/16_MD_城镇图块/manifest.json",
+      "bytes": 3416,
+      "sha256": "e49e1fa41fc4e19ec1edef43629bac1ed4c04abe47e6005facb37da1731d7450"
+    },
+    {
+      "path": "模块清单/17_MD_城镇设施与房产/manifest.json",
+      "bytes": 3268,
+      "sha256": "84bac4ed09b8c2204d04b9d4e674a8bb5109ab647c0f51cc36f632bd8b3577d9"
+    },
+    {
+      "path": "模块清单/18_MD_设施分派/manifest.json",
+      "bytes": 3608,
+      "sha256": "4504241913bef8462104113ffe3d8d5a8e61ebe1c830793d6bc6709d998d54cb"
+    },
+    {
+      "path": "模块清单/19_MD_酒馆人物/manifest.json",
+      "bytes": 2658,
+      "sha256": "cb7f1fbd69335f3b9a5618cba97b42c65e828b5033f9912ba97f6eafc54862a5"
+    },
+    {
+      "path": "模块清单/20_MD_舰队编制/manifest.json",
+      "bytes": 3199,
+      "sha256": "f9f890ba91532dfb5a73b9875095e6e9a80ba6f5423f4d446b17afbcdba5ee7a"
+    },
+    {
+      "path": "模块清单/21_MD_火炮参数/manifest.json",
+      "bytes": 3579,
+      "sha256": "530be7ed375631441276907d11ae3a8189d225d4aae35d514656285265272a39"
+    },
+    {
+      "path": "模块清单/22_MD_船厂与船首像/manifest.json",
+      "bytes": 4558,
+      "sha256": "a361ee55a88a217c883c75d27d236a3e12b665cc081bb70886eaafc40296051b"
+    },
+    {
+      "path": "模块清单/23_MD_物品与图标/manifest.json",
+      "bytes": 4280,
+      "sha256": "ab588d888203eb1baedd087e879f497aa87bc6e515fdf2618377b65dee4df881"
+    },
+    {
+      "path": "模块清单/24_MD_城镇人物精灵/manifest.json",
+      "bytes": 3812,
+      "sha256": "476e17b438b627ceb124c5ecbf51bbf9e8bb6d440d43c9bdb47fdef957bf0ab0"
+    },
+    {
+      "path": "模块清单/25_MD_舰船方向与海战精灵/manifest.json",
+      "bytes": 4765,
+      "sha256": "34b526a7e8de23c27a9c84494a56d854c0bffa7c04e3403bf36883244bcf1b73"
+    },
+    {
+      "path": "模块清单/26_MD_海战效果与场景/manifest.json",
+      "bytes": 4520,
+      "sha256": "29562f0a89063f345d69e7fa072bd696bd8dd7b69abcc39a6cfb05391e46f115"
+    },
+    {
+      "path": "模块清单/27_MD_室内布局/manifest.json",
+      "bytes": 3132,
+      "sha256": "40886528810ba7830eea34f35e488a27683689b4ff54c3e2afaac761c2ce8458"
+    },
+    {
+      "path": "模块清单/28_MD_室内人物分派/manifest.json",
+      "bytes": 3234,
+      "sha256": "4ed87463fb4aaa3b70eca21ead2f2c647d19b2b188599e04618a1775247d0c55"
+    },
+    {
+      "path": "模块清单/29_MD_室内调色板/manifest.json",
+      "bytes": 2503,
+      "sha256": "846aed5bcdf3f380b1950e3ff9028e35f13f0d968280f97c45b14db6fca01481"
+    },
+    {
+      "path": "模块清单/30_MD_室内人物站位/manifest.json",
+      "bytes": 2083,
+      "sha256": "b29c387ad26a2ccf6a7cd629c5f7e62c6e434962f8ef91229ba8140aa49e0e54"
+    },
+    {
+      "path": "模块清单/31_MD_单挑人物与装备/manifest.json",
+      "bytes": 3808,
+      "sha256": "79be1155da5db40e565ad2eb86e3a540b3fa458915d80f667c73bcb033c59cb8"
+    },
+    {
+      "path": "模块清单/32_MD_单挑攻防判定/manifest.json",
+      "bytes": 4313,
+      "sha256": "90a465c470ba53add4c17d4fe07271e9cd24d67fa957101c33b3af2f19ddec86"
+    },
+    {
+      "path": "模块清单/33_MD_单挑数值条与结算/manifest.json",
+      "bytes": 2420,
+      "sha256": "0bdfa30f0f00e92a69aefd2e40390849ada0e872e466f5098292e1a19985312c"
+    },
+    {
+      "path": "模块清单/34_MD_单挑发牌与选牌/manifest.json",
+      "bytes": 3482,
+      "sha256": "6257aea45730ea3c749ec3ca2177c0dca84310588ec4c5b042848bceb744549a"
+    },
+    {
+      "path": "模块清单/35_MD_单挑经验与成长/manifest.json",
+      "bytes": 1254,
+      "sha256": "4c09fb49d5ad01cbc1f3e13f1a05b950a0c3275455f9e2b77661239861823b02"
+    },
+    {
+      "path": "模块清单/36_MD_世界总览图/manifest.json",
+      "bytes": 1881,
+      "sha256": "3ca40c8f99f465292e5154319479d78b736805ac48a80757a4481abcdd0898b4"
+    },
+    {
+      "path": "模块清单/37_MD_声音驱动与音序/manifest.json",
+      "bytes": 2779,
+      "sha256": "d46d7b9a147ef1dc8e5d3fce8b6479e1624530a094c84c4d692bea7f876d05c6"
+    },
+    {
+      "path": "模块清单/38_MD_音序通道/manifest.json",
+      "bytes": 1612,
+      "sha256": "b12f0bc9957eac865c0e23f4759c2c4199f0e755de079cfcfbfb9633943eabf9"
+    },
+    {
+      "path": "模块清单/39_MD_航海地形显示/manifest.json",
+      "bytes": 1649,
+      "sha256": "3ad8899af970af52877e29015a2c995ff4b585b00de535ebbbd15f90e8a37127"
+    },
+    {
+      "path": "模块清单/40_MD_单挑背景与卡面/manifest.json",
+      "bytes": 2147,
+      "sha256": "2291cd01b3607f15ff0de958f84cbedf7b2de615b0b889b350e8c8919307c9af"
+    },
+    {
+      "path": "模块清单/41_MD_海洋动画与色带/manifest.json",
+      "bytes": 2058,
+      "sha256": "2e11379ae906a90425a8d09f271a868ea9c3fb1eae1fc68e5c0d9393e5926b93"
+    },
+    {
+      "path": "模块清单/42_MD_设施场景与追加站位/manifest.json",
+      "bytes": 1733,
+      "sha256": "60b6b831269a31377e650772034a0eeb74cdf2d2bc9a580a1a007b62c1f6bd7f"
+    },
+    {
+      "path": "模块清单/43_MD_剧情区段与文本关联/manifest.json",
+      "bytes": 1191,
+      "sha256": "cdcf5c7792cabaa6171ef59e2547260b18c62693923536151e79c1d523c04f0d"
+    },
+    {
+      "path": "模块清单/44_MD_音乐运行采样/manifest.json",
+      "bytes": 971,
+      "sha256": "6596fce8a17ba37868bcb104fd6e8ad5cbc2eb021b6d184a63dd9ef1193e379b"
+    },
+    {
+      "path": "模块清单/45_MD_五行丹判定与非凡写入/manifest.json",
+      "bytes": 1231,
+      "sha256": "1fed8e13d565904df61fc048042e1ff82110a566bedab63ab9f5c9025f90f451"
+    },
+    {
+      "path": "模块清单/46_MD_音序指令与音色/manifest.json",
+      "bytes": 2346,
+      "sha256": "3501993566869e7737278264dfc868e03e24f0835df6310a3638ee8e74a84595"
+    },
+    {
+      "path": "模块清单/47_MD_音序循环与音色字段/manifest.json",
+      "bytes": 2562,
+      "sha256": "5c9e27204e2f385d26256e046b2228c4bc8db1492a7075a0e8896f8137adaa3e"
+    },
+    {
+      "path": "模块清单/48_MD_音效通道与事件/manifest.json",
+      "bytes": 2357,
+      "sha256": "d350bb3947fa4af3dd4062c7e8be1fdd9d69c0c8c09d30128972ac0905052601"
+    },
+    {
+      "path": "模块清单/49_MD_剧情分派与声音指令/manifest.json",
+      "bytes": 1571,
+      "sha256": "ddfdae1658102db1180ca0be8e67b20a493013d73590a110b1d49fc5682df58c"
+    },
+    {
+      "path": "模块清单/50_MD_剧情选项与船名/manifest.json",
+      "bytes": 1235,
+      "sha256": "9f82eec06aae25c7f8b5a225dbaacbd48fb8e274c5cd7929a1e1b2a0a8377df6"
+    },
+    {
+      "path": "模块清单/51_MD_剧情变量与分支/manifest.json",
+      "bytes": 4309,
+      "sha256": "e75919df4d47a43dfe5d4182d2535ff4d118315b9d11c818dc493cc59e0201de"
+    },
+    {
+      "path": "模块清单/52_MD_剧情D9二级分派/manifest.json",
+      "bytes": 2511,
+      "sha256": "d4e242692c361fc8729e70c46bf685a8de6e13f91c6f6e9f2c28a46c67b683f0"
+    },
+    {
+      "path": "模块清单/53_MD_剧情人物与舰队改写/manifest.json",
+      "bytes": 2188,
+      "sha256": "9c2010da4c175a9ce3c3bfef7562515dc0c45830a14eb5a15d676b51ff3c68fd"
+    },
+    {
+      "path": "模块清单/54_MD_剧情物品读写/manifest.json",
+      "bytes": 1616,
+      "sha256": "a479363443c21d92a8e1dec4d515a692c3f0e9364ea732266af09992d4f74354"
+    },
+    {
+      "path": "模块清单/55_MD_剧情资金与选择结果/manifest.json",
+      "bytes": 1741,
+      "sha256": "b4f9de7bba047443326cbd21d0f86bc96c0ef4ab88dbeeef1ec75fa157e446db"
+    },
+    {
+      "path": "模块清单/56_MD_剧情单挑与分支/manifest.json",
+      "bytes": 1671,
+      "sha256": "403ca9b70ff0673f32be82194fc7f8bbd7a94ab70ea741c4ee93a31a8481f14c"
+    },
+    {
+      "path": "模块清单/57_MD_剧情装卸与货舱/manifest.json",
+      "bytes": 2443,
+      "sha256": "ee4677a4f532ae3bab2ab979916d55c2ef54b70e5b4a9fd4b3c3b8d5d90bf126"
+    },
+    {
+      "path": "模块清单/58_MD_剧情舰队目标/manifest.json",
+      "bytes": 1956,
+      "sha256": "0c9228e61977e3ec159484bf361696be8657eb446f0754b3252a7d9aa4944017"
+    },
+    {
+      "path": "模块清单/59_MD_剧情船只交付/manifest.json",
+      "bytes": 2380,
+      "sha256": "ec6d94ac0e1f7406108430496d7a8fc4608259c8d49ccc43a7ee53d7bb73dfe2"
+    },
+    {
+      "path": "模块清单/60_MD_剧情入队离队与撤船/manifest.json",
+      "bytes": 2914,
+      "sha256": "7b247ac75dc1f4dfe22199c31e5115bd71e880bdb640f9198f154fd60b06f3a1"
+    },
+    {
+      "path": "模块清单/61_MD_扩展人物与子女生成/manifest.json",
+      "bytes": 4227,
+      "sha256": "7da473a5ff124fc60563bef97c9001aa1e3f34c9f1dd7742086c2fa28e609e5e"
+    },
+    {
+      "path": "模块清单/62_MD_临时人物与继承人/manifest.json",
+      "bytes": 3372,
+      "sha256": "eeece37cd947291980aac19cee044e30c8a0989b38954280657c83a11d3e7759"
+    },
+    {
+      "path": "模块清单/63_MD_生日礼物与成长/manifest.json",
+      "bytes": 1798,
+      "sha256": "5a96cb7ae6472afd297411409076815dad7814c6fade309126d7c23d8564259c"
+    },
+    {
+      "path": "模块清单/64_MD_年度年龄推进/manifest.json",
+      "bytes": 2196,
+      "sha256": "dc1670d71b5f285101ed53b1b84c4eddadd18c9b66b43cf5c45cd618baa62ab8"
+    },
+    {
+      "path": "模块清单/65_MD_音乐音效调用点/manifest.json",
+      "bytes": 2470,
+      "sha256": "0ac6ae6cdaa9e34ca28ca07dec7fce83faac6ff36279878f574580fda50e48c1"
+    },
+    {
+      "path": "模块清单/66_MD_住宅管家与家庭菜单/manifest.json",
+      "bytes": 2290,
+      "sha256": "b880f1aecf8078400419dacd7ed22728952280d453cafcc33f2f8d1b0b34c19c"
+    },
+    {
+      "path": "模块清单/67_MD_ROM地址覆盖/manifest.json",
+      "bytes": 5808,
+      "sha256": "1b431a3fa1b8646b8bd4c59d40493034767a4d4943f918622ed54f509816cdc1"
+    },
+    {
+      "path": "模块清单/68_MD_住宅记录与仓储操作/manifest.json",
+      "bytes": 3608,
+      "sha256": "74a90d8a28d0b1258f644304fbe39ed3d5928090d716c70253ab92e2314a941b"
+    },
+    {
+      "path": "模块清单/69_MD_剧情D9目标与场景例程/manifest.json",
+      "bytes": 3540,
+      "sha256": "ac100ae080cd20a09f2ce0f38aadbafa38369fce03693792a59264035e475b73"
+    },
+    {
+      "path": "模块清单/70_MD_场景脚本与命令分派/manifest.json",
+      "bytes": 3205,
+      "sha256": "1c3b82555b6f65f6a5169dd76b6cc6434d21e6089ff6862a4334abcd72e07ab6"
+    },
+    {
+      "path": "模块清单/71_MD_场景脚本反编译/manifest.json",
+      "bytes": 2334,
+      "sha256": "36c5d239a1f731b97c524ed15838e187d982ac96b1fbd2e25356e12a4b69018e"
+    },
+    {
+      "path": "模块清单/72_MD_场景脚本对剧情目录/manifest.json",
+      "bytes": 1979,
+      "sha256": "4b6eb400e23456c29f70e566a3520d17d125ac7c77f8c4de8f4c61fb660cb3f9"
+    },
+    {
+      "path": "模块清单/73_MD_音乐曲目通道目录/manifest.json",
+      "bytes": 2359,
+      "sha256": "073e07a9113304f9f631567a6134dc3db070494a989fc56b9d5c193ca5cc56f5"
+    },
+    {
+      "path": "模块清单/74_MD_跨版本对照目录/manifest.json",
+      "bytes": 2402,
+      "sha256": "521cf4b5cf9eb58e524962b0c92e70b1545316e63dac639815d0df55e0a0ce65"
+    },
+    {
+      "path": "模块清单/75_MD_音效通道与事件目录/manifest.json",
+      "bytes": 2547,
+      "sha256": "fe25afe71b785deb656ebe400fe6ea84b88696c323026a7e84adaa2905f1c9e8"
+    },
+    {
+      "path": "模块清单/76_MD_场景命令处理器细节/manifest.json",
+      "bytes": 1992,
+      "sha256": "1cc933ba9bba51698bc35bcf4f80ed2df099d179e73ba7d7b0914acbe0f6d680"
+    },
+    {
+      "path": "模块清单/77_MD_住宅月度结算与价格代购/manifest.json",
+      "bytes": 2512,
+      "sha256": "ebb38026cbc7520ae11a1a3abe108065847a3536fa42acd12aa8be039bd7b3fc"
+    },
+    {
+      "path": "模块清单/78_MD_名称繁简归一匹配/manifest.json",
+      "bytes": 1706,
+      "sha256": "701cc523eed55468dc6750067e19b7f56b645c4a161a77ea1f23ed2f6b05aa3a"
+    },
+    {
+      "path": "模块清单/79_MD_全档案核验/manifest.json",
+      "bytes": 1729,
+      "sha256": "5a9f518572136bd72e687084d56a29aa7a9dea19f32069ede8ae6c28db0e2d31"
+    },
+    {
+      "path": "模块清单/80_MD_未拆出与覆盖缺口核验/manifest.json",
+      "bytes": 2522,
+      "sha256": "63ee3b074ca78cbc1875c355135ec8c770925d256087469990a054360615d55e"
+    },
+    {
+      "path": "模块清单/81_MD_剩余区域拆解/manifest.json",
+      "bytes": 5826,
+      "sha256": "7e319ca78806419bb83d01bc02c0334274290e90d3e0bb3120bab36549a0775d"
+    },
+    {
+      "path": "模块清单/82_MD_剩余区域二阶段/manifest.json",
+      "bytes": 2624,
+      "sha256": "5dd3fd135381b0ddfd10adede00de4da73906a678d2c8029c72cd6603b3678be"
+    },
+    {
+      "path": "模块清单/83_MD_剩余区域最终拆解/manifest.json",
+      "bytes": 2946,
+      "sha256": "e7cc7cca0f39137c1e18336467bbeedaaffe7cd2ea03ecb1a07e005d05888abc"
+    },
+    {
+      "path": "模块清单/84_MD_剩余细部拆解收尾/manifest.json",
+      "bytes": 2591,
+      "sha256": "4e0787916b9cb30e9cb246e2199a99ea41fee01fda41a1d49c094fe27a24d0cb"
+    },
+    {
+      "path": "模块清单/85_MD_代码语义注解与R2代码拆解/manifest.json",
+      "bytes": 2027,
+      "sha256": "1a209945957c0cd47759158dd1f89ee76bda7b55f92dc60c45f51dbc1d70514e"
+    },
+    {
+      "path": "索引/00_资料总览.json",
+      "bytes": 30083,
+      "sha256": "79dd67a516cea4fb19721f81060439cdc23e3c9eb14a8421aaf51ce1b09d9ce1"
+    },
+    {
+      "path": "索引/MD字段索引_01至85.tsv",
+      "bytes": 61301,
+      "sha256": "6ddcc60eb47b5237c12dbb74f4fc56b7ee9f074a669a7b0fa832c7ce32d93c10"
+    },
+    {
+      "path": "索引/归档总账_01至85.tsv",
+      "bytes": 1004820,
+      "sha256": "8a91c84f7f4350cd546d4cc0b8c909f8456824e109692d0661058439b0913d01"
+    },
+    {
+      "path": "索引/目录计数_01至85.tsv",
+      "bytes": 3534,
+      "sha256": "3ad2f83961b1613327db47937b73e0b060fc2ac8432eb71fbb84a36ff2ba5c62"
+    }
+  ]
+}

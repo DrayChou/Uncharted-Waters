@@ -1,0 +1,116 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw": {
+    "panel-pointers.bin": [
+      "0x1aed0e",
+      96
+    ],
+    "effect-pointers.bin": [
+      "0x1aedce",
+      24
+    ],
+    "descriptors.bin": [
+      "0xbbbfe",
+      128
+    ],
+    "scene-pointers.bin": [
+      "0x1aecba",
+      68
+    ],
+    "layout-group.bin": [
+      "0xb9be3",
+      119
+    ],
+    "group-scene.bin": [
+      "0xb9c5a",
+      30
+    ],
+    "group-offset.bin": [
+      "0xb9c84",
+      30
+    ],
+    "arg-offset.bin": [
+      "0xb9ca2",
+      28
+    ],
+    "scene-lookup-window.bin": [
+      "0xba286",
+      70
+    ]
+  },
+  "resources": "sources.bin保留原始字节，all.4bpp按resources.tsv定位。panel 0–23为0x100C32使用的3×2块显示单元，按ID%6定位，非24帧连续动画。effect 24–29为表内顺序。前30项0xDB150原生解包和独立解码逐字节、长度比对。",
+  "effects": "0x10747A→0x103D68→0x103718：24号轨迹依0x103434取0–3，不表示顺序播放；落点依次取8–12。0x1074AA→0x103DE8：耐久为0等分支，按对象转换值选择25或26，逐帧上传。27为0x1040C8循环；28、29为0x103634、0x10354E用图。wait_arg是0x101264入参，不折算实际帧率。未确认全部效果名称及实战表现。",
+  "scene": "0x104FEC加载base至0x4000、scene 5至0x4400，覆盖base后1024字节，保留两份原图。0x1187F8共用场景表，17份均在PicoDrive用两种显存预填充验证写入长度及内容。图块库非最终画面。",
+  "overlay": "地点116且D5=1时0x11881C将0x35BB92–0x35BF80(不含)解包到0x7C00，2048字节，另存overlay文件。",
+  "experiments": "scene-native为地点0–144、D5=0–12，地点120另设FF0813 bit5。隔离执行0x118554–0x1185AC及0x118778–0x1187F4，对照独立索引计算1898条。overlay列为后续静态条件。北海道特殊模式D5=6/7/8/12返回255/126/255/255，仅记录，不解引用。scene-lookup-window含邻接字节，不断定表长。D5为枚举参数，不证明场景可进入。",
+  "files": {
+    "all.4bpp": {
+      "bytes": 243456,
+      "sha256": "7b1fdd66a3f2253c04bc899b8c82d6d4ac9fbe3dc7cff9e48a56a686798e5a62"
+    },
+    "arg-offset.bin": {
+      "bytes": 28,
+      "sha256": "94f5e3d5ee5ca2312dfb518ce3bebec88e7b3ddc6275b2ef3f452f7c3612bab5"
+    },
+    "descriptors.bin": {
+      "bytes": 128,
+      "sha256": "0bf167398628acf739ba78bd204c7a273d002d8cb1423e8e20850ea9952a7f92"
+    },
+    "effect-frames.tsv": {
+      "bytes": 2620,
+      "sha256": "1453c638d16434cd6708a96372c5d3920e836e7ab04f9516cbea9ec0cdea45c1"
+    },
+    "effect-pointers.bin": {
+      "bytes": 24,
+      "sha256": "08215c1797e89fda4e4c45702e57e7750d125f1fbf8ce8562f543a7ebccbdd6c"
+    },
+    "effect-sequences.tsv": {
+      "bytes": 1663,
+      "sha256": "a84ecfc56321aea89b3d22111d30f538b31455577880a8b9ca1ab55f9bf8b065"
+    },
+    "group-offset.bin": {
+      "bytes": 30,
+      "sha256": "4c9ab85fa8fe764a8b89f1da8bf1b61e8cafe27ce698cbeea67e35885d582c37"
+    },
+    "group-scene.bin": {
+      "bytes": 30,
+      "sha256": "5dc1d730b1ff8708d549efd5e75c6eb5892359b573d2ec28afab8232201e9475"
+    },
+    "layout-group.bin": {
+      "bytes": 119,
+      "sha256": "3d247fa90b512a6527eb61aad2d0a115a22c18ff225da2f14dde23c0859433d2"
+    },
+    "overlay-packed.bin": {
+      "bytes": 1006,
+      "sha256": "d7d17d4e3391ff4e5627951cd4099dc660795ff1fc499b1d71dffcf0b66f3dab"
+    },
+    "overlay.4bpp": {
+      "bytes": 2048,
+      "sha256": "980ac44c879254c38b43e256869de2cc147da1c6d9b17894a519958f48f4e2f8"
+    },
+    "panel-pointers.bin": {
+      "bytes": 96,
+      "sha256": "158f3116ef8a2cf3d6466060d944ab3a3018e7c822c0477bf0e085f7713bf644"
+    },
+    "resources.tsv": {
+      "bytes": 5459,
+      "sha256": "7923873c345c10cf24a9e43035439d54a6354bba4043c8acdd08f82d8446d553"
+    },
+    "scene-lookup-window.bin": {
+      "bytes": 70,
+      "sha256": "9eaba530e0e841796a8e5741fe083923641463b79acee8799d7e007297470cd4"
+    },
+    "scene-native.tsv": {
+      "bytes": 57430,
+      "sha256": "03c297aafe191717b1850dccbe61269dc61fac8e3a1da785d61c1bd2f7ecc579"
+    },
+    "scene-pointers.bin": {
+      "bytes": 68,
+      "sha256": "c3aa7cabd6537258c79ef02987c3a97522ee5d8914c87197025c6d968f9dedcd"
+    },
+    "sources.bin": {
+      "bytes": 118563,
+      "sha256": "0ff5896d538c87d8d3cebd54b9854c46b3dc28ea2a02679bc3f0b77244f9f1e4"
+    }
+  }
+}

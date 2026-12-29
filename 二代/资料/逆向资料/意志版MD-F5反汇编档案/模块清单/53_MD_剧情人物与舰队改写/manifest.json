@@ -1,0 +1,41 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "scope": "51/52目录40条D9模式1逐条从同一李光縉读档RAM重置，变量表FFA524指向清零的FF9004。调用原生解释器分组入口147E2C、14822E、148550；每条后核对逻辑PC、物理游标、FF2160–FF657F以及1024字节实验变量表。无自然触发、判定分支、存档或实景验证。",
+  "boundary": "只取改名起连续且操作数可在局部还原的DC/1C/1D/4C/10/11/0C/0D/05/6D/6C；next_rom不包含在试验中。attributes中未直接写入字段沿用样本，并非各剧情固有设定。FF4F80+32*i姓名指针保留高字节；前后文本按脚本物理顺序。",
+  "special6": "0x146854–0x1468FA原始处理程序。模板6将人物+1E置05，按当前+1A取舰队；样本人物60所在舰队60，10槽改成船型引用56（固定16）、炮种7。仅273FE9后的直线段另将舰队60的+2B写为01，27428B段止于下一D9。",
+  "files": {
+    "actor-diff.tsv": {
+      "bytes": 14934,
+      "sha256": "a44c7ad7216fb8823a34672ae966d2e2e8edcf0309df8aebd185a8ffcd06a376"
+    },
+    "attributes.tsv": {
+      "bytes": 4333,
+      "sha256": "630551f4878f007f24a84843d174bb135dab0a10a5bed43cfb17b224aa3de425"
+    },
+    "context.tsv": {
+      "bytes": 5140,
+      "sha256": "85920e8845219026523029065cc67f7d38b0389feb0d7fa472c59f826c60e612"
+    },
+    "handler.bin": {
+      "bytes": 166,
+      "sha256": "874bee62ed7e61557b09be4b94a6099ca3041ce564beb46fd3c4060909f66ffb"
+    },
+    "sequences.tsv": {
+      "bytes": 10018,
+      "sha256": "7407d2f449f932cbff5a635ab35049e4d1b12e498a7692293a15119960c119d9"
+    },
+    "ships.tsv": {
+      "bytes": 1428,
+      "sha256": "e13589e82eb15ef107507205b5f859653da44b35e82c45b0853d393bac45007d"
+    },
+    "steps.tsv": {
+      "bytes": 36018,
+      "sha256": "81aac6b0e45338930cac7c0e7fd1161d4e3c52650e92c5118a0b88c47d1782bd"
+    },
+    "writes.tsv": {
+      "bytes": 12835,
+      "sha256": "01edd0ff893cafb1eb44f4d48fd32bfa378853e39af621efef399f8b8162b14e"
+    }
+  }
+}

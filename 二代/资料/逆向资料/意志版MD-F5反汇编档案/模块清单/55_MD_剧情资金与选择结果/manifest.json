@@ -1,0 +1,29 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ops": "E4设置，E6增加，E7扣减至最低0，EA取整除10000，E9调用DFD76后写入剧情位。原始切片1470A4–1471D4、147292–14731E，不含终点。",
+  "source": "51目录全部207处。只在同入口连续区间做有限常量传播，遇跳转目标或未知副作用重置。constant为静态可解的参数，不代表自然触发。variable表达式中的V指未解局部变量，上一条文本仅为同入口物理顺序。",
+  "native": "临时PicoDrive从148550读取真实参数。以输入替代EF24A及DFD76，EF270只记录请求值，跳过下游显示、音效、等待，未写余额。4组受控输入×207处，EA记录变量值，E9记录整字节，其他记录写入请求（实际余额上限另由EF270处理）。变量未解时amount是测试输入。",
+  "flags": "E9真时OR 1<<bit；假时AND (FEh<<bit)&FF，因此同字节的更低位也会清除，未认定为设计意图。",
+  "files": {
+    "money-handlers.bin": {
+      "bytes": 304,
+      "sha256": "0252e746db7b892ad063cacd34784bfccefab68e15de99217453a017ba58d2ef"
+    },
+    "native.tsv": {
+      "bytes": 27281,
+      "sha256": "e48eded8e3c9e442e790f9a68fd25ad6cd2408af429ececca2c2720410d4c260"
+    },
+    "operations.tsv": {
+      "bytes": 22814,
+      "sha256": "7fff9dce3cabf50a81b367ad9f940a8a092e6ab7ec4c30b1d3d84253f047f1f4"
+    },
+    "prompt-masks.tsv": {
+      "bytes": 1802,
+      "sha256": "05c13c6f6cbc551bc5acea364bc0c61129edbf6c221d7dc7f27e277bb23cef1e"
+    },
+    "prompt-read.bin": {
+      "bytes": 140,
+      "sha256": "07a06b1b7175b1f58dba1cc784024bb6534b5c47e90c4b32b565470bf59bed0f"
+    }
+  }
+}

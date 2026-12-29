@@ -1,0 +1,44 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "R2代码段0xD927A–0xDEAAA直接capstone反汇编；81号12段反汇编；helpers字典由01–84模块结论整理；83号函数分割规则复用。",
+  "scope": "补拆0xD927A–0xDEAAA(override数据之后的真实68K代码，含SEGA/TMSS与系统例程)；对全部代码缺口函数做已知接口调用注解与统计。",
+  "counts": {
+    "r2_code_bytes": 22576,
+    "r2_instructions": 7267,
+    "functions_total": 3584,
+    "functions_with_known_helpers": 1127,
+    "helper_dictionary": 68
+  },
+  "limits": [
+    "0xD927A起确认为68K代码(含写入A130F1/Sega标志等)，按线性反汇编；行内可能含内嵌数据。",
+    "函数边界仍为link/movem/after-rts启发式；已知接口标注仅按直接jsr/bsr立即数匹配helpers字典，间接/动态调用未计。",
+    "helpers字典名称为既有01–84模块结论汇总，未在本模块重新验证每个helper内部。",
+    "剩余无已知接口调用函数包含大量内部逻辑/数据访问，语义仍未知。"
+  ],
+  "files": {
+    "r2-code-disasm.tsv": {
+      "bytes": 293926,
+      "sha256": "df6c086b791248ccf66f962b5f80da3aefedfee50295b1ed94079c03928b0344"
+    },
+    "helper-dictionary.tsv": {
+      "bytes": 2318,
+      "sha256": "db6512ed79183220b8ba1d8ca4fe90c26e9f4013f2ec0a8daa83fd739d5ee71f"
+    },
+    "functions-annotated.tsv": {
+      "bytes": 345809,
+      "sha256": "572d1594a63e085a6c37a963b1f9958f2fac521ce6e443091e0a729b31eefad8"
+    },
+    "function-calls-all.tsv": {
+      "bytes": 270932,
+      "sha256": "3e33356b478fe1e55b6ac09ffa708b1160d394258265730fe9ef6aa3a57b1cb9"
+    },
+    "helper-usage.tsv": {
+      "bytes": 3410,
+      "sha256": "0bf86e55740550822f24563015d2690c3d54273e2c9fedee1f2968b5021acd59"
+    },
+    "classification-final.tsv": {
+      "bytes": 330,
+      "sha256": "c492a2b5601983ac74de30765a09b785063c5249bbaa1872955a93c8c971378e"
+    }
+  }
+}

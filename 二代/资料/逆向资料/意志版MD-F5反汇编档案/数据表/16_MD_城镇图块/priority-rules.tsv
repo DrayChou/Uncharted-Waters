@@ -1,0 +1,268 @@
+﻿rule_group	rom	word_hex	return_code	kind
+0	0xba56c	FFFE		next
+0	0xba56e	0037	2	id
+0	0xba570	FFFE		next
+0	0xba572	0000	3	id
+0	0xba574	0001	3	id
+0	0xba576	0002	3	id
+0	0xba578	0003	3	id
+0	0xba57a	0004	3	id
+0	0xba57c	0006	3	id
+0	0xba57e	0007	3	id
+0	0xba580	FFFF		end
+1	0xba582	FFFE		next
+1	0xba584	0037	2	id
+1	0xba586	FFFE		next
+1	0xba588	0000	3	id
+1	0xba58a	0001	3	id
+1	0xba58c	0002	3	id
+1	0xba58e	0003	3	id
+1	0xba590	0004	3	id
+1	0xba592	0006	3	id
+1	0xba594	0007	3	id
+1	0xba596	FFFF		end
+2	0xba598	FFFE		next
+2	0xba59a	FFFE		next
+2	0xba59c	0000	3	id
+2	0xba59e	0001	3	id
+2	0xba5a0	0002	3	id
+2	0xba5a2	0003	3	id
+2	0xba5a4	0004	3	id
+2	0xba5a6	0005	3	id
+2	0xba5a8	0006	3	id
+2	0xba5aa	001F	3	id
+2	0xba5ac	0021	3	id
+2	0xba5ae	FFFF		end
+3	0xba5b0	FFFE		next
+3	0xba5b2	0037	2	id
+3	0xba5b4	FFFE		next
+3	0xba5b6	0000	3	id
+3	0xba5b8	0001	3	id
+3	0xba5ba	0002	3	id
+3	0xba5bc	FFFF		end
+4	0xba5be	FFFE		next
+4	0xba5c0	0037	2	id
+4	0xba5c2	0038	2	id
+4	0xba5c4	FFFE		next
+4	0xba5c6	0000	3	id
+4	0xba5c8	0001	3	id
+4	0xba5ca	0002	3	id
+4	0xba5cc	001B	3	id
+4	0xba5ce	0021	3	id
+4	0xba5d0	0022	3	id
+4	0xba5d2	0023	3	id
+4	0xba5d4	FFFF		end
+5	0xba5f4	FFFE		next
+5	0xba5f6	0037	2	id
+5	0xba5f8	FFFE		next
+5	0xba5fa	0000	3	id
+5	0xba5fc	0001	3	id
+5	0xba5fe	0002	3	id
+5	0xba600	FFFF		end
+6	0xba602	FFFE		next
+6	0xba604	FFFE		next
+6	0xba606	0000	3	id
+6	0xba608	0001	3	id
+6	0xba60a	0002	3	id
+6	0xba60c	0003	3	id
+6	0xba60e	0004	3	id
+6	0xba610	0005	3	id
+6	0xba612	0006	3	id
+6	0xba614	0007	3	id
+6	0xba616	FFFF		end
+7	0xba618	0000	1	id
+7	0xba61a	0004	1	id
+7	0xba61c	FFFE		next
+7	0xba61e	FFFE		next
+7	0xba620	0001	3	id
+7	0xba622	0002	3	id
+7	0xba624	0003	3	id
+7	0xba626	FFFF		end
+8	0xba628	FFFE		next
+8	0xba62a	FFFE		next
+8	0xba62c	0000	3	id
+8	0xba62e	0001	3	id
+8	0xba630	0002	3	id
+8	0xba632	0008	3	id
+8	0xba634	0009	3	id
+8	0xba636	000A	3	id
+8	0xba638	000B	3	id
+8	0xba63a	000C	3	id
+8	0xba63c	000F	3	id
+8	0xba63e	FFFF		end
+9	0xba640	0000	1	id
+9	0xba642	0004	1	id
+9	0xba644	FFFE		next
+9	0xba646	003A	2	id
+9	0xba648	FFFE		next
+9	0xba64a	0001	3	id
+9	0xba64c	0002	3	id
+9	0xba64e	0003	3	id
+9	0xba650	0007	3	id
+9	0xba652	0008	3	id
+9	0xba654	0009	3	id
+9	0xba656	000A	3	id
+9	0xba658	000B	3	id
+9	0xba65a	0015	3	id
+9	0xba65c	001D	3	id
+9	0xba65e	001E	3	id
+9	0xba660	001F	3	id
+9	0xba662	0020	3	id
+9	0xba664	0021	3	id
+9	0xba666	0024	3	id
+9	0xba668	002C	3	id
+9	0xba66a	0047	3	id
+9	0xba66c	0048	3	id
+9	0xba66e	FFFE		next
+9	0xba670	002B	4	id
+9	0xba672	FFFF		end
+10	0xba6a8	0000	1	id
+10	0xba6aa	0004	1	id
+10	0xba6ac	FFFE		next
+10	0xba6ae	001D	2	id
+10	0xba6b0	003A	2	id
+10	0xba6b2	FFFE		next
+10	0xba6b4	0001	3	id
+10	0xba6b6	0002	3	id
+10	0xba6b8	0003	3	id
+10	0xba6ba	0006	3	id
+10	0xba6bc	0007	3	id
+10	0xba6be	0008	3	id
+10	0xba6c0	0009	3	id
+10	0xba6c2	000A	3	id
+10	0xba6c4	000B	3	id
+10	0xba6c6	000C	3	id
+10	0xba6c8	000D	3	id
+10	0xba6ca	000E	3	id
+10	0xba6cc	0014	3	id
+10	0xba6ce	0017	3	id
+10	0xba6d0	001E	3	id
+10	0xba6d2	001F	3	id
+10	0xba6d4	0024	3	id
+10	0xba6d6	0046	3	id
+10	0xba6d8	0047	3	id
+10	0xba6da	0048	3	id
+10	0xba6dc	004E	3	id
+10	0xba6de	0054	3	id
+10	0xba6e0	0057	3	id
+10	0xba6e2	FFFE		next
+10	0xba6e4	002B	4	id
+10	0xba6e6	FFFF		end
+11	0xba6e8	0010	1	id
+11	0xba6ea	0011	1	id
+11	0xba6ec	0012	1	id
+11	0xba6ee	001A	1	id
+11	0xba6f0	FFFE		next
+11	0xba6f2	0028	2	id
+11	0xba6f4	002D	2	id
+11	0xba6f6	0033	2	id
+11	0xba6f8	FFFE		next
+11	0xba6fa	0000	3	id
+11	0xba6fc	0001	3	id
+11	0xba6fe	0002	3	id
+11	0xba700	0003	3	id
+11	0xba702	0004	3	id
+11	0xba704	0005	3	id
+11	0xba706	0006	3	id
+11	0xba708	0007	3	id
+11	0xba70a	0008	3	id
+11	0xba70c	0009	3	id
+11	0xba70e	000A	3	id
+11	0xba710	000B	3	id
+11	0xba712	000C	3	id
+11	0xba714	000D	3	id
+11	0xba716	000E	3	id
+11	0xba718	000F	3	id
+11	0xba71a	0013	3	id
+11	0xba71c	0014	3	id
+11	0xba71e	0017	3	id
+11	0xba720	0018	3	id
+11	0xba722	0019	3	id
+11	0xba724	001F	3	id
+11	0xba726	0020	3	id
+11	0xba728	0021	3	id
+11	0xba72a	0022	3	id
+11	0xba72c	0023	3	id
+11	0xba72e	0024	3	id
+11	0xba730	0026	3	id
+11	0xba732	0027	3	id
+11	0xba734	003A	3	id
+11	0xba736	003C	3	id
+11	0xba738	FFFE		next
+11	0xba73a	002B	4	id
+11	0xba73c	FFFF		end
+12	0xba73e	0000	1	id
+12	0xba740	0004	1	id
+12	0xba742	FFFE		next
+12	0xba744	0023	2	id
+12	0xba746	0031	2	id
+12	0xba748	FFFE		next
+12	0xba74a	0001	3	id
+12	0xba74c	0002	3	id
+12	0xba74e	0003	3	id
+12	0xba750	0008	3	id
+12	0xba752	0009	3	id
+12	0xba754	000B	3	id
+12	0xba756	000C	3	id
+12	0xba758	0018	3	id
+12	0xba75a	0019	3	id
+12	0xba75c	001A	3	id
+12	0xba75e	FFFE		next
+12	0xba760	FFFF		end
+13	0xba762	0000	1	id
+13	0xba764	0004	1	id
+13	0xba766	FFFE		next
+13	0xba768	FFFE		next
+13	0xba76a	0001	3	id
+13	0xba76c	0002	3	id
+13	0xba76e	0003	3	id
+13	0xba770	0018	3	id
+13	0xba772	0019	3	id
+13	0xba774	001A	3	id
+13	0xba776	001B	3	id
+13	0xba778	001C	3	id
+13	0xba77a	001E	3	id
+13	0xba77c	001F	3	id
+13	0xba77e	FFFE		next
+13	0xba780	FFFF		end
+15	0xba5d6	FFFE		next
+15	0xba5d8	0037	2	id
+15	0xba5da	0038	2	id
+15	0xba5dc	FFFE		next
+15	0xba5de	0000	3	id
+15	0xba5e0	0001	3	id
+15	0xba5e2	0002	3	id
+15	0xba5e4	0006	3	id
+15	0xba5e6	0014	3	id
+15	0xba5e8	0015	3	id
+15	0xba5ea	001B	3	id
+15	0xba5ec	0021	3	id
+15	0xba5ee	0022	3	id
+15	0xba5f0	0023	3	id
+15	0xba5f2	FFFF		end
+port_102	0xba674	0000	1	id
+port_102	0xba676	0004	1	id
+port_102	0xba678	FFFE		next
+port_102	0xba67a	001D	2	id
+port_102	0xba67c	003A	2	id
+port_102	0xba67e	FFFE		next
+port_102	0xba680	0001	3	id
+port_102	0xba682	0002	3	id
+port_102	0xba684	0003	3	id
+port_102	0xba686	0007	3	id
+port_102	0xba688	0008	3	id
+port_102	0xba68a	0009	3	id
+port_102	0xba68c	000A	3	id
+port_102	0xba68e	000B	3	id
+port_102	0xba690	0015	3	id
+port_102	0xba692	001E	3	id
+port_102	0xba694	001F	3	id
+port_102	0xba696	0020	3	id
+port_102	0xba698	0021	3	id
+port_102	0xba69a	0024	3	id
+port_102	0xba69c	002C	3	id
+port_102	0xba69e	0047	3	id
+port_102	0xba6a0	0048	3	id
+port_102	0xba6a2	FFFE		next
+port_102	0xba6a4	002B	4	id
+port_102	0xba6a6	FFFF		end

@@ -1,0 +1,94 @@
+{
+  "source": {
+    "name": "大航海时代2 (Daikoukai Jidai II Plus) [加强版] [v1.9F5修正2] [意志之路] [32Mb] (简繁).bin",
+    "sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+    "bytes": 4194304
+  },
+  "layout": {
+    "units": "坐标、行列和块编号均从 0 开始；ROM 地址为文件偏移，指针为大端。",
+    "selector": "FF0813 bit5=1 large，0 small",
+    "blocks": "每块24×24，每格1字节，按行排列；行指针32位，行内块指针24位。",
+    "small": {
+      "row_table": "0x160858",
+      "shape_yx": [
+        1080,
+        2160
+      ],
+      "blocks_yx": [
+        45,
+        90
+      ],
+      "blocks_file": "90-blocks.bin"
+    },
+    "large": {
+      "row_table": "0x1B6402",
+      "shape_yx": [
+        2160,
+        4320
+      ],
+      "blocks_yx": [
+        90,
+        180
+      ],
+      "blocks_file": "180-blocks.bin"
+    },
+    "*.u8": "无文件头，基础网格，偏移=y*宽度+x。保留原始格值，不代表通行性。",
+    "blocks.tsv": "每块的行指针地址、块指针地址、数据起始地址、实耗字节数、解包文件偏移与SHA-256。",
+    "overrides.tsv": "仅大地图且 FF06EF=9。bit 指 FF0046 位号；bit4 优先于 bit2，bit5 优先于 bit3。文件偏移指 overrides.bin；未合入基础网格。",
+    "anchors.tsv": "按既有地点表、候选村落表、海上事件表取中心格，id 为各表十进制编号；event 在不同地图上的序号可能不同。",
+    "site-crosscheck.tsv": "候选村落坐标与 C4 格集合的对称差，不对原始坐标作修正。",
+    "tiles.tsv": "每套地图256个格值及出现次数，含未使用值。"
+  },
+  "verification": {
+    "loader_rom": "0x129954",
+    "native_unpack_rom": "0x0E9158",
+    "independent_decoded_blocks_equal_to_native": 20250,
+    "native_consumed_lengths_checked": 20250,
+    "native_override_blocks": 7,
+    "r6000_cache_equal_blocks": 9,
+    "grid_anchor_rows": 680,
+    "site_C4_differences": 4
+  },
+  "files": {
+    "180-blocks.bin": {
+      "bytes": 9331200,
+      "sha256": "cee19cf476f4bfab00e8ac5d5996388378b75209c92155ba90e35d14308cde33"
+    },
+    "90-blocks.bin": {
+      "bytes": 2332800,
+      "sha256": "59ddcb0865435c65cff7d091ca6f0bfac1862d9fc915b6a9ea8629535a290589"
+    },
+    "anchors.tsv": {
+      "bytes": 25942,
+      "sha256": "b9940e8ae2cc390eb1de82dffd98457dcc0c87b7cdb75c79cb19ad1b863f843e"
+    },
+    "blocks.tsv": {
+      "bytes": 2457075,
+      "sha256": "db743633e42d5a4e736e35a0c9854af7026024d75321e319c3f0bf34c582165d"
+    },
+    "large.u8": {
+      "bytes": 9331200,
+      "sha256": "c84851b69a7ea4e38288c3e40937a4edda8073aac6de40ca4a5fb8cbbe613742"
+    },
+    "overrides.bin": {
+      "bytes": 4032,
+      "sha256": "89b66da855bde2fbb1740bd7f9e9ada19868dcc2827f4e2ebdb78e69950577d7"
+    },
+    "overrides.tsv": {
+      "bytes": 821,
+      "sha256": "3b5c77b0d1194a02bd2f75add9511422665f0616183a7d4004b9e8bd01c02272"
+    },
+    "site-crosscheck.tsv": {
+      "bytes": 196,
+      "sha256": "3cf0ee410cbf6a3e65f9599dd8360c16ae3dc5eec38822c014f81d739185bc30"
+    },
+    "small.u8": {
+      "bytes": 2332800,
+      "sha256": "66f906400e739e296909d7286074e37ab1aa450e1e11684a1472fdaf16d19ae1"
+    },
+    "tiles.tsv": {
+      "bytes": 6805,
+      "sha256": "0dba196fd13c46ec39dddb95af7c4a5d4f076fa938608dff9e54db71dd24dfdc"
+    }
+  }
+}

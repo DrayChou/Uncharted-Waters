@@ -1,0 +1,114 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample": "01_MD_PicoDrive/li-reloaded.ram",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "raw": {
+    "materials.bin": [
+      "0x1b2024",
+      24
+    ],
+    "figureheads.bin": [
+      "0x1b203c",
+      44
+    ],
+    "new-model-groups.bin": [
+      "0x1b4962",
+      144
+    ],
+    "used-model-groups.bin": [
+      "0x1b49f2",
+      144
+    ],
+    "used-exclusion.bin": [
+      "0x1b4a82",
+      14
+    ],
+    "used-extra.bin": [
+      "0x1b4a90",
+      11
+    ],
+    "ship-messages.bin": [
+      "0xb9428",
+      78
+    ]
+  },
+  "groups": "0x1388C8新造、0x143B80二手；港口ROM记录+0x22选18组之一，每组8字节，FF空位；RAM+4与船型详细记录首字节×10比较。当前样本为数值检查，不含任务、可用船位或资金。",
+  "used": "普通池先计算达标数量，再从原表前N项有放回抽3次，N=0不抽；另抽2次，来源0x1B4A90，长度=min(700,港口+0)//70+1。0x138D82在FF0813的bit4或bit5启用时还会过滤14种。used-native为隔离运行0x143B80–0x143C48，非实际库存。used-cache为6个原始RAM样本的3个8字节缓存槽，港口字节均FF。",
+  "materials": "0x13876E普通材质菜单数量=max(1,min(1000,field04)//200)，0x138758铁甲舰直接走内部值6，不给它虚构名称。material-native为39船型的229个参数组合，并非全部可选。成本中间量=详细表+0A的字×(8+编号)//10，耐久=min(255,详细表+1字节×(8+编号)//10)。前者不是最终价格。",
+  "figureheads": "0x139E86基础数量=min(8,field00//100+1)。两发展值均>800且运气>80时另有随机判定；未模拟到店结果。0x139B02价格为编号平方×500，0x139B82保存于船舶扩展记录+1D。编号0名称为空。",
+  "checks": "PicoDrive隔离执行110港的四段数值逻辑、1320次二手生成、229种材料计算及10个船首像价格。",
+  "files": {
+    "figureheads.bin": {
+      "bytes": 44,
+      "sha256": "a3d6d6d40837209ed91afe68af56beb7138fbdf45e2f6969969643e1cf519290"
+    },
+    "figureheads.tsv": {
+      "bytes": 400,
+      "sha256": "ed595991a621f36f7508d3f5e89430f0ff2e6320721cf7a8004ec8e35bddea6f"
+    },
+    "groups.tsv": {
+      "bytes": 10036,
+      "sha256": "5ed5ceb5961fae8d06abe832a9b1388e8816a3e7234781bc28cda9b83548eda2"
+    },
+    "material-native.tsv": {
+      "bytes": 3096,
+      "sha256": "d6cb08c6167ff6d8983e127500d0a4213e1ce1c52b7d59834ba0bf0a73e60e1f"
+    },
+    "materials.bin": {
+      "bytes": 24,
+      "sha256": "196f2ee43b925249d8ba500594fe99f0ba279dbd804cdcca5286fe56dbbeb318"
+    },
+    "materials.tsv": {
+      "bytes": 242,
+      "sha256": "35f4a80c712e44c30ea959e483b20fb91f7121861db0ed785c937c504c002767"
+    },
+    "models.tsv": {
+      "bytes": 4805,
+      "sha256": "aafb3bd0c4b82828a1b64538bd9562ee820c8092d0fd686c8e6e4e8012e21704"
+    },
+    "new-model-groups.bin": {
+      "bytes": 144,
+      "sha256": "e46c19575da393c97abfd78fdc3a7dd697e3d8c8d602c60a22b385d06146072a"
+    },
+    "new-port-models.tsv": {
+      "bytes": 28333,
+      "sha256": "00b4eca87f6ca5a86f7d7b3966b0d22d8cd7e350db1c48485af02c7411f9432d"
+    },
+    "ports-li.tsv": {
+      "bytes": 4793,
+      "sha256": "6eb19048f4321637f156416ded60839ee31f57c1ba2145e98096bcce252fa436"
+    },
+    "ship-messages.bin": {
+      "bytes": 78,
+      "sha256": "87c5d74aa4c7e4750242a43fadb4d8db0bd215569defc101a849ffe170ab32f8"
+    },
+    "used-cache.tsv": {
+      "bytes": 1238,
+      "sha256": "ce62e789c7b1894636d2e9b654988cea70ee02f5a79adc425073738058f0d2ac"
+    },
+    "used-exclusion.bin": {
+      "bytes": 14,
+      "sha256": "2f8436d45d8ba2a1636de76f82ba0eea554702cb76047b5bd7cc95338d81632d"
+    },
+    "used-exclusion.tsv": {
+      "bytes": 439,
+      "sha256": "0a1c7b7bbca4cf8d189eef3273391f6fc65bb66233f14a0ffbea78624eab97bf"
+    },
+    "used-extra.bin": {
+      "bytes": 11,
+      "sha256": "58d041b726a1b0e3ca6fa511c23128b7835e9e7356ca6127d3854f2aa6376926"
+    },
+    "used-model-groups.bin": {
+      "bytes": 144,
+      "sha256": "14705037f36cb1e30c46c49930e5142c4ece248a5627baee467ef47d8e6a74b2"
+    },
+    "used-native.tsv": {
+      "bytes": 37724,
+      "sha256": "f62a9305f5be1a883c99209f9f2caeca670a44823e0f5738e691c32c29374d27"
+    },
+    "used-pools.tsv": {
+      "bytes": 4651,
+      "sha256": "dca74f4854ee1612547cbf8749a5970f4b3e1525399bb58568e81981fe38dc05"
+    }
+  }
+}

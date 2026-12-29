@@ -1,0 +1,10 @@
+﻿attack	defense	attack_candidate	defense_candidate	rom	matrix	zero_branch
+0	0	突刺	化解	0xbc072	4	1
+0	1	突刺	格擋	0xbc074	1	0
+0	2	突刺	回避	0xbc076	2	0
+1	0	斬擊	化解	0xbc078	2	0
+1	1	斬擊	格擋	0xbc07a	4	1
+1	2	斬擊	回避	0xbc07c	1	0
+2	0	強打	化解	0xbc07e	1	0
+2	1	強打	格擋	0xbc080	2	0
+2	2	強打	回避	0xbc082	4	1

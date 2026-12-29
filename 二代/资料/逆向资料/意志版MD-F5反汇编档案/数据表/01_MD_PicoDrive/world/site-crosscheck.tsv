@@ -1,0 +1,5 @@
+map	x	y	site	name	tile_hex	difference
+large	1638	825	141	穿山甲	00	site_without_C4
+small	373	739			C4	C4_without_site
+small	401	364			C4	C4_without_site
+small	424	367			C4	C4_without_site

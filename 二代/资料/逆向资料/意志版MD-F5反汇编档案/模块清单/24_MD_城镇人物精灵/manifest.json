@@ -1,0 +1,92 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw_ranges": {
+    "town-group.bin": [
+      "0xb9a4a",
+      290
+    ],
+    "triplets.bin": [
+      "0x1af086",
+      48
+    ],
+    "exceptions.bin": [
+      "0x1a721a",
+      8
+    ],
+    "npc-tile-offsets.bin": [
+      "0xbd2d4",
+      16
+    ],
+    "conditional-index.bin": [
+      "0xba7ec",
+      16
+    ],
+    "subtables.bin": [
+      "0x1af052",
+      52
+    ]
+  },
+  "table": "0x1AF0B6–0x1AF37E(不含)，178个BE32指针，163个不同地址和163种内容，按原槽位保留重复。0x1183xx分支及0x1172C4加载代码引用。未将槽号直接当人物ID。",
+  "format": "每份768字节，MD 4bpp，24块，每块8×8。每4块为16×16精灵，按列排列。0x115C2A、0x116046：方向0、1、2、3的图块增量0、8、16、8，方向3另加0x800水平翻转；phase为每组的两段物理帧。未恢复全部播放时序及调色板。",
+  "town": "0x11705C按地点查0xB9A4A，0x11732A查12组三元组。0xA000按FF6B05选；0xA300/A600/A900依组；0xAC00取114+特殊地点序号(1起)，未命中时组11取115，否则114。0xAF00条件加载：0x1173E6取113，特殊地点116可取172，其余分支按0xBA7EC查值加11。配置不保证当前场景已加载。",
+  "verification": "PicoDrive 0xDB150与独立解码逐条比对压缩消耗和解包内容。01_MD_PicoDrive每100帧2400–9000，64份VRAM六槽全匹配，3份均未匹配。斜线列举相同资源的全部索引。",
+  "sprite-check": "FF7088与VRAM BDA8各取10条8字节，比较忽略链接字节。仅143条RAM图块满足尺寸、范围、对齐并匹配资源，其中131条显示记录一致，12条不一致（4100、4200和4800–5500），不强行归因。坐标列仅原始字减128，不等于可见。",
+  "files": {
+    "conditional-index.bin": {
+      "bytes": 16,
+      "sha256": "0a4fdc1dd11f1b111c7adc40305541703331a0eadef0372393c3fbbcc644e023"
+    },
+    "exceptions.bin": {
+      "bytes": 8,
+      "sha256": "9cfad01146220e7c2344c6265ae67f558465c624c2cd50a05ab61b27b92a9ac7"
+    },
+    "frames.tsv": {
+      "bytes": 87168,
+      "sha256": "e708abd49ba5a74bd3e6e7b09b1cb180ef663c355c22aad1e7cb5f319886b536"
+    },
+    "npc-tile-offsets.bin": {
+      "bytes": 16,
+      "sha256": "397ced9e28f5be13626bcebb05839021143e54db42cb693a4d53da2175dd5936"
+    },
+    "pointers.be32": {
+      "bytes": 712,
+      "sha256": "cf4e14bcdee0c00757e2bcb6a6061629d505aff616bd395ae1fb80fc1c7b62ad"
+    },
+    "sprite-check.tsv": {
+      "bytes": 43335,
+      "sha256": "c73bfb7472bfbe9eb5b17e98d76e9ae02c0190466c590338d559ae3cc935c5cb"
+    },
+    "sprites-packed.bin": {
+      "bytes": 68145,
+      "sha256": "d3a772cb2512747ed3a5f952c3032951b285bb5e61873401e9d4dd8b32128066"
+    },
+    "sprites.4bpp": {
+      "bytes": 136704,
+      "sha256": "2e945fc091b22bcce75d2f12ea9abaaf98be0e78fdb511652e8ddaf1d3616985"
+    },
+    "sprites.tsv": {
+      "bytes": 19205,
+      "sha256": "6f2bcb4e8d8ed5f7758ff205bd19c1cf728482a6598e5ab8120d5c71baf2a70d"
+    },
+    "subtables.bin": {
+      "bytes": 52,
+      "sha256": "e5acdc326f2f64b6434079f8251a7888939a7f87d537a15c2bf321602a7d80b9"
+    },
+    "town-group.bin": {
+      "bytes": 290,
+      "sha256": "3066190a0998486eec026f9c39945468c0b03c5928bb7fe4820c1776fcf850a8"
+    },
+    "town-links.tsv": {
+      "bytes": 6063,
+      "sha256": "15b0e34498ab9eed6653f7568077206135d5b4e1140a954d96b7bcacd1cc6a2d"
+    },
+    "triplets.bin": {
+      "bytes": 48,
+      "sha256": "9b7d7177e904f0507d4b742d41cd1ca07ce7492696837a9452e52c2dd3cd4390"
+    },
+    "vram-check.tsv": {
+      "bytes": 3661,
+      "sha256": "88a314e49186b0855206cf856f53b3439691bf5a6e420056817a344cc98bb755"
+    }
+  }
+}

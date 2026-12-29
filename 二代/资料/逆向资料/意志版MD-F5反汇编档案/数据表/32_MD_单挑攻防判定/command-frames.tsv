@@ -1,0 +1,10 @@
+﻿role	command	candidate	card_frame	action_index	actor_frame	weapon_frame
+attack	0	突刺	2	0	2	2
+attack	0	突刺	2	1	3	3
+attack	1	斬擊	4	2	4	4
+attack	1	斬擊	4	3	5	5
+attack	2	強打	6	4	6	6
+attack	2	強打	6	5	7	7
+defense	0	化解	8	6	8	8
+defense	1	格擋	9	7	9	9
+defense	2	回避	10	8	10	10

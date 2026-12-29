@@ -1,0 +1,57 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "wave": "0xFB01A注册0x20F图块，0xD9B10、0xD9BE6隔离执行；捕获DMA参数，未做物理显示。4帧各32字节，37次更新换帧，不换算秒。",
+  "ranges": {
+    "wave.4bpp": [
+      "0x1639c",
+      128
+    ],
+    "palette-pointers.be32": [
+      "0x18100",
+      416
+    ],
+    "palette-window.be16": [
+      "0x182a0",
+      2528
+    ],
+    "phase.be16": [
+      "0xba782",
+      16
+    ]
+  },
+  "palettes": "0xF9ECC按FF0476的分带和FF07EB低位填FF7144。0x18100按带×32+相位×8+组×4查指针，覆盖每行前13色。缓存初值设0、跳过0xDC8E6显示调度，43个起始带×2种模式×3种状态×4个相位。小图Y=1009触发南端相位覆盖，日期字节为0。每次独立比较128字节；窗口含未引用字节，非所有排列均自然出现。",
+  "files": {
+    "palette-index.tsv": {
+      "bytes": 2455,
+      "sha256": "7020c3d16b312e2570315a4c0fddfbea6e440a9108bf5f2f06f1f5f293f90982"
+    },
+    "palette-native.tsv": {
+      "bytes": 92754,
+      "sha256": "e912211c9f5e923b925d596da312a057c6de1726bd2669937aff7f6e3387f583"
+    },
+    "palette-pointers.be32": {
+      "bytes": 416,
+      "sha256": "7d80ad1e1827626444ccfd744f83c1dbec27dd441060482dbffc95537cd1d429"
+    },
+    "palette-trials.be16": {
+      "bytes": 132096,
+      "sha256": "c5ded87f7006963129974005df872d444afc6bf37519386f749c9056e71b1a43"
+    },
+    "palette-window.be16": {
+      "bytes": 2528,
+      "sha256": "49f4cd6dd21f396318aae16283ca109a33c3ecbc9353d33c08852b8efaea2df7"
+    },
+    "phase.be16": {
+      "bytes": 16,
+      "sha256": "635c5c0b0793ae3437490ff57b47ef2ebb4d6ebebf71882e99287a054db80bbb"
+    },
+    "wave-native.tsv": {
+      "bytes": 383,
+      "sha256": "945972b64a746f14f9caf8ae444539b1b1f199c8be324832d0df8a53d4d5d7dc"
+    },
+    "wave.4bpp": {
+      "bytes": 128,
+      "sha256": "83d0bf90fd5781164f9b248c4e058de70f3f63bef0ed26a3df44bdf7188762bc"
+    }
+  }
+}

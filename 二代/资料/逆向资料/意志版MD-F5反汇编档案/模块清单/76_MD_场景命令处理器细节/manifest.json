@@ -1,0 +1,41 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "静态反汇编 0x14A0B6–0x14B93A(命令处理器/辅助/BF16E等ROM表)与69–71号已有结论；无原生执行。",
+  "scope": "细化0x14BD14运行时命令处理器：7类有效操作码(0x4A/0x4B/0x4D/0x51/0x52/0x54/0x57)的字段含义、结束条件、绘制/写回行为、辅助例程与ROM表。",
+  "counts": {
+    "command_behaviors": 7,
+    "command_fields": 43,
+    "helpers": 15,
+    "rom_tables": 12,
+    "slot_fields": 6
+  },
+  "limits": [
+    "仅静态分析，未原生执行/逐帧验证；字段含义按处理器读写与调用归纳，'+x?'表示仍存不确定性。",
+    "0x4A/0x52等复杂坐标公式只概括插值/方向码/网格调用链，未穷举所有模式分支(0x4A模式0..3、0x52类型0..3)。",
+    "0x14A260/0xDE5C6/0x14A154/0x14A16C/0x14AF58等内部未细拆；ROM表长度按最小已知读取范围列出，非完整表长。",
+    "网格FFC100/FFC240/FFC380/FFC4C0与0x14列步长由BF146指针与0x14A192/14A1BA/14A3F6取模/除法归纳，未校验整张地图内容。",
+    "0x4A/0x4B等终止与循环行为只按代码分支记录，不保证自然场景出现频率或播放观感。"
+  ],
+  "files": {
+    "command-behavior.tsv": {
+      "bytes": 2146,
+      "sha256": "eec51b6131efb4d7c378cc58dd5a66742a217536a6e30b2d26431b3a92ce9907"
+    },
+    "command-fields.tsv": {
+      "bytes": 3692,
+      "sha256": "823296b77956af01837074d31ac5f19134f3fa1f4ceb47297ac039401ac44bca"
+    },
+    "helpers.tsv": {
+      "bytes": 2371,
+      "sha256": "450c86b065ccd621f1b44681a44c05239694b5338a7b7ec132a6ce51fe77ab6b"
+    },
+    "rom-tables.tsv": {
+      "bytes": 923,
+      "sha256": "2a6aa14c03c0461a130a227e12cc3b68944b2bfae9d59eb5fabc495e2817e16f"
+    },
+    "slot-ffa964.tsv": {
+      "bytes": 587,
+      "sha256": "1054e1f7cdf35641d69fb0a9998c934b8525cc09bc8c1a3fdff89fa4c0dc05f8"
+    }
+  }
+}

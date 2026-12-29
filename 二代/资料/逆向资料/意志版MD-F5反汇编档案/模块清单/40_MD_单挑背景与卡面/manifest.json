@@ -1,0 +1,49 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "resources": "0x10D0C6、0x10D114。0/1为2B8、2BC图块；2为0x4800显存公共图形；3–6为A000背景图块；7–10为32×28原始背景显示字。FF0017=FF分支另将第9–11行各按R(32)循环移位，原表未改。",
+  "ranges": "palettes.be16=BBF3E起6×16色；hud=16D0C起288字；deal-overlay=BBE42起216字节，deal-offsets=BBF1A起36字节。",
+  "cards": "原0x10CC22调用至0x10CCDA，截取显示前30字。奇偶参数×4指令×9数字=72份，与0xBBDE6及0xBBE06原表独立计算一致，保留0–8内部数字。",
+  "checks": "11份由原0xDB150解包；四张背景共3584个图块编号全在对应库内。非最终实景。",
+  "files": {
+    "backgrounds.tsv": {
+      "bytes": 160,
+      "sha256": "5c9ff318135ffbdb9b97eb52d6ddddee482b58810b0ff4b5e2072c87c9473fa6"
+    },
+    "cards.be16": {
+      "bytes": 4320,
+      "sha256": "094005d2ad1a8f6ba69c8934ef732ea122c97b65ae65a416d3e7801e3f5d80da"
+    },
+    "cards.tsv": {
+      "bytes": 5564,
+      "sha256": "296c7d2450202e12ee3b0842e1e4e4d473aba13bb8fc3a715f7cbff1fa4e60ee"
+    },
+    "deal-offsets.be16": {
+      "bytes": 36,
+      "sha256": "10c1ded85922e71b4c6646afcc6a85e8bc00d96a12905e102e14b66befb6663c"
+    },
+    "deal-overlay.be16": {
+      "bytes": 216,
+      "sha256": "724a45f7375ec3540ec3ca4cb66533db5d633757796700ed57bb4e3978243694"
+    },
+    "decoded.bin": {
+      "bytes": 17824,
+      "sha256": "2e0b66ed3509d948f3dda40ac9ab0aaade73128fff731bfd3a365254e156f766"
+    },
+    "hud.be16": {
+      "bytes": 576,
+      "sha256": "184868ae9ddf278a13bc3825b661dfe9ea7657354df30000a33ec9e6bfe7127a"
+    },
+    "packed.bin": {
+      "bytes": 5776,
+      "sha256": "548e5324c111c62cbd794235fd2642f191839f4c97420639ead886baecdf02c8"
+    },
+    "palettes.be16": {
+      "bytes": 192,
+      "sha256": "5cd8bd9ad5ceecfb45a2fa75f8c953724c5105e37b070350947c1e7793c5a443"
+    },
+    "resources.tsv": {
+      "bytes": 1212,
+      "sha256": "8311a04ba6de5c0912276fb851fbd0705b5f70a7275453837e13108f8a8d3b80"
+    }
+  }
+}

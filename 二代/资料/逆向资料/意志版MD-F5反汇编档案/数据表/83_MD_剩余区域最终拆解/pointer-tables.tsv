@@ -1,0 +1,5 @@
+﻿提取名	ROM起点	字节数	内容	归档来源	校验
+icon-pointers.be24	0x1af7de	1005	23号图标24位指针表(335项×3B)，指到icons.tsv source_rom	23_MD_物品与图标/icon-pointers.be24	与归档原文件相同(已匹配ROM)
+graphics-pointers.be24	0x1afbcb	2301	15号图形资源24位指针表(767项×3B)，指到resources.tsv source_rom	15_MD_图形资源/pointers.be24	与归档原文件相同(已匹配ROM)
+text-pointers.be24	0x1b04c8	5238	14号系统文本24位指针表(1746项×3B)，指到messages.tsv text_rom	14_MD_系统文本/pointers.be24	与归档原文件相同(已匹配ROM)
+overview-marker-tables.bin	0xc595e	939	36号世界总览标记两套位置/分块表	36_MD_世界总览图/marker-tables.bin	与归档原文件相同(已匹配ROM)

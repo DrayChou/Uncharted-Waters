@@ -1,0 +1,2814 @@
+﻿区域起点	地址	指令	摘录	判定
+0x1150f2	0x1150f2	cmpi.b	cmpi.b #$8, (a3)	region_start
+0x1150f2	0x115426	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x115558	link.w	link.w a6, #$fff4	after_rts
+0x1150f2	0x1159b8	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x115a12	movea.l	movea.l #$ff7088, a0	after_rts
+0x1150f2	0x115a2e	move.w	move.w $e(a7), d0	after_rts
+0x1150f2	0x115a5c	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x1150f2	0x115aa6	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x115ad8	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x115b12	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x115b84	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x115bd0	move.w	move.w $ff0020.l, d1	after_rts
+0x1150f2	0x115c1a	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x115ca8	movea.w	movea.w $6(a7), a1	after_rts
+0x1150f2	0x115cea	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x115d64	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x1150f2	0x115e3a	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x1150f2	0x115f46	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x115fa4	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x1160bc	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x116416	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x116574	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x116be2	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x116c20	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x116f04	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x116f88	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x116fd8	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x117002	link.w	link.w a6, #$fefc	after_rts
+0x1150f2	0x1176b4	move.b	move.b $420(a3), d6	after_rts
+0x1150f2	0x1178e2	cmpi.b	cmpi.b #$ff, $ff0017.l	after_rts
+0x1150f2	0x117902	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x117c74	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x117f62	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x118254	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x11833c	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x11836e	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x118516	bclr.b	bclr.b #$3, $ff0737.l	after_rts
+0x1150f2	0x11851e	link.w	link.w a6, #$f600	prologue
+0x1150f2	0x118b42	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x118d46	ori.w	ori.w #$8000, $ff7088.l	after_rts
+0x1150f2	0x118d50	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x118dc0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x118e3e	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x11911e	move.w	move.w $ff0020.l, d1	after_rts
+0x1150f2	0x119156	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x119308	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x1150f2	0x1193c6	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x1195ae	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1196c0	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x119732	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x119766	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x1197a8	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x119834	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x11993a	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x119a58	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x119b1c	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x119d62	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x1150f2	0x119eae	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x11a0ca	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11a310	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11a40e	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x11a486	movem.l	movem.l d2-d6/a2-a6, -(a7)	after_rts
+0x1150f2	0x11a52a	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x11a5c0	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x11a5f6	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x11a7de	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x11a8b2	movem.l	movem.l d2-d3/a0-a2, -(a7)	after_rts
+0x1150f2	0x11a974	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x11ab16	moveq	moveq #$0, d1	after_rts
+0x1150f2	0x11ab32	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x11abb6	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x1150f2	0x11afaa	lea.l	lea.l $ff698e.l, a0	after_rts
+0x1150f2	0x11afbe	link.w	link.w a6, #$ff00	after_rts
+0x1150f2	0x11b1fa	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x11b364	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x11b3a8	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x11b3d6	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x11b49c	movea.l	movea.l $10(a7), a0	after_rts
+0x1150f2	0x11b4b4	movea.l	movea.l $10(a7), a0	after_rts
+0x1150f2	0x11b4de	move.l	move.l $8(a7), d1	after_rts
+0x1150f2	0x11b4f6	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11b538	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11b598	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11b67a	bsr.w	bsr.w $11b1fa	after_rts
+0x1150f2	0x11b688	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11b7e8	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11b882	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x11b972	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x11b9d4	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x11bb12	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x11bbcc	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11bd8c	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11bf7a	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11c150	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11c30c	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x11c41e	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x1150f2	0x11c696	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x11c860	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x11ca38	bsr.w	bsr.w $11bbcc	after_rts
+0x1150f2	0x11ca4e	bsr.w	bsr.w $11afbe	after_rts
+0x1150f2	0x11ca64	movem.l	movem.l d3-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x11cb58	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x11ccb2	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11cdcc	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x11cf9e	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d18a	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d34c	bsr.w	bsr.w $11cb58	after_rts
+0x1150f2	0x11d35e	tst.b	tst.b $ff8e3c.l	after_rts
+0x1150f2	0x11d392	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x11d3f0	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d57c	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d700	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x11d746	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d868	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11d91e	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x11d9e6	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x11da60	move.b	move.b $ff07eb.l, d0	after_rts
+0x1150f2	0x11da82	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x11db0c	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x11dbec	move.b	move.b $ff07eb.l, d0	after_rts
+0x1150f2	0x11dc0e	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x11dc98	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x11de22	bsr.w	bsr.w $11dc98	after_rts
+0x1150f2	0x11de28	movea.l	movea.l $8(a7), a1	after_rts
+0x1150f2	0x11de56	movea.l	movea.l $4(a7), a0	after_rts
+0x1150f2	0x11de6c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x11deca	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x11df94	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x11dfca	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x11e072	clr.b	clr.b $ff0016.l	after_rts
+0x1150f2	0x11e1c4	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x11e37e	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x11e528	link.w	link.w a6, #$ffd4	after_rts
+0x1150f2	0x11ea64	link.w	link.w a6, #$fff0	after_rts
+0x1150f2	0x11ed24	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x11edfc	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x11f322	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x11f3ca	link.w	link.w a6, #$ffe0	after_rts
+0x1150f2	0x11f444	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x11f4f0	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x11f734	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x11f890	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x1150f2	0x11f962	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x11fa48	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x11fd06	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x11fe9a	link.w	link.w a6, #$fb18	after_rts
+0x1150f2	0x1200c6	link.w	link.w a6, #$ffe0	after_rts
+0x1150f2	0x1206a6	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x1207aa	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12082c	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x120b00	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x120bd6	clr.b	clr.b (a0)	after_rts
+0x1150f2	0x120c46	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x120cf8	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x120dac	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x120ee4	bsr.w	bsr.w $11fa48	after_rts
+0x1150f2	0x120eea	bsr.w	bsr.w $11fddc	after_rts
+0x1150f2	0x120ef0	link.w	link.w a6, #$fe74	after_rts
+0x1150f2	0x1213a4	move.w	move.w $6(a7), d0	after_rts
+0x1150f2	0x1213f8	movem.l	movem.l d2-d7/a2, -(a7)	after_rts
+0x1150f2	0x121482	pea.l	pea.l $d.w	after_rts
+0x1150f2	0x1214ac	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x121576	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1216e4	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x121db2	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x121df6	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x121e6a	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x12200c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x122066	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x12207e	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x1220f4	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x122270	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x1223a8	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x122632	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x122724	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x122910	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x122950	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x1229e6	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x122a6c	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x122cc4	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x122d1c	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x122f1e	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x122fa2	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x122fda	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x123034	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x123170	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x1231a6	rts	rts	after_rts
+0x1150f2	0x1231a8	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x123206	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x12339e	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x12348c	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1234e8	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x1235e6	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x123634	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x123686	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x123976	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1239a0	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x123a86	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x123ace	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x123b9a	link.w	link.w a6, #$ffe4	after_rts
+0x1150f2	0x123d02	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x123ff4	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x1240ee	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x12431c	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x1150f2	0x124382	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x124584	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x12466a	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x124748	link.w	link.w a6, #$ffe4	after_rts
+0x1150f2	0x12494c	link.w	link.w a6, #$ffe4	after_rts
+0x1150f2	0x124972	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x1150f2	0x124bde	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x124cc8	link.w	link.w a6, #$fc04	after_rts
+0x1150f2	0x124d2c	link.w	link.w a6, #$fc04	after_rts
+0x1150f2	0x124da4	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x1150f2	0x124df4	link.w	link.w a6, #$ff48	after_rts
+0x1150f2	0x12537e	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x1256a0	clr.w	clr.w d4	after_rts
+0x1150f2	0x1256a4	link.w	link.w a6, #$0	prologue
+0x1150f2	0x125712	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x12581a	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x125888	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x1258c2	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x125976	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x1259ac	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1259d4	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x125a4e	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x125ad6	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x125b58	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x125cd4	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x125d4e	link.w	link.w a6, #$ffe0	after_rts
+0x1150f2	0x125f56	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x12609a	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1260c8	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x126102	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x126190	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x126334	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x12667e	bsr.w	bsr.w $124df4	after_rts
+0x1150f2	0x126684	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x126704	jsr	jsr $10c456.l	after_rts
+0x1150f2	0x12670c	bsr.w	bsr.w $125d4e	after_rts
+0x1150f2	0x126712	bsr.w	bsr.w $126190	after_rts
+0x1150f2	0x126718	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1267b6	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x12680e	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1268a0	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x126906	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x126976	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1269d0	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x126ab6	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x126b5c	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x126c46	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x126de4	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x126efa	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x126f86	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x126ffe	move.b	move.b $ff0000.l, d0	after_rts
+0x1150f2	0x12701a	movea.l	movea.l #$ff0000, a0	after_rts
+0x1150f2	0x127038	moveq	moveq #$8, d0	after_rts
+0x1150f2	0x127042	link.w	link.w a6, #$feee	after_rts
+0x1150f2	0x1273fe	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x1274aa	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1274e2	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x127552	dc.w	dc.w $ff30	after_rts
+0x1150f2	0x12767a	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x1276b0	jsr	jsr $dc322.l	after_rts
+0x1150f2	0x1276c4	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x1276e2	move.l	move.l $1aef06.l, -(a7)	after_rts
+0x1150f2	0x1276f8	link.w	link.w a6, #$fe60	after_rts
+0x1150f2	0x127752	move.l	move.l #$8001, -(a7)	after_rts
+0x1150f2	0x127772	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1277e4	pea.l	pea.l $9.w	after_rts
+0x1150f2	0x1277f6	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12781a	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x127854	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x127984	movea.l	movea.l $4(a7), a1	after_rts
+0x1150f2	0x127994	movea.l	movea.l $4(a7), a1	after_rts
+0x1150f2	0x1279a4	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1279f2	link.w	link.w a6, #$fc04	after_rts
+0x1150f2	0x1279fe	link.w	link.w a6, #$fc04	prologue
+0x1150f2	0x127a88	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x127bb0	link.w	link.w a6, #$ff10	after_rts
+0x1150f2	0x127c8e	link.w	link.w a6, #$ff10	prologue
+0x1150f2	0x127df4	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x127e4c	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x127eaa	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x1150f2	0x127f12	link.w	link.w a6, #$ff10	after_rts
+0x1150f2	0x128018	dc.w	dc.w $ff30	after_rts
+0x1150f2	0x12801a	link.w	link.w a6, #$ffdc	prologue
+0x1150f2	0x128508	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x128574	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x128632	bsr.w	bsr.w $128508	after_rts
+0x1150f2	0x128650	move.w	move.w $ff0012.l, $ffa53c.l	after_rts
+0x1150f2	0x12867a	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x12872c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x1287ca	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x128804	movea.l	movea.l $ff8b64.l, a0	after_rts
+0x1150f2	0x12881c	movem.l	movem.l d2-d7/a0-a2, -(a7)	after_rts
+0x1150f2	0x1289c0	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x128a52	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x128b12	move.l	move.l #$8001, -(a7)	after_rts
+0x1150f2	0x128b32	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x128b5e	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x128bb4	dc.w	dc.w $ff30	after_rts
+0x1150f2	0x128bb6	link.w	link.w a6, #$fff4	prologue
+0x1150f2	0x128f9c	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x1150f2	0x128fc8	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x1291d0	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x129252	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x129314	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12932e	link.w	link.w a6, #$ff80	after_rts
+0x1150f2	0x1293dc	jsr	jsr $f5ba2.l	after_rts
+0x1150f2	0x129416	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x129488	pea.l	pea.l $3bb.w	after_rts
+0x1150f2	0x1294a2	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x129510	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x129746	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x129834	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x12984c	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x1150f2	0x1298ce	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x1150f2	0x129954	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x129a88	move.w	move.w #$240, d1	after_rts
+0x1150f2	0x129aec	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x129bb6	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x129c24	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x129c4c	link.w	link.w a6, #$ffc8	after_rts
+0x1150f2	0x129d68	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x1150f2	0x129f00	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x129fb6	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x12a0f6	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x12a130	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x1150f2	0x12a1ba	movea.l	movea.l $8(a7), a1	after_rts
+0x1150f2	0x12a1da	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12a21e	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12a266	movea.l	movea.l $8(a7), a1	after_rts
+0x1150f2	0x12a276	movea.l	movea.l $4(a7), a0	after_rts
+0x1150f2	0x12a28a	movem.l	movem.l d2-d7/a2, -(a7)	after_rts
+0x1150f2	0x12a34a	link.w	link.w a6, #$ffe8	after_rts
+0x1150f2	0x12a88a	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x12a912	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x12a98e	link.w	link.w a6, #$ffe0	after_rts
+0x1150f2	0x12ac60	link.w	link.w a6, #$fdec	after_rts
+0x1150f2	0x12af80	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12afe0	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b022	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x1150f2	0x12b0c4	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b210	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x12b2d0	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x12b3e8	cmp.l	cmp.l (a2), d0	after_rts
+0x1150f2	0x12b432	swap	swap d0	after_rts
+0x1150f2	0x12b438	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b50c	movea.l	movea.l $4(a7), a0	after_rts
+0x1150f2	0x12b524	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x12b546	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b58e	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b646	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12b678	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x12b6c2	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b7b6	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x12b838	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12b960	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x12bd50	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x12bfd8	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x12c03c	link.w	link.w a6, #$fff4	after_rts
+0x1150f2	0x12c45e	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x12c4b6	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x12c520	movea.l	movea.l $4(a7), a1	after_rts
+0x1150f2	0x12c540	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x12c5a0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x12c628	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x12c6cc	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x12c744	dc.w	dc.w $ff30	after_rts
+0x1150f2	0x12ca30	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x12cb94	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x12ccfa	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12cd30	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x1150f2	0x12cf10	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x12cfd0	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12d150	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x12d1fa	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x12d264	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x1150f2	0x12d2fe	moveq	moveq #$0, d1	after_rts
+0x1150f2	0x12d31e	jsr	jsr $ef24a.l	after_rts
+0x1150f2	0x12d334	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x12d50a	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x12d524	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x12d802	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x12d8d4	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x12d922	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x12d9b0	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x12da2e	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x1150f2	0x12dac0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x12db2e	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x12dd06	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x12dd50	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x12df1e	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x12e084	movea.l	movea.l $ff8ae0.l, a1	after_rts
+0x1150f2	0x12e22a	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x12e3d4	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x12e530	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x12e5dc	movea.l	movea.l #$ffa95b, a0	after_rts
+0x1150f2	0x12e776	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x12e988	movea.l	movea.l $ff8ffc.l, a0	after_rts
+0x1150f2	0x12ea2c	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x1150f2	0x12eb06	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x1150f2	0x12ebc8	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x12ecaa	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x12ee84	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x12eff8	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x12f0ce	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x12f248	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x12f47a	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x12f486	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x12f504	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12f558	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12f590	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x12f5de	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x12f638	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x12f7b4	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x12fbc2	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x12fcd6	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x12ff68	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x12ffee	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x130414	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x1304e2	movea.l	movea.l $ffaa58.l, a0	after_rts
+0x1150f2	0x13052a	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x130598	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x130776	cmpi.b	cmpi.b #$74, $ff0017.l	after_rts
+0x1150f2	0x130786	move.b	move.b #$d, $ff7498.l	after_rts
+0x1150f2	0x13082e	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x13088c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x13092c	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x1309dc	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x130b7a	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x130bba	move.l	move.l #$3e556f, $ff8e5c.l	after_rts
+0x1150f2	0x130c2a	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x130c50	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x130c78	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x130cd2	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x130fb8	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x130fdc	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x131204	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x1312ea	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1313a2	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1315cc	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1318dc	subq.l	subq.l #$4, a7	after_rts
+0x1150f2	0x1319e4	link.w	link.w a6, #$ffee	after_rts
+0x1150f2	0x131abe	link.w	link.w a6, #$ffa2	after_rts
+0x1150f2	0x131c4c	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x131c84	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x131d68	move.l	move.l #$8001, -(a7)	after_rts
+0x1150f2	0x131da6	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x131f50	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x131f84	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x1320cc	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x1322e2	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x132562	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x132800	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x1328b8	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x13293e	link.w	link.w a6, #$ffd8	after_rts
+0x1150f2	0x132a02	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x132e70	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x132eda	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x132eec	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x132efe	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x133144	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1331a0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x133262	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x1333a6	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x133434	bsr.w	bsr.w $133144	after_rts
+0x1150f2	0x13343a	move.l	move.l #$3e5638, $ff8e5c.l	after_rts
+0x1150f2	0x133470	movem.l	movem.l d2-d6/a5, -(a7)	after_rts
+0x1150f2	0x1335fe	movem.l	movem.l d2-d4/a3-a5, -(a7)	after_rts
+0x1150f2	0x13372e	movem.l	movem.l d2-d5/a4-a5, -(a7)	after_rts
+0x1150f2	0x133924	movem.l	movem.l d2-d5/a4-a5, -(a7)	after_rts
+0x1150f2	0x133a26	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x133ac6	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x133cca	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x133d44	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x1150f2	0x133e24	link.w	link.w a6, #$ff00	after_rts
+0x1150f2	0x133e5a	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x133eb0	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1340b0	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1342c8	link.w	link.w a6, #$ffd8	after_rts
+0x1150f2	0x134344	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x1343b2	pea.l	pea.l $3e56e5.l	after_rts
+0x1150f2	0x1343c6	cmpi.b	cmpi.b #$ff, $ff0017.l	after_rts
+0x1150f2	0x134408	pea.l	pea.l $3e56f2.l	after_rts
+0x1150f2	0x13441c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x1344e0	moveq	moveq #$10, d0	after_rts
+0x1150f2	0x13451a	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x13459c	moveq	moveq #$20, d0	after_rts
+0x1150f2	0x134604	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x13491c	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x134964	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x134a72	moveq	moveq #$1, d5	after_rts
+0x1150f2	0x134b2a	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x134b3e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x134c10	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x134c2a	link.w	link.w a6, #$0	prologue
+0x1150f2	0x134d88	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x134e70	jsr	jsr $ef24a.l	after_rts
+0x1150f2	0x134ea2	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x134ed0	link.w	link.w a6, #$ffc0	after_rts
+0x1150f2	0x1351ea	dc.w	dc.w $ff30	after_rts
+0x1150f2	0x1351ec	link.w	link.w a6, #$ff88	prologue
+0x1150f2	0x13555c	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1355e2	movea.l	movea.l $ff8b6c.l, a0	after_rts
+0x1150f2	0x135646	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1356a4	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1356de	link.w	link.w a6, #$ff00	after_rts
+0x1150f2	0x1358f2	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1359c6	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x135b2e	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x1150f2	0x135c30	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x135c76	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x135d44	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x135eac	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x1360e0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x1361de	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x13642e	pea.l	pea.l $65d.w	after_rts
+0x1150f2	0x136610	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x1368f0	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x136ba6	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x136d24	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x136eac	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x136fc6	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x136fe0	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x137066	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x137372	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1373ce	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1374fc	link.w	link.w a6, #$fff2	after_rts
+0x1150f2	0x137942	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x137ba6	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x137c2c	link.w	link.w a6, #$fff4	after_rts
+0x1150f2	0x137ea2	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x1150f2	0x137f52	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x138112	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x1381b8	link.w	link.w a6, #$ffe4	after_rts
+0x1150f2	0x138386	movea.l	movea.l $ff8cb8.l, a0	after_rts
+0x1150f2	0x1383aa	link.w	link.w a6, #$ffe4	after_rts
+0x1150f2	0x138694	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x138734	subq.l	subq.l #$4, a7	after_rts
+0x1150f2	0x1388a6	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x138c3e	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x1150f2	0x138d38	link.w	link.w a6, #$fff2	after_rts
+0x1150f2	0x139076	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x1391ae	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x13938c	link.w	link.w a6, #$ff80	after_rts
+0x1150f2	0x139404	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x1394ca	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x13955c	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x139622	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x1396b6	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x1397a6	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x1398fc	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x139a62	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x139bac	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x139e70	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x139fb0	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x13a10e	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x13a27c	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x13a484	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x13a4ce	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x13a632	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x1150f2	0x13a748	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x13a8a2	link.w	link.w a6, #$ffe8	after_rts
+0x1150f2	0x13aa72	move.w	move.w $ffa474.l, d0	after_rts
+0x1150f2	0x13aab4	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x13ac14	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x13ac32	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x13acb2	cmpi.b	cmpi.b #$78, $ff0017.l	after_rts
+0x1150f2	0x13ad42	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x13af60	link.w	link.w a6, #$ffec	after_rts
+0x1150f2	0x13b0ee	clr.b	clr.b $1b(a3)	after_rts
+0x1150f2	0x13b2a6	moveq	moveq #$0, d0	after_rts
+0x1150f2	0x13b2dc	tst.l	tst.l $4c(a3)	after_rts
+0x1150f2	0x13b414	bsr.w	bsr.w $13b2a6	after_rts
+0x1150f2	0x13b4d8	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x13b6ca	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x13b80e	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x13ba56	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x13bb54	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x13bb9e	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x1150f2	0x13bc64	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x13bd52	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x13bdf4	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x1150f2	0x13beb8	cmpi.b	cmpi.b #$74, $ff0017.l	after_rts
+0x1150f2	0x13bec8	link.w	link.w a6, #$ffe4	prologue
+0x1150f2	0x13c028	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x13c09e	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x1150f2	0x13c402	cmpi.b	cmpi.b #$64, $ff0017.l	after_rts
+0x1150f2	0x13c45c	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13c60e	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x13c7cc	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x13c88a	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13ca04	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x13cbe4	movea.l	movea.l #$ff68b0, a1	after_rts
+0x1150f2	0x13ce48	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x1150f2	0x13cfac	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x13d1d8	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x13d3d0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x13d424	link.w	link.w a6, #$fe00	after_rts
+0x1150f2	0x13d554	link.w	link.w a6, #$ffc8	after_rts
+0x1150f2	0x13d8a6	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x13d8d0	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x13d8f6	link.w	link.w a6, #$ffcc	after_rts
+0x1150f2	0x13d9b6	movea.l	movea.l a3, a0	after_rts
+0x1150f2	0x13d9ca	moveq	moveq #$0, d1	after_rts
+0x1150f2	0x13d9e2	link.w	link.w a6, #$ffd0	after_rts
+0x1150f2	0x13dac6	rts	rts	after_rts
+0x1150f2	0x13dac8	rts	rts	after_rts
+0x1150f2	0x13daca	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13db1c	link.w	link.w a6, #$fd00	after_rts
+0x1150f2	0x13db54	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x13db92	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13dc7a	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x13dce0	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x13dd26	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13de28	pea.l	pea.l $17.w	after_rts
+0x1150f2	0x13de8a	link.w	link.w a6, #$ffd0	after_rts
+0x1150f2	0x13def0	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13e0d4	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x13e0fa	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13e12c	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x13e35a	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x13e5be	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13e7ca	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x1150f2	0x13e82a	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x13e8b8	link.w	link.w a6, #$ff34	after_rts
+0x1150f2	0x13ebb8	link.w	link.w a6, #$fc04	after_rts
+0x1150f2	0x13ec54	jsr	jsr $df468.l	after_rts
+0x1150f2	0x13ed58	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x13ed84	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x13eec0	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x13f420	pea.l	pea.l $67a.w	after_rts
+0x1150f2	0x13f49a	pea.l	pea.l $1f.l	after_rts
+0x1150f2	0x13f644	move.l	move.l $1aecfe.l, -(a7)	after_rts
+0x1150f2	0x13f65a	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x13f6a6	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x13f6be	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x1150f2	0x13f6f4	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x13f7ea	pea.l	pea.l $8.w	after_rts
+0x1150f2	0x13f802	move.l	move.l $1aef46.l, -(a7)	after_rts
+0x1150f2	0x13f818	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x13f8aa	link.w	link.w a6, #$ffd8	after_rts
+0x1150f2	0x13f9e8	movea.l	movea.l #$ff7448, a0	after_rts
+0x1150f2	0x13fa5e	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x1150f2	0x13fb76	move.l	move.l $1aef0a.l, -(a7)	after_rts
+0x1150f2	0x13fb8c	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13fd2e	move.l	move.l $1aed06.l, -(a7)	after_rts
+0x1150f2	0x13fd44	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x13fdc6	move.l	move.l $1aed02.l, -(a7)	after_rts
+0x1150f2	0x13fddc	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x13fe5e	pea.l	pea.l $1.w	after_rts
+0x1150f2	0x13fe88	pea.l	pea.l $72.w	after_rts
+0x1150f2	0x13fef2	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x13ff3a	bsr.w	bsr.w $13fe88	after_rts
+0x1150f2	0x13ff40	link.w	link.w a6, #$ffcc	after_rts
+0x1150f2	0x14007c	pea.l	pea.l $8f.w	after_rts
+0x1150f2	0x1400b0	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x140270	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x140282	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x1150f2	0x140398	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x14045e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x1404ca	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x1404e8	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x1150f2	0x140522	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x1150f2	0x14059e	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x1150f2	0x14061a	link.w	link.w a6, #$ffdc	after_rts
+0x1150f2	0x14070c	move.l	move.l a2, -(a7)	after_rts
+0x1150f2	0x14077a	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x140834	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x140878	move.l	move.l $4(a7), d1	after_rts
+0x1150f2	0x14089c	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x1150f2	0x1408e8	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x1150f2	0x1409c6	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x1150f2	0x140a4a	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x140c78	link.w	link.w a6, #$ffe0	after_rts
+0x1150f2	0x141066	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x14111c	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1411f4	jsr	jsr $e44ce.l	after_rts
+0x1150f2	0x1411fc	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x14131c	clr.l	clr.l -(a7)	after_rts
+0x1150f2	0x14132e	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x1413b0	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x141444	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x14149c	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x1414dc	pea.l	pea.l $a.w	after_rts
+0x1150f2	0x14151c	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x1150f2	0x141534	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x141596	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x14162c	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x1150f2	0x141646	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x1416a8	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x1150f2	0x14171e	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x1150f2	0x141788	movea.l	movea.l #$ffaa60, a0	after_rts
+0x1150f2	0x1417e6	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x1150f2	0x141850	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x141944	link.w	link.w a6, #$ffa4	after_rts
+0x1150f2	0x14209a	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x14217c	link.w	link.w a6, #$ff70	after_rts
+0x1150f2	0x14232a	link.w	link.w a6, #$0	after_rts
+0x1150f2	0x142396	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x1150f2	0x142722	link.w	link.w a6, #$fffc	after_rts
+0x1150f2	0x1428d0	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x142a6e	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x142ab2	move.l	move.l d2, -(a7)	after_rts
+0x1150f2	0x142b2e	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x1150f2	0x142c9c	link.w	link.w a6, #$fff4	after_rts
+0x1150f2	0x142fd0	movem.l	movem.l d2-d6/a2, -(a7)	after_rts
+0x1150f2	0x14309e	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x1150f2	0x14323c	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x1150f2	0x143436	link.w	link.w a6, #$fff8	after_rts
+0x1150f2	0x1436c4	movem.l	movem.l d2-d7, -(a7)	after_rts
+0x148c68	0x148c68	unlk	unlk a6	region_start
+0x148c68	0x148c6c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x148cb4	bsr.b	bsr.b $148cc2	after_rts
+0x148c68	0x148cc2	moveq	moveq #$1, d0	after_rts
+0x148c68	0x148d2a	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x148c68	0x148e20	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x148e52	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x148ef4	dc.w	dc.w $ff30	after_rts
+0x148c68	0x14902c	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x149062	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x14911e	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x1491ec	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14926e	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x148c68	0x149644	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x1497de	movea.l	movea.l $ff8ac0.l, a0	after_rts
+0x148c68	0x1497fe	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x148c68	0x149acc	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x148c68	0x149d3c	movea.l	movea.l a3, a2	after_rts
+0x148c68	0x149fc2	jsr	jsr $f381e.l	after_rts
+0x148c68	0x149fd8	rts	rts	after_rts
+0x148c68	0x149fda	rts	rts	after_rts
+0x148c68	0x149fdc	rts	rts	after_rts
+0x148c68	0x149fde	rts	rts	after_rts
+0x148c68	0x149fe0	rts	rts	after_rts
+0x148c68	0x149fe2	rts	rts	after_rts
+0x148c68	0x149fe4	movea.l	movea.l $ff8ac0.l, a0	after_rts
+0x148c68	0x14a00a	rts	rts	after_rts
+0x148c68	0x14a00c	dc.w	dc.w $ff30	after_rts
+0x148c68	0x14a00e	link.w	link.w a6, #$fffc	prologue
+0x148c68	0x14a0b6	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x148c68	0x14a11e	movea.l	movea.l $4(a7), a0	after_rts
+0x148c68	0x14a154	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14a16c	move.l	move.l $4(a7), d1	after_rts
+0x148c68	0x14a192	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14a1ba	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x14a244	move.l	move.l $8(a7), d1	after_rts
+0x148c68	0x14a260	move.w	move.w $6(a7), d1	after_rts
+0x148c68	0x14a280	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x14a398	move.l	move.l $4(a7), d1	after_rts
+0x148c68	0x14a3be	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x148c68	0x14a3f6	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x14a468	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14a582	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14a62a	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x14a9f0	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x148c68	0x14aa8e	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14aae0	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x14ab5c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14abaa	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x14ad32	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x148c68	0x14add4	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x148c68	0x14ae96	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14af58	link.w	link.w a6, #$0	after_rts
+0x148c68	0x14b02e	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x14b124	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x148c68	0x14b198	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x14b21a	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x14b3ec	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x14b46e	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x148c68	0x14b4fa	link.w	link.w a6, #$ffec	after_rts
+0x148c68	0x14b7de	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x14b93a	link.w	link.w a6, #$ffe8	after_rts
+0x148c68	0x14bc2e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14bc6a	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14bca6	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14bd14	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x14be2c	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x14bea8	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x14bf4e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x14c00a	move.l	move.l $c(a7), d0	after_rts
+0x148c68	0x14c036	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14c05e	move.w	move.w $ffa968.l, d0	after_rts
+0x148c68	0x14c084	movem.l	movem.l d2/a2-a6, -(a7)	after_rts
+0x148c68	0x14c14e	movem.l	movem.l d2-d6/a2, -(a7)	after_rts
+0x148c68	0x14c214	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x14c288	bsr.w	bsr.w $14bf4e	after_rts
+0x148c68	0x14c2b4	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x14c502	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x14c6d2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14c6ec	dc.w	dc.w $ff30	after_rts
+0x148c68	0x14c710	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14c78a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14c80c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x14c874	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14c8b0	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x148c68	0x14ca42	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14ca4e	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14ca5a	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14ca66	pea.l	pea.l $7.w	after_rts
+0x148c68	0x14ca72	pea.l	pea.l $8.w	after_rts
+0x148c68	0x14ca7e	pea.l	pea.l $9.w	after_rts
+0x148c68	0x14ca8a	pea.l	pea.l $a.w	after_rts
+0x148c68	0x14ca96	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x14cb4e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cb72	move.l	move.l $ff0196.l, d1	after_rts
+0x148c68	0x14cb9a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cbbe	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cbde	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cbfe	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cc1e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cc3e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cc64	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cc84	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cca4	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14ccc4	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14ccde	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14ccf8	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cd18	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cd3e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cd58	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cd72	movea.l	movea.l #$ff0152, a0	after_rts
+0x148c68	0x14cda0	movea.l	movea.l #$ff0152, a0	after_rts
+0x148c68	0x14cdcc	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14cdec	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14ce2a	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14ce72	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14cf34	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14cf96	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14cfb0	bsr.w	bsr.w $14cfd4	after_rts
+0x148c68	0x14cfd4	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d00a	moveq	moveq #$5, d0	after_rts
+0x148c68	0x14d044	moveq	moveq #$5, d0	after_rts
+0x148c68	0x14d09e	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14d0c4	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d132	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d180	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d1ae	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d20e	moveq	moveq #$1, d1	after_rts
+0x148c68	0x14d25c	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d29e	movem.l	movem.l d2, -(a7)	after_rts
+0x148c68	0x14d334	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d360	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d3a2	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d404	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d464	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14d4c4	pea.l	pea.l $f5adc.l	after_rts
+0x148c68	0x14d56c	moveq	moveq #$0, d1	after_rts
+0x148c68	0x14d5ac	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d5de	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14d60e	pea.l	pea.l $1f.w	after_rts
+0x148c68	0x14d61e	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x14d644	pea.l	pea.l $6d.w	after_rts
+0x148c68	0x14d698	move.l	move.l #$ffff, -(a7)	after_rts
+0x148c68	0x14d6ea	dc.w	dc.w $ff30	after_rts
+0x148c68	0x14d714	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d72a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d742	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d75a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d772	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d78a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d7a2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d7ba	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14d7d2	jsr	jsr $14c288.l	after_rts
+0x148c68	0x14d7da	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d86c	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14d886	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d8f2	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x14d91c	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14d92a	jsr	jsr $14c036.l	after_rts
+0x148c68	0x14d946	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14d98e	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14d99c	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14d9ae	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14da3c	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14daa6	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14dab4	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14db14	move.w	move.w #$2, $ffa978.l	after_rts
+0x148c68	0x14db2c	jsr	jsr $14c036.l	after_rts
+0x148c68	0x14db40	pea.l	pea.l $61.w	after_rts
+0x148c68	0x14db58	pea.l	pea.l $6d.w	after_rts
+0x148c68	0x14db6e	pea.l	pea.l $60.w	after_rts
+0x148c68	0x14db86	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x148c68	0x14dc08	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14dc2a	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14dc4c	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14dc6e	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14dc7c	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14dc8a	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14dc98	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x148c68	0x14ddea	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14de0a	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x148c68	0x14e008	movea.l	movea.l #$ffa964, a0	after_rts
+0x148c68	0x14e02a	jsr	jsr $14c036.l	after_rts
+0x148c68	0x14e05a	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14e084	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14e0ba	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14e180	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14e196	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14e200	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14e2ba	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x14e3a2	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x14e4c6	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14e4d4	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x14e5bc	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x14e692	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14e758	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14e77a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14e7ea	pea.l	pea.l $70.w	after_rts
+0x148c68	0x14e802	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14e88a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14e94e	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14e964	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x14ea4c	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14ea62	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14ea84	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x14eac0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x14eb4e	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x14eb90	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14ec40	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14ecb2	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14ecfa	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14ed42	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14ed50	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14ed92	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14eda0	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14ee3a	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14ee48	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14eed0	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14eede	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14ef96	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x14efd2	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14efe0	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x14f0b8	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14f0c6	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x14f158	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14f166	jsr	jsr $14c036.l	after_rts
+0x148c68	0x14f188	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14f232	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x14f32e	jsr	jsr $14c6d2.l	after_rts
+0x148c68	0x14f33c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x14f43e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f470	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f492	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14f4da	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x14f508	move.w	move.w #$d, $ff8d7c.l	after_rts
+0x148c68	0x14f58a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f596	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f5a4	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f5b2	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f5c0	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f5ce	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f5dc	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f5ea	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f5f8	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f608	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f618	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f628	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f638	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f648	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f658	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f666	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f676	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f686	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f696	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f6a6	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f6b6	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f6c6	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f6d4	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f6e4	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f6f4	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f704	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f714	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f724	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f734	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f742	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f752	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f762	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f772	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f782	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f792	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f7a2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f7b0	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f7c0	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f7d0	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f7e0	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f7f0	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f800	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f810	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14f81e	pea.l	pea.l $1.w	after_rts
+0x148c68	0x14f82e	pea.l	pea.l $2.w	after_rts
+0x148c68	0x14f83e	pea.l	pea.l $3.w	after_rts
+0x148c68	0x14f84e	pea.l	pea.l $4.w	after_rts
+0x148c68	0x14f85e	pea.l	pea.l $5.w	after_rts
+0x148c68	0x14f86e	pea.l	pea.l $6.w	after_rts
+0x148c68	0x14f87e	movea.l	movea.l #$ff8d7c, a0	after_rts
+0x148c68	0x14f8a0	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14f960	link.w	link.w a6, #$ffe0	after_rts
+0x148c68	0x14f9b6	link.w	link.w a6, #$ffd8	after_rts
+0x148c68	0x14fa32	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14fa52	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14fa74	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x14faee	dc.w	dc.w $ff30	after_rts
+0x148c68	0x14fb12	rts	rts	after_rts
+0x148c68	0x14fb14	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fb2c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fb44	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fb5c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fb74	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fb8c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fba4	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fbbc	jsr	jsr $14c288.l	after_rts
+0x148c68	0x14fbc4	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fbda	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fbf0	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fc06	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fc1c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fc32	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fc48	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x14fc5e	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14fd58	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x14fe72	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x14fe9e	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x14fecc	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x14ff20	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14ff6e	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x14ffa6	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x148c68	0x150006	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x15006a	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x1500d2	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x148c68	0x150262	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x150296	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x148c68	0x150300	pea.l	pea.l $c0270.l	after_rts
+0x148c68	0x15031c	move.w	move.w $a(a7), d1	after_rts
+0x148c68	0x150336	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x150380	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x148c68	0x150418	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x148c68	0x15049e	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x1504ea	pea.l	pea.l $3.w	after_rts
+0x148c68	0x1504f8	pea.l	pea.l $1.w	after_rts
+0x148c68	0x15051e	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15056a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x150590	pea.l	pea.l $4.w	after_rts
+0x148c68	0x1505a8	jsr	jsr $14c05e.l	after_rts
+0x148c68	0x1505b0	jsr	jsr $14c05e.l	after_rts
+0x148c68	0x1505bc	pea.l	pea.l $1.w	after_rts
+0x148c68	0x1505d2	pea.l	pea.l $4.w	after_rts
+0x148c68	0x1505ec	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1505f6	pea.l	pea.l $1.w	after_rts
+0x148c68	0x150604	pea.l	pea.l $1.w	after_rts
+0x148c68	0x150614	pea.l	pea.l $2.w	after_rts
+0x148c68	0x150624	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150686	pea.l	pea.l $1.w	after_rts
+0x148c68	0x1506ca	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150714	pea.l	pea.l $5.w	after_rts
+0x148c68	0x150728	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x15079c	pea.l	pea.l $c02dc.l	after_rts
+0x148c68	0x15080a	pea.l	pea.l $c0306.l	after_rts
+0x148c68	0x150832	pea.l	pea.l $c033e.l	after_rts
+0x148c68	0x15084e	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150868	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150884	pea.l	pea.l $4.w	after_rts
+0x148c68	0x150890	pea.l	pea.l $c036e.l	after_rts
+0x148c68	0x1508a8	move.w	move.w #$c, $ff8d7c.l	after_rts
+0x148c68	0x1508bc	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1508c8	jsr	jsr $14c036.l	after_rts
+0x148c68	0x15092a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x150964	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150976	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1509a2	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1509ce	pea.l	pea.l $1.w	after_rts
+0x148c68	0x1509fc	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x150a2a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x150a7e	pea.l	pea.l $c038e.l	after_rts
+0x148c68	0x150aa0	pea.l	pea.l $4.w	after_rts
+0x148c68	0x150aae	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x150b58	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x150ba0	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x150bbe	pea.l	pea.l $c03d4.l	after_rts
+0x148c68	0x150bd0	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x150c18	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x150e14	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x150f64	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15119c	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x1513b2	bsr.w	bsr.w $1505ec	after_rts
+0x148c68	0x1513ce	pea.l	pea.l $3.w	after_rts
+0x148c68	0x151434	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15145c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15148a	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15156a	pea.l	pea.l $4.w	after_rts
+0x148c68	0x151584	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1515e6	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15165e	bsr.w	bsr.w $14fb14	after_rts
+0x148c68	0x1516d0	pea.l	pea.l $4.w	after_rts
+0x148c68	0x15170e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15171a	pea.l	pea.l $2.w	after_rts
+0x148c68	0x151738	pea.l	pea.l $4.w	after_rts
+0x148c68	0x151752	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15179a	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x15197e	pea.l	pea.l $4.w	after_rts
+0x148c68	0x151992	rts	rts	after_rts
+0x148c68	0x151994	bsr.w	bsr.w $14fb14	after_rts
+0x148c68	0x1519ec	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x151a8a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x151b1e	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x151b96	pea.l	pea.l $6.w	after_rts
+0x148c68	0x151bb0	pea.l	pea.l $3.w	after_rts
+0x148c68	0x151c10	pea.l	pea.l $1.w	after_rts
+0x148c68	0x151c4c	pea.l	pea.l $1.w	after_rts
+0x148c68	0x151c6a	pea.l	pea.l $3.w	after_rts
+0x148c68	0x151c7a	bsr.w	bsr.w $150590	after_rts
+0x148c68	0x151c84	bsr.w	bsr.w $150590	after_rts
+0x148c68	0x151ca4	bsr.w	bsr.w $14fb14	after_rts
+0x148c68	0x151cc4	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x151d7c	pea.l	pea.l $3.w	after_rts
+0x148c68	0x151dce	pea.l	pea.l $2.w	after_rts
+0x148c68	0x151de4	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x151e54	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x151e68	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x151ea0	pea.l	pea.l $3.w	after_rts
+0x148c68	0x151ed4	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x151f32	pea.l	pea.l $c0642.l	after_rts
+0x148c68	0x151f6a	pea.l	pea.l $1.w	after_rts
+0x148c68	0x151f78	pea.l	pea.l $1.w	after_rts
+0x148c68	0x151f90	pea.l	pea.l $c0688.l	after_rts
+0x148c68	0x151fe2	pea.l	pea.l $1.w	after_rts
+0x148c68	0x151ffc	pea.l	pea.l $c06a8.l	after_rts
+0x148c68	0x15201c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152076	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1520a0	pea.l	pea.l $c06fe.l	after_rts
+0x148c68	0x1520dc	pea.l	pea.l $d.w	after_rts
+0x148c68	0x152102	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x15213c	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1521e8	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x152236	pea.l	pea.l $5.w	after_rts
+0x148c68	0x15224a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152278	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x1522b4	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x152356	pea.l	pea.l $3.w	after_rts
+0x148c68	0x1523bc	pea.l	pea.l $2.w	after_rts
+0x148c68	0x1523c8	pea.l	pea.l $1.w	after_rts
+0x148c68	0x1523f8	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152428	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152436	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152446	pea.l	pea.l $2.w	after_rts
+0x148c68	0x152456	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152464	pea.l	pea.l $2.w	after_rts
+0x148c68	0x152472	pea.l	pea.l $2.w	after_rts
+0x148c68	0x152482	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x152508	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152518	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152528	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152536	pea.l	pea.l $3.w	after_rts
+0x148c68	0x152544	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x152604	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152612	pea.l	pea.l $3.w	after_rts
+0x148c68	0x152622	pea.l	pea.l $3.w	after_rts
+0x148c68	0x152632	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15268e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1526c4	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1526fa	pea.l	pea.l $1.w	after_rts
+0x148c68	0x15270a	pea.l	pea.l $6.w	after_rts
+0x148c68	0x152718	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152726	pea.l	pea.l $3.w	after_rts
+0x148c68	0x152736	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152746	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152756	pea.l	pea.l $3.w	after_rts
+0x148c68	0x152766	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x152774	jsr	jsr $df468.l	after_rts
+0x148c68	0x1527da	jsr	jsr $df468.l	after_rts
+0x148c68	0x15280c	rts	rts	after_rts
+0x148c68	0x15280e	rts	rts	after_rts
+0x148c68	0x152810	rts	rts	after_rts
+0x148c68	0x152812	rts	rts	after_rts
+0x148c68	0x152814	dc.w	dc.w $ff30	after_rts
+0x148c68	0x152838	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15284e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152866	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15287e	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152896	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1528ae	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1528c6	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1528de	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1528f6	jsr	jsr $14c288.l	after_rts
+0x148c68	0x1528fe	pea.l	pea.l $1.w	after_rts
+0x148c68	0x152916	pea.l	pea.l $4.w	after_rts
+0x148c68	0x152924	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x15294e	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x148c68	0x15299c	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x152a44	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x152a78	pea.l	pea.l $c0896.l	after_rts
+0x148c68	0x152a9a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x152aee	pea.l	pea.l $c0902.l	after_rts
+0x148c68	0x152b50	pea.l	pea.l $c0902.l	after_rts
+0x148c68	0x152b62	pea.l	pea.l $c0902.l	after_rts
+0x148c68	0x152b84	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x152bb2	pea.l	pea.l $c0942.l	after_rts
+0x148c68	0x152bd4	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x152c40	pea.l	pea.l $c09a2.l	after_rts
+0x148c68	0x152c52	pea.l	pea.l $c09a2.l	after_rts
+0x148c68	0x152c64	pea.l	pea.l $c09a2.l	after_rts
+0x148c68	0x152c8c	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x152d16	jsr	jsr $14c036.l	after_rts
+0x148c68	0x152d3a	jsr	jsr $df468.l	after_rts
+0x148c68	0x152d98	jsr	jsr $df468.l	after_rts
+0x148c68	0x152dca	pea.l	pea.l $c0a3c.l	after_rts
+0x148c68	0x152dda	pea.l	pea.l $c0a62.l	after_rts
+0x148c68	0x152dea	pea.l	pea.l $c0a88.l	after_rts
+0x148c68	0x152dfa	bsr.w	bsr.w $15284e	after_rts
+0x148c68	0x152e04	bsr.w	bsr.w $152dfa	after_rts
+0x148c68	0x152e0e	bsr.w	bsr.w $152916	after_rts
+0x148c68	0x152e18	bsr.w	bsr.w $152dda	after_rts
+0x148c68	0x152e30	bsr.w	bsr.w $152dda	after_rts
+0x148c68	0x152e3a	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152e76	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152e88	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152eb8	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152eca	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152edc	pea.l	pea.l $c0b26.l	after_rts
+0x148c68	0x152efe	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x152f14	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x152f6a	pea.l	pea.l $40.w	after_rts
+0x148c68	0x152fce	bsr.w	bsr.w $152e18	after_rts
+0x148c68	0x152fd4	pea.l	pea.l $40.w	after_rts
+0x148c68	0x153002	bsr.w	bsr.w $152e0e	after_rts
+0x148c68	0x153008	rts	rts	after_rts
+0x148c68	0x15300a	rts	rts	after_rts
+0x148c68	0x15300c	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15306c	rts	rts	after_rts
+0x148c68	0x15306e	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x15313c	pea.l	pea.l $82.w	after_rts
+0x148c68	0x153184	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153198	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1531e4	pea.l	pea.l $c0c1a.l	after_rts
+0x148c68	0x1531f6	rts	rts	after_rts
+0x148c68	0x1531f8	pea.l	pea.l $c0c1a.l	after_rts
+0x148c68	0x15320a	pea.l	pea.l $c0c1a.l	after_rts
+0x148c68	0x15321c	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x153360	bsr.w	bsr.w $152dfa	after_rts
+0x148c68	0x153374	pea.l	pea.l $c0c54.l	after_rts
+0x148c68	0x153386	pea.l	pea.l $c0c54.l	after_rts
+0x148c68	0x153398	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1533a8	bsr.w	bsr.w $152dfa	after_rts
+0x148c68	0x1533bc	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1533fc	jsr	jsr $14c036.l	after_rts
+0x148c68	0x153424	bsr.w	bsr.w $152dfa	after_rts
+0x148c68	0x153438	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x15345e	bsr.w	bsr.w $1528fe	after_rts
+0x148c68	0x153472	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x153494	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x1534b6	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x1534c8	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x1534da	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x1534fc	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x15350e	pea.l	pea.l $c0d54.l	after_rts
+0x148c68	0x153530	rts	rts	after_rts
+0x148c68	0x153532	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x1535be	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x1535ce	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15360e	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x153620	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x153632	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x153644	rts	rts	after_rts
+0x148c68	0x153646	rts	rts	after_rts
+0x148c68	0x153648	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x15365a	pea.l	pea.l $c0dd0.l	after_rts
+0x148c68	0x15366c	rts	rts	after_rts
+0x148c68	0x15366e	rts	rts	after_rts
+0x148c68	0x153670	jsr	jsr $14c036.l	after_rts
+0x148c68	0x153698	move.w	move.w #$c, $ff8d7c.l	after_rts
+0x148c68	0x1536ac	rts	rts	after_rts
+0x148c68	0x1536ae	bsr.w	bsr.w $1528f6	after_rts
+0x148c68	0x1536b4	rts	rts	after_rts
+0x148c68	0x1536b6	rts	rts	after_rts
+0x148c68	0x1536b8	rts	rts	after_rts
+0x148c68	0x1536ba	rts	rts	after_rts
+0x148c68	0x1536bc	rts	rts	after_rts
+0x148c68	0x1536be	rts	rts	after_rts
+0x148c68	0x1536c0	rts	rts	after_rts
+0x148c68	0x1536c2	rts	rts	after_rts
+0x148c68	0x1536c4	rts	rts	after_rts
+0x148c68	0x1536c6	dc.w	dc.w $ff30	after_rts
+0x148c68	0x1536ea	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153700	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153718	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153730	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153748	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153760	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153778	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153790	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1537a8	jsr	jsr $14c288.l	after_rts
+0x148c68	0x1537b0	move.w	move.w #$c, $ff8d7c.l	after_rts
+0x148c68	0x1537f8	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x153836	jsr	jsr $14c036.l	after_rts
+0x148c68	0x153868	pea.l	pea.l $1.w	after_rts
+0x148c68	0x153880	pea.l	pea.l $2.w	after_rts
+0x148c68	0x153898	pea.l	pea.l $4.w	after_rts
+0x148c68	0x1538a6	pea.l	pea.l $5.w	after_rts
+0x148c68	0x1538b4	move.w	move.w #$c, $ff8d7c.l	after_rts
+0x148c68	0x153934	pea.l	pea.l $4.w	after_rts
+0x148c68	0x15396c	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x153a16	pea.l	pea.l $4.w	after_rts
+0x148c68	0x153a58	jsr	jsr $14c036.l	after_rts
+0x148c68	0x153a9a	pea.l	pea.l $3.w	after_rts
+0x148c68	0x153abe	pea.l	pea.l $2.w	after_rts
+0x148c68	0x153ae2	pea.l	pea.l $1.w	after_rts
+0x148c68	0x153b04	pea.l	pea.l $3.w	after_rts
+0x148c68	0x153b26	pea.l	pea.l $2.w	after_rts
+0x148c68	0x153b48	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153b54	pea.l	pea.l $5.w	after_rts
+0x148c68	0x153b62	pea.l	pea.l $2.w	after_rts
+0x148c68	0x153b70	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153b92	pea.l	pea.l $4.w	after_rts
+0x148c68	0x153ba0	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153bc0	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153be2	pea.l	pea.l $1.w	after_rts
+0x148c68	0x153c06	pea.l	pea.l $2.w	after_rts
+0x148c68	0x153c2a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x153cc2	pea.l	pea.l $c0ec4.l	after_rts
+0x148c68	0x153ce0	pea.l	pea.l $c0ec4.l	after_rts
+0x148c68	0x153cfe	pea.l	pea.l $c0ec4.l	after_rts
+0x148c68	0x153d1c	pea.l	pea.l $c0ec4.l	after_rts
+0x148c68	0x153d3a	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x148c68	0x153ec4	pea.l	pea.l $c0f3a.l	after_rts
+0x148c68	0x153ee0	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x153f26	jsr	jsr $14c036.l	after_rts
+0x148c68	0x153f54	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153f7a	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x153fae	dc.w	dc.w $ff30	after_rts
+0x148c68	0x153fd2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x153fe8	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154000	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154018	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154030	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154048	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154060	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154078	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154090	jsr	jsr $14c288.l	after_rts
+0x148c68	0x154098	bsr.w	bsr.w $153f7a	after_rts
+0x148c68	0x15409e	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x1540ee	pea.l	pea.l $c0fd4.l	after_rts
+0x148c68	0x15410a	pea.l	pea.l $1.w	after_rts
+0x148c68	0x154122	pea.l	pea.l $4.w	after_rts
+0x148c68	0x154130	pea.l	pea.l $c102c.l	after_rts
+0x148c68	0x154152	bsr.w	bsr.w $154130	after_rts
+0x148c68	0x1541de	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x154246	pea.l	pea.l $3.w	after_rts
+0x148c68	0x154284	pea.l	pea.l $c10d0.l	after_rts
+0x148c68	0x15430a	bsr.w	bsr.w $154130	after_rts
+0x148c68	0x1543c6	pea.l	pea.l $c10fa.l	after_rts
+0x148c68	0x1543e8	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154438	pea.l	pea.l $3.w	after_rts
+0x148c68	0x154488	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x1544f0	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x154558	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x1545b6	pea.l	pea.l $c11dc.l	after_rts
+0x148c68	0x1545d8	pea.l	pea.l $c1202.l	after_rts
+0x148c68	0x1545fa	pea.l	pea.l $c122e.l	after_rts
+0x148c68	0x154628	dc.w	dc.w $ff30	after_rts
+0x148c68	0x15464c	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154662	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15467a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x154692	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1546aa	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1546c2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1546da	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1546f2	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15470a	jsr	jsr $14c288.l	after_rts
+0x148c68	0x154712	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154792	pea.l	pea.l $c128a.l	after_rts
+0x148c68	0x1547b0	pea.l	pea.l $c128a.l	after_rts
+0x148c68	0x1547ce	pea.l	pea.l $c128a.l	after_rts
+0x148c68	0x1547f8	pea.l	pea.l $b.w	after_rts
+0x148c68	0x154854	pea.l	pea.l $c12cc.l	after_rts
+0x148c68	0x154872	pea.l	pea.l $c12cc.l	after_rts
+0x148c68	0x154890	pea.l	pea.l $7.w	after_rts
+0x148c68	0x1548da	pea.l	pea.l $1.w	after_rts
+0x148c68	0x15490c	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x15495a	pea.l	pea.l $c1348.l	after_rts
+0x148c68	0x154978	pea.l	pea.l $c1348.l	after_rts
+0x148c68	0x15499c	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x1549ec	pea.l	pea.l $c13a4.l	after_rts
+0x148c68	0x154a4a	pea.l	pea.l $c13a4.l	after_rts
+0x148c68	0x154a6e	pea.l	pea.l $c.w	after_rts
+0x148c68	0x154aa2	pea.l	pea.l $1e.w	after_rts
+0x148c68	0x154b2c	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154b4e	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x154be8	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154c36	pea.l	pea.l $c1494.l	after_rts
+0x148c68	0x154c54	pea.l	pea.l $c1494.l	after_rts
+0x148c68	0x154c78	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154ce0	pea.l	pea.l $c14f2.l	after_rts
+0x148c68	0x154cfe	pea.l	pea.l $c14f2.l	after_rts
+0x148c68	0x154d22	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x154d88	pea.l	pea.l $c1544.l	after_rts
+0x148c68	0x154dac	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x154e3c	pea.l	pea.l $c15cc.l	after_rts
+0x148c68	0x154e96	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x154f0e	pea.l	pea.l $c15cc.l	after_rts
+0x148c68	0x154f32	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x154f98	pea.l	pea.l $c162c.l	after_rts
+0x148c68	0x154fc2	pea.l	pea.l $7.w	after_rts
+0x148c68	0x15500c	pea.l	pea.l $1.w	after_rts
+0x148c68	0x15503e	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x155092	pea.l	pea.l $c16ae.l	after_rts
+0x148c68	0x1550b0	pea.l	pea.l $c16ae.l	after_rts
+0x148c68	0x1550d4	pea.l	pea.l $1.w	after_rts
+0x148c68	0x1550ec	pea.l	pea.l $4.w	after_rts
+0x148c68	0x1550fa	pea.l	pea.l $c16e4.l	after_rts
+0x148c68	0x155122	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x1551e0	pea.l	pea.l $c1744.l	after_rts
+0x148c68	0x1551fe	pea.l	pea.l $c1744.l	after_rts
+0x148c68	0x155222	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x155278	link.w	link.w a6, #$0	after_rts
+0x148c68	0x155344	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x1553ec	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x155494	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x15553c	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x1555e4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x15568c	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x155730	pea.l	pea.l $1.w	after_rts
+0x148c68	0x155748	pea.l	pea.l $6.w	after_rts
+0x148c68	0x155756	pea.l	pea.l $1.w	after_rts
+0x148c68	0x155780	pea.l	pea.l $6.w	after_rts
+0x148c68	0x155798	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15588a	rts	rts	after_rts
+0x148c68	0x15588c	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x155b04	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x155cde	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x155d18	dc.w	dc.w $ff30	after_rts
+0x148c68	0x155d3c	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x155d8e	pea.l	pea.l $4.w	after_rts
+0x148c68	0x155da8	move.w	move.w $ff8fbe.l, d0	after_rts
+0x148c68	0x155de4	pea.l	pea.l $2.w	after_rts
+0x148c68	0x155e08	pea.l	pea.l $2.w	after_rts
+0x148c68	0x155e3e	pea.l	pea.l $3.w	after_rts
+0x148c68	0x155e62	pea.l	pea.l $3.w	after_rts
+0x148c68	0x155eae	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x155f5c	pea.l	pea.l $c182e.l	after_rts
+0x148c68	0x155f7a	pea.l	pea.l $c182e.l	after_rts
+0x148c68	0x155f98	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x155fcc	pea.l	pea.l $c182e.l	after_rts
+0x148c68	0x155fea	pea.l	pea.l $c182e.l	after_rts
+0x148c68	0x156014	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x1560d6	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x1561f2	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x156234	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1562ca	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15630e	pea.l	pea.l $1.w	after_rts
+0x148c68	0x156332	pea.l	pea.l $3.w	after_rts
+0x148c68	0x156356	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15639a	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1563da	jsr	jsr $14c036.l	after_rts
+0x148c68	0x156420	pea.l	pea.l $2.w	after_rts
+0x148c68	0x156444	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x156488	pea.l	pea.l $3.w	after_rts
+0x148c68	0x1564c4	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x148c68	0x1565e0	pea.l	pea.l $c1962.l	after_rts
+0x148c68	0x1565fe	pea.l	pea.l $c1962.l	after_rts
+0x148c68	0x15661c	pea.l	pea.l $c1962.l	after_rts
+0x148c68	0x15663a	pea.l	pea.l $c1962.l	after_rts
+0x148c68	0x156658	pea.l	pea.l $c1962.l	after_rts
+0x148c68	0x156676	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1566aa	pea.l	pea.l $2.w	after_rts
+0x148c68	0x1566ce	pea.l	pea.l $3.w	after_rts
+0x148c68	0x1566f2	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15673a	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x1567e4	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x156848	pea.l	pea.l $c19aa.l	after_rts
+0x148c68	0x156866	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x15689a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1568ce	jsr	jsr $14bf4e.l	after_rts
+0x148c68	0x1568fe	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x1569f6	rts	rts	after_rts
+0x148c68	0x1569f8	pea.l	pea.l $c19d6.l	after_rts
+0x148c68	0x156a14	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x156aae	jsr	jsr $14c05e.l	after_rts
+0x148c68	0x156ab6	clr.w	clr.w $ff8d7a.l	after_rts
+0x148c68	0x156ad8	pea.l	pea.l $3.w	after_rts
+0x148c68	0x156afc	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x156b3e	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x156c34	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x148c68	0x156d00	pea.l	pea.l $5.w	after_rts
+0x148c68	0x156d0e	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x156dea	pea.l	pea.l $c1a30.l	after_rts
+0x148c68	0x156e06	pea.l	pea.l $1.w	after_rts
+0x148c68	0x156e14	pea.l	pea.l $2.w	after_rts
+0x148c68	0x156e22	pea.l	pea.l $3.w	after_rts
+0x148c68	0x156e30	pea.l	pea.l $4.w	after_rts
+0x148c68	0x156e3e	pea.l	pea.l $5.w	after_rts
+0x148c68	0x156e4c	pea.l	pea.l $6.w	after_rts
+0x148c68	0x156e5a	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x156eba	pea.l	pea.l $c19fe.l	after_rts
+0x148c68	0x156ed6	pea.l	pea.l $1.w	after_rts
+0x148c68	0x156eee	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x156f18	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x148c68	0x156fb4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x156ff8	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x15704c	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x15709e	link.w	link.w a6, #$ff78	after_rts
+0x148c68	0x1571fc	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x157276	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x1572fa	moveq	moveq #$0, d0	after_rts
+0x148c68	0x157382	link.w	link.w a6, #$0	after_rts
+0x148c68	0x157462	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x157502	move.l	move.l $1aef72.l, -(a7)	after_rts
+0x148c68	0x157528	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x148c68	0x157584	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1575d2	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x148c68	0x15764c	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x148c68	0x1576aa	move.l	move.l #$8b03, -(a7)	after_rts
+0x148c68	0x1576dc	move.l	move.l #$8b00, -(a7)	after_rts
+0x148c68	0x1576ee	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x157788	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x1577d8	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x157844	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x1578ca	link.w	link.w a6, #$0	after_rts
+0x148c68	0x157972	link.w	link.w a6, #$ff00	after_rts
+0x148c68	0x157a60	link.w	link.w a6, #$f800	after_rts
+0x148c68	0x157b32	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x157b7c	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x157bc0	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x157bee	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x157c64	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x148c68	0x157cca	clr.w	clr.w d1	after_rts
+0x148c68	0x157d12	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x148c68	0x1581e8	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x148c68	0x1582c4	link.w	link.w a6, #$0	after_rts
+0x148c68	0x1584ae	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x158542	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x15859c	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x148c68	0x158708	tst.w	tst.w $ffb218.l	after_rts
+0x148c68	0x158720	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x15878e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x158814	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x15887a	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x148c68	0x1588c6	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x158910	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x1589f0	link.w	link.w a6, #$ffa0	after_rts
+0x148c68	0x158a7c	link.w	link.w a6, #$ff80	after_rts
+0x148c68	0x158b52	link.w	link.w a6, #$ff60	after_rts
+0x148c68	0x158c3a	link.w	link.w a6, #$0	after_rts
+0x148c68	0x158ca6	moveq	moveq #$0, d0	after_rts
+0x148c68	0x158cc8	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x158d1a	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x158e2a	tst.b	tst.b $ffb214.l	after_rts
+0x148c68	0x158e44	link.w	link.w a6, #$0	after_rts
+0x148c68	0x158ee2	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x158fbe	link.w	link.w a6, #$fff4	after_rts
+0x148c68	0x15913a	link.w	link.w a6, #$0	after_rts
+0x148c68	0x1591ae	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x1592a8	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x1593ea	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x1595f2	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x1596a6	link.w	link.w a6, #$0	after_rts
+0x148c68	0x1596e6	link.w	link.w a6, #$0	after_rts
+0x148c68	0x15974e	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x1597c0	link.w	link.w a6, #$0	after_rts
+0x148c68	0x1597f0	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x159832	link.w	link.w a6, #$f9e8	after_rts
+0x148c68	0x1598b0	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x1598ee	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x1599aa	link.w	link.w a6, #$ff80	after_rts
+0x148c68	0x159a64	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x159ba0	pea.l	pea.l $1.w	after_rts
+0x148c68	0x159bf4	link.w	link.w a6, #$0	after_rts
+0x148c68	0x159c96	clr.l	clr.l -(a7)	after_rts
+0x148c68	0x159cd6	bsr.w	bsr.w $159c96	after_rts
+0x148c68	0x159ce6	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x159d1e	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x159d6a	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x148c68	0x159db8	link.w	link.w a6, #$f87c	after_rts
+0x148c68	0x15a45a	clr.b	clr.b $ff8e3c.l	after_rts
+0x148c68	0x15a462	movea.l	movea.l $4(a7), a0	after_rts
+0x148c68	0x15a494	link.w	link.w a6, #$fffc	after_rts
+0x148c68	0x15a818	move.l	move.l a2, -(a7)	after_rts
+0x148c68	0x15a8a0	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x15a948	dc.w	dc.w $ff30	after_rts
+0x148c68	0x15ac32	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x15ac92	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x15acb2	jsr	jsr $e1f44.l	after_rts
+0x148c68	0x15ace6	jsr	jsr $e1f44.l	after_rts
+0x148c68	0x15ad00	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x15ad36	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x15ad6a	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x15ad94	pea.l	pea.l $1a.w	after_rts
+0x148c68	0x15adc0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x148c68	0x15ae2a	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x148c68	0x15ae62	link.w	link.w a6, #$0	after_rts
+0x148c68	0x15af06	pea.l	pea.l $2.w	after_rts
+0x148c68	0x15af24	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15af46	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15b874	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15c1fe	link.w	link.w a6, #$fff0	after_rts
+0x148c68	0x15cbda	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15d406	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15d968	pea.l	pea.l $10.w	after_rts
+0x148c68	0x15d9a2	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15d9f4	pea.l	pea.l $10.w	after_rts
+0x148c68	0x15da1e	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15daa4	jsr	jsr $dc322.l	after_rts
+0x148c68	0x15db2c	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x148c68	0x15e01a	moveq	moveq #$87, d0	after_rts
+0x148c68	0x15e0c6	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x148c68	0x15e106	movea.l	movea.l $4(a7), a0	after_rts
+0x148c68	0x15e122	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e1f0	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e2b4	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e38a	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e49a	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e576	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15e680	link.w	link.w a6, #$ffe8	after_rts
+0x148c68	0x15e79c	pea.l	pea.l $40.w	after_rts
+0x148c68	0x15e7b2	pea.l	pea.l $40.w	after_rts
+0x148c68	0x15e7c8	pea.l	pea.l $a0.w	after_rts
+0x148c68	0x15e7e0	pea.l	pea.l $60.w	after_rts
+0x148c68	0x15e7f8	pea.l	pea.l $38.w	after_rts
+0x148c68	0x15e810	pea.l	pea.l $64.w	after_rts
+0x148c68	0x15e828	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15ea28	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15ec2c	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15ee66	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15f012	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15f250	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x148c68	0x15f424	link.w	link.w a6, #$fff8	after_rts
+0x148c68	0x15fcf4	movem.l	movem.l d0/d2, -(a7)	after_rts
+0x148c68	0x15fd1e	cmpi.l	cmpi.l #$7fff, d1	after_rts
+0x148c68	0x15fd36	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x15fd56	cmpi.l	cmpi.l #$10000, d1	after_rts
+0x148c68	0x15fd6e	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x15fd8e	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x148c68	0x15fdb6	cmpi.l	cmpi.l #$10000, d1	after_rts
+0x148c68	0x15fdc8	bsr.b	bsr.b $15fd56	after_rts
+0x148c68	0x15fdce	cmpi.l	cmpi.l #$7fff, d1	after_rts
+0x148c68	0x15fde8	move.l	move.l d2, -(a7)	after_rts
+0x148c68	0x15fe0a	ori.b	ori.b #$9, d7	after_rts
+0x0fa2ba	0x0fa2ba	pea.l	pea.l $ffb100.l	region_start
+0x0fa2ba	0x0fa2f8	movea.l	movea.l $4(a7), a0	after_rts
+0x0fa2ba	0x0fa32c	movea.l	movea.l $4(a7), a0	after_rts
+0x0fa2ba	0x0fa360	link.w	link.w a6, #$ff00	after_rts
+0x0fa2ba	0x0fa546	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fa57c	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x0fa634	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fa688	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fa730	moveq	moveq #$2, d0	after_rts
+0x0fa2ba	0x0fa74e	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fa800	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fa888	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0faaae	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x0fab02	pea.l	pea.l $ff71c8.l	after_rts
+0x0fa2ba	0x0fab2e	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fab84	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fabd6	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0facdc	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fada2	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x0fae20	bsr.w	bsr.w $fab02	after_rts
+0x0fa2ba	0x0fae34	bsr.w	bsr.w $fae20	after_rts
+0x0fa2ba	0x0fae42	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fafe2	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x0fb08e	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fb11c	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fb168	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fb1a6	move.b	move.b #$ff, $ff0000.l	after_rts
+0x0fa2ba	0x0fb1b0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x0fb25e	jsr	jsr $114cc8.l	after_rts
+0x0fa2ba	0x0fb27e	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fb2f6	move.l	move.l #$ff695a, d0	after_rts
+0x0fa2ba	0x0fb368	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fb470	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fb4a2	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x0fb4a4	link.w	link.w a6, #$ffa0	prologue
+0x0fa2ba	0x0fb5a8	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fb96c	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fb9ae	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fbbca	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x0fbcc2	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x0fbe28	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x0fbe6e	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x0fbfbc	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fc020	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fc0ac	movea.l	movea.l $ffa9c4.l, a0	after_rts
+0x0fa2ba	0x0fc0ce	movem.l	movem.l a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fc114	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fc15e	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fc220	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fc3be	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fc48e	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fc506	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fc630	clr.l	clr.l -(a7)	after_rts
+0x0fa2ba	0x0fc64e	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fc7e0	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fc87c	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fc934	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fc9ee	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x0fca82	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fcc06	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fcc54	link.w	link.w a6, #$ffe0	after_rts
+0x0fa2ba	0x0fcf16	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fd15a	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x0fd2be	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0fd3b4	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x0fd46a	bsr.w	bsr.w $fd2be	after_rts
+0x0fa2ba	0x0fd482	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fd55e	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x0fd600	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fd728	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x0fd7d4	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fd8ca	move.l	move.l #$30f9f4, -(a7)	after_rts
+0x0fa2ba	0x0fd910	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fda60	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fdac6	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fdbac	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0fdea4	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fdf3c	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fe032	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fe1da	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x0fe262	pea.l	pea.l $1.w	after_rts
+0x0fa2ba	0x0fe26e	clr.l	clr.l -(a7)	after_rts
+0x0fa2ba	0x0fe278	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x0fe2e6	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fe33c	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fe4b8	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fe570	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fe5e4	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x0fe7a4	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x0fe828	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0fe9ae	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x0fe9ca	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x0fea36	jsr	jsr $e96d6.l	after_rts
+0x0fa2ba	0x0fea5a	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fea8c	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fec60	moveq	moveq #$0, d0	after_rts
+0x0fa2ba	0x0fec64	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x0fec9e	link.w	link.w a6, #$fb00	after_rts
+0x0fa2ba	0x0feefa	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0ff004	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0ff0a2	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x0ff194	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0ff2ae	movem.l	movem.l d2-d6/a2, -(a7)	after_rts
+0x0fa2ba	0x0ff34c	movem.l	movem.l d2-d7/a2, -(a7)	after_rts
+0x0fa2ba	0x0ff4da	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x0ff556	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x0ff63a	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0ff6f6	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0ff7da	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0ff9c6	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x0ffa86	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0ffb04	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x0ffb6a	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0ffbdc	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x0ffc58	jsr	jsr $dfd76.l	after_rts
+0x0fa2ba	0x0ffc60	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x0fff10	clr.l	clr.l -(a7)	after_rts
+0x0fa2ba	0x0fff1e	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x100034	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x1001a6	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x100276	rts	rts	after_rts
+0x0fa2ba	0x100278	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x10034e	movea.l	movea.l #$ff7000, a1	after_rts
+0x0fa2ba	0x1003be	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10051c	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x10079c	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x1008fe	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x1009f8	pea.l	pea.l $18.w	after_rts
+0x0fa2ba	0x100a12	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x100a40	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x100b72	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x100bb0	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x100be8	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x100c32	link.w	link.w a6, #$ff34	after_rts
+0x0fa2ba	0x100cb8	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x100cec	link.w	link.w a6, #$ff78	after_rts
+0x0fa2ba	0x100d44	sub.b	sub.b d2, -(a4)	after_rts
+0x0fa2ba	0x100e4a	jsr	jsr $df426.l	after_rts
+0x0fa2ba	0x100e52	jsr	jsr $df468.l	after_rts
+0x0fa2ba	0x100e5a	move.l	move.l #$8000, -(a7)	after_rts
+0x0fa2ba	0x100e76	move.l	move.l #$8000, -(a7)	after_rts
+0x0fa2ba	0x100e96	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x100ffe	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x101024	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x101120	link.w	link.w a6, #$fe00	after_rts
+0x0fa2ba	0x101216	pea.l	pea.l $1.w	after_rts
+0x0fa2ba	0x10122e	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x101264	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x1012a2	btst.b	btst.b #$2, $ff6ea1.l	after_rts
+0x0fa2ba	0x1012da	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x101400	link.w	link.w a6, #$ffe0	after_rts
+0x0fa2ba	0x101560	tst.b	tst.b $ffa9e2.l	after_rts
+0x0fa2ba	0x101586	pea.l	pea.l $10.w	after_rts
+0x0fa2ba	0x101596	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x101656	link.w	link.w a6, #$ffc0	after_rts
+0x0fa2ba	0x101822	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x1018a4	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x10199e	rts	rts	after_rts
+0x0fa2ba	0x1019a0	btst.b	btst.b #$7, $ff0737.l	after_rts
+0x0fa2ba	0x101a52	jsr	jsr $edefe.l	after_rts
+0x0fa2ba	0x101a66	movem.l	movem.l d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x101c12	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x101cd4	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x101d30	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x101d74	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x101de6	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x101f66	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x0fa2ba	0x102042	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x10208e	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x102114	link.w	link.w a6, #$ffd0	after_rts
+0x0fa2ba	0x10221a	pea.l	pea.l $6.w	after_rts
+0x0fa2ba	0x102228	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x1022ee	link.w	link.w a6, #$ffd0	after_rts
+0x0fa2ba	0x102408	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x1024b0	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x10254c	link.w	link.w a6, #$ffc4	after_rts
+0x0fa2ba	0x1027c0	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x102882	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x102954	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x10299c	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x102a62	link.w	link.w a6, #$fff0	after_rts
+0x0fa2ba	0x102b2a	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x102b80	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x102bd4	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x102c18	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x102c92	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x102d20	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x102d50	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x102e40	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x102f30	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x102f98	link.w	link.w a6, #$fef8	after_rts
+0x0fa2ba	0x103064	move.l	move.l #$8000, -(a7)	after_rts
+0x0fa2ba	0x1030a6	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x103274	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x1033d0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x103434	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x103478	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x103538	link.w	link.w a6, #$fbf8	after_rts
+0x0fa2ba	0x103718	link.w	link.w a6, #$ffd8	after_rts
+0x0fa2ba	0x103d68	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x103de8	link.w	link.w a6, #$fd00	after_rts
+0x0fa2ba	0x103f88	link.w	link.w a6, #$fff0	after_rts
+0x0fa2ba	0x1041b0	bsr.w	bsr.w $103064	after_rts
+0x0fa2ba	0x1041c4	bsr.w	bsr.w $103064	after_rts
+0x0fa2ba	0x1041de	jsr	jsr $dffe2.l	after_rts
+0x0fa2ba	0x1041f6	moveq	moveq #$0, d0	after_rts
+0x0fa2ba	0x10420a	link.w	link.w a6, #$fff0	after_rts
+0x0fa2ba	0x1046dc	link.w	link.w a6, #$ffd8	after_rts
+0x0fa2ba	0x104818	movem.l	movem.l d2-d7, -(a7)	after_rts
+0x0fa2ba	0x104a20	link.w	link.w a6, #$f8e0	after_rts
+0x0fa2ba	0x104da6	link.w	link.w a6, #$ffd0	after_rts
+0x0fa2ba	0x104eca	link.w	link.w a6, #$fff0	after_rts
+0x0fa2ba	0x104f6a	link.w	link.w a6, #$ff80	after_rts
+0x0fa2ba	0x105218	link.w	link.w a6, #$ff60	after_rts
+0x0fa2ba	0x1053d4	link.w	link.w a6, #$ffe8	after_rts
+0x0fa2ba	0x10540e	jsr	jsr $e5762.l	after_rts
+0x0fa2ba	0x105416	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x105444	move.l	move.l $8(a7), d1	after_rts
+0x0fa2ba	0x10545c	moveq	moveq #$0, d0	after_rts
+0x0fa2ba	0x105472	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x105502	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x10557c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x105600	movea.l	movea.l $4(a7), a1	after_rts
+0x0fa2ba	0x10563c	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x0fa2ba	0x1056be	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x0fa2ba	0x10570c	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x105774	movea.l	movea.l $4(a7), a0	after_rts
+0x0fa2ba	0x105786	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x1057ac	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x1057cc	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x1057f4	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x1059aa	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x105a12	cmpi.w	cmpi.w #$32, $6(a7)	after_rts
+0x0fa2ba	0x105a22	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x105ad4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x105b08	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x105bf4	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x0fa2ba	0x105c6a	move.w	move.w d2, d0	after_rts
+0x0fa2ba	0x105c9a	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0fa2ba	0x105cea	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x105e5e	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x106072	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x1061c6	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x1062be	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x10634e	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x106486	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x1065cc	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x10671e	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x106866	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x1068a0	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x10694a	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x106982	movea.l	movea.l #$ffa490, a0	after_rts
+0x0fa2ba	0x10699e	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x1069ee	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x106b5e	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x106c9e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x106d4a	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x106d96	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x106db6	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x106e42	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x106f3c	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0fa2ba	0x106ff4	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x107416	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x0fa2ba	0x107600	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x107674	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x10781e	movea.l	movea.l $4(a0), a0	after_rts
+0x0fa2ba	0x10785e	movem.l	movem.l d3-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x107b98	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x107c5c	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x107cee	clr.l	clr.l -(a7)	after_rts
+0x0fa2ba	0x107d12	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x107d94	bsr.w	bsr.w $107d12	after_rts
+0x0fa2ba	0x107dce	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x107e64	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x107e9a	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x108054	link.w	link.w a6, #$ffdc	after_rts
+0x0fa2ba	0x1082b0	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x108392	bsr.w	bsr.w $108054	after_rts
+0x0fa2ba	0x10839e	btst.l	btst.l d2, d0	after_rts
+0x0fa2ba	0x1084e8	movem.l	movem.l d3-d5, -(a7)	after_rts
+0x0fa2ba	0x1086a8	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x1086e0	movea.l	movea.l $8(a3), a0	after_rts
+0x0fa2ba	0x108704	link.w	link.w a6, #$fff4	after_rts
+0x0fa2ba	0x108928	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x108b80	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x108d7c	movea.l	movea.l $4(a7), a1	after_rts
+0x0fa2ba	0x108daa	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x108eb6	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x108ef6	btst.l	btst.l d0, d1	after_rts
+0x0fa2ba	0x109096	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x1091ba	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x109228	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x10925a	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x0fa2ba	0x1092ba	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x1093c6	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x1093ec	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10952a	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x1098c0	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x1098ea	movea.l	movea.l #$ffdd30, a0	after_rts
+0x0fa2ba	0x109904	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0fa2ba	0x109a4c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x109bfe	lea.l	lea.l $fffcbc.l, a1	after_rts
+0x0fa2ba	0x109cb8	movem.l	movem.l d2-d5/a2-a3/a6, -(a7)	after_rts
+0x0fa2ba	0x109e20	movea.l	movea.l #$ff7474, a0	after_rts
+0x0fa2ba	0x109f16	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10a014	jsr	jsr $e2c52.l	after_rts
+0x0fa2ba	0x10a01c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x10a13a	clr.l	clr.l -(a7)	after_rts
+0x0fa2ba	0x10a15e	link.w	link.w a6, #$ffe8	after_rts
+0x0fa2ba	0x10a420	link.w	link.w a6, #$ff90	after_rts
+0x0fa2ba	0x10aae4	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x10adea	jsr	jsr $101586.l	after_rts
+0x0fa2ba	0x10adfe	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x10ae8a	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x10aeb4	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x10afb8	link.w	link.w a6, #$fff0	after_rts
+0x0fa2ba	0x10b5c2	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10b88c	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10bbb4	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x10bc98	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x10bda4	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x10c04e	cmpi.b	cmpi.b #$6, d7	after_rts
+0x0fa2ba	0x10c1b4	moveq	moveq #$0, d0	after_rts
+0x0fa2ba	0x10c1b8	move.l	move.l a2, -(a7)	after_rts
+0x0fa2ba	0x10c27e	move.b	move.b $8e49.w, d0	after_rts
+0x0fa2ba	0x10c2be	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x10c2c0	link.w	link.w a6, #$ffb2	prologue
+0x0fa2ba	0x10c456	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x10c652	movem.l	movem.l d2/a1-a2, -(a7)	after_rts
+0x0fa2ba	0x10c696	link.w	link.w a6, #$fc04	after_rts
+0x0fa2ba	0x10c6fc	link.w	link.w a6, #$fc04	after_rts
+0x0fa2ba	0x10c776	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0fa2ba	0x10c7c6	move.l	move.l #$8000, -(a7)	after_rts
+0x0fa2ba	0x10c7fe	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10c9b0	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x10ca4c	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0fa2ba	0x10ca6a	move.l	move.l $4(a7), d1	after_rts
+0x0fa2ba	0x10cab0	link.w	link.w a6, #$fec0	after_rts
+0x0fa2ba	0x10cb8e	link.w	link.w a6, #$fee0	after_rts
+0x0fa2ba	0x10cc22	link.w	link.w a6, #$ffc4	after_rts
+0x0fa2ba	0x10cd02	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0fa2ba	0x10cd38	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0fa2ba	0x10cd80	bsr.b	bsr.b $10cdc4	after_rts
+0x0fa2ba	0x10cd90	bsr.b	bsr.b $10cdc4	after_rts
+0x0fa2ba	0x10cdc4	movea.l	movea.l #$ff8ecc, a0	after_rts
+0x0fa2ba	0x10cdee	link.w	link.w a6, #$fff8	after_rts
+0x0fa2ba	0x10ce6e	link.w	link.w a6, #$ffcc	after_rts
+0x0fa2ba	0x10cf2a	link.w	link.w a6, #$ffc0	after_rts
+0x0fa2ba	0x10d0c6	link.w	link.w a6, #$ff80	after_rts
+0x0fa2ba	0x10d114	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10d288	link.w	link.w a6, #$ffe0	after_rts
+0x0fa2ba	0x10d53e	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x0fa2ba	0x10d5a6	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x10d688	link.w	link.w a6, #$0	after_rts
+0x0fa2ba	0x10d70c	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10d9a8	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x0fa2ba	0x10db48	link.w	link.w a6, #$ffc4	after_rts
+0x0fa2ba	0x10dba0	move.w	move.w $6(a7), d0	after_rts
+0x0fa2ba	0x10dbb2	link.w	link.w a6, #$ffc4	after_rts
+0x0fa2ba	0x10ddea	move.l	move.l d2, -(a7)	after_rts
+0x0fa2ba	0x10de82	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0fa2ba	0x10e17c	link.w	link.w a6, #$fffc	after_rts
+0x0fa2ba	0x10e366	link.w	link.w a6, #$ffd4	after_rts
+0x0fa2ba	0x10e728	link.w	link.w a6, #$ffcc	after_rts
+0x0fa2ba	0x10ef1c	dc.w	dc.w $ff30	after_rts
+0x0fa2ba	0x10f0a2	move.l	move.l #$20e90d, -(a7)	after_rts
+0x0fa2ba	0x10f120	move.l	move.l d4, d1	after_rts
+0x0fa2ba	0x10f138	movem.l	movem.l d3-d4/a2, -(a7)	after_rts
+0x0fa2ba	0x10f194	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0fa2ba	0x10f264	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0dec7e	link.w	link.w a6, #$ffb8	region_start
+0x0dec7e	0x0deffe	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0dec7e	0x0df02e	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0df0da	moveq	moveq #$0, d0	after_rts
+0x0dec7e	0x0df0de	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0df0f8	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0df108	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0df128	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0df1b2	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0df1f2	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0df208	cmpi.b	cmpi.b #$ff, $ff8d6e.l	after_rts
+0x0dec7e	0x0df220	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0df2dc	link.w	link.w a6, #$ff74	after_rts
+0x0dec7e	0x0df2fa	dc.w	dc.w $42e1	after_rts
+0x0dec7e	0x0df3ae	move.l	move.l a2, -(a7)	after_rts
+0x0dec7e	0x0df3ee	pea.l	pea.l $3c.w	after_rts
+0x0dec7e	0x0df406	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0df426	cmpi.w	cmpi.w #$7, $ff7444.l	after_rts
+0x0dec7e	0x0df468	tst.w	tst.w $ff7444.l	after_rts
+0x0dec7e	0x0df4ac	link.w	link.w a6, #$ffe0	after_rts
+0x0dec7e	0x0df518	cmpi.b	cmpi.b #$ff, $ff0017.l	after_rts
+0x0dec7e	0x0df530	link.w	link.w a6, #$fe80	after_rts
+0x0dec7e	0x0df686	rts	rts	after_rts
+0x0dec7e	0x0df688	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0dec7e	0x0df6e4	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0df75c	link.w	link.w a6, #$ffd0	after_rts
+0x0dec7e	0x0df7d6	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0df852	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0df878	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0df8b4	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0df980	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0dfa2c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0dfa5e	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0dfa8a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0dfaf2	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0dfb48	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0dfc5c	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0dfd76	clr.l	clr.l -(a7)	after_rts
+0x0dec7e	0x0dfd90	clr.l	clr.l -(a7)	after_rts
+0x0dec7e	0x0dfdaa	clr.l	clr.l -(a7)	after_rts
+0x0dec7e	0x0dfdc4	link.w	link.w a6, #$ffc0	after_rts
+0x0dec7e	0x0dff1e	subq.l	subq.l #$4, a7	after_rts
+0x0dec7e	0x0dffe2	dc.w	dc.w $ff30	after_rts
+0x0dec7e	0x0e0012	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e0050	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e00e4	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e0124	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0dec7e	0x0e01a2	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e01d2	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e022a	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e02f0	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e031a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e034a	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e048e	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e05e8	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e0666	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e06ec	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e07a8	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e07cc	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e081e	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e083a	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e0884	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e08a0	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e08c2	move.l	move.l a2, -(a7)	after_rts
+0x0dec7e	0x0e08fe	dc.w	dc.w $ff30	after_rts
+0x0dec7e	0x0e0900	link.w	link.w a6, #$fffc	prologue
+0x0dec7e	0x0e0a92	link.w	link.w a6, #$fff8	after_rts
+0x0dec7e	0x0e0b50	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e0c64	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e0e22	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e1056	link.w	link.w a6, #$ffd8	after_rts
+0x0dec7e	0x0e11f6	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e12e2	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e164e	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e19b2	link.w	link.w a6, #$fff4	after_rts
+0x0dec7e	0x0e1a68	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e1b58	link.w	link.w a6, #$ff98	after_rts
+0x0dec7e	0x0e1c48	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0dec7e	0x0e1d04	lea.l	lea.l -$c(a7), a0	after_rts
+0x0dec7e	0x0e1d3a	moveq	moveq #$9, d0	after_rts
+0x0dec7e	0x0e1d4e	moveq	moveq #$9, d0	after_rts
+0x0dec7e	0x0e1d6a	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e1e02	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0dec7e	0x0e1eae	tst.w	tst.w $ff7446.l	after_rts
+0x0dec7e	0x0e1ec4	move.l	move.l a2, -(a7)	after_rts
+0x0dec7e	0x0e1f44	move.l	move.l a2, -(a7)	after_rts
+0x0dec7e	0x0e1f80	link.w	link.w a6, #$fc04	after_rts
+0x0dec7e	0x0e2000	link.w	link.w a6, #$fb50	after_rts
+0x0dec7e	0x0e20da	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e2126	pea.l	pea.l $1.w	after_rts
+0x0dec7e	0x0e2156	pea.l	pea.l $2.w	after_rts
+0x0dec7e	0x0e2186	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e21b0	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e21d2	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2204	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2236	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e2268	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e229a	pea.l	pea.l $1.w	after_rts
+0x0dec7e	0x0e22b2	pea.l	pea.l $2.w	after_rts
+0x0dec7e	0x0e22ca	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2304	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e233a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2370	link.w	link.w a6, #$ffa0	after_rts
+0x0dec7e	0x0e240a	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e2456	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2498	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e24de	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e2524	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e25ea	link.w	link.w a6, #$ffe0	after_rts
+0x0dec7e	0x0e2c1e	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e2c52	jsr	jsr $fb08e.l	after_rts
+0x0dec7e	0x0e2c66	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0dec7e	0x0e2cd8	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e2e6a	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e329a	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e32c4	link.w	link.w a6, #$ffc4	after_rts
+0x0dec7e	0x0e37c2	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e38e2	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e38fc	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e39a4	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e3aa4	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3bbe	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3c96	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3ca8	link.w	link.w a6, #$0	prologue
+0x0dec7e	0x0e3ccc	link.w	link.w a6, #$0	prologue
+0x0dec7e	0x0e3d08	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3d2a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3d5a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3d74	link.w	link.w a6, #$0	prologue
+0x0dec7e	0x0e3d9e	pea.l	pea.l $47.w	after_rts
+0x0dec7e	0x0e3ddc	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3e4a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3eb8	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3f32	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e3fc6	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e4004	link.w	link.w a6, #$fff8	after_rts
+0x0dec7e	0x0e4096	link.w	link.w a6, #$fff8	after_rts
+0x0dec7e	0x0e4108	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e4176	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e41ca	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e4224	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e4378	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e43d6	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e447c	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e4494	pea.l	pea.l $1.w	after_rts
+0x0dec7e	0x0e44a0	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e44b8	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e44ce	pea.l	pea.l $1.w	after_rts
+0x0dec7e	0x0e44da	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e4542	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e45b4	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e45cc	link.w	link.w a6, #$fff8	after_rts
+0x0dec7e	0x0e463a	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e46a0	link.w	link.w a6, #$ffc0	after_rts
+0x0dec7e	0x0e4bac	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e4bec	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e4c48	move.l	move.l a2, -(a7)	after_rts
+0x0dec7e	0x0e4c8c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e4cfa	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e4d62	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e4dbc	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e4e20	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e4ee4	movem.l	movem.l d2-d7/a2-a4, -(a7)	after_rts
+0x0dec7e	0x0e4f9c	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e4fe8	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0dec7e	0x0e5040	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e509c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e50d8	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e5148	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e516a	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e5194	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e51b0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e51d8	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e5238	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e53ac	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e5402	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e54ac	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e54f0	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e5548	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e5574	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e55ae	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x0dec7e	0x0e5630	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e5682	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e56bc	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e5722	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e5762	pea.l	pea.l $8.w	after_rts
+0x0dec7e	0x0e577c	pea.l	pea.l $8.w	after_rts
+0x0dec7e	0x0e5796	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0dec7e	0x0e57c4	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x0dec7e	0x0e582c	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e58f4	link.w	link.w a6, #$fff0	after_rts
+0x0dec7e	0x0e5ea8	move.l	move.l $1aef1e.l, -(a7)	after_rts
+0x0dec7e	0x0e5ed0	link.w	link.w a6, #$fba0	prologue
+0x0dec7e	0x0e5fc4	link.w	link.w a6, #$fe20	after_rts
+0x0dec7e	0x0e60c2	link.w	link.w a6, #$fe20	after_rts
+0x0dec7e	0x0e6218	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e6246	bsr.w	bsr.w $e5ea8	after_rts
+0x0dec7e	0x0e6270	move.l	move.l $1aef16.l, -(a7)	after_rts
+0x0dec7e	0x0e6286	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e631a	link.w	link.w a6, #$ffec	after_rts
+0x0dec7e	0x0e638a	link.w	link.w a6, #$fff8	after_rts
+0x0dec7e	0x0e63cc	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e6464	move.l	move.l $4(a7), d1	after_rts
+0x0dec7e	0x0e649c	link.w	link.w a6, #$fe20	after_rts
+0x0dec7e	0x0e6536	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0dec7e	0x0e6564	link.w	link.w a6, #$ffa0	after_rts
+0x0dec7e	0x0e65bc	clr.w	clr.w $ffa544.l	after_rts
+0x0dec7e	0x0e65d0	link.w	link.w a6, #$ffec	after_rts
+0x0dec7e	0x0e6b24	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e6c62	movem.l	movem.l d2-d6, -(a7)	after_rts
+0x0dec7e	0x0e6cc2	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0dec7e	0x0e6d42	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e6e92	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e6eda	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e7070	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x0dec7e	0x0e70ac	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e71e6	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e7232	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e728a	move.l	move.l d2, -(a7)	after_rts
+0x0dec7e	0x0e72c4	link.w	link.w a6, #$fff0	after_rts
+0x0dec7e	0x0e750a	subq.l	subq.l #$4, a7	after_rts
+0x0dec7e	0x0e755c	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e7668	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0dec7e	0x0e76b0	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e783c	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e7944	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e7986	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0dec7e	0x0e79c8	dc.w	dc.w $ff30	after_rts
+0x0dec7e	0x0e79ca	link.w	link.w a6, #$ffe4	prologue
+0x0dec7e	0x0e7c68	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e7d04	link.w	link.w a6, #$ffec	after_rts
+0x0dec7e	0x0e7d7a	link.w	link.w a6, #$fffc	after_rts
+0x0dec7e	0x0e7fb0	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e8032	movea.l	movea.l #$ff8fb8, a1	after_rts
+0x0dec7e	0x0e8062	link.w	link.w a6, #$ffd0	after_rts
+0x0dec7e	0x0e81f0	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0dec7e	0x0e8268	link.w	link.w a6, #$0	after_rts
+0x0dec7e	0x0e82c8	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0dec7e	0x0e8358	move.w	move.w (a4), d0	after_rts
+0x0dec7e	0x0e838c	moveq	moveq #$1, d0	after_rts
+0x0dec7e	0x0e83a4	lea.l	lea.l $ff6ea1.l, a0	after_rts
+0x0dec7e	0x0e83d4	moveq	moveq #$0, d0	after_rts
+0x0dec7e	0x0e83f0	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0dec7e	0x0e8722	or.w	or.w (a0), d0	after_rts
+0x0dec7e	0x0e8812	link.w	link.w a6, #$fc04	prologue
+0x0dec7e	0x0e887e	movea.l	movea.l #$b9982, a0	after_rts
+0x0dec7e	0x0e889c	btst.b	btst.b #$4, $ff0813.l	after_rts
+0x0dec7e	0x0e88e4	link.w	link.w a6, #$ffd0	after_rts
+0x0ebac0	0x0ebac0	movea.l	movea.l $ff8ae0.l, a0	region_start
+0x0ebac0	0x0ebb12	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ebc44	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0ebac0	0x0ebc82	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0ebac0	0x0ebcc4	movem.l	movem.l d2-d3/a3-a4, -(a7)	after_rts
+0x0ebac0	0x0ebdb4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0ebec4	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ebf06	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ec040	movem.l	movem.l d2-d3/a5, -(a7)	after_rts
+0x0ebac0	0x0ec0b0	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ec17a	move.l	move.l d1, -(a7)	after_rts
+0x0ebac0	0x0ec19e	move.l	move.l d1, -(a7)	after_rts
+0x0ebac0	0x0ec1ce	cmpi.b	cmpi.b #$62, d0	after_rts
+0x0ebac0	0x0ec21c	move.b	move.b $ff0017.l, d0	after_rts
+0x0ebac0	0x0ec296	link.w	link.w a6, #$fc04	after_rts
+0x0ebac0	0x0ec29c	link.w	link.w a6, #$fc04	prologue
+0x0ebac0	0x0ec362	link.w	link.w a6, #$fc04	after_rts
+0x0ebac0	0x0ec404	movea.l	movea.l #$1afbcb, a0	after_rts
+0x0ebac0	0x0ec484	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0ebac0	0x0ec4e2	move.b	move.b $8(a0), d1	after_rts
+0x0ebac0	0x0ec514	cmpi.b	cmpi.b #$2, $ff06ef.l	after_rts
+0x0ebac0	0x0ec5b8	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0ec5ee	sub.l	sub.l (a1)+, d4	after_rts
+0x0ebac0	0x0ec6ca	movea.l	movea.l $ff8ffc.l, a0	after_rts
+0x0ebac0	0x0ec70e	moveq	moveq #$f, d1	after_rts
+0x0ebac0	0x0ec758	move.b	move.b $2b(a1), d1	after_rts
+0x0ebac0	0x0ec8d8	pea.l	pea.l $5ac.w	after_rts
+0x0ebac0	0x0ec960	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x0ebac0	0x0ec9ca	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0ecb2a	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0ecc8e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0eccbc	move.b	move.b (a1)+, -(a3)	after_rts
+0x0ebac0	0x0ecdda	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0ece06	bsr.w	bsr.w $ecdda	after_rts
+0x0ebac0	0x0ece10	sub.w	sub.w d0, $ffee.w	after_rts
+0x0ebac0	0x0ece16	bsr.w	bsr.w $ecdda	after_rts
+0x0ebac0	0x0ece28	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0ece88	cmpi.w	cmpi.w #$7, $ff7444.l	after_rts
+0x0ebac0	0x0ececc	tst.w	tst.w $ff7444.l	after_rts
+0x0ebac0	0x0ecf12	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0ed3a0	moveq	moveq #$3, d2	after_rts
+0x0ebac0	0x0ed600	move.l	move.l -(a3), d1	after_rts
+0x0ebac0	0x0ed636	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0ebac0	0x0ed85c	ori.b	ori.b #$0, d0	after_rts
+0x0ebac0	0x0ed9c6	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0eda18	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0eda7c	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0edadc	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0edb4a	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0edb70	cmpi.b	cmpi.b #$fe, $8e49.w	after_rts
+0x0ebac0	0x0edc30	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0edc80	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0edd02	movem.l	movem.l d6-d7, -(a7)	after_rts
+0x0ebac0	0x0ede1a	move.b	move.b $8e49.w, d0	after_rts
+0x0ebac0	0x0edeaa	moveq	moveq #$e0, d0	after_rts
+0x0ebac0	0x0edefe	pea.l	pea.l $86.w	after_rts
+0x0ebac0	0x0edf40	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0edf42	link.w	link.w a6, #$ff26	prologue
+0x0ebac0	0x0ee0a6	moveq	moveq #$0, d6	after_rts
+0x0ebac0	0x0ee114	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0ee140	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0ee16e	btst.b	btst.b #$4, $ff0813.l	after_rts
+0x0ebac0	0x0ee1a0	cmpi.b	cmpi.b #$ff, $ff0017.l	after_rts
+0x0ebac0	0x0ee1c0	move.l	move.l $ff6584.l, d0	after_rts
+0x0ebac0	0x0ee1d0	addq.l	addq.l #$7, d0	after_rts
+0x0ebac0	0x0ee1e0	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0ee2a4	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ee3ae	move.b	move.b -$1(a2), d0	after_rts
+0x0ebac0	0x0ee3fa	movea.l	movea.l #$ffd300, a3	after_rts
+0x0ebac0	0x0ee4fa	move.b	move.b d3, $8e48.w	after_rts
+0x0ebac0	0x0ee52e	cmpi.b	cmpi.b #$b3, d0	after_rts
+0x0ebac0	0x0ee548	move.b	move.b $b(a0), d0	after_rts
+0x0ebac0	0x0ee582	moveq	moveq #$f, d0	after_rts
+0x0ebac0	0x0ee5be	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0ee6c6	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0ee778	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0ebac0	0x0ee7bc	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0ebac0	0x0ee7e4	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x0ebac0	0x0ee81a	movea.l	movea.l $ff8ae0.l, a0	after_rts
+0x0ebac0	0x0ee85c	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee88c	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee8bc	btst.b	btst.b #$0, $ffffc6.l	after_rts
+0x0ebac0	0x0ee8f0	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee91c	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee948	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee980	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee9bc	movea.l	movea.l $4(a7), a0	after_rts
+0x0ebac0	0x0ee9fc	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0eea26	cmp.w	cmp.w d0, d1	after_rts
+0x0ebac0	0x0eea34	movem.l	movem.l d2, -(a7)	after_rts
+0x0ebac0	0x0eeaaa	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0ebac0	0x0eeb74	movea.l	movea.l $ff8ae0.l, a1	after_rts
+0x0ebac0	0x0eeb8e	movea.l	movea.l $ff8ae0.l, a1	after_rts
+0x0ebac0	0x0eebd8	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0eec2e	movea.l	movea.l $ff8ae0.l, a1	after_rts
+0x0ebac0	0x0eec4e	cmpi.b	cmpi.b #$7, $ffaa25.l	after_rts
+0x0ebac0	0x0eec7c	pea.l	pea.l $38d.w	after_rts
+0x0ebac0	0x0eed12	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0eed46	move.b	move.b $fffffd.l, $a130f1.l	after_rts
+0x0ebac0	0x0eeff4	move.l	move.l (a1)+, d5	after_rts
+0x0ebac0	0x0ef014	link.w	link.w a6, #$0	after_rts
+0x0ebac0	0x0ef05a	move.b	move.b (a0)+, d0	after_rts
+0x0ebac0	0x0ef086	movea.l	movea.l #$ff0000, a1	after_rts
+0x0ebac0	0x0ef188	movem.l	movem.l d0-d3/a0, -(a7)	after_rts
+0x0ebac0	0x0ef1ba	movem.l	movem.l d0-d3/a0, -(a7)	after_rts
+0x0ebac0	0x0ef1ee	movem.l	movem.l d0-d3/a0, -(a7)	after_rts
+0x0ebac0	0x0ef22a	bsr.w	bsr.w $ef3a4	after_rts
+0x0ebac0	0x0ef23a	move.l	move.l d0, -(a7)	after_rts
+0x0ebac0	0x0ef24a	bsr.w	bsr.w $ef2d8	after_rts
+0x0ebac0	0x0ef270	tst.l	tst.l d0	after_rts
+0x0ebac0	0x0ef2d8	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0ef322	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0ef362	bsr.w	bsr.w $f4548	after_rts
+0x0ebac0	0x0ef3a4	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0ef3e2	bsr.w	bsr.w $f4556	after_rts
+0x0ebac0	0x0ef422	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0ef514	movea.l	movea.l $ff8b6c.l, a0	after_rts
+0x0ebac0	0x0ef5f0	move.l	move.l d4, -(a7)	after_rts
+0x0ebac0	0x0ef600	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0ef69c	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0ef824	clr.l	clr.l -(a7)	after_rts
+0x0ebac0	0x0ef856	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0ef896	move.b	move.b d0, d2	after_rts
+0x0ebac0	0x0ef8d8	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0ef902	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0ef968	move.b	move.b d2, d3	after_rts
+0x0ebac0	0x0ef9a4	movea.l	movea.l #$ff07fb, a4	after_rts
+0x0ebac0	0x0ef9e8	movea.l	movea.l #$ff07fb, a2	after_rts
+0x0ebac0	0x0efa24	movem.l	movem.l d2/a3, -(a7)	after_rts
+0x0ebac0	0x0efa52	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0efa98	movea.l	movea.l #$ff07fb, a3	after_rts
+0x0ebac0	0x0efac6	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0efae6	cmp.b	cmp.b $ff001c.l, d5	after_rts
+0x0ebac0	0x0efb44	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0efb90	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0ebac0	0x0efc0c	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0efd1e	movem.l	movem.l d2-d4/a2-a4, -(a7)	after_rts
+0x0ebac0	0x0efdb8	movea.l	movea.l #$ff07fb, a2	after_rts
+0x0ebac0	0x0efe08	movea.l	movea.l $8ae0.w, a0	after_rts
+0x0ebac0	0x0efe84	move.l	move.l a2, -(a7)	after_rts
+0x0ebac0	0x0eff44	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0effc2	move.l	move.l d2, -(a7)	after_rts
+0x0ebac0	0x0f0064	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0f0180	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f01a2	movea.l	movea.l #$dc8e6, a5	after_rts
+0x0ebac0	0x0f020e	movem.l	movem.l d3-d4/a2, -(a7)	after_rts
+0x0ebac0	0x0f0236	movem.l	movem.l d3/a3-a4, -(a7)	after_rts
+0x0ebac0	0x0f0306	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0f03fa	cmpa.l	cmpa.l #$ff062b, a0	after_rts
+0x0ebac0	0x0f0424	cmpa.l	cmpa.l #$ff0640, a0	after_rts
+0x0ebac0	0x0f0440	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f04a0	lea.l	lea.l $ff6b0a.l, a0	after_rts
+0x0ebac0	0x0f04b8	move.b	move.b $ff6959.l, $ff077f.l	after_rts
+0x0ebac0	0x0f04d6	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0f073c	lea.l	lea.l $ff110c.l, a1	after_rts
+0x0ebac0	0x0f0776	cmpi.b	cmpi.b #$ff, $1(a0)	after_rts
+0x0ebac0	0x0f0782	tst.w	tst.w $ffffda.l	after_rts
+0x0ebac0	0x0f07e4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f083e	move.l	move.l $4(a0), d0	after_rts
+0x0ebac0	0x0f0850	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x0ebac0	0x0f08de	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f09c8	btst.b	btst.b #$7, $ff0812.l	after_rts
+0x0ebac0	0x0f09f8	moveq	moveq #$82, d1	after_rts
+0x0ebac0	0x0f0a00	moveq	moveq #$46, d1	after_rts
+0x0ebac0	0x0f0a24	moveq	moveq #$8e, d1	after_rts
+0x0ebac0	0x0f0a2a	bsr.b	bsr.b $f0a24	after_rts
+0x0ebac0	0x0f0a3c	pea.l	pea.l $6.w	after_rts
+0x0ebac0	0x0f0a68	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f0aa4	move.l	move.l a2, -(a7)	after_rts
+0x0ebac0	0x0f0ae8	bsr.w	bsr.w $f0dbc	after_rts
+0x0ebac0	0x0f0b2a	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f0b90	move.l	move.l a0, d1	after_rts
+0x0ebac0	0x0f0c04	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f0c6c	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0f0cd8	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0f0cfa	lea.l	lea.l $ff686a.l, a0	after_rts
+0x0ebac0	0x0f0d12	lea.l	lea.l $ff68b2.l, a0	after_rts
+0x0ebac0	0x0f0d30	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0f0d64	movea.l	movea.l #$ff4f8a, a1	after_rts
+0x0ebac0	0x0f0d9e	dc.w	dc.w $ff30	after_rts
+0x0ebac0	0x0f0dce	move.b	move.b $ff0017.l, d0	after_rts
+0x0ebac0	0x0f0e10	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0f0ed6	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0f0f80	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0f104a	bsr.w	bsr.w $f0e10	after_rts
+0x0ebac0	0x0f11cc	movea.l	movea.l $ff8ffc.l, a0	after_rts
+0x0ebac0	0x0f1212	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f1238	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0f1280	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0ebac0	0x0f12b8	move.l	move.l d0, -(a7)	after_rts
+0x0ebac0	0x0f12fe	andi.b	andi.b #$7, d0	after_rts
+0x0ebac0	0x0f132a	movea.l	movea.l #$ff083f, a1	after_rts
+0x0ebac0	0x0f1352	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f139a	tst.b	tst.b d0	after_rts
+0x0ebac0	0x0f13ce	tst.b	tst.b d0	after_rts
+0x0ebac0	0x0f1400	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0ebac0	0x0f15f8	andi.b	andi.b #$50, d3	after_rts
+0x0ebac0	0x0f17f4	andi.b	andi.b #$50, d4	after_rts
+0x0ebac0	0x0f1816	move.l	move.l d0, -(a7)	after_rts
+0x0ebac0	0x0f182e	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f185c	bsr.b	bsr.b $f1878	after_rts
+0x0ebac0	0x0f1878	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f18a6	lea.l	lea.l $e(a0), a0	after_rts
+0x0ebac0	0x0f18c0	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f190c	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f1950	lea.l	lea.l $e(a0), a0	after_rts
+0x0ebac0	0x0f197c	bsr.b	bsr.b $f1996	after_rts
+0x0ebac0	0x0f1996	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f19c2	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f19d6	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0ebac0	0x0f1a7e	movem.l	movem.l d2-d3/d5/a2-a4, -(a7)	after_rts
+0x0ebac0	0x0f1d6c	movea.w	movea.w -(a4), a1	after_rts
+0x0ebac0	0x0f1da2	link.w	link.w a6, #$ff24	after_rts
+0x0ebac0	0x0f1dc0	move.w	move.w -(a3), ccr	after_rts
+0x0ebac0	0x0f1f42	cmpi.w	cmpi.w #$c000, d0	after_rts
+0x0ebac0	0x0f1f8c	move.b	move.b (a0)+, d0	after_rts
+0x0ebac0	0x0f1fb8	movem.l	movem.l d0-d2/a2, -(a7)	after_rts
+0x0ebac0	0x0f2050	move.w	move.w sr, -(a7)	after_rts
+0x0ebac0	0x0f20d4	movem.l	movem.l d0/a0/a6, -(a7)	after_rts
+0x0ebac0	0x0f20dc	link.w	link.w a5, #$ff80	prologue
+0x0ebac0	0x0f21b4	movem.l	movem.l d0-d7/a1-a6, -(a7)	after_rts
+0x0ebac0	0x0f21ec	movem.l	movem.l d0-d7/a1-a6, -(a7)	after_rts
+0x0ebac0	0x0f2240	movem.l	movem.l d0-d2/a0-a1, -(a7)	after_rts
+0x0ebac0	0x0f2264	andi.b	andi.b #$0, d0	after_rts
+0x0ebac0	0x0f2384	moveq	moveq #$0, d2	after_rts
+0x0ebac0	0x0f248e	dc.w	dc.w $8788	after_rts
+0x0ebac0	0x0f295c	moveq	moveq #$0, d3	after_rts
+0x0ebac0	0x0f2a48	bsr.w	bsr.w $f42c2	after_rts
+0x0ebac0	0x0f2ac6	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f2da8	btst.b	btst.b #$4, $29(a3)	after_rts
+0x0ebac0	0x0f333a	moveq	moveq #$0, d3	after_rts
+0x0ebac0	0x0f337a	moveq	moveq #$0, d3	after_rts
+0x0ebac0	0x0f33c8	moveq	moveq #$0, d3	after_rts
+0x0ebac0	0x0f341e	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0ebac0	0x0f347c	moveq	moveq #$0, d2	after_rts
+0x0ebac0	0x0f34dc	moveq	moveq #$0, d0	after_rts
+0x0ebac0	0x0f3550	movea.l	movea.l #$ffd300, a0	after_rts
+0x0ebac0	0x0f3564	moveq	moveq #$0, d2	after_rts
+0x0ebac0	0x0f3734	movea.l	movea.l #$ff4ef0, a2	after_rts
+0x0ebac0	0x0f37ac	movea.l	movea.l #$ff4ef0, a2	after_rts
+0x0ebac0	0x0f381e	bsr.w	bsr.w $f42c2	after_rts
+0x0ebac0	0x0f3864	move.l	move.l a2, $ff8cb8.l	after_rts
+0x0ebac0	0x0f3a44	movea.l	movea.l a2, a0	after_rts
+0x0ebac0	0x0f3ce2	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0f3d58	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0ebac0	0x0f3f34	movea.l	movea.l #$ff4ef0, a1	after_rts
+0x0ebac0	0x0f3fc4	moveq	moveq #$30, d0	after_rts
+0x0ebac0	0x0f400a	moveq	moveq #$0, d1	after_rts
+0x0ebac0	0x0f403c	movea.l	movea.l #$ff4ef0, a0	after_rts
+0x0ebac0	0x0f4072	bsr.b	bsr.b $f408c	after_rts
+0x0ebac0	0x0f408c	bsr.w	bsr.w $f400a	after_rts
+0x0ebac0	0x0f40ea	movea.l	movea.l #$ff4f19, a0	after_rts
+0x0ebac0	0x0f4108	movea.l	movea.l #$ff6fe2, a0	after_rts
+0x0ebac0	0x0f42c2	bsr.b	bsr.b $f42d2	after_rts
+0x0ebac0	0x0f42d2	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f433a	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0ebac0	0x0f4446	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0ebac0	0x0f4494	movem.l	movem.l d0-d1, -(a7)	after_rts
+0x0ebac0	0x0f44c8	move.l	move.l d1, -(a7)	after_rts
+0x0ebac0	0x0f4504	move.l	move.l #$ffffc2, -(a7)	after_rts
+0x0ebac0	0x0f4548	move.l	move.l #$ffffbe, -(a7)	after_rts
+0x0ebac0	0x0f4590	movem.l	movem.l d3-d4, -(a7)	after_rts
+0x0ebac0	0x0f461c	bsr.b	bsr.b $f463c	after_rts
+0x0ebac0	0x0f4748	movea.l	movea.l #$ff083f, a2	after_rts
+0x0ebac0	0x0f49a4	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x0ebac0	0x0f4aa2	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x10fa6e	0x10fa6e	movem.l	movem.l d2-d3, -(a7)	region_start
+0x10fa6e	0x10faae	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x10fa6e	0x10fafa	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x10fb2e	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x10fa6e	0x10fc34	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x10fa6e	0x10fca2	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x10fa6e	0x10fd10	link.w	link.w a6, #$0	after_rts
+0x10fa6e	0x10fd6c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x10fa6e	0x10fe34	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x10fa6e	0x10fedc	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x10fa6e	0x10fff2	move.l	move.l d3, d0	after_rts
+0x10fa6e	0x110012	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x11004a	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x110086	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x10fa6e	0x1100e8	moveq	moveq #$0, d0	after_rts
+0x10fa6e	0x110106	move.l	move.l a2, -(a7)	after_rts
+0x10fa6e	0x11014a	move.l	move.l a2, -(a7)	after_rts
+0x10fa6e	0x11019e	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x10fa6e	0x110232	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x10fa6e	0x1102bc	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x10fa6e	0x1103a6	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x10fa6e	0x11043c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x10fa6e	0x11050e	pea.l	pea.l $a.w	after_rts
+0x10fa6e	0x110578	pea.l	pea.l $6.w	after_rts
+0x10fa6e	0x1105a2	moveq	moveq #$3, d0	after_rts
+0x10fa6e	0x1105f4	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x110772	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x10fa6e	0x1107c0	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x110820	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x10fa6e	0x110c2a	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x110cde	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x110d6c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x10fa6e	0x110e42	move.l	move.l d0, d1	after_rts
+0x10fa6e	0x110e76	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x111018	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x10fa6e	0x1110be	ext.l	ext.l d0	after_rts
+0x10fa6e	0x111116	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x10fa6e	0x1111fa	movem.l	movem.l d2-d6/a2-a5, -(a7)	after_rts
+0x10fa6e	0x1116bc	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x10fa6e	0x11197c	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x10fa6e	0x111ae4	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x10fa6e	0x111b7c	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x11215c	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x10fa6e	0x11228e	cmp.w	cmp.w d0, d1	after_rts
+0x10fa6e	0x11229c	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x10fa6e	0x112496	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x11257a	link.w	link.w a6, #$fff8	after_rts
+0x10fa6e	0x1127d8	link.w	link.w a6, #$fff8	after_rts
+0x10fa6e	0x1129aa	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x10fa6e	0x112a02	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x10fa6e	0x112c9e	clr.l	clr.l -(a7)	after_rts
+0x10fa6e	0x112cc0	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x10fa6e	0x112e4e	movem.l	movem.l d2/a2-a6, -(a7)	after_rts
+0x10fa6e	0x1130f2	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x113144	clr.l	clr.l -(a7)	after_rts
+0x10fa6e	0x11315c	pea.l	pea.l $ff.w	after_rts
+0x10fa6e	0x113176	moveq	moveq #$0, d1	after_rts
+0x10fa6e	0x113190	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x113200	move.l	move.l $4(a7), d0	after_rts
+0x10fa6e	0x113216	link.w	link.w a6, #$fffc	after_rts
+0x10fa6e	0x113308	link.w	link.w a6, #$0	after_rts
+0x10fa6e	0x1133ba	clr.w	clr.w $ffa964.l	after_rts
+0x10fa6e	0x1133c8	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x11341e	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x10fa6e	0x1135ba	movem.l	movem.l d2-d5/a2, -(a7)	after_rts
+0x10fa6e	0x11364c	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x10fa6e	0x1136b4	move.l	move.l a2, -(a7)	after_rts
+0x10fa6e	0x113702	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x113736	link.w	link.w a6, #$fff4	after_rts
+0x10fa6e	0x113d48	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x10fa6e	0x113dba	move.l	move.l $4(a7), d1	after_rts
+0x10fa6e	0x113dfa	move.l	move.l $4(a7), d1	after_rts
+0x10fa6e	0x113e26	link.w	link.w a6, #$0	after_rts
+0x10fa6e	0x113e6a	link.w	link.w a6, #$0	after_rts
+0x10fa6e	0x113ec4	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x113ef6	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x10fa6e	0x1149b4	mulu.w	mulu.w #$90, d0	after_rts
+0x10fa6e	0x1149ca	moveq	moveq #$6e, d0	after_rts
+0x10fa6e	0x114cb2	move.l	move.l d2, -(a7)	after_rts
+0x10fa6e	0x114cc8	cmpi.b	cmpi.b #$f0, $ffaa25.l	after_rts
+0x10fa6e	0x114cee	tst.w	tst.w $ffa53e.l	after_rts
+0x10fa6e	0x114d5a	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x114daa	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x10fa6e	0x114de0	link.w	link.w a6, #$0	after_rts
+0x10fa6e	0x114e1e	pea.l	pea.l $3e4eb8.l	after_rts
+0x10fa6e	0x114e3e	jsr	jsr $e5762.l	after_rts
+0x10fa6e	0x114e5e	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x10fa6e	0x11503a	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x14393c	0x14393c	link.w	link.w a6, #$0	region_start
+0x14393c	0x143a60	link.w	link.w a6, #$fff8	after_rts
+0x14393c	0x143c52	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x14393c	0x143d7c	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x14393c	0x143db2	move.l	move.l $4(a7), d1	after_rts
+0x14393c	0x143ddc	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x14393c	0x144056	move.l	move.l d2, -(a7)	after_rts
+0x14393c	0x14409c	link.w	link.w a6, #$fff8	after_rts
+0x14393c	0x1443d4	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x14393c	0x144420	move.l	move.l d2, -(a7)	after_rts
+0x14393c	0x14446c	link.w	link.w a6, #$fff8	after_rts
+0x14393c	0x1446d0	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x14393c	0x14479a	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x14393c	0x1447e4	link.w	link.w a6, #$fff8	after_rts
+0x14393c	0x144a2a	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x14393c	0x144a92	link.w	link.w a6, #$fff8	after_rts
+0x14393c	0x144c90	pea.l	pea.l $3.w	after_rts
+0x14393c	0x144ca8	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x14393c	0x144e06	link.w	link.w a6, #$fff4	after_rts
+0x14393c	0x145156	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x14393c	0x145278	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x14393c	0x145360	move.l	move.l a2, -(a7)	after_rts
+0x14393c	0x145398	move.l	move.l a2, -(a7)	after_rts
+0x14393c	0x145428	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x14393c	0x14554a	movem.l	movem.l a2-a4, -(a7)	after_rts
+0x14393c	0x1455b8	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x14393c	0x145858	addq.l	addq.l #$4, a7	after_rts
+0x14393c	0x1458cc	jsr	jsr $f0d30.l	after_rts
+0x14393c	0x145978	move.l	move.l a2, -(a7)	after_rts
+0x14393c	0x1459d2	link.w	link.w a6, #$0	after_rts
+0x14393c	0x145bb2	move.l	move.l $4(a7), d0	after_rts
+0x14393c	0x145bc2	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x14393c	0x145c0e	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x14393c	0x145cac	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x14393c	0x145f88	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x14393c	0x146052	link.w	link.w a6, #$ffe4	after_rts
+0x14393c	0x146086	movem.l	movem.l d2/a2-a5, -(a7)	after_rts
+0x14393c	0x146196	movem.l	movem.l d2-d7, -(a7)	after_rts
+0x14393c	0x146210	link.w	link.w a6, #$0	after_rts
+0x14393c	0x1462d8	bsr.w	bsr.w $143c52	after_rts
+0x14393c	0x14630e	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x14393c	0x14647c	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x14393c	0x1464c8	movem.l	movem.l d2-d6/a2, -(a7)	after_rts
+0x14393c	0x146532	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x14393c	0x1467c4	pea.l	pea.l $1.w	after_rts
+0x14393c	0x1467d2	rts	rts	after_rts
+0x14393c	0x1467d4	clr.l	clr.l -(a7)	after_rts
+0x14393c	0x1467e0	move.w	move.w $ffa932.l, d0	after_rts
+0x14393c	0x1467f2	move.w	move.w $ffa932.l, d0	after_rts
+0x14393c	0x14680c	move.l	move.l a2, -(a7)	after_rts
+0x14393c	0x146854	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x14393c	0x1468fa	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x14393c	0x14691e	movem.l	movem.l a2-a3, -(a7)	after_rts
+0x14393c	0x14697c	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x14393c	0x1469f8	move.l	move.l a2, -(a7)	after_rts
+0x14393c	0x146a3e	move.l	move.l d2, -(a7)	after_rts
+0x14393c	0x146a6c	pea.l	pea.l $ff74cc.l	after_rts
+0x14393c	0x146a84	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x14393c	0x146ada	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x14393c	0x146b5e	rts	rts	after_rts
+0x14393c	0x146b60	move.l	move.l $4(a7), d1	after_rts
+0x14393c	0x146b84	movea.l	movea.l $4(a7), a0	after_rts
+0x0f8360	0x0f8360	move.l	move.l d0, d0	region_start
+0x0f8360	0x0f8482	bsr.w	bsr.w $f185c	after_rts
+0x0f8360	0x0f8544	move.l	move.l d4, d2	after_rts
+0x0f8360	0x0f8554	jsr	jsr $eb6e8.l	after_rts
+0x0f8360	0x0f85ea	moveq	moveq #$0, d3	after_rts
+0x0f8360	0x0f8650	moveq	moveq #$0, d3	after_rts
+0x0f8360	0x0f87a6	move.l	move.l d7, -(a7)	after_rts
+0x0f8360	0x0f87d2	movem.l	movem.l d2-d7, -(a7)	after_rts
+0x0f8360	0x0f88ee	move.l	move.l d7, -(a7)	after_rts
+0x0f8360	0x0f895c	movem.l	movem.l d2-d5/a3, -(a7)	after_rts
+0x0f8360	0x0f8acc	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0f8360	0x0f8b46	movea.l	movea.l #$ffd2a0, a3	after_rts
+0x0f8360	0x0f8c00	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x0f8360	0x0f8f1a	movem.l	movem.l d2-d3/a5, -(a7)	after_rts
+0x0f8360	0x0f8f92	movem.l	movem.l d5-d6, -(a7)	after_rts
+0x0f8360	0x0f9004	moveq	moveq #$1d, d2	after_rts
+0x0f8360	0x0f9056	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0f8360	0x0f90ba	move.l	move.l d0, -(a7)	after_rts
+0x0f8360	0x0f90de	move.l	move.l d4, -(a7)	after_rts
+0x0f8360	0x0f91ea	movem.l	movem.l d2-d5, -(a7)	after_rts
+0x0f8360	0x0f9234	sub.w	sub.w $ff0474.l, d1	after_rts
+0x0f8360	0x0f9264	movem.l	movem.l d2-d4/a2-a5, -(a7)	after_rts
+0x0f8360	0x0f9340	pea.l	pea.l $4.w	after_rts
+0x0f8360	0x0f99c4	ori.b	ori.b #$5, d3	after_rts
+0x0f8360	0x0f9a14	btst.b	btst.b #$4, $ff0813.l	after_rts
+0x0f8360	0x0f9a56	pea.l	pea.l $e3eb8.l	after_rts
+0x0f8360	0x0f9aba	movem.l	movem.l d2-d4/a2-a3, -(a7)	after_rts
+0x0f8360	0x0f9d14	movea.l	movea.l $ff047c.l, a0	after_rts
+0x0f8360	0x0f9d26	movea.l	movea.l $ff047c.l, a0	after_rts
+0x0f8360	0x0f9d36	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0f8360	0x0f9df6	move.l	move.l $4(a7), d1	after_rts
+0x0f8360	0x0f9e08	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0f8360	0x0f9e8e	move.w	move.w $6(a7), d0	after_rts
+0x0f8360	0x0f9eba	move.w	move.w $6(a7), d0	after_rts
+0x0f8360	0x0f9ecc	link.w	link.w a6, #$fff8	after_rts
+0x0f8360	0x0fa102	link.w	link.w a6, #$0	after_rts
+0x0f8360	0x0fa168	move.l	move.l d2, -(a7)	after_rts
+0x0f8360	0x0fa188	move.l	move.l d2, -(a7)	after_rts
+0x0f4e50	0x0f4e50	rts	rts	region_start
+0x0f4e50	0x0f4e52	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0f4e50	0x0f4f0a	bsr.b	bsr.b $f4f28	after_rts
+0x0f4e50	0x0f4f28	move.b	move.b $ff0761.l, d1	after_rts
+0x0f4e50	0x0f4f44	mulu.w	mulu.w #$24, d1	after_rts
+0x0f4e50	0x0f4f6a	moveq	moveq #$0, d1	after_rts
+0x0f4e50	0x0f4f80	move.l	move.l d0, -(a7)	after_rts
+0x0f4e50	0x0f4fd0	move.l	move.l d0, -(a7)	after_rts
+0x0f4e50	0x0f5030	clr.l	clr.l -(a7)	after_rts
+0x0f4e50	0x0f5126	movem.l	movem.l d2-d4, -(a7)	after_rts
+0x0f4e50	0x0f51ba	movem.l	movem.l d2-d3/a3-a5, -(a7)	after_rts
+0x0f4e50	0x0f5290	movem.l	movem.l d2/a3-a5, -(a7)	after_rts
+0x0f4e50	0x0f5382	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0f4e50	0x0f53d2	movem.l	movem.l d2/a3-a5, -(a7)	after_rts
+0x0f4e50	0x0f5484	moveq	moveq #$ff, d0	after_rts
+0x0f4e50	0x0f54ac	lea.l	lea.l -$30(a7), a0	after_rts
+0x0f4e50	0x0f5524	moveq	moveq #$0, d2	after_rts
+0x0f4e50	0x0f55a8	link.w	link.w a6, #$fffc	after_rts
+0x0f4e50	0x0f5684	move.b	move.b $ff6ad7.l, d0	after_rts
+0x0f4e50	0x0f56aa	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0f4e50	0x0f5740	link.w	link.w a6, #$fffc	after_rts
+0x0f4e50	0x0f5810	dc.w	dc.w $ff30	after_rts
+0x0f4e50	0x0f5844	dc.w	dc.w $ff30	after_rts
+0x0f4e50	0x0f5c68	movem.l	movem.l d2-d6/a2-a3, -(a7)	after_rts
+0x0f4e50	0x0f5de4	movem.l	movem.l d2-d3/a2-a5, -(a7)	after_rts
+0x0f4e50	0x0f5f5e	movem.l	movem.l d2-d7/a2-a3, -(a7)	after_rts
+0x0f4e50	0x0f612a	sub.w	sub.w d2, -(a6)	after_rts
+0x0f4e50	0x0f6152	moveq	moveq #$1, d1	after_rts
+0x0f4e50	0x0f6184	link.w	link.w a6, #$fffc	after_rts
+0x0f4e50	0x0f63d0	link.w	link.w a6, #$0	after_rts
+0x0f4e50	0x0f644c	movea.l	movea.l (a0), a0	after_rts
+0x0f4e50	0x0f6488	move.l	move.l d2, -(a7)	after_rts
+0x0f4e50	0x0f6514	moveq	moveq #$0, d3	after_rts
+0x0f4e50	0x0f6628	btst.b	btst.b #$4, $ff0813.l	after_rts
+0x0f4e50	0x0f6810	moveq	moveq #$0, d0	after_rts
+0x0f4e50	0x0f682c	movea.l	movea.l $ff8ae0.l, a1	after_rts
+0x0f4e50	0x0f684c	movem.l	movem.l d2/a2-a3, -(a7)	after_rts
+0x0f4e50	0x0f6892	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0f4e50	0x0f698c	clr.l	clr.l -(a7)	after_rts
+0x0f4e50	0x0f69e0	ori.b	ori.b #$44, (a3)	after_rts
+0x0f4e50	0x0f6ae2	movem.l	movem.l d3-d5, -(a7)	after_rts
+0x0f4e50	0x0f6bd4	eori.b	eori.b #$46, (a1)+	after_rts
+0x0e8b28	0x0e8b28	pea.l	pea.l $d.w	region_start
+0x0e8b28	0x0e9020	movea.l	movea.l #$ffb900, a1	after_rts
+0x0e8b28	0x0e9158	movem.l	movem.l d2-d7/a2, -(a7)	after_rts
+0x0e8b28	0x0e928e	swap	swap d5	after_rts
+0x0e8b28	0x0e92ac	link.w	link.w a6, #$f800	after_rts
+0x0e8b28	0x0e9452	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0e8b28	0x0e95f2	move.l	move.l d2, -(a7)	after_rts
+0x0e8b28	0x0e9656	move.l	move.l d2, -(a7)	after_rts
+0x0e8b28	0x0e96d6	movem.l	movem.l d2-d7/a2-a5, -(a7)	after_rts
+0x0e8b28	0x0e986e	move.l	move.l d2, -(a7)	after_rts
+0x0e8b28	0x0e98b8	link.w	link.w a6, #$fffc	after_rts
+0x0e8b28	0x0e9aa8	rts	rts	after_rts
+0x0e8b28	0x0e9aaa	link.w	link.w a6, #$ffe4	after_rts
+0x0e8b28	0x0e9c22	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0e8b28	0x0e9cc2	movem.l	movem.l d2-d3, -(a7)	after_rts
+0x0e8b28	0x0e9df0	moveq	moveq #$0, d0	after_rts
+0x0e8b28	0x0ea18a	movem.l	movem.l d4-d5, -(a7)	after_rts
+0x0e8b28	0x0ea2e2	cmpa.l	cmpa.l #$ff4ef0, a3	after_rts
+0x0e8b28	0x0ea53c	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0e8b28	0x0ea74c	jsr	jsr $10f866.l	after_rts
+0x0e8b28	0x0ea78e	cmpi.b	cmpi.b #$8a, d3	after_rts
+0x0eaab0	0x0eaab0	.byte	.byte 0x1e, 0x46	region_start
+0x0eaab0	0x0eac14	movem.l	movem.l d3-d5/a2-a3, -(a7)	after_rts
+0x0eaab0	0x0ead02	movem.l	movem.l a2, -(a7)	after_rts
+0x0eaab0	0x0ead66	lea.l	lea.l $2c(a2), a3	after_rts
+0x0eaab0	0x0eae2a	dc.w	dc.w $ff30	after_rts
+0x0eaab0	0x0eae9c	move.w	move.w sr, -(a7)	after_rts
+0x0eaab0	0x0eaee6	move.w	move.w sr, -(a7)	after_rts
+0x0eaab0	0x0eaf22	move.w	move.w sr, -(a7)	after_rts
+0x0eaab0	0x0eaf6c	move.w	move.w sr, -(a7)	after_rts
+0x0eaab0	0x0eafb2	cmpi.b	cmpi.b #$92, $ff001c.l	after_rts
+0x0eaab0	0x0eafe2	movem.l	movem.l d2/a2-a4, -(a7)	after_rts
+0x0eaab0	0x0eb034	movem.l	movem.l d2-d6/a2-a4, -(a7)	after_rts
+0x0eaab0	0x0eb1fc	move.l	move.l d2, -(a7)	after_rts
+0x0eaab0	0x0eb310	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x0eaab0	0x0eb4ae	cmpi.b	cmpi.b #$7, d2	after_rts
+0x0eaab0	0x0eb5b6	dc.w	dc.w $ff30	after_rts
+0x0eaab0	0x0eb5f6	movem.l	movem.l d4-d5/a3-a5, -(a7)	after_rts
+0x0eaab0	0x0eb6e2	movem.l	movem.l d2-d3/a2-a4, -(a7)	after_rts
+0x0eaab0	0x0eb79a	movea.l	movea.l #$ffff1a, a1	after_rts
+0x0eaab0	0x0eb7dc	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0eaab0	0x0eb870	movem.l	movem.l d2-d5/a2-a4, -(a7)	after_rts
+0x0eaab0	0x0eb8ec	movem.l	movem.l d2-d5/a2-a3, -(a7)	after_rts
+0x0eaab0	0x0eb978	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0eaab0	0x0eb9d8	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts
+0x0f6c98	0x0f6c98	bclr.b	bclr.b d7, (a4)	region_start
+0x0f6c98	0x0f6d36	moveq	moveq #$0, d2	after_rts
+0x0f6c98	0x0f6e10	movem.l	movem.l d2-d5/a2-a5, -(a7)	after_rts
+0x0f6c98	0x0f71aa	bsr.w	bsr.w $f72b4	after_rts
+0x0f6c98	0x0f71ba	andi.b	andi.b #$b8, $1c(a2)	after_rts
+0x0f6c98	0x0f71f4	lea.l	lea.l $20(a2), a0	after_rts
+0x0f6c98	0x0f7204	movem.l	movem.l d2/a2, -(a7)	after_rts
+0x0f6c98	0x0f7266	movem.l	movem.l d2-d4/a2, -(a7)	after_rts
+0x0f6c98	0x0f72aa	bsr.b	bsr.b $f72c4	after_rts
+0x0f6c98	0x0f72b4	bsr.b	bsr.b $f72c4	after_rts
+0x0f6c98	0x0f72c4	movem.l	movem.l d2-d3/a2, -(a7)	after_rts
+0x0f6c98	0x0f7312	pea.l	pea.l $5.w	after_rts
+0x0f6c98	0x0f73ea	bsr.w	bsr.w $f7318	after_rts
+0x0f6c98	0x0f73fa	movem.l	movem.l d2-d5/a3-a4, -(a7)	after_rts
+0x0f6c98	0x0f752c	movem.l	movem.l d3-d5/a3-a5, -(a7)	after_rts
+0x0f6c98	0x0f763a	movem.l	movem.l d2-d3/a2-a3, -(a7)	after_rts

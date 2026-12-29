@@ -1,0 +1,8 @@
+﻿数据族	MD	DOS繁中(05)	外传(08)	差异说明	证据来源
+人物	165×32B(1AC9C4)；字段含姓名指针/能力/身份/队列标记；另扩展槽165–175	characters 128头像(实名61)+NAME.TBL 96×26B；无MD同构32B人物记录	sdata_character_records_120 120×27B @3046	数量/记录大小/主键体系均不同；MD按人物ID，DOS按头像KAO与名称表，外传按SDATA记录	10/19/61,05 characters/name_table,08 sdata_character_records_120
+船型	39型：1AE3A2 39×12B + 参数0B9110 39×18B + 名称/说明	25条(DATA1 part_0015)；名称KOEI自定义码raw；字段 used_guns/crew/industry/durability/price	船厂目录25型(材料/耐久/价格/eligible_ports) + 船名表72×22B	MD39 vs DOS25 vs 外传25/72；提取范围与结构不一致，不可等量对齐	10/22,05 ships.json,08 shipyard_catalog/sdata_ship_names_72
+物品	152项：表1B2D20 8B/项(名/价/值/参数) + 属性1AE1D4 2B/项 + 说明	99项×20B：[u16 price/100][u8 rating][u8 category][14B KOEI名]	100项×22B：+0..16 GBK名,+17 u16le价/100,+19图切片,+20 rating,+21 type	数量152/99/100；记录大小8/20/22；DOS/外传用GBK名+价格/100，MD有独立图标/说明体系	23 item-details,05 sea2_item_table,08 sdata_item_records_100
+港口	110经济港：住宅/经济记录38B(68号) + ROM 1A8B50 110×38B经济表 + 锚点1A7DBA	100港：num/name(简中)/region/lat/lon/wx/wy/proj	130地点：cn/jp/x/y/flag/tile，记录布局22B	数量110/100/130；坐标体系不同(MD屏幕格 vs DOS投影wx/wy vs 外传x/y)；名称繁简/译名差异	17/68,05 ports_projected,08 port_locations_corrected
+发现物	167条：name/description pointer+value/gold_factor/fame	100条×177B COLONY.DAT(name@0/picture/desc@16)；末2条为游戏自身	08有colonies.json(count见inventory)	数量167 vs 100；DOS含picture/KAO映射；名称仅部分同名	01 discoveries-167,05 sea2_discoveries,08 colonies
+剧情/文本	系统消息1746 + 剧情主文本10858(11组SNDT，含C8/C9/F2等脚本关联)	EVENT0-6.DAT/SEA2文本等原始容器；本档案未汇总成与MD同构的剧情文本表	story_corpus 7659 messages(SNR0/1/2.MES)；含说话人标记	MD有1746系统+10858剧情；外传语料7659；DOS未结构化勿强行对照	14/43/49-52,08 story_corpus
+音乐	52入口(0–51)，0–50各5槽，Z80序列+音色+事件；48音效11组/33槽	D2.MML存在(源数据)，未在本档案结构化统计	waves_k2_analysis.json等(未逐曲对照)	仅记录存在与已归档数量，未做跨版本音频对齐	37/46/47/73,05 源数据/D2.MML,08 waves_k2_analysis

@@ -1,0 +1,51 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "ranges": {
+    "palettes.be16": [
+      "0x19460",
+      512
+    ],
+    "base-rows.be16": [
+      "0xB9C78",
+      12
+    ]
+  },
+  "format": "每行16个大端字，MD 0000BBB0GGG0RRR0。行号0起。0x1186C4、0x1186E0通过0xDC0EC分别向FF8B04、FF8B24各写13个字。第13–15号色位未由这两次调用写入。14、15行为0x1186FA/0x118710及0x105054/0x105070所引，不混入本轮室内选择。",
+  "native": "按27_MD_室内布局/links.tsv顺序，隔离运行0x118554–0x1185AC与0x1185DC起的调色板分支至0x1186E6。FF7444=0，FF8AE4起128字节预填A5；1898组全缓冲与独立计算一致。copied_sha256仅连接两段26字节。初始场景号与最终图形号区分，不等同最终CRAM。",
+  "usage": "layout-check.native_index从0起，7组表外布局未计。按plane、scene、overlay去重，usage统计27目录双初值稳定前缀，按26目录4400库及澳门7C00覆盖逐次统计图块半字节；含透明索引0，不表示实际可见像素。unbound_tiles为超出这些资源范围的显示项，未补值。120组已关联图块使用尾部色位，26组有未关联图块。",
+  "samples": "01_MD_PicoDrive/r{frame}-2.bin的FF8B1E和FF8B3E各6字节，仅为历史RAM快照，不作为1898组室内场景的默认尾色。",
+  "files": {
+    "base-rows.be16": {
+      "bytes": 12,
+      "sha256": "6e2cce4f0dca79910c8413366bdcde8f61fa009bd10646864dce4a409c6244e0"
+    },
+    "colors.tsv": {
+      "bytes": 6907,
+      "sha256": "7905734bc90eae5db94056f305729aa5c2808110a27aba8e3b2d13f6a291b7c2"
+    },
+    "layout-check.tsv": {
+      "bytes": 80434,
+      "sha256": "4d3eb0cecb2f9423503bfd357b76e8ca8ff2946679c04c300a2e0be54ee5620e"
+    },
+    "native.tsv": {
+      "bytes": 184234,
+      "sha256": "3e41134eea17168a3c9bc96675aa74a63ed60d2ac64d69d2886a75ceba82f07c"
+    },
+    "pairs.tsv": {
+      "bytes": 142,
+      "sha256": "dbbc14408890e5584984d8b99888cf26ae2261f2c595e240ae63cda7e75542bf"
+    },
+    "palettes.be16": {
+      "bytes": 512,
+      "sha256": "9d9309a2a666e8d9e9e3d85ae3471505e13e6a8934c2335f3391d709ca35a1e6"
+    },
+    "tail-samples.tsv": {
+      "bytes": 6764,
+      "sha256": "2158a8ee974416d0957c2fe079a8ef230ce04e5a74e5efa091afbf0f13668427"
+    },
+    "usage.tsv": {
+      "bytes": 22060,
+      "sha256": "b9e8c2b6367872ee415faab9cf11ee6f0a3755d69561a05bbc8e4a1788f144ba"
+    }
+  }
+}

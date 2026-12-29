@@ -1,0 +1,66 @@
+{
+  "source_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "inputs": "../large.u8, ../small.u8, ../overrides.bin, ../overrides.tsv, ../anchors.tsv",
+  "grid": "无头单字节，行优先，索引 y*width+x。0=通过本项地形检查，1=阻挡；不含舰队、动态事件及寻路起终点特判。",
+  "single": "0x142A6E，tile >= 0x30 为1。",
+  "2x2": "0x142AB2 与 0x12A88A，取(x,y)及其右、下、右下格最大阻挡值。全图横向环绕，末行本身均阻挡。局部缓存最右或最下边界按游戏程序只看窗口内格子。",
+  "native_check": "PicoDrive 调用 0x12A88A，72×72 窗口步长71，比较覆盖全图的内部结果；0x0800=0，0x0801=1。另以含全部256种格值的窗口核对。",
+  "anchors": "grid2x2_hex、grid3x3_hex 以坐标为左上角按行排列，未修改原始值。marker-exceptions 仅检查村落结构异常及无锚点的 C4/4C，不将 4C 一律视为港口。",
+  "overrides": "仅大图，FF06EF=9；FF0046 的 bit4 优先 bit2、bit5 优先 bit3。组合表使用优先级归一后的掩码。逐格差分均相对基础图。",
+  "summary": {
+    "small": {
+      "width": 2160,
+      "height": 1080,
+      "windows": 496,
+      "single_blocked": 763206,
+      "2x2_blocked": 800592,
+      "additional_blocked": 37386
+    },
+    "large": {
+      "width": 4320,
+      "height": 2160,
+      "windows": 1891,
+      "single_blocked": 3068647,
+      "2x2_blocked": 3155166,
+      "additional_blocked": 86519
+    }
+  },
+  "files": {
+    "anchor-footprints.tsv": {
+      "size": 45724,
+      "sha256": "1936c4562cce6f243526155972e940378f356e18b79241e6e720329c7531a04b"
+    },
+    "large-2x2.u8": {
+      "size": 9331200,
+      "sha256": "9da2d49a08a04cbb8b0f46431063b68e2c3c70585567576e22ab1fec0507f666"
+    },
+    "large-single.u8": {
+      "size": 9331200,
+      "sha256": "ad8f9589586e57fb81bf4fb9c395db5f245098812ed6f24c40d676025b7dac31"
+    },
+    "marker-exceptions.tsv": {
+      "size": 238,
+      "sha256": "93d440bb3b9878f72140d2ffe31cd2743cac1c47010add3c984e0f4e32e4ea11"
+    },
+    "override-cells.tsv": {
+      "size": 3179,
+      "sha256": "81497831e2e11f590d4ec86aa12d8748c5bafca4d7d2ee3bb054feb32cf38c96"
+    },
+    "override-combinations.tsv": {
+      "size": 292,
+      "sha256": "3b8e125ea1dbc42aeea12d92a0b7798e192d97f74f071118419b518277e14e72"
+    },
+    "small-2x2.u8": {
+      "size": 2332800,
+      "sha256": "7f98ffd4a61c0d7a4533a17595d10ded488d729ad329712b8133831163e26d8f"
+    },
+    "small-single.u8": {
+      "size": 2332800,
+      "sha256": "ae6ce632f7f8b987e3d80c4bc5029c5f8eb6d0aa1ed7e93f560ba632e5c967b9"
+    },
+    "tile-classes.tsv": {
+      "size": 10575,
+      "sha256": "94754258fb92c974d14bec77d687701b5a604db7c72f0ce6e47626f134556040"
+    }
+  }
+}

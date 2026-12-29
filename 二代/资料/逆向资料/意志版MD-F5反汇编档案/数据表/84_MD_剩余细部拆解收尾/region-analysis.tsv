@@ -1,0 +1,12 @@
+﻿区间	类型	结论/线索	产物
+0x3142e9–0x321ed6	数据(高熵)	熵7.85, 无直接绝对引用; 未识别(疑压缩/图形/未用区)	已切片 high-entropy-3142e9.bin
+0x0b03f5–0x0b9110	数据	熵7.21, 无直接绝对引用; 紧邻0x0B9110船型参数表	已切片 unidentified-0b03f5.bin
+0x09c7eb–0x0a09fe	数据(高熵)	熵7.52, 无直接绝对引用; 位于单挑图形区后	已切片 unidentified-09c7eb.bin
+0x3fe000–0x400000	数据	ROM尾部8KB高熵数据,末尾含0; 无直接引用	已切片 rom-tail-3fe000.bin
+0x0d1442–0x0d1442前/后区段	混合	0xD14xx–0xD8Fxx数据区(含世界地图override压缩流 0xD8F62–0xD924A等); 0xD91xx起含已分析/未完全归档代码(0xD9DFC绘制/0xDB150/0xDB434/0xDB49A/0xDB514/0xDB968解压加载/0xDD846/0xDD964字体/0xDE23C文本/0xDE318/0xDE5C6等)	override切片+81号代码反汇编
+0x348c30–0x34e65c	图形压缩	0x34AFAC→0xE92AC(VRAM 0x4000) VDP字流解压; 其余未知	已切片 gfx-34afac-data.bin
+0x0cba7a–0x0d0bfa	数据表	0xCBA7A21B表/0xCBA8F 3B记录/0xCBAB6 word/0xCBAC8字节表(FF06EF索引)/0xD06F2/0xD0B76; 详见引用	已切片 cba7a-misc-tables.bin
+0x012d16–0x01639c	数据/代码引用	0x12D16表(E520C引用); 0x13F7E/0x141D6/0x144CE/0x1461E/0x1532E等作为pea参数被DCA2A/DB968引用(场景/显示入口)	已切片 scene-12d16-data.bin
+0x0c5d0c–0x0c91fa	数据表	0x2001..word表(0xC5D0C)/0x2200..word表(0xC7ED4)/0xC8802排序键; E8A58/E8A7E/E908E/E90D2/EC488引用	已切片 map-c5d0c-words.bin
+0x1af7de–0x1b193e	指针表	图标/图形/文本三张24位指针表(0x1AF7DE/0x1AFBCB/0x1B04C8)完整覆盖	已由raw切片与extracted-tables核对
+0x114xxx–0x15fxxx代码缺口	68K代码	81号已线性反汇编,83号已分3,280函数候选/8,481调用边; 语义未逐函数命名	functions.tsv/functions-calls

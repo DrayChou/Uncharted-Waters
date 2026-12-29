@@ -1,0 +1,82 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": {
+    "driver-z80.bin": [
+      "0x19a00",
+      5458
+    ],
+    "driver-loader.bin": [
+      "0xdb01e",
+      94
+    ],
+    "sfx-window.bin": [
+      "0x266",
+      1278
+    ],
+    "music-window.bin": [
+      "0x200",
+      68960
+    ],
+    "music-offsets.be16": [
+      "0x200",
+      104
+    ],
+    "sound-dispatch.bin": [
+      "0xdf128",
+      436
+    ],
+    "z80-transfer.bin": [
+      "0xdaeba",
+      356
+    ]
+  },
+  "music": "0xDF128允许0–51，入口0x200+大端字×2。编号51的偏移字与0x266音效选择重叠，26–47多项间隔仅8字节，不能按52首独立音乐切分。music-window为保守原始窗口非逐曲边界，含音效区。",
+  "sfx": "0xDF220按11×3字节选择，FF为空。前两通道指针基址28C，第三通道288；0xDAF12复制39字节。0x2CC的11个地址间距48，最后一个至50C，保存每槽含填充。0xDAF72按三通道读取。",
+  "driver": "0xDB048从0x19A00复制0x1552字节至Z80，另清零32字节。调用候选只收紧邻立即压栈的绝对长调用。仅原表及静态调用，不是播放验证或音频导出。",
+  "files": {
+    "call-candidates.tsv": {
+      "bytes": 827,
+      "sha256": "8ea220d97e07b9e560ae9f776317736648175dfd0c78080f09334ebb752f3a2a"
+    },
+    "driver-loader.bin": {
+      "bytes": 94,
+      "sha256": "4aee5650b2a583489a209f19dd6063c57edbf82973f299bb50bf8b89ae503426"
+    },
+    "driver-z80.bin": {
+      "bytes": 5458,
+      "sha256": "d21328872596a9395f56da4e561ac87d41f27b82be52c8d890e738e4455c25c3"
+    },
+    "music-offsets.be16": {
+      "bytes": 104,
+      "sha256": "a15ea44f520ce80cd9140ab834216e6d9d1c0d313ac2c0c562da18ae9e407756"
+    },
+    "music-window.bin": {
+      "bytes": 68960,
+      "sha256": "c999b9cb6b859247584a9be232e7f9de8de9047adcdcd39ac3e927d46a9bfc70"
+    },
+    "music.tsv": {
+      "bytes": 3610,
+      "sha256": "6585f5b7664d789844a6754f804e653c387221b451dc77070cb43057cf8843c3"
+    },
+    "sfx-window.bin": {
+      "bytes": 1278,
+      "sha256": "469c30b3f76e6145ea6d27465c99b78cfcf26a813f92c10cee93d86b8bdb3d25"
+    },
+    "sfx.tsv": {
+      "bytes": 1364,
+      "sha256": "eb8b1e26d8c881c92fe57932b75bbbc48b98ca40739df9c89cf4b96030c391ed"
+    },
+    "sound-dispatch.bin": {
+      "bytes": 436,
+      "sha256": "32034c8f2662b1b3b25739139011310f46b1a81d48be748d4e6cc3f9c00481ac"
+    },
+    "voices.tsv": {
+      "bytes": 2016,
+      "sha256": "7c400b571e4a3dc8987da64209aec1aa011e156a9b0eec4f868daea753eebb1d"
+    },
+    "z80-transfer.bin": {
+      "bytes": 356,
+      "sha256": "93e8be83191c9d285fb68d3f1ff8cdc4e5eb59527b139b6db2fb2aea4e0c71bd"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+rom	y24	x24	first_or	second_high
+0xc4af0	44	*	80	40
+0xc4af2	17	34	80	C0
+0xc4af5	19	38	80	40
+0xc4af8	32	20	80	40
+0xc4afb	36	12	80	40

@@ -1,0 +1,30 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "sample_sha256": "4616e423bbd92d0e320744f5dd9ad4081f7c3efb4877db420108eae1f59b049c",
+  "table": "0xB9CBE–0xBA286（不含），185×8字节；主角基准XY，三组NPC XY。FF原值保留。0x118DC0写FF0026起8×3字节，初始方向2，末5槽FF FF 02。",
+  "native": "用27目录links.tsv零基行号，剔除7条布局表外组合。隔离执行0x118EBC–0x119034，地点、场景、模式、入口参数0/1枚举，酒馆及澳门判断使用读档RAM；3782次核对位置索引、FF0022/24、FF8ADA/8FBE和NPC区。入口非零时主角Y减1。branch标判断分支，不代表坐标一定改变。",
+  "link": "npc-li将entry=0的前三槽与28目录links-li.tsv按地点、模式、D5、槽连接；entry=1的NPC结果相同。base_id为图形配置，position_id为站位。xy表示两坐标都非FF，resource表示选择记录存在，并非可见性。D5=12屏蔽首槽；D5=1且酒馆查询未命中时屏蔽第二槽，地点116且FF6EA1 bit0清除例外。",
+  "motion": "0x119834调用0x119766，以站位2和方向0–3、FFA4D8计数0–5做72条显示槽实验。图块基号0x518+24×槽，方向增量0/8/16/0x808，再按(counter//3)%2异或4。NPC显示XY=128+16×坐标。计数不是视频帧率；无实景播放或事件移动验证。",
+  "files": {
+    "motion-native.tsv": {
+      "bytes": 3031,
+      "sha256": "386c117b9c951d9d626011e7bfed500d8e3e445eb1026df4f8ac903075b34cff"
+    },
+    "native-li.tsv": {
+      "bytes": 352692,
+      "sha256": "8804f32a18844e978b3e6318162dfa2e47efc005e019f5648be10571147b52d1"
+    },
+    "npc-li.tsv": {
+      "bytes": 373498,
+      "sha256": "17cb303650e3a9ad451fcf5fe27b988b1d23266ea342fcd38a8b4e68f24ef04c"
+    },
+    "positions.bin": {
+      "bytes": 1480,
+      "sha256": "f094dd0b0c1a71b4222bad1f465006234b47c9860fbb95e267551e974e676e87"
+    },
+    "positions.tsv": {
+      "bytes": 10017,
+      "sha256": "ab4cf553cc42985c40816296157b8de8aac39d6174e08674eda7210a666dc81f"
+    }
+  }
+}

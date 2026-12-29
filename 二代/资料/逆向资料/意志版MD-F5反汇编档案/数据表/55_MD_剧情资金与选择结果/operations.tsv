@@ -1,0 +1,208 @@
+﻿group	section	block	entry	rom	opcode	action	arg	source_kind	expression	source_rom	previous_rom	previous_text
+0	0	0	3	0x265010	E9	prompt_flag	0	input			0x26500d	我想跟您談個通宵。可以嗎？
+0	0	0	3	0x265089	E9	prompt_flag	0	input			0x265086	您...您能帶我走嗎～
+0	0	0	3	0x265096	E9	prompt_flag	0	input			0x265093	您也知道，老板一直對我不錯，我想離開前送一筆錢給她。\n還差$d15，您能幫我嗎？
+0	0	0	3	0x26509c	E7	subtract	15	variable	V15		0x265093	您也知道，老板一直對我不錯，我想離開前送一筆錢給她。\n還差$d15，您能幫我嗎？
+0	0	0	3	0x26522c	E9	prompt_flag	0	input			0x265229	對不起。我是酒吧女無顏氏，一直仰慕您。\n能開下門嗎？
+0	0	0	4	0x265433	E9	prompt_flag	0	input			0x265430	您好，從這資料看，造價需要$d11個金塊，您確定要嗎？
+0	0	0	4	0x265448	E7	subtract	11	variable	V11		0x265430	您好，從這資料看，造價需要$d11個金塊，您確定要嗎？
+0	0	1	0	0x2658c4	E9	prompt_flag	0	input			0x2658c1	有從$r32港到$r33運貨的差使。\n想做麽？
+0	0	2	0	0x265914	E9	prompt_flag	0	input			0x265911	$r32港有采購商品的工作。\n你想幹嗎？
+0	0	3	0	0x265993	E9	prompt_flag	0	input			0x265990	$d20個月之內將這封信送到$r32港的工會。\n你做嗎？
+0	0	4	0	0x265b19	E9	prompt_flag	0	input			0x265b16	最近遭海盜多方打擾。能不能在$d20個月之內剿除$d19名海盜。
+0	0	5	0	0x265c51	E9	prompt_flag	0	input			0x265c4e	夏洛克總銀有討債的工作，可在任一家夏洛克分行領取。\n想做嗎？
+0	1	0	0	0x265d6a	E9	prompt_flag	0	input			0x265d67	報酬是$d21枚金幣，做嗎？
+0	1	1	0	0x265dfe	E6	add	21	variable	V21		0x265dfa	謝謝。\n這是給你的報酬。
+0	1	1	0	0x265f0e	E9	prompt_flag	1	input			0x265f0b	只剩$d12天了，\n不想繼續做嗎？
+0	2	0	0	0x26614a	E9	prompt_flag	0	input			0x266147	報酬是$d21枚金幣。\n想做麽？
+0	2	0	0	0x26616a	E6	add	27	variable	V27		0x266166	好，這是訂金。\n拜托你了。
+0	2	1	0	0x2661f3	E6	add	21	variable	V21		0x2661ef	多謝。\n這是給你的報酬。
+0	2	1	0	0x2662fe	E9	prompt_flag	1	input			0x2662fb	還有$d12天，\n你不想做嗎？
+0	3	0	0	0x2663f2	E6	add	21	variable	V21		0x2663ee	多謝。\n這是酬金。
+0	3	0	0	0x2664d6	E6	add	21	variable	(V21//2)	0x2664d3	0x2664cf	信是送來了，但太晚了。\n酬金只給一半。
+0	3	0	0	0x266501	E9	prompt_flag	0	input			0x2664fe	還剩$d12天，\n不想繼續做嗎？
+0	4	0	2	0x2666aa	E6	add	21	variable	(V21//2)	0x2666a7	0x2666a3	終於剿除了海盜\n但是超過了預定的期限\n報酬只給一半。
+0	4	0	2	0x2666c1	E6	add	21	variable	V21		0x2666bd	嗯，你的努力沒有白費\n把海盜的氣焰打下去了，你真厲害\n給，這是報酬。
+0	4	0	2	0x2667e6	E9	prompt_flag	1	input			0x2667e3	盡快再剿滅$d19名海盜，\n還有$d12天，你不想繼續吧？
+0	5	0	0	0x266917	E9	prompt_flag	0	input			0x266914	你做嗎？
+0	5	1	0	0x2669a3	EA	read_div10000	9	input				
+0	5	1	0	0x2669d6	E6	add	21	variable	V21		0x2669d2	這是說好的報酬。
+0	5	1	0	0x266b37	E6	add	21	variable	(V21//2)	0x266b34	0x266b30	因為超過了約定的期限\n報酬只給一半。
+0	5	1	0	0x266c14	E9	prompt_flag	1	input			0x266c11	還差$d12天就到期限了\n要中止嗎？
+0	6	1	0	0x266e05	E9	prompt_flag	0	input			0x266e02	做不做？
+0	6	2	0	0x266f89	E9	prompt_flag	1	input			0x266f53	辛苦了！\n作為獎勵，授予你爵位吧！
+0	7	1	0	0x2671b2	E9	prompt_flag	0	input			0x2671af	把這封親筆信交給阿姆斯特丹的荷蘭總督，\n願意做嗎？
+0	7	2	0	0x267367	E9	prompt_flag	0	input			0x267364	趕快把親筆信交給阿姆斯特丹的荷蘭總督，\n你想違命嗎？
+0	8	1	0	0x267658	E9	prompt_flag	0	input			0x267655	我要與荷蘭聯省共和國締結條約，\n你願做使者嗎？
+0	8	2	0	0x26780d	E9	prompt_flag	0	input			0x26780a	趕快去跟阿姆斯特丹的荷蘭總督締結條約，\n你要抗命？
+0	9	1	0	0x267b20	E9	prompt_flag	0	input			0x267b1d	願意做嗎？
+0	9	2	0	0x267cfe	E9	prompt_flag	1	input			0x267cfb	還不到\n$d19個同盟港\n這還不夠。\n你想違命嗎？
+0	10	1	0	0x267e87	E9	prompt_flag	0	input			0x267e84	旅遊全世界，去找我從沒見過的珍寶\n你做嗎？
+0	10	2	0	0x268048	E9	prompt_flag	1	input			0x268045	還沒找到？\n找一些稀奇的東西，甚麽都行。\n你想違命嗎？
+0	11	1	0	0x26820a	E9	prompt_flag	0	input			0x268207	發揮你的聰明才智吧\n會找到的。\n願意嗎？
+0	11	2	0	0x2683de	E9	prompt_flag	1	input			0x2683db	還未找到嗎\n快去找$r13\n你想違命嗎？
+0	12	1	0	0x26860a	E9	prompt_flag	0	input			0x268607	所以命令你去討伐$d19支大明艦隊\n願意做嗎？
+0	12	2	2	0x2687fa	E9	prompt_flag	1	input			0x2687f7	還沒打敗$d19支大明艦隊呀！你不會是到現在才拒絕吧？
+0	13	1	0	0x268991	E9	prompt_flag	0	input			0x26898e	發揮你的聰明才智吧\n會找到的。\n願意嗎？
+0	13	2	0	0x268b9c	E9	prompt_flag	1	input			0x268b99	還差$d13種丹藥！\n你想違命嗎？
+1	0	0	1	0x269100	E6	add	0	constant	1000	0x2690fc	0x2690f8	是父親…
+1	0	0	3	0x269256	E6	add	0	constant	1000	0x269252	0x26924e	謝謝，那我不客氣了。
+1	0	0	5	0x2695d9	E9	prompt_flag	11	input			0x2695d5	提督，看來恩裏克神父精通貿易，請他作我們的主計長好不好？
+1	1	0	0	0x269914	E6	add	0	constant	1000	0x269910	0x26990c	啊，謝謝！
+1	1	2	0	0x269ee3	E9	prompt_flag	16	input			0x269ee0	$n，\n你覺得怎麽樣？\n厭倦航海了嗎？
+1	3	13	0	0x26c44d	E6	add	0	constant	10000	0x26c449	0x26c43f	你終於完成了公爵的任務！\n恭喜你！\n作為獎勵給你一萬枚金幣。
+1	5	6	0	0x26d65c	E9	prompt_flag	16	input			0x26d658	提督！\n那是卡特琳娜的艦隊啊真要攻擊嗎？
+1	5	6	0	0x26d79d	E9	prompt_flag	16	input			0x26d799	提督對方是艾澤格司令的西班牙艦隊呀。\n真要攻擊嗎？
+2	4	3	0	0x26f63a	E6	add	0	constant	1000	0x26f636	0x26f62c	哇！1000枚金幣。\n那我就不客氣了。
+2	7	7	0	0x2719e8	E9	prompt_flag	16	input			0x2719e4	提督，\n對手是約翰那家夥，\n真要攻擊他嗎？
+2	7	7	0	0x271b28	E9	prompt_flag	16	input			0x271b24	提督，對方是艾澤格司令的西班牙無敵艦隊，\n真要攻擊嗎？
+3	0	0	0	0x272044	E6	add	0	constant	300	0x272040	0x27203c	餵，快拿著！
+3	0	3	0	0x272969	E6	add	0	constant	10000	0x272965	0x272961	而且從船長密室找到一\n萬枚金幣，這回終於可以開始行動了。
+3	3	0	0	0x2733da	EA	read_div10000	0	input			0x2733d6	沒什麽大不了，\n一萬枚金幣，你付嗎？
+3	3	0	0	0x27340b	E9	prompt_flag	16	input			0x2733fe	走啦，奇怪的家夥。
+3	3	0	0	0x27351d	E7	subtract	0	constant	10000	0x273519	0x273515	啊，付吧。
+3	3	0	0	0x273558	E7	subtract	0	constant	5000	0x273554	0x273550	一萬枚金幣的價格太高了，減半吧。
+3	5	1	3	0x273f94	E9	prompt_flag	3	input			0x273f90	敢接受我的挑戰嗎？
+4	0	0	0	0x2747ab	E6	add	0	constant	5000	0x2747a7	0x2747a3	給，這是冒險的費用。
+5	0	1	0	0x275f01	E6	add	0	constant	5000	0x275efd	0x275ef9	這是你冒險用的資金，\n欠款我會派人去還的。
+5	1	0	1	0x276272	EA	read_div10000	1	input				
+5	1	0	1	0x27630d	E9	prompt_flag	10	input			0x276309	2000枚金幣賣你，怎麽樣？
+5	1	0	1	0x276341	E7	subtract	10	constant	1000	0x276313	0x27633d	真是沒辦法，給，這是金幣。
+5	1	0	1	0x276384	E7	subtract	10	constant	2000	0x276377	0x276380	那當是上當受騙算了。\n給，2000枚金幣。
+6	0	1	0	0x2778e2	E6	add	0	constant	1000	0x2778de	0x2778da	如果將來能加倍還的話\n那投點資也未嘗不可，\n要一千枚金幣是吧。
+6	0	1	1	0x2779af	E6	add	0	constant	1000	0x2779ab	0x2779a7	好，那麽給你，\n這是一千枚金幣。
+6	0	1	2	0x277a10	E6	add	0	constant	1000	0x277a0c	0x277a08	是嗎，\n這是你存的一千枚金幣\n請確認一下。
+6	0	1	2	0x277a87	E6	add	0	variable	V0		0x277a83	另外，\n這是我個人的投資，\n金幣一千枚。
+6	0	1	5	0x277b64	E6	add	0	constant	500	0x277b60	0x277b5c	對，這才是伊斯蘭商人，\n把這作為本錢好好賺錢。
+6	1	0	0	0x277ec2	EA	read_div10000	0	input			0x277ebe	啊，$n，你來了。怎麽樣，\n是不是賺了錢？
+6	1	0	0	0x277edd	E9	prompt_flag	10	input			0x277eda	啊，賺了不少吧！\n能給我一萬枚金幣了嗎
+6	1	0	0	0x277f0e	E7	subtract	0	constant	10000	0x277f0a	0x277f06	給你錢。\n讓你等了那麽久，真不好意思。
+6	1	0	1	0x27806d	EA	read_div10000	0	input			0x278069	餵！$n，怎麽樣？\n賺了點兒錢了嗎？
+6	1	0	1	0x278086	E9	prompt_flag	10	input			0x278083	噢，掙了那麽多的錢，\n那一萬枚金幣，\n差不多該還給我了。
+6	1	0	1	0x2780b7	E7	subtract	0	constant	10000	0x2780b3	0x2780ae	給你錢！
+6	1	0	1	0x27816f	E9	prompt_flag	10	input			0x27816c	怎麽樣，借不借給我？
+6	1	0	1	0x2781a0	E7	subtract	0	constant	10000	0x27819c	0x278198	那麽借就借吧，給你。
+6	1	0	2	0x27825c	EA	read_div10000	0	input			0x278258	啊，$n，\n怎麽樣，賺到錢了嗎？
+6	1	0	2	0x278275	E9	prompt_flag	10	input			0x278272	噢，真不愧是$n，\n賺了這麽多錢！\n可以給一萬枚金幣了嗎
+6	1	0	2	0x2782a6	E7	subtract	0	constant	10000	0x2782a2	0x27829d	給你錢。
+6	1	0	3	0x278388	EA	read_div10000	0	input			0x278384	餵，$n，船狀況如何？\n哪兒有毛病的話，我給你修。
+6	1	0	3	0x2783de	EA	read_div10000	0	input			0x2783da	嘿，$n，怎麽樣，\n是不是賺了點兒錢了？
+6	1	0	3	0x2783f7	E9	prompt_flag	10	input			0x2783f4	賺了不少錢嘛！\n一萬枚金幣能給我了吧
+6	1	0	3	0x278427	E7	subtract	0	constant	10000	0x278423	0x27841f	給你錢！
+6	1	0	10	0x27859e	EA	read_div10000	0	input			0x27859a	餵，$n，怎麽樣啦\n賺了點兒了嗎？
+6	2	0	0	0x278873	EA	read_div10000	0	input			0x27886f	不用道歉，\n我會再耐心的找的。
+6	2	0	1	0x2788d7	EA	read_div10000	0	input			0x2788d0	有沒有什麽賺錢的事？
+6	2	0	2	0x27890f	EA	read_div10000	0	input			0x27890b	但4月和10月換新證\n可別忘了。
+6	2	0	3	0x278943	EA	read_div10000	0	input			0x27893b	對了要是錢有富余的話\n還是準備一條護衛船吧\n可防止海盜偷襲。
+6	2	0	4	0x27894e	EA	read_div10000	0	input				
+6	2	0	10	0x2789c4	EA	read_div10000	0	input			0x2789c0	是是，但是請相信，\n那是激將法。
+6	2	0	11	0x2789cf	EA	read_div10000	0	input				
+6	3	1	11	0x279845	E9	prompt_flag	10	input			0x279842	你替我收帳嗎？
+6	3	3	11	0x279d29	EA	read_div10000	0	input				
+6	5	2	10	0x27aa85	EA	read_div10000	0	input			0x27aa78	請稍候。
+6	5	2	10	0x27ab16	E9	prompt_flag	10	input			0x27ab0f	好像還沒賺夠數啊，\n我認為你有賺到\n$d21個金塊的能力。
+6	5	2	11	0x27ab90	EA	read_div10000	0	input				
+6	5	2	12	0x27ac03	EA	read_div10000	0	input				
+7	0	0	1	0x27afdb	E6	add	0	constant	500	0x27afd7	0x27afca	【楊辛】\n實在是感謝！這是船費500金幣。
+7	0	0	1	0x27b001	E9	prompt_flag	0	input			0x27affe	看你們像是第一次獨立出海，那麽我就充當一回大副吧。
+7	0	2	2	0x27b8ee	E6	add	0	constant	10000	0x27b8ea	0x27b8e6	\n另賜白銀萬兩。
+7	0	2	3	0x27b9fc	E9	prompt_flag	62	input			0x27b9f9	你是說偽裝成海賊？
+7	0	3	1	0x27bf03	E9	prompt_flag	0	input			0x27bf00	【李美華】\n這位小哥，你看起來好像有心事啊。
+7	1	0	1	0x27c15a	E4	set	0	constant	0	0x27c156	0x27c13c	【汪直】\n今天就先收你$d62，記得下次上繳不能低於這數，否則要你好看！
+7	1	0	1	0x27c15f	E7	subtract	62	variable	V62		0x27c13c	【汪直】\n今天就先收你$d62，記得下次上繳不能低於這數，否則要你好看！
+7	1	1	5	0x27c3bc	E4	set	0	constant	0	0x27c3b8	0x27c3a2	光縉，剛上繳$d02，但達不到對方要求，爭取下次達標才能盡早完成任務！
+7	1	1	5	0x27c3c1	E7	subtract	2	variable	V2		0x27c3a2	光縉，剛上繳$d02，但達不到對方要求，爭取下次達標才能盡早完成任務！
+7	1	5	1	0x27d2da	E4	set	0	balance	(balance//2)	0x27d2d4,0x27d2d7	0x27d2d0	辦事不力就要接受懲罰！扣除你的收益，官降一級，給我重新努力！
+7	1	6	3	0x27d6d1	E9	prompt_flag	59	input			0x27d6ce	光縉，要不要去看看？
+7	1	7	0	0x27d957	E4	set	0	balance	(balance//2)	0x27d951,0x27d954	0x27d94d	但是這次終究還是你們辦事不力，要接受懲罰！扣除你的收益，官降一級，給我重新努力！
+7	2	1	1	0x27ddca	E9	prompt_flag	0	input			0x27ddc7	既然咱們都混進來了，要不幹脆來一次斬首行動？
+7	2	2	1	0x27e2ab	E9	prompt_flag	0	input			0x27e2a8	光縉，要上繳千年保心丹嗎？
+7	2	2	1	0x27e38e	E4	set	0	balance	(balance//2)	0x27e388,0x27e38b	0x27e384	但是這次終究還是你們辦事不力，要接受懲罰！扣除你的收益，官降一級，給我重新努力！
+7	4	0	1	0x27ee24	E9	prompt_flag	0	input			0x27ee21	大業已成，歸隱嗎？
+7	4	0	2	0x27ee7e	E9	prompt_flag	0	input			0x27ee7b	光縉，大業已成，我們歸隱嗎？
+8	0	0	7	0x27fff3	E6	add	0	constant	2000	0x27ffe8	0x27ffee	得到了$d00枚金幣。
+8	0	1	2	0x280449	E6	add	0	constant	1000	0x28043e	0x280444	得到了$d00枚金幣。
+8	1	0	0	0x2809bb	E6	add	2	variable	(V2*100)	0x2809b7	0x2809b3	還是爸爸最好。
+8	1	0	1	0x280aeb	E6	add	0	constant	2000	0x280ae0	0x280ae6	得到了$d00枚金幣。
+8	1	0	1	0x280bca	E6	add	0	constant	2000	0x280bbf	0x280bc5	得到了$d00枚金幣。
+8	1	3	0	0x28121c	E6	add	2	variable	(V2*100)	0x281212	0x281217	得到了$d02枚金幣。
+8	2	0	0	0x281451	E6	add	2	variable	(V2*100)	0x281447	0x28144c	得到了$d02枚金幣。
+8	2	0	3	0x28156a	E6	add	0	constant	20000	0x281558,0x281563,0x281567	0x28155e	得到了$d00個金塊。
+8	3	0	0	0x28167a	E6	add	2	variable	(V2*100)	0x281670	0x281675	得到了$d02枚金幣。
+8	3	1	0	0x28179b	E6	add	0	variable	(V0*100)	0x281791	0x281796	得到了$d00枚金幣。
+8	3	2	1	0x281b99	EA	read_div10000	1	input			0x281b95	耽誤本男爵那麽多寶貴\n時間，有什麽報償嗎？
+8	3	2	1	0x281bc1	E7	subtract	3	variable	(10000*(V1//2))	0x281bba,0x281bb7,0x281bbe	0x281bae	什麽也沒有？窮鬼！\n可惡，氣死我了！\n真是浪費我的時間！
+8	3	2	2	0x281d75	E6	add	0	constant	30000	0x281d63,0x281d6e,0x281d72	0x281d69	得到了$d00個金塊。
+8	4	1	9	0x282990	E6	add	0	constant	80000	0x28297e,0x282989,0x28298d	0x282984	得到了金塊$d00個。
+8	5	5	1	0x283a1f	E6	add	0	constant	100000	0x283a0d,0x283a18,0x283a1c	0x283a13	得到了$d00個金塊。
+8	5	5	1	0x283b18	E6	add	0	constant	100000	0x283b06,0x283b11,0x283b15	0x283b0c	得到了$d00個金塊。
+8	7	2	1	0x2847c1	E6	add	0	constant	120000	0x2847af,0x2847ba,0x2847be	0x2847b5	得到了$d00個金塊。
+8	7	2	3	0x284912	EA	read_div10000	0	input			0x28490a	§酒館老板§\n找到濕婆神的像了嗎？
+8	7	2	3	0x2849b6	E7	subtract	2	variable	V2		0x2849ae	§醉漢§\n哼，都是吝嗇鬼，\n沒辦法。
+8	8	1	2	0x284d83	E6	add	0	constant	30000	0x284d71,0x284d7c,0x284d80	0x284d77	得到了$d00個金塊。
+8	8	3	2	0x285208	E6	add	0	constant	20000	0x2851f6,0x285201,0x285205	0x2851fc	得到了2個金塊。
+8	8	4	2	0x285745	E6	add	0	constant	100000	0x285733,0x28573e,0x285742	0x285739	得到了$d00個金塊。
+8	8	4	2	0x285945	E6	add	0	constant	20000	0x285933,0x28593e,0x285942	0x285939	得到了$d00個金塊。
+8	8	4	2	0x2859c4	E6	add	0	constant	20000	0x2859b2,0x2859bd,0x2859c1	0x2859b8	得到了$d00個金塊。
+8	10	2	5	0x286fb1	E6	add	0	constant	50000	0x286fa6	0x286fac	得到了5個金塊。
+8	10	7	2	0x28776c	E6	add	0	constant	150000	0x28775a,0x287765,0x287769	0x287760	得到了$d00個金塊。
+8	11	2	2	0x287cf2	E6	add	0	constant	200000	0x287ce0,0x287ceb,0x287cef	0x287ce6	得到了$d00個金塊。
+9	0	1	1	0x28a1ae	E6	add	4	constant	8000	0x28a1aa	0x28a1a6	當然，一分錢沒有也出不了海。\n需要先準備好本錢。
+9	0	1	1	0x28a1c6	E6	add	4	constant	9000	0x28a1c2	0x28a1be	這是上次$n襲擊商船應該分到的那份。
+9	4	0	1	0x28af2f	EA	read_div10000	41	input			0x28af15	怎麽樣？\n掙了不少錢吧？
+9	4	0	1	0x28afb3	E7	subtract	41	variable	((V41*100)*100)	0x28afad,0x28afb0	0x28afa9	今天要上繳$d41個金塊。
+9	5	0	1	0x28b14d	EA	read_div10000	41	input			0x28b13a	怎麽樣？\n掙了不少錢吧？
+9	5	0	1	0x28b1d1	E7	subtract	41	variable	((V41*100)*100)	0x28b1cb,0x28b1ce	0x28b1c7	今天要上繳$d41個金塊。
+9	5	2	1	0x28b479	EA	read_div10000	41	input			0x28b466	怎麽樣？\n掙了不少錢吧？
+9	5	2	1	0x28b4fd	E7	subtract	41	variable	((V41*100)*100)	0x28b4f7,0x28b4fa	0x28b4f3	今天要上繳$d41個金塊。
+9	5	3	2	0x28b88a	EA	read_div10000	41	input			0x28b877	怎麽樣？\n掙了不少錢吧？
+9	5	3	2	0x28b90e	E7	subtract	41	variable	((V41*100)*100)	0x28b908,0x28b90b	0x28b904	今天要上繳$d41個金塊。
+9	5	3	2	0x28ba0e	EA	read_div10000	41	input			0x28b9fb	怎麽樣？\n掙了不少錢吧？
+9	5	3	2	0x28ba79	E7	subtract	41	variable	((V41*100)*100)	0x28ba73,0x28ba76	0x28ba6f	今天要上繳$d41個金塊。
+9	6	1	1	0x28bcf1	EA	read_div10000	41	input			0x28bcde	怎麽樣？\n掙了不少錢吧？
+9	6	1	1	0x28bd75	E7	subtract	41	variable	((V41*100)*100)	0x28bd6f,0x28bd72	0x28bd6b	今天要上繳$d41個金塊。
+9	6	1	4	0x28bff8	EA	read_div10000	41	input			0x28bfe5	怎麽樣？\n掙了不少錢吧？
+9	6	1	4	0x28c07c	E7	subtract	41	variable	((V41*100)*100)	0x28c076,0x28c079	0x28c072	今天要上繳$d41個金塊。
+9	6	1	6	0x28c1b6	EA	read_div10000	0	input			0x28c1b3	嗯，這事對你們一定很重要……\n這樣吧，給我2萬枚金幣\n我就告訴你。
+9	6	1	6	0x28c1dd	E9	prompt_flag	16	input			0x28c1d6	他走了，提督。\n既然如此，\n我們自己去找吧。
+9	6	1	6	0x28c258	E7	subtract	0	constant	20000	0x28c254	0x28c250	喏，給你。
+9	6	1	6	0x28c2a7	E7	subtract	0	constant	10000	0x28c2a3	0x28c29f	嗯，好吧。1萬也行。
+9	6	1	10	0x28c857	EA	read_div10000	41	input			0x28c844	怎麽樣？\n掙了不少錢吧？
+9	6	1	10	0x28c8db	E7	subtract	41	variable	((V41*100)*100)	0x28c8d5,0x28c8d8	0x28c8d1	今天要上繳$d41個金塊。
+9	6	1	10	0x28c9fe	EA	read_div10000	41	input			0x28c9eb	怎麽樣？\n掙了不少錢吧？
+9	6	1	10	0x28ca69	E7	subtract	41	variable	((V41*100)*100)	0x28ca63,0x28ca66	0x28ca5f	今天要上繳$d41個金塊。
+9	7	1	1	0x28cf6c	EA	read_div10000	41	input			0x28cf59	怎麽樣？\n掙了不少錢吧？
+9	7	1	1	0x28cff0	E7	subtract	41	variable	((V41*100)*100)	0x28cfea,0x28cfed	0x28cfe6	今天要上繳$d41個金塊。
+9	7	1	7	0x28d5be	EA	read_div10000	41	input			0x28d5ab	怎麽樣？\n掙了不少錢吧？
+9	7	1	7	0x28d642	E7	subtract	41	variable	((V41*100)*100)	0x28d63c,0x28d63f	0x28d638	今天要上繳$d41個金塊。
+9	7	1	7	0x28d74e	EA	read_div10000	41	input			0x28d73b	怎麽樣？\n掙了不少錢吧？
+9	7	1	7	0x28d7b9	E7	subtract	41	variable	((V41*100)*100)	0x28d7b3,0x28d7b6	0x28d7af	今天要上繳$d41個金塊。
+9	8	1	2	0x28dceb	EA	read_div10000	41	input			0x28dcd8	怎麽樣？\n掙了不少錢吧？
+9	8	1	2	0x28dd6f	E7	subtract	41	variable	((V41*100)*100)	0x28dd69,0x28dd6c	0x28dd65	今天要上繳$d41個金塊。
+9	8	2	0	0x28de39	E6	add	4	constant	200000	0x28de32,0x28de36	0x28de2e	這樣夏洛克的盾牌就沒有了。\n$n，這是報酬。
+9	8	2	1	0x28e0f6	EA	read_div10000	41	input			0x28e0e3	怎麽樣？\n掙了不少錢吧？
+9	8	2	1	0x28e17a	E7	subtract	41	variable	((V41*100)*100)	0x28e174,0x28e177	0x28e170	今天要上繳$d41個金塊。
+9	9	2	2	0x28e696	EA	read_div10000	41	input			0x28e683	怎麽樣？\n掙了不少錢吧？
+9	9	2	2	0x28e71a	E7	subtract	41	variable	((V41*100)*100)	0x28e714,0x28e717	0x28e710	今天要上繳$d41個金塊。
+9	10	0	1	0x28e907	EA	read_div10000	41	input			0x28e8f4	怎麽樣？\n掙了不少錢吧？
+9	10	0	1	0x28e98b	E7	subtract	41	variable	((V41*100)*100)	0x28e985,0x28e988	0x28e981	今天要上繳$d41個金塊。
+9	10	1	1	0x28ec04	EA	read_div10000	41	input			0x28ebf1	怎麽樣？\n掙了不少錢吧？
+9	10	1	1	0x28ec88	E7	subtract	41	variable	((V41*100)*100)	0x28ec82,0x28ec85	0x28ec7e	今天要上繳$d41個金塊。
+9	11	3	5	0x290408	E9	prompt_flag	16	input			0x290404	說來話長。你們願意聽嗎？
+9	12	1	1	0x290fb1	E6	add	4	constant	200000	0x290faa,0x290fae	0x290fa6	製造出來就裝備上。\n這是裝備需要的錢。
+9	13	0	1	0x2912a1	EA	read_div10000	41	input			0x29128e	今天是來收錢的。
+9	13	0	1	0x291325	E7	subtract	41	variable	((V41*100)*100)	0x29131f,0x291322	0x29131b	今天要上繳$d41個金塊。
+9	16	2	1	0x292acf	E6	add	4	constant	150000	0x292ac8,0x292acc	0x292ac3	得到了15個金塊。
+9	20	4	2	0x295405	E6	add	4	constant	1000000	0x2953fe,0x295402	0x2953fa	去裝備臼炮吧。\n這裏的造船廠就有。
+10	0	1	0	0x2959a7	EA	read_div10000	2	input			0x295997	小哥，好消息呀！\n巴拿馬運河開通了！！！\n
+10	0	1	0	0x2959bf	E9	prompt_flag	1	input			0x2959bc	小哥，大夥正籌集資金開拓運河，現在還差3萬個金塊，您這邊有沒興趣參與？\n
+10	0	1	0	0x2959cc	E7	subtract	1	variable	(V1*10000)	0x2959c5,0x2959c9	0x2959bc	小哥，大夥正籌集資金開拓運河，現在還差3萬個金塊，您這邊有沒興趣參與？\n
+10	0	1	0	0x295a16	EA	read_div10000	2	input			0x295a10	小哥，好消息呀！\n巴拿馬大運河開拓完成了！！！\n
+10	0	1	0	0x295a2e	E9	prompt_flag	1	input			0x295a2b	小哥，為了方便大船來往，大夥正籌集資金開拓大運河，現在還差3萬個金塊。\n您這邊有沒興趣參與？\n
+10	0	1	0	0x295a3b	E7	subtract	1	variable	(V1*10000)	0x295a34,0x295a38	0x295a2b	小哥，為了方便大船來往，大夥正籌集資金開拓大運河，現在還差3萬個金塊。\n您這邊有沒興趣參與？\n
+10	0	1	1	0x295ab6	EA	read_div10000	2	input			0x295aa6	小哥，好消息呀！\n蘇伊士運河開通了！！！\n
+10	0	1	1	0x295ad1	E9	prompt_flag	1	input			0x295ace	小哥，大夥正籌集資金開拓運河，現在還差5萬個金塊，您這邊有沒興趣參與？\n
+10	0	1	1	0x295ade	E7	subtract	1	variable	(V1*10000)	0x295ad7,0x295adb	0x295ace	小哥，大夥正籌集資金開拓運河，現在還差5萬個金塊，您這邊有沒興趣參與？\n
+10	0	1	1	0x295b28	EA	read_div10000	2	input			0x295b22	小哥，好消息呀！\n蘇伊士大運河開拓完成了！！！\n
+10	0	1	1	0x295b43	E9	prompt_flag	1	input			0x295b40	小哥，為了方便大船來往，大夥正籌集資金開拓大運河，現在還差5萬個金塊。\n您這邊有沒興趣參與？\n
+10	0	1	1	0x295b50	E7	subtract	1	variable	(V1*10000)	0x295b49,0x295b4d	0x295b40	小哥，為了方便大船來往，大夥正籌集資金開拓大運河，現在還差5萬個金塊。\n您這邊有沒興趣參與？\n

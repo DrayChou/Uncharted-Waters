@@ -1,0 +1,35 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "MD名称:17 house-anchors/23 item-details/01 discoveries-167/22 models；DOS:05 tables；外传:08 tables；繁简映射为手工常用字表t2s-map.tsv。",
+  "scope": "在74号精确同名基础上应用手工繁→简字映射后重算名称同名，并给未同名MD名称的LCS>=0.5近似候选(仅参考)。",
+  "counts": {
+    "t2s_chars": 210,
+    "summary_rows": 6,
+    "normalized_matches": 298,
+    "near_candidates": 142
+  },
+  "limits": [
+    "繁简映射为手工常用字表(覆盖MD名称主要繁体字)，非完整OpenCC字典；未处理异体字、译名差异与省略(如塞維利亞 vs 塞维尔)。",
+    "normalized-overlap.tsv中的同名数为归一后字符串相等的下限，near-matches.tsv为自动LCS相似候选(≤25/族×对)，未证实为同一实体。",
+    "数量列含重复名(如DOS物品99行唯一95名)；未对重复做去重后再统计，仅字符串集合用于同名比较。",
+    "未做含义/数值字段对照，仅名称匹配。"
+  ],
+  "files": {
+    "normalized-overlap.tsv": {
+      "bytes": 848,
+      "sha256": "deca37a141ada405d2e1fcfcbca42fb3f8ebfe8eef1d031892ce2853d78f1722"
+    },
+    "normalized-matches.tsv": {
+      "bytes": 13871,
+      "sha256": "ea834399080acc5f15bee4911797134c9d10c263249a88f5d0fb778528e028a2"
+    },
+    "near-matches.tsv": {
+      "bytes": 18016,
+      "sha256": "4c45b9131e5cd927da6f7c5c2d5abfeee195591e037ef35f4285049fe538de9f"
+    },
+    "t2s-map.tsv": {
+      "bytes": 10524,
+      "sha256": "39605ff6b67d51fe6f2d953979f24c0aa82fd6ba4532f5d1d653c5aa5d6b5d04"
+    }
+  }
+}

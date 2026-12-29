@@ -1,0 +1,11 @@
+section	block	block_base	opcode_offset	operation	target	next_bytes
+1	5	0x27d0c1	0x27d24c	set_39		
+1	5	0x27d0c1	0x27d42b	if_clear_continue_else_jump	0x27d435	c8011dfe0377
+1	5	0x27d0c1	0x27d455	if_clear_continue_else_jump	0x27d45f	c000c80121c7
+1	5	0x27d0c1	0x27d487	if_clear_continue_else_jump	0x27d4eb	d905140000ff
+1	5	0x27d0c1	0x27d4d6	set_39		
+1	7	0x27d8a3	0x27d9ab	if_clear_continue_else_jump	0x27d9b5	c80159fe0115
+1	7	0x27d8a3	0x27d9c1	if_clear_continue_else_jump	0x27d9cb	c000c8015bc7
+2	2	0x27dff9	0x27e131	set_39		
+2	2	0x27dff9	0x27e3d8	if_clear_continue_else_jump	0x27e3e2	c801b6fe03ec
+2	2	0x27dff9	0x27e3f1	if_clear_continue_else_jump	0x27e3fb	c000c801b8c7

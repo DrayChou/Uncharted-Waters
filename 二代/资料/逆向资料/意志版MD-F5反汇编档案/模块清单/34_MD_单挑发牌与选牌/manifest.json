@@ -1,0 +1,65 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "raw": {
+    "thresholds.bin": [
+      "0xBC006",
+      32
+    ],
+    "hand-pointers.bin": [
+      "0xBBDE6",
+      32
+    ],
+    "hand-mask.bin": [
+      "0xBBE06",
+      60
+    ]
+  },
+  "deal": "0x10CD38分别向FF8ECC、FF8EB4写12个指令和数值字，前后各6。常规FF6ADE低4位=0时随机入参3、9对应0–2、0–8；低4位非零时0xDE5C6另有模数分支。数值按内部值保存，不推断卡面字样。手牌指针与32目录卡面指针相同。",
+  "opponent": "0x10D70C，order=FFA92E，side=FF8B68。两者不同按武器类别取前4组，否则按min(3,防具参数//20)取后4组。roll<lower取0、roll>upper取2，其余取1。counts是0–9的输入覆盖数。先选第一张3，否则四轮最大值交换，再顺序取偏好首张，缺失取槽0。slot是排序后的槽。手牌字符串保留前导零。",
+  "auto": "0x10D9A8主角指针不等于任一参战指针时，前六槽优先首张3，否则从最高数值的并列槽按随机输入选取。玩家实际按键分支未测。两套实验均以类型2数值8补牌。",
+  "refill": "opponent=1后六槽检查FF0737 bit0，0前六槽检查bit1。标志未设时bound=(opponent==order?共享值:200-共享值)//(turn+1)，随机返回0时置位并发3，否则常规类型。标志已设跳过该测试。0xDE5C6参数0直接返回0。未确认标志跨局重置。refill使用手牌0、side=order、普通类型1和数值7。",
+  "special": "0x10DE82中进攻3跳过防御3及普通矩阵检查，分母系数1；常规进攻遇防御3直接为0。进攻3仍按0xBC05A+6×武器类别+6读相邻字，类别3取0xBC072。112组：武器30、防具40，攻剑术/等级70/35，守60/24，两牌数值4，随机返回0。",
+  "checks": "隔离PicoDrive截取原程序，替代随机输入和共享值，跳过绘制及状态校验。每次核对随机入参及选择/补牌记录。9组初发、1280组后手牌、13组自动、302组补牌和112组攻防。非自然概率样本。",
+  "files": {
+    "auto.tsv": {
+      "bytes": 387,
+      "sha256": "a459316e6e814ff24669075cb74b10a7937d0318b52466d29510e9a2841f076c"
+    },
+    "hand-mask.bin": {
+      "bytes": 60,
+      "sha256": "fbf5eb199ffb2bc7a3c4c5c85ecfee345d4904e673f1eb030d3298fae21a1406"
+    },
+    "hand-pointers.bin": {
+      "bytes": 32,
+      "sha256": "e409d6d02d5579c3542dae1838ff062fd523e78b4d2d0930fed6d627921d9912"
+    },
+    "hands.tsv": {
+      "bytes": 159,
+      "sha256": "071ec264b48642dce6046b2e6fd9eea01d0f3db27a19e5e4b8a973cf142b2a5d"
+    },
+    "initial.tsv": {
+      "bytes": 285,
+      "sha256": "077008bb32ff0bdc873f10a248fb015cba83c54d971f1da49ccceae5d3e25e39"
+    },
+    "opponent.tsv": {
+      "bytes": 42325,
+      "sha256": "7b94a0a86081066a16ed37d2233b564409094a39971c28aad0e0ebe372baf0b2"
+    },
+    "refill.tsv": {
+      "bytes": 6161,
+      "sha256": "e35a0d56c92eb9260a4d505d75cb5a98115bf1bd1c3d22e9f4f7cb9ed6a490dc"
+    },
+    "special-native.tsv": {
+      "bytes": 2712,
+      "sha256": "2ed4b35e1ca95d971e8632e23c495d313ade99d370305b5516db74a75c617160"
+    },
+    "thresholds.bin": {
+      "bytes": 32,
+      "sha256": "f7cf39e6f9f38e0fc08c17dd578c720c35559b4be02c14f20646754e6831ee2f"
+    },
+    "thresholds.tsv": {
+      "bytes": 280,
+      "sha256": "13e7f6b9aeb5c6116083f8fd7798ce22cff10cd729503abcce80279367505fd7"
+    }
+  }
+}

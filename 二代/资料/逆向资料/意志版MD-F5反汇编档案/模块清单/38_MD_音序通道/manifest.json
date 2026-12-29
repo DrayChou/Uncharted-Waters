@@ -1,0 +1,28 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "scope": "编号0–50经临时MD驱动向原Z80程序送入音乐入口，等待响应后回读Z80 0xE84起5×44字节，每个编号220字节。编号51偏移字重叠音效表，未执行。非音频导出，未核对曲名、听感或可播放性。",
+  "verification": "原驱动+4为初始化地址，255/255与小端偏移计算一致；+2为游标，native.tsv的match仅表示游标是否仍在起点，有6处已推进，原值保留。channels.tsv区分二者。5个零偏移，49号槽4的Z80地址为010E，跨窗口，linear_rom是候选，非已确认取指地址。26–47槽4读取紧邻字段。",
+  "segments": "以入口和非零线性通道起点等为分段边界，不以FF字节猜测终止；不是独立曲目。segments.bin逐字节重建37目录窗口的0x764–0x10F60部分。",
+  "files": {
+    "channel-ram.bin": {
+      "bytes": 11220,
+      "sha256": "c91a20975c4b4f58fe2af5458785563350b0df28e90c41ee2507cc0d4bb3636e"
+    },
+    "channels.tsv": {
+      "bytes": 13715,
+      "sha256": "e1939169da5745b26a98ac06ceb54e72c6100ec54d70227f7604d94ca85486a1"
+    },
+    "native.tsv": {
+      "bytes": 10338,
+      "sha256": "a86553c8f530f33a50c0fd1fec72990867cfb89d9f85976dce898aaedd78b323"
+    },
+    "segments.bin": {
+      "bytes": 67580,
+      "sha256": "36b0d2026033f93d4491ec2aef10e2db0c88612b4f4bcf92449c47149352ad40"
+    },
+    "segments.tsv": {
+      "bytes": 28272,
+      "sha256": "6347fbce301780a00f9ccca9fc50b43502c7af870ed4c172f9bfbce68c3dbe8b"
+    }
+  }
+}

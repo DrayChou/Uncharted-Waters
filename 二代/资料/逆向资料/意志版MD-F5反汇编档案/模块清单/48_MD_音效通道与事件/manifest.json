@@ -1,0 +1,41 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "inputs": "37目录原始音效表、Z80驱动和原ROM。0xDF220选择三路指针；0xDAF12命令22传音色，0xDAF72命令23传事件，命令24先停。每个ID执行一次，采样90次。",
+  "events": "每路读至FE，每项为1字节代码和小端16位计数。代码00在该FM路径调用0x0686，不能按结束处理。11组槽位各48字节，流依次紧排，非固定16字节；搬至Z80后才按16字节对齐。",
+  "memory": "transfer.bin每组161字节，起点Z80 003B，3×39字节音色+00B0起44字节窗口（末通道只保留前12字节，实际仅FE）。仅启用音色和到FE为止的事件字节有定义，余位保留缓冲区状态。snapshots.bin为0F60起三条44字节记录，依编号、采样、槽排列。",
+  "limits": "enabled按Z80 1019的高三位，不等于此刻发声。first_terminal_sample为剩余计数首次超过60000的样本（FE后FFFF倒计时），非精确音频长度。编号9两条零时长事件未单独观测到有效倒计时，已核验传输字节。未导出波形。调用候选仅扫描绝对地址和单挑已核对的A3路径，不作音效正式命名。",
+  "files": {
+    "call-candidates.tsv": {
+      "bytes": 5912,
+      "sha256": "6ff5fa43d5457b4e7f3226cddda2b0ab58bf9ff17c2151549d8aed00e3dd0977"
+    },
+    "channels.tsv": {
+      "bytes": 1076,
+      "sha256": "0f90caa319857b5498870603cfef5a5be6b447be8efd47be1fefcbac70cd2975"
+    },
+    "events.tsv": {
+      "bytes": 2154,
+      "sha256": "4b9fb62ad95a69fde54c5c38031941d75bb82c6e7239259042751b9419a94555"
+    },
+    "fm-operators.tsv": {
+      "bytes": 2284,
+      "sha256": "62fb24cf55e6678a77590ba8c06b98de859861ee88630d6d7885574c8ef09d2c"
+    },
+    "observed.tsv": {
+      "bytes": 634,
+      "sha256": "87ba160bf22deb908563066280ade3bd816138717808dd5199ab256ad039bea5"
+    },
+    "samples.tsv": {
+      "bytes": 80705,
+      "sha256": "31cd367fd1169712e7d485f7c0dcfc2d637b9e76e096657fc56041bb38d593fc"
+    },
+    "snapshots.bin": {
+      "bytes": 130680,
+      "sha256": "b679388da0c8f2994e31fcf67b912403d9ac4ff1d960dfe9c242e35c5afaf2f6"
+    },
+    "transfer.bin": {
+      "bytes": 1771,
+      "sha256": "b708da0333a03dfbc6e73333ccd05b30e9829eba45e5e17c653e6fd9e63fe4e5"
+    }
+  }
+}

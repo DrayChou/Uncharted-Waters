@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1660,
-    "bytes": 101514632,
+    "files": 1665,
+    "bytes": 101547469,
     "reports_md": 132,
-    "data_tsv": 480,
-    "module_manifests": 83,
+    "data_tsv": 484,
+    "module_manifests": 84,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5119,
-      "sha256": "0255968deee9c87653cc44cbf50a9d649991b202cb8ebeb54b5d8ed30a3bef55"
+      "bytes": 5197,
+      "sha256": "3a82eb0547d169d8144521263d267e4b401ff010c0a4f0c980174e24f69e38a7"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7557,6 +7557,26 @@
       "sha256": "def02c8975e7d6e6a87943b534c4641fff23a7ddae95be1f099d4223e5a61080"
     },
     {
+      "path": "数据表/91_MD_指针表压缩流与四大区块拆解/coverage-correction-v6.tsv",
+      "bytes": 227,
+      "sha256": "de90c5046b9ec02a94d355e5e28354f8e5aed0a179b435725ff4b5625d5bc226"
+    },
+    {
+      "path": "数据表/91_MD_指针表压缩流与四大区块拆解/inter-stream-gaps.tsv",
+      "bytes": 5814,
+      "sha256": "d598abae651f66aa74e575e238ac77c8e5f94b59850e8c2e85cc9414a5cf95ce"
+    },
+    {
+      "path": "数据表/91_MD_指针表压缩流与四大区块拆解/pointer-streams.tsv",
+      "bytes": 23959,
+      "sha256": "ca33e941de63e9a5836df96cc86c9be0906d7728bf2c52e211ade360ef8fbee3"
+    },
+    {
+      "path": "数据表/91_MD_指针表压缩流与四大区块拆解/region-summary.tsv",
+      "bytes": 511,
+      "sha256": "ae0072c80711d4785b683fcba42fd9413f6e189207f34144b455f9589a1d0a75"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8030,6 +8050,11 @@
       "path": "模块清单/90_MD_312172图形流与DB150解码/manifest.json",
       "bytes": 2001,
       "sha256": "b71f2c8fe12c58a3f14f561480a497db838bddff49b3305e60901340fbb67ae9"
+    },
+    {
+      "path": "模块清单/91_MD_指针表压缩流与四大区块拆解/manifest.json",
+      "bytes": 2248,
+      "sha256": "7f722644c2bbc3802b6622a110c1bb5820d6e41e0c4b6cab7582731d019fd75f"
     },
     {
       "path": "索引/00_资料总览.json",

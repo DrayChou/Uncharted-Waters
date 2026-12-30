@@ -1,0 +1,52 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x1AEC00–0x1AF200指针表扫描+代码调用上下文(DB514/DB150/E92AC/E9452)；0xDB514/0xDB150解码器；67号unknown.tsv并集重算。",
+  "scope": "识别0x3142E9、0x09C7EB、0x0A6691、0x01AF52四块为指针表引用的DB514/DB150压缩流块；每条流解码验证exit且输出32B倍数；记录流间填充/前缀；重算覆盖。",
+  "counts": {
+    "regions": 4,
+    "streams": 123,
+    "stream_map_ok": "是",
+    "decoded_bytes_sum": 201664,
+    "source_bytes_sum": 90459,
+    "by_region_decoded": {
+      "R_1AF52": 49408,
+      "R_09C7EB": 26272,
+      "R_0A6691": 10880,
+      "R_3142E9": 115104
+    },
+    "resolved_after": 821782,
+    "remaining_after": 643565
+  },
+  "limits": [
+    "流由0xDB514/0xDB150解压器逐条解码；两解码器对这些流输出一致(逐条比对)，未做VDP运行验证。",
+    "0x0A6691–0x0A66C4前导51B未识别，保留a6691-prefix-51.bin；流间与首尾短填充按对齐/填充处理。",
+    "指针表基址+偏移的loader判定为上下文推断，部分表同时出现在DB514/DB150调用点；因两解码器输出一致不影响流内容。",
+    "0x0B03F5、0x3FE000及其余小间隙仍未定名；代码候选语义未逐函数命名。"
+  ],
+  "files": {
+    "pointer-streams.tsv": {
+      "bytes": 23959,
+      "sha256": "ca33e941de63e9a5836df96cc86c9be0906d7728bf2c52e211ade360ef8fbee3"
+    },
+    "pointer-streams-decoded.bin": {
+      "bytes": 201664,
+      "sha256": "31b0b283f076997df4ec763c9114797985d7aa5303c8c88817f70e6d21dbe788"
+    },
+    "inter-stream-gaps.tsv": {
+      "bytes": 5814,
+      "sha256": "d598abae651f66aa74e575e238ac77c8e5f94b59850e8c2e85cc9414a5cf95ce"
+    },
+    "region-summary.tsv": {
+      "bytes": 511,
+      "sha256": "ae0072c80711d4785b683fcba42fd9413f6e189207f34144b455f9589a1d0a75"
+    },
+    "a6691-prefix-51.bin": {
+      "bytes": 51,
+      "sha256": "11eb436f776d41da63b1dec49a68a2640cc7412e3a03d00ae12af466c306bd66"
+    },
+    "coverage-correction-v6.tsv": {
+      "bytes": 227,
+      "sha256": "de90c5046b9ec02a94d355e5e28354f8e5aed0a179b435725ff4b5625d5bc226"
+    }
+  }
+}

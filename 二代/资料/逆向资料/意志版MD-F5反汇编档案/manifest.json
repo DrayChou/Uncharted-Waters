@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1639,
-    "bytes": 101467265,
+    "files": 1644,
+    "bytes": 101472407,
     "reports_md": 132,
-    "data_tsv": 463,
-    "module_manifests": 79,
+    "data_tsv": 467,
+    "module_manifests": 80,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 4862,
-      "sha256": "615b07164cab96010af91d452a8ac0dd06cf055c11e8372dce41a1cdf593b4da"
+      "bytes": 4948,
+      "sha256": "cc0abb3632eb3c8a89b428a030972f1725aa54cfda04a96e6fe920a40ac867af"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7472,6 +7472,26 @@
       "sha256": "a296c228786d7166849fc8fd2db11591a279101023b46d32864d7e4197a0eab9"
     },
     {
+      "path": "数据表/87_MD_图形解压流与348c30区域/coverage-correction-v2.tsv",
+      "bytes": 193,
+      "sha256": "9977e97812dd3b1b5028db6255db4cb8e85010758e26d20f38d50f0bfedc97fe"
+    },
+    {
+      "path": "数据表/87_MD_图形解压流与348c30区域/decoder-e92ac.tsv",
+      "bytes": 860,
+      "sha256": "e7932a7009906f1c6e26cf2f72ee7b63371bcd6e5c01c37304da0880e256fd05"
+    },
+    {
+      "path": "数据表/87_MD_图形解压流与348c30区域/graphics-streams.tsv",
+      "bytes": 1772,
+      "sha256": "1afd925cbb913c5db4e11135f9948140faef132b95261f2caf36c3e6673906b4"
+    },
+    {
+      "path": "数据表/87_MD_图形解压流与348c30区域/region-348c30.tsv",
+      "bytes": 191,
+      "sha256": "bf172bc359d4be4385d3c850cf3275e852c8f9db7b66432ff11c08049deda548"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -7925,6 +7945,11 @@
       "path": "模块清单/86_MD_压缩bank解码器验证/manifest.json",
       "bytes": 2264,
       "sha256": "34cdf12dd9af13c653b0221a0b3683abbb843e8905c922d0a3b394752c9327a0"
+    },
+    {
+      "path": "模块清单/87_MD_图形解压流与348c30区域/manifest.json",
+      "bytes": 2040,
+      "sha256": "a1f3ca706c80dd34f45d2fefeeed3c98ce35980dd28585a3ddbf3c75193b5df1"
     },
     {
       "path": "索引/00_资料总览.json",

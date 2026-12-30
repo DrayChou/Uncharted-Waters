@@ -1,0 +1,45 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0xE92AC/0xE9452反汇编同构翻译；指针表0x1AED0A/0x1AEF02/0x1AEF52..5E/0x1AF012/0x1AF016与直接调用0x159DF4/0x15A320；67号unknown.tsv。",
+  "scope": "识别0x348C30–0x34E65C整块为9条0xE92AC图形压缩流+2字节头部；每条解码到结束码并连续铺满区域；重算覆盖。",
+  "counts": {
+    "region_bytes": 23084,
+    "streams": 9,
+    "source_bytes_sum": 23082,
+    "decoded_bytes_sum": 61824,
+    "resolved_after": 625574,
+    "remaining_after": 839773
+  },
+  "limits": [
+    "0xE92AC解码器与0xE9452同构，本模块按已验证的E9452逻辑翻译；9条流均正常遇到结束码且源消耗连续无缝铺满区域，未做VDP运行验证。",
+    "流解码输出按4bpp图块字节看待(长度均为32B倍数)，未逐图渲染/识别具体画面。",
+    "2字节头部0x348C30-0x348C32=0000用途未证(可能对齐/头部)。",
+    "表0x1AEF52中的0x34C50A/0x34C060/0x34C7E0未在现有已反汇编代码中找到直接调用点；其余未知区域仍未定名。"
+  ],
+  "files": {
+    "graphics-streams.tsv": {
+      "bytes": 1772,
+      "sha256": "1afd925cbb913c5db4e11135f9948140faef132b95261f2caf36c3e6673906b4"
+    },
+    "graphics-streams-decoded.bin": {
+      "bytes": 61824,
+      "sha256": "8b55818d1be1df7b2384b85f6f5609992c76806cec0264bf8e423c77075393b9"
+    },
+    "region-header-2bytes.bin": {
+      "bytes": 2,
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    "region-348c30.tsv": {
+      "bytes": 191,
+      "sha256": "bf172bc359d4be4385d3c850cf3275e852c8f9db7b66432ff11c08049deda548"
+    },
+    "decoder-e92ac.tsv": {
+      "bytes": 860,
+      "sha256": "e7932a7009906f1c6e26cf2f72ee7b63371bcd6e5c01c37304da0880e256fd05"
+    },
+    "coverage-correction-v2.tsv": {
+      "bytes": 193,
+      "sha256": "9977e97812dd3b1b5028db6255db4cb8e85010758e26d20f38d50f0bfedc97fe"
+    }
+  }
+}

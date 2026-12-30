@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1634,
-    "bytes": 101461319,
+    "files": 1639,
+    "bytes": 101467265,
     "reports_md": 132,
-    "data_tsv": 459,
-    "module_manifests": 78,
+    "data_tsv": 463,
+    "module_manifests": 79,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 4591,
-      "sha256": "d7af70693c2de79d05eae83ba12590a15c69212ec9490b6a78de0998ed6d415b"
+      "bytes": 4862,
+      "sha256": "615b07164cab96010af91d452a8ac0dd06cf055c11e8372dce41a1cdf593b4da"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7452,6 +7452,26 @@
       "sha256": "df6c086b791248ccf66f962b5f80da3aefedfee50295b1ed94079c03928b0344"
     },
     {
+      "path": "数据表/86_MD_压缩bank解码器验证/bank-verification.tsv",
+      "bytes": 2249,
+      "sha256": "ea1a5368a0ae19837fa905816cc72e36eb6a7fe1264a04b381187103e15a9ac8"
+    },
+    {
+      "path": "数据表/86_MD_压缩bank解码器验证/bank3-tail.tsv",
+      "bytes": 276,
+      "sha256": "ba572222d16960ca43f18845c2b0f5d30cd2bafac6ea6dd2f6db9c50463aa7df"
+    },
+    {
+      "path": "数据表/86_MD_压缩bank解码器验证/coverage-correction.tsv",
+      "bytes": 215,
+      "sha256": "c934c9a8d6886a427d51243b19176c8488369c2b8d6bf9cebcff9f5c54e7060b"
+    },
+    {
+      "path": "数据表/86_MD_压缩bank解码器验证/decoder-notes.tsv",
+      "bytes": 671,
+      "sha256": "a296c228786d7166849fc8fd2db11591a279101023b46d32864d7e4197a0eab9"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -7900,6 +7920,11 @@
       "path": "模块清单/85_MD_代码语义注解与R2代码拆解/manifest.json",
       "bytes": 2027,
       "sha256": "1a209945957c0cd47759158dd1f89ee76bda7b55f92dc60c45f51dbc1d70514e"
+    },
+    {
+      "path": "模块清单/86_MD_压缩bank解码器验证/manifest.json",
+      "bytes": 2264,
+      "sha256": "34cdf12dd9af13c653b0221a0b3683abbb843e8905c922d0a3b394752c9327a0"
     },
     {
       "path": "索引/00_资料总览.json",

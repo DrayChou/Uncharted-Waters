@@ -1,0 +1,48 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "16号banks.tsv/tiles.4bpp；81号bank-sources.tsv；67号unknown.tsv；83/84号切片与override跨度；0xDB514/0xE9452/0xDB29E/0xE928E反汇编逻辑翻译为Python验证。",
+  "scope": "实现并逐字节验证0xE9452(5个bank)与0xDB514(bank3)解码器；18/18 tile bank全部与tiles.4bpp及banks.tsv sha256一致；修正bank3源流长度为3954B，退回5516B未识别余量并重算覆盖。",
+  "counts": {
+    "banks_total": 18,
+    "banks_verified": 18,
+    "e9452_banks": 5,
+    "db514_banks": 1,
+    "db434_banks": 12,
+    "bank3_used_bytes": 3954,
+    "bank3_residual_bytes": 5516,
+    "resolved_after_correction": 602490,
+    "remaining_after_correction": 862857
+  },
+  "limits": [
+    "解码器按M68K反汇编逐指令翻译(Python模拟d5/d4位缓冲、环形缓冲与VDP写回)，未做模拟器运行；验证标准为输出字节与16号tiles.4bpp对应bank及sha256完全一致。",
+    "0xE9452 5个bank源流消耗长度与81号相邻起点差完全相等(4854/1716/1828/1352/1078)。",
+    "0xDB514 bank3流在0x312172(消耗3954B)输出满8192B并遇到0xFF结束码；原切片余5516B未识别，已存bank3-tail.bin并退回未知区。",
+    "其余未知(约86万字节)与4个高熵区仍未定名；未做动态执行验证。"
+  ],
+  "files": {
+    "bank-verification.tsv": {
+      "bytes": 2249,
+      "sha256": "ea1a5368a0ae19837fa905816cc72e36eb6a7fe1264a04b381187103e15a9ac8"
+    },
+    "decoder-notes.tsv": {
+      "bytes": 671,
+      "sha256": "a296c228786d7166849fc8fd2db11591a279101023b46d32864d7e4197a0eab9"
+    },
+    "bank-decoded-6.bin": {
+      "bytes": 49152,
+      "sha256": "5af522500cfeef3bb8c68a0a47781401a9db7589722e48105173968d7b1c089f"
+    },
+    "bank3-tail.bin": {
+      "bytes": 5516,
+      "sha256": "0d2ab91fd7b64ed47172deb21335c6cf2f308c20ba4ebe9408b8287a29c8e806"
+    },
+    "bank3-tail.tsv": {
+      "bytes": 276,
+      "sha256": "ba572222d16960ca43f18845c2b0f5d30cd2bafac6ea6dd2f6db9c50463aa7df"
+    },
+    "coverage-correction.tsv": {
+      "bytes": 215,
+      "sha256": "c934c9a8d6886a427d51243b19176c8488369c2b8d6bf9cebcff9f5c54e7060b"
+    }
+  }
+}

@@ -4,17 +4,2145 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 665,
-    "bytes": 36149394,
+    "files": 1154,
+    "bytes": 84894459,
     "reports_md": 132,
-    "data_tsv": 448,
-    "module_manifests": 78
+    "data_tsv": 459,
+    "module_manifests": 78,
+    "scripts": 167,
+    "audio": 53,
+    "screenshots": 258
   },
   "files": [
     {
       "path": "README.md",
-      "bytes": 3988,
-      "sha256": "c7715fa8e2da77fd36d1f0c82e3de3d83e2c8aa947d3283c672aefd36be27218"
+      "bytes": 4315,
+      "sha256": "b8e40317bc9836c07bd7b33044c139a651c513fd6642362088f533d148f1ce1c"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
+      "bytes": 3534,
+      "sha256": "7e9b8fb146b1fa79f92d2ee139d0efbf79115ef4db06f1064e4c1963a1b917a9"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_char_dos.py",
+      "bytes": 3733,
+      "sha256": "d7769f4bb2486a503bb3c4ed8154c764e36a6f412ea415a49fb2d5d7c7ffd04b"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_duel_dos.py",
+      "bytes": 5081,
+      "sha256": "cdf7eb0284edab29a721bbda81728fabf5767d17e5bb21e175f6121077b4a709"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_exe_texts.py",
+      "bytes": 2844,
+      "sha256": "f12c8cc5e1c3a889e24adede95ac46c39bbc41dcd705c633431e1e24ae4df557"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_graph_dos.py",
+      "bytes": 8910,
+      "sha256": "019e3da3449e28ea6cbc7f9036ac95706e6044d200780260ee880872690857f0"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_kao_dos.py",
+      "bytes": 11703,
+      "sha256": "f575cc77cfd2914dfceb2e2f2d926eb4c2ea031d310ae098b34b594d49fe24aa"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_main_exe.py",
+      "bytes": 4257,
+      "sha256": "431d42ad91202d451ba59cc3b83e6074aaa645b2e111af8345a12c62c049172e"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_name_table.py",
+      "bytes": 2675,
+      "sha256": "70044b23135845f7c5f219084b53d82dfc410067cca56f91974ac896b22b4f44"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_opgraph_dos.py",
+      "bytes": 4326,
+      "sha256": "a1da9adbe1f34659d84f2ab79b2a691976a43a61ff480bb080f1c9bbf7567f61"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_portmaps_dos.py",
+      "bytes": 6844,
+      "sha256": "d6b8f783b7cc040ce02e6f72e85a4d2dd9652a51874e2daff8da18ddd1ef8470"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/extract_worldmap_dos.py",
+      "bytes": 6152,
+      "sha256": "c5ceb2ebe6db24860a98fb9a2e0e34951bb7371ecdc6d38b0f135c8a1fa2b1db"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/rebuild_charmap.py",
+      "bytes": 16321,
+      "sha256": "32d2b05cdf72b5bb65aeadaede88d7df1736f6e31d5446313a07d9d55aec273f"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/render_worldmap_dos.py",
+      "bytes": 13260,
+      "sha256": "703ebc0905672b409c960f0268ffcf5cafcf5e18a327950c26f04940bf923980"
+    },
+    {
+      "path": "分析脚本/05_DOS繁中/既有提取/tools/sync_waitress_names.py",
+      "bytes": 5238,
+      "sha256": "af967c4ebc3712212ac45cbbdb3d81370ec07fcf8de408aae12434ae80192361"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_joao_control_candidates.py",
+      "bytes": 7218,
+      "sha256": "7707ab1022daa86ddc080049c16dca63afdaadefda75e90a3840129ad4e0fc36"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_joao_control_edges.py",
+      "bytes": 13083,
+      "sha256": "d9aa172c9637a06c2b8653aece4a715bc15c919e1ae139d849c8c58b871a94ac"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_joao_gap_patterns.py",
+      "bytes": 4747,
+      "sha256": "ad6be72812b1849fb2091b01adc0cf97ad2440a0d295b44b680a16722beb7cc7"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_joao_topology_gaps.py",
+      "bytes": 6778,
+      "sha256": "dd74e7518994d64fe003309e3de8a6a85d2590289e266d75903c8bd323f258e2"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_sndt_cc_roles.py",
+      "bytes": 7258,
+      "sha256": "b17c85d452fb28c3260332a8674e602bfb166cdae29a504547d519321f928d26"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_sndt_motif_text_map.py",
+      "bytes": 4649,
+      "sha256": "bd70d021e62c1979f35ad1103bd604b475153700de046e184561abb41e374a69"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_sndt_motifs.py",
+      "bytes": 6009,
+      "sha256": "3b93d28754c33fc92cb26be32d279fe3d002f95bc742a39e85a4e54867fbc5f2"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/analyze_sndt_selector_roles.py",
+      "bytes": 7078,
+      "sha256": "67939357fba768087a014f3388e4940908bdf2ea1e3a11e1527f9b7c78946f74"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/build_sndt_lab.py",
+      "bytes": 8523,
+      "sha256": "20e9fd1ada86a9eedc4fbc3ab44ee35f079741e634643b109c1e7e8fab004a58"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/dbg_driver.py",
+      "bytes": 2912,
+      "sha256": "e6ed85365d0c6a480b0702bc5d0d85c18fe5cb1fcdb85e013bf0e807e8ec9f66"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/decode_eventcg.py",
+      "bytes": 6143,
+      "sha256": "749a7a0a4a300e909eb3fb54284d5e9d4aad2673a8990679b90083339e4b077b"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/decode_eventcg_vram.py",
+      "bytes": 8250,
+      "sha256": "761eb5b3f34b15c67e3e73e74b7f43bf8f8659bbcd341250f42b4434cd58fc80"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/decode_text.py",
+      "bytes": 2761,
+      "sha256": "4e6d7ff3f3de17415655e0d590ace464af9cccf0e23885785479e4126e3acdf8"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/disasm_exe.py",
+      "bytes": 2300,
+      "sha256": "6784ea0da7fb3b656a28383ec654aaaecbfebf94776f78161fc20afecdf64935"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/disasm_joao_control_layer.py",
+      "bytes": 6213,
+      "sha256": "78575f7ef3edfdc4968da1c304fcb1afa715b7376f9ff3f9a7f9f6331272a3d6"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/dosbox_game_keys.py",
+      "bytes": 2548,
+      "sha256": "e24a514b4937222c944a84babd077a9dcc6fa75642d7e6f509606b10cdb6f784"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/decode_bitlzss.py",
+      "bytes": 4700,
+      "sha256": "08f1d5b453019b3bda05f11bafe335454e9ea316a33c7ea83e7986faa63f0dd4"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/decode_ls11.py",
+      "bytes": 5751,
+      "sha256": "708b575f463db25d0b3f8e96bdaa78b2a12fa0224c9e121eb4a719c4319e9938"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/decode_lzw.py",
+      "bytes": 5007,
+      "sha256": "4e129c597f83346ad98657b38c2fcec602f18299c2bd39f48bae3c36c956f6b0"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/render_kao.py",
+      "bytes": 3588,
+      "sha256": "0b597bf07b8090019d33dc17a674581c15e8ca7431a7c94561bf79626a7e736d"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/render_kao_v2.py",
+      "bytes": 4815,
+      "sha256": "03984c1849f58712720879b69cee646ba8563f94db5c3b7f84d04a08c665c1c7"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/render_kao_v3.py",
+      "bytes": 4554,
+      "sha256": "438d12adfce99052847142ae6126893c4abfdafa39577b1bb1da1c8d0f8ac52e"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/experiments/visualize_decoded.py",
+      "bytes": 2353,
+      "sha256": "8221968b5f45434e821c73026995b8272e47b03900f6c2c946e18269246771be"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_event_overlap_graph.py",
+      "bytes": 9527,
+      "sha256": "38028a10ed9190144e090ffb0797ca5ffc23c09cf82b5029112ba1b8952c0a11"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_event_script_bridge.py",
+      "bytes": 6258,
+      "sha256": "b13712e63e449ef7fd9521806be150549839398585b43dec306c03ae319e6298"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_event_text_index.py",
+      "bytes": 5542,
+      "sha256": "1d392f596cc915dc92d628d53c9dec45625dffdcfd46f11569f1efb0b89e8201"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_game_topology_bundle.py",
+      "bytes": 23349,
+      "sha256": "8df388092b93c7afeaebfc90d33572c8d66f3548e07c19669776d38265fb938b"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_joao_opening_topology.py",
+      "bytes": 9485,
+      "sha256": "c4da1263ba96c46fba894fba9cec6ec570c0607706bd9590a5b252f70cb63cf9"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_joao_opening_topology_v1.py",
+      "bytes": 10018,
+      "sha256": "561618e70bf6ff43c35dcb3283c2cf255ee3204a17fb59666341d009f9dbc715"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_line_bridge_matrix.py",
+      "bytes": 4869,
+      "sha256": "153bbd8f2686d3d8353981455a69b8b49d7903911ce6a51df5c54ec72ea5d01c"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_overlap_bridge_table.py",
+      "bytes": 3719,
+      "sha256": "aa9bacebeb0a6bd0c56cb68a72323b516245f1a94177c328a2b27f410e62aec6"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_sndt_script_index.py",
+      "bytes": 5662,
+      "sha256": "d116711c956a17f35935e8120ca055be267901d43045efce171d2297db6c9c43"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_sndt_topology.py",
+      "bytes": 8687,
+      "sha256": "345ced692fcffd34816ceb5511f2867843b382b0e4dd2e730f0c4b2f8de2b4e5"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/export_sndt_topology_v0_motif.py",
+      "bytes": 8433,
+      "sha256": "1fe3f3ae0f1fb25928558aebc3bd6e039c2219da7599fac125d090a17dd20739"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_dat_phase1.py",
+      "bytes": 4974,
+      "sha256": "5cb11540facf5bde34ac11d8b6af575ecfdb3380f5cd3e9ebde1626922cdc330"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_data1_parts.py",
+      "bytes": 3775,
+      "sha256": "bb0fc80f43e47fe1cf36379ed5c821ed65dcf431d6c5fb4f43526dc5c15ed858"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_messages.py",
+      "bytes": 3141,
+      "sha256": "0cffbd4bf39e1ec5db9bdede0b8fe1c2fee690e87a76b22d353a20869926e7ec"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_remaining_dats.py",
+      "bytes": 2737,
+      "sha256": "ea16ab0d020f59e3d00d0333b72e55c097f0a344be54b16a29d4db7cd3b21c15"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_ships.py",
+      "bytes": 5496,
+      "sha256": "9a376ae2807ac7f9b550e9a0424ce0a0f8ad9910d9b68f3ed598c33ec85e714f"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_sndt_motif_records.py",
+      "bytes": 6517,
+      "sha256": "b1d43f3de9db9e7238749c299fde016cdaf63c0c86d5e975113ca8d751ba7355"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/extract_sndt_short_text_motifs.py",
+      "bytes": 4906,
+      "sha256": "278783f48747ac29eabe6e39ef4cb3497ddad0aaf6378e444d2f53dd4a436c4b"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/gen_bgm.py",
+      "bytes": 5325,
+      "sha256": "7ddec0a19f491a253bbd0ff08e05ecef681b7a1518bcbad99ac47b05c82bafd2"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/install_sndt_lab.py",
+      "bytes": 3262,
+      "sha256": "0dbc01139ad28385a90d6f5d1725b34842231be7275060d5592e0eeaed58f8a8"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/inventory_lzw.py",
+      "bytes": 1533,
+      "sha256": "367c61f84c92a4543ea1771720b3f12c61e5cc524bfd9f906442d1d083009150"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/ls11_decode.py",
+      "bytes": 3996,
+      "sha256": "e80766b1e19416567253ddeffa5e1e27f1024a77ee49442b903559cc6693eb68"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_char_v2.py",
+      "bytes": 4155,
+      "sha256": "d1cae54f1c911103d928144df2a682b307015cb1221364739218871b1ef10538"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_disc_v1.py",
+      "bytes": 2614,
+      "sha256": "3451fc94e6cd8921887cc318e8a6e995cb268071085cd855881737a0b51a014b"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_font_v1.py",
+      "bytes": 2687,
+      "sha256": "9b767815466bdde8ec54fe8e9b7ecfc3832ace6d0b253fdcb45d6cf7a0a699d1"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_iap_v1.py",
+      "bytes": 4303,
+      "sha256": "787d030808fc981f56d00d543e2a9e98ab7c011d21609f80e47a6e084885b65f"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_kao_v4.py",
+      "bytes": 2495,
+      "sha256": "5b9a54a21d495f62ca912b04911e29d6ab57b145c576a27251b503e76e385643"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_portchip_v2.py",
+      "bytes": 3173,
+      "sha256": "a847d32b28d6f395bb5d0b45b6144fab7b89fbaf4b2cc417ab5a5d313df27518"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_portmap_v2.py",
+      "bytes": 3165,
+      "sha256": "f481046e1f0b15acb9d93c3655e136e016d4a9961f03dfcc495d45d848383d0e"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_worldmap_hires.py",
+      "bytes": 1865,
+      "sha256": "b9b2d6cf633bf6182edf0319a87ee9dba63bcdf60a370de0d668020860a8f3f7"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_worldmap_v1.py",
+      "bytes": 8872,
+      "sha256": "e08cd4eeb6f492f3ec5b84e35ee59da2c50a996afd9fa5f4186b7cc9510f7249"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/render_worldmap_v2.py",
+      "bytes": 7353,
+      "sha256": "b53ee63f1a544a533d151eb8589a2a8247881a6ac1815e8bdb4fd9b347519e1a"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/scan_ls11_in_exe.py",
+      "bytes": 3112,
+      "sha256": "e10561554750598698ca97b44e42414f140051a52a0f5978cc2953e184ee9f3c"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/sndt_disasm.py",
+      "bytes": 7050,
+      "sha256": "813f226482a4df6d3396f772753dc72702320e178d63f1912e5f6a8c80f6641f"
+    },
+    {
+      "path": "分析脚本/06_中文研究/sea2/scripts/sndt_trace_runner.py",
+      "bytes": 6790,
+      "sha256": "edd5e1c175a8f1a110793f1bb25f0e2d49b0e8c13aafe3d04e9dde963bc5bef7"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/general-messages.test.ts",
+      "bytes": 2272,
+      "sha256": "29420774553fc9e4c83ae59af353ab9c1f10b4663bee923dae8ace8b4b132215"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/general-messages.ts",
+      "bytes": 3743,
+      "sha256": "92fc7fcd5586a1c8b2f3061bddd2dac35ab6aa08dd0cb6734f9a8f27f7445602"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/index.ts",
+      "bytes": 2578,
+      "sha256": "ea9fe8e63fd4d6e2eb051499f7d48ea90cffcc9cebd40776d08b0d8b1f86250c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/main-exe.ts",
+      "bytes": 10964,
+      "sha256": "6ce5e6cf145cad38993110dfff52a7ed76f83ffe8064ae9a7b53329884bad396"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/ordinary-dialogue.test.ts",
+      "bytes": 22271,
+      "sha256": "68363666a3527adcd346ae227c6e393b3900a448dd3e342c3b83e53531f6a6b0"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/ordinary-dialogue.ts",
+      "bytes": 300037,
+      "sha256": "f89ab4ec2f660e5f4443d16c62b36bec6fa0330a3f65bcd13c03eda0e3be6329"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/query.test.ts",
+      "bytes": 88889,
+      "sha256": "7002c4cd552f3ba21f9a086c71e916329745c320c7c019aadaa23e87d659a8d7"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/query.ts",
+      "bytes": 92933,
+      "sha256": "cb1f6d42b2008f3fbdafaa9f8a122abc0a3ebab2403fd2309d7ebda4a4b30fb5"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/readable-formats.ts",
+      "bytes": 12797,
+      "sha256": "2713d29329dbc4323bb54bf3188af7ddea81dc861be9240035df5a3156c3ef37"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/snr.test.ts",
+      "bytes": 20650,
+      "sha256": "b2611eafa74ef14f46383b5cc35eca06a90999c797d69ec35f76a26a416bd113"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/snr.ts",
+      "bytes": 36886,
+      "sha256": "1132a1bd12857290f37d67aca8f0b98f3e8134ae7195b5ad5d2d3d20a8dd915d"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/dialog-system/scripts/townspeople.ts",
+      "bytes": 3480,
+      "sha256": "bbe181fa57143b3009646d9e63fb0be2375c90903b7760f4274d9a2077ba0daf"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/save-editor/format.test.ts",
+      "bytes": 10693,
+      "sha256": "a1a220fec2065a551b59808075fef3550eefe0e65b45f3543020229ead50c920"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/save-editor/format.ts",
+      "bytes": 20277,
+      "sha256": "0c1908c36079258eca78bb6bb28b89cc0039dc80787e7a7601cc6206b9554d0f"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/save-editor/server.ts",
+      "bytes": 4819,
+      "sha256": "5bdddf3be2a5730e01597a0e1d1645c67b1ed8ea58bbed3e8ba91a030d3230f8"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/art/contact-sheet.ts",
+      "bytes": 2259,
+      "sha256": "7836559e7686cf493e9e76a721b1f3ea571ddc9230b28139b2ddc5e1316248ba"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/art/event-art.ts",
+      "bytes": 1742,
+      "sha256": "364d52740d01d269d443e33ece62a7af3ca0a6ac5a54783e16c50d899aa67eb4"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/art/graph-art.ts",
+      "bytes": 2748,
+      "sha256": "7026be02fa075586b1803438ccd80653a9d870b2670bbf71507ebbf6d5250110"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/art/graph-format.ts",
+      "bytes": 5458,
+      "sha256": "b08fb1f1d327f7edbec8064d186971e201c1c33dab160d114b2a70547932daeb"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/art/index.ts",
+      "bytes": 294,
+      "sha256": "9ae555dc02aefbcadb043699dc360587711f764c7842b7da1f5ef446133a0fff"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/characters/characters.test.ts",
+      "bytes": 1714,
+      "sha256": "b91fd32e1418f98bfd054a74386bf41d7db04c3d49edf22841c74c755aa7bec2"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/characters/index.ts",
+      "bytes": 4840,
+      "sha256": "64dfc903993fdfeeae8815583ee3ff5aa509f0cc443bee2c3aa823fa790f63f5"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/chart/index.ts",
+      "bytes": 6419,
+      "sha256": "657ede4a7bd5c650ba88ab0e7dede4cc81b199b59846de3f6adfe68201b46a1b"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/discoveries/discoveries.test.ts",
+      "bytes": 1490,
+      "sha256": "267c90127dd493c39f47f7be725a12082c521731e46de70a5e9279ebf02f0ab9"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/discoveries/index.ts",
+      "bytes": 3470,
+      "sha256": "34389c9fe45c1cc3321ca9c822ccfa3b3f02cc4c5520761fde4f85cc77db52c2"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/fleet-start-positions.ts",
+      "bytes": 3194,
+      "sha256": "bfd0c724671e476ddbe4fdda1bfaf3c1c321abac94860b9760e984c57497403c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/grid.ts",
+      "bytes": 2299,
+      "sha256": "5e93c67c70e8e74b863a97e89fa71b37b57c26f59e3ef6e5e1d3808c70a5006b"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/index.ts",
+      "bytes": 2083,
+      "sha256": "bf00ef4a6623a338017255d6b6a7f02b8e7875512de56bcbbffd79e4c1e38c12"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/overlay.ts",
+      "bytes": 1517,
+      "sha256": "0b41fa1192aed3402927ac636e5f2d18105d8cadec629c3cfe18bb91e4d8bfdd"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/render.ts",
+      "bytes": 2940,
+      "sha256": "49c381a02d4df72f67901bd1bc8d7c0711fb3a310a2d4b52fc073b498322f489"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/tilesets.ts",
+      "bytes": 3704,
+      "sha256": "e8e600318b510f03d0999674c5816fc4f5660a957b85bc5461adcb8719f0968c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/world-map-blocks.ts",
+      "bytes": 3815,
+      "sha256": "d54f890ed3e45df99095dc1899ea7fc0bedbbf5f466b96c7a59d39f1b4c1c91d"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/world-map-processing.ts",
+      "bytes": 4421,
+      "sha256": "5ca67d77553968d867a6ef616239e720b2c0a49663d02e11cafa9feec574f27b"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/world-map.test.ts",
+      "bytes": 8196,
+      "sha256": "0eab617f468b1ff2e97511ab83ea07526cb4f2f6e666042357d12129f405010c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/draw-world-map/world-map.ts",
+      "bytes": 2414,
+      "sha256": "3214f69226cd9a68db8494e8bdf54b4b4ebabe8c8b51ffbe3ba60ad8bb48263d"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/duel-screen/index.ts",
+      "bytes": 11481,
+      "sha256": "3717d96a7d373009d82496b6349b19d040f417008936e860537c63593805045e"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/dueling/index.ts",
+      "bytes": 2175,
+      "sha256": "cea2b4ff9ff05b86f775bdbe7670b3c70a15c0406dd0198ff19a8c0484e3d32e"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/emulator.py",
+      "bytes": 19200,
+      "sha256": "a5fe4e9682cb0f6b9d4701aff9545fbe1fada729d881344b2f09cccedbae7fe9"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/music.py",
+      "bytes": 3958,
+      "sha256": "001497372d99a8757148120213b5efa69206f2f31c9a8b2475b0ff5632606b30"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/pack.py",
+      "bytes": 11521,
+      "sha256": "4295364d82c59b52cd1da5aa2c958ff7c27cfbe7ef4a355bfd59afd5cf484ce5"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/probe.py",
+      "bytes": 1371,
+      "sha256": "56f55374e74be5b520366d9daea51f2f944b73249fe754b679c31f9f260c146c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/sheet.py",
+      "bytes": 1152,
+      "sha256": "fde8339cb9c918556ed1cf57f08e1b0b6dead8be32b809bff87636921bd030ba"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/timing.py",
+      "bytes": 5253,
+      "sha256": "bf9ac5391d96ccf6492008a8ceb29f34046e9c08cd658b019737842ba92f3acb"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ending/trace.py",
+      "bytes": 6546,
+      "sha256": "5d371fcd1f1633e02fa71ca8bca29128801d45f03f02091c841053b31b0b5346"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/extract-all.ts",
+      "bytes": 1686,
+      "sha256": "97484a3d61700f7caba0aaf6b2986db25582a28c47478bdcd1e62e462b6b5fea"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-navigation/draw-graph.ts",
+      "bytes": 4100,
+      "sha256": "0ad32bcf04f8362a78ef025a91038a040cf7ac3f26dc9dbf19e212f3c6ecb3bf"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-navigation/graph.ts",
+      "bytes": 2322,
+      "sha256": "42e6fbac6f009de29701e8611c2bda1d0ca95bb862ff099441fe042a30198c6a"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-navigation/index.ts",
+      "bytes": 1984,
+      "sha256": "487f3f54f666d41de4d579985957b7879c633e2d5d458b359a43306514493d46"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-navigation/route.test.ts",
+      "bytes": 1792,
+      "sha256": "643f0a65b80fe392a3b59005a837fdcff03f1c37778b5fc12414c52fc06d6da3"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-navigation/route.ts",
+      "bytes": 5539,
+      "sha256": "cfe98b511e4bd4fc6ebfcb2e128754eeaf87c2961d119fd52ec4c60530e35ee1"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/fleet-screen/index.ts",
+      "bytes": 2526,
+      "sha256": "c4c0b0d0037a168509047384e20e26931cf96eb5356f781f21091256c7a74b27"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/goods/goods.test.ts",
+      "bytes": 1629,
+      "sha256": "15371e87e35fb201552f66db62a58d8908dea413cf950d245db32e282773eb22"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/goods/index.ts",
+      "bytes": 5258,
+      "sha256": "c010ba285ea5e3bcd1b919ba9b19f015de7f63426e18e74eb72e3bea56366baf"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/emulator.py",
+      "bytes": 16636,
+      "sha256": "99298c583a55dfa73e4454c99308d0225acc903199070725b2665b35b4803ceb"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/index.ts",
+      "bytes": 6236,
+      "sha256": "67571bf1854ce1f6e24ba564928516b264574f1677362bc495a0100caa22f1a8"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/player/page.ts",
+      "bytes": 9733,
+      "sha256": "7b08dbf0915ec5c062b5ba74eb1743cb317107641956e187334863fd227fabd6"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/player/player.ts",
+      "bytes": 4586,
+      "sha256": "289110fc911d8c49f749a9f1ca696f01f0bc9cb6470298ddfe833f309d5cd60d"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/player/routines.ts",
+      "bytes": 15817,
+      "sha256": "9a34114281896d03dc4b416409bc190ed243136d7ea54153056c52527148668b"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/player/smooth.ts",
+      "bytes": 9559,
+      "sha256": "c979f9bed749d32d2a92fda62410b3fb65be3cb72cd7e5fa7a31b53f7d07f58c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/player/vga.ts",
+      "bytes": 4627,
+      "sha256": "7fdeac954de8afbb537679e7ae47aa82a87c97d7826286eac22044a6f01cc621"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/sound.py",
+      "bytes": 2111,
+      "sha256": "da7b57ecb41514a7b7d2823c4637396277e039bc518c19a72f05618e03777676"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/timing.py",
+      "bytes": 4039,
+      "sha256": "897618ec5eba22272510bda7c4ad75f382984d48a8d1d047fcd5c926bbd8efe3"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/title-wait.py",
+      "bytes": 1398,
+      "sha256": "5ef2c3f22ebcf8d8cf7db95da99212daa6f6bd3d27965c31216a45e268c31387"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/trace.py",
+      "bytes": 5192,
+      "sha256": "91bcbb3764c57af3900bb1f66e731189b1b703f1be47a84c4d0e158f2cd823eb"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/intro/verify.ts",
+      "bytes": 2864,
+      "sha256": "1a657d186133775bbc5797e17ac2692e225150049afc6b5c5dd70c8e950739e4"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ls11/index.ts",
+      "bytes": 7397,
+      "sha256": "685b867749a13a3abdc4f5398654f9801a4c1a015c09384ef45e59c895a68350"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ls11/ls11.test.ts",
+      "bytes": 1752,
+      "sha256": "279a0b2f93c14069649e95b73a928285208a8e1e28783f9f5e20f9ae87a118b3"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/migration.test.ts",
+      "bytes": 3850,
+      "sha256": "442414da382ec3b46835ee2b5d48ca602ec917d09f7e0985b757db069f2e4bc4"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/opening/index.ts",
+      "bytes": 21811,
+      "sha256": "7675e67f75632cc60aebb059b7208e2960b5fc1bd2dfd23b053c9e7959b28fec"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/portraits-items-discoveries/index.ts",
+      "bytes": 5244,
+      "sha256": "073183ea534654859e477b8d8e84261e0e4cbc723f0cb9b00ecb13f2c1511ffd"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ports/index.ts",
+      "bytes": 8579,
+      "sha256": "39db58c3536da8ad169c04400fdab49dc3fd2e98eb7cfcce0ef351f98e3ca776"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/sailors/index.ts",
+      "bytes": 6770,
+      "sha256": "d6f7762e1f0627d5e5ef1e7898d51032c33f49184a380e56c34c7e52778831ca"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/sailors/sailors.test.ts",
+      "bytes": 1670,
+      "sha256": "f7a4e746826d65925322f73f6a6ff93b138f0092891b134cfdc53b212cccc4dc"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/sea-events/index.ts",
+      "bytes": 1955,
+      "sha256": "e15403ac72efd90ce137933d5db1f16f34aeb5d6f686be50f818347c6b4950b3"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/sea-panel/index.ts",
+      "bytes": 7790,
+      "sha256": "65b75bf61ab3679ca52c936ffebc88aee8b25f0794f131ca505c49ab015f0666"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/shared.ts",
+      "bytes": 2258,
+      "sha256": "6fb8a0028a58ee0a470e5dd9cc5407968fe50740485307c8a1cdc3bcf9ebcd2c"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ships/figureheads.ts",
+      "bytes": 2428,
+      "sha256": "d202d8ffa53eeba1fa56d2390b8d15fb6da5a856e7e9d283caec1d540b75c6b1"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ships/graph-ships.ts",
+      "bytes": 1424,
+      "sha256": "c8229c4b62cafffb3d8aac43ccac66e0e9b1d01360cc419be6274139fed9ac23"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/ships/index.ts",
+      "bytes": 4436,
+      "sha256": "40dda38cd9aa2dee6d1bf6ee862952b1c6ea19cea7e1d5243093c9dd35ca889d"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/stories/index.ts",
+      "bytes": 6516,
+      "sha256": "f5cc8e39e886c50e73d4ac01bd0abaeb8fa2334221ee3fbabdf025ea10d6a590"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/stories/stories.test.ts",
+      "bytes": 2045,
+      "sha256": "702ccbaa92dc4b667447f0548a8d59b017a9ff840a5cef3c8a4eb1343679f94b"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/sync-site/index.ts",
+      "bytes": 13982,
+      "sha256": "2e39ec64d3b0e779b8946ac770bb9dcd15edee438837a72afbc2f581486a6afe"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/temporary-sailors/index.ts",
+      "bytes": 7369,
+      "sha256": "cb12598bb4f3a6a56ffabf85106e5bb1527396509d119f8b3e3d2b1eab1f1da5"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/tilesets/index.ts",
+      "bytes": 3005,
+      "sha256": "9f14abd18abeed545f505ed6acaea09df4bd5286aa06967c6a475d7b5dc1b9cd"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/index.ts",
+      "bytes": 1694,
+      "sha256": "f4ea4188ae65c4d6bf21620b05fde7480a1e5a95c686993bc53206f8e0ac89cb"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/loops.ts",
+      "bytes": 12205,
+      "sha256": "c497bca1d478ca56f7a6c0babfa229f83db59282bd2f37b24e6fab9eb737ccbc"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/sailing.ts",
+      "bytes": 10584,
+      "sha256": "952c9b6018b0a105d036b698a69735363414e9b7fa9ecea3e456d8daa2f7a369"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/search.ts",
+      "bytes": 26307,
+      "sha256": "5c8a8d77d63c7997843e7c3c856645698ad99a1e563c7a5fb492d7bb095da813"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/sim.ts",
+      "bytes": 12254,
+      "sha256": "fe2cc17b427d3ec35cabfe0c2b9ccdba712e9ee7c77b8f37efe9f1237f4e772e"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/trade-planner/world.ts",
+      "bytes": 6729,
+      "sha256": "a57ecf3fce64cf17b216008d3ff5431db869ebbbad20cea85dbd9f19e91f8726"
+    },
+    {
+      "path": "分析脚本/07_英文研究/uncharted-waters-2-research-main/scripts/winds-current-anomalies/index.ts",
+      "bytes": 5195,
+      "sha256": "dc831554178fbb2b218967c0d70ab7e995b1991da48bb2b6b5ebdf2f2b7af949"
+    },
+    {
+      "path": "分析脚本/08_外传_交叉参考/tools/ls11.py",
+      "bytes": 3940,
+      "sha256": "654dcaee61fabf5558e4439ec180c9c046f5f27f372c722cdf21260f15347065"
+    },
+    {
+      "path": "分析脚本/08_外传_交叉参考/tools/npk016_decode.py",
+      "bytes": 4696,
+      "sha256": "72f5f0a2019a0b5f44c1308af0dca5de0f6fc349c037eef3cef84bca10eaf486"
+    },
+    {
+      "path": "分析脚本/08_外传_交叉参考/tools/render_iae_iap.py",
+      "bytes": 4241,
+      "sha256": "079f812193fddc7493e49758affcf5f0c0004d4eb7ed157a926a922d59fe503e"
+    },
+    {
+      "path": "分析脚本/08_外传_交叉参考/tools/sndt_disasm.py",
+      "bytes": 9886,
+      "sha256": "409b2b48d57fd50243e2c702bcd3a049d878e37a8f89fcdb9a9524f378150469"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/achievement-probes.png",
+      "bytes": 38045,
+      "sha256": "dab98da75e9f19ac810903db3e55090844b15ce3a88f5057f238fa8c9c0acad1"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/atlas-8100-9bff.png",
+      "bytes": 248194,
+      "sha256": "ef26788acd0fa98877a0bd0fd010a7a993205213190e6df8ab6b6b015460ffc4"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/character-check.png",
+      "bytes": 61588,
+      "sha256": "2c96f57302c4b60e579f6bc0d65498ab8115c367268292aa3da7a4f29261e110"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/dialog-check.png",
+      "bytes": 33157,
+      "sha256": "22ef67f0dc6a77b26ad05ac9e907039eb1b1b2dc4195231985ee07a8c20bc0b0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/end-check.png",
+      "bytes": 23906,
+      "sha256": "d4687d28306c03db76836a1ade85398b58548c32382c21a285a9bea7ba5945ca"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/flag39-probe--1.png",
+      "bytes": 10971,
+      "sha256": "8060d23c140187cf674e1eb379386457d419bf2c587b1a1dc60a3609fbe5140f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/flag39-probe-0.png",
+      "bytes": 10963,
+      "sha256": "25d0b81eae08ce39f5520fdc836d2fb0899173955124c67bd9cc73546de250d0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/flag39-probe-1.png",
+      "bytes": 11952,
+      "sha256": "b3d59fc19e5786cfb9d818d4f044058039789396e8a2d4b8f3dcf300b4b3679c"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/frame120.png",
+      "bytes": 4131,
+      "sha256": "17c7dbb2e392fee3bf7e3925e2ba569dbee8a583c1ffc923e59a0e7b1cde5c6c"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/frame1600.png",
+      "bytes": 1657,
+      "sha256": "390bb923b3fd9fdeb57af5edc860930514db73a58f86754d395876e60e77a944"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/frame900.png",
+      "bytes": 875,
+      "sha256": "04655b1a566438ff82d5521ccf92ffb3dc5541cb3492d288b3e681ff5fc977c0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/index-check.png",
+      "bytes": 25189,
+      "sha256": "16013bdbac07d9db7cbb51bc43d36fd85cdd8d6e71b3a88ebd0cd47a5ea63cf1"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/menu-check.png",
+      "bytes": 46157,
+      "sha256": "556e4e31f9efd342706e5e2cb4fa04c8f826859b53833be672f7128274e5ed1a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/menu2.png",
+      "bytes": 57227,
+      "sha256": "bc2cf3a48cb84c2eef1aae5c978dc619532a849d662860778ab2c20beb0dfc5f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/menu3.png",
+      "bytes": 44707,
+      "sha256": "cd32a78adadbd88a0f8297a7b610f9fec10ecaac73de4cfe570d48c467fbd14a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/menu4.png",
+      "bytes": 46325,
+      "sha256": "9732207b1bd77c336fc5a901a3f24d64b6e4a331c0d9525082f2b163fe87632b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1050.png",
+      "bytes": 247,
+      "sha256": "e6c8c93d435e56acd5e1d17804db34beb1eee8321561db2b615ebd9a48d221cf"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1150.png",
+      "bytes": 247,
+      "sha256": "e6c8c93d435e56acd5e1d17804db34beb1eee8321561db2b615ebd9a48d221cf"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1250.png",
+      "bytes": 8569,
+      "sha256": "a4646510ad276d116bd2938bf22843a109b8dcb3b41337f87ed583754998513a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1350.png",
+      "bytes": 10011,
+      "sha256": "dc4c675cbdbe1325c6031bf8174a224c2f4e7df0ea595067be198c71ce5be5c7"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1450.png",
+      "bytes": 9864,
+      "sha256": "bdb1377910390c1f945844de31f4170630c1530ab76fefb7d7f7baa11711a9b2"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1550.png",
+      "bytes": 9977,
+      "sha256": "c1bf47846f82db626ac34909623130a472b33011f2cc434155540ec99b697344"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1650.png",
+      "bytes": 8765,
+      "sha256": "9109b31d8f03eba8ae88b36509e9d69fccad75a58219ef24f02a58dca031e7a3"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1750.png",
+      "bytes": 8914,
+      "sha256": "e9b442f4f634f599cf1a552807a4a515f6e05ac87968a916e6cab38de58a84ff"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1850.png",
+      "bytes": 8883,
+      "sha256": "d2aa5a563ba2dddeb143b1f6997184c82ecdc7ca78b303247fa0574c130acb84"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p1950.png",
+      "bytes": 8618,
+      "sha256": "4533dc00f572b6f6a51e56b1c6393cd0e2a872d50cee2491917fbb30f0b1850b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2050.png",
+      "bytes": 9005,
+      "sha256": "ccdf9b43f07753eea8834589c775296961e6b495da35b383bbadd6accd6c0595"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2150.png",
+      "bytes": 8789,
+      "sha256": "b4afab7566e2879800086033cf4d0f0b2891dea9bab536f1a699b71cc5c16421"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2250.png",
+      "bytes": 8776,
+      "sha256": "b158dba00e2665e53c7fe709480b0ceff6a11baa0ac009563b522130111145ee"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2350.png",
+      "bytes": 8679,
+      "sha256": "e007356127e17ebc0e849044525965336389353238a3815cb5054abba7c6dea7"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2450.png",
+      "bytes": 8537,
+      "sha256": "6dd6cf9aea8b46f898f4b5aa6d7fb0e2a7f81525b17559ae03ae55be269b79e0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2550.png",
+      "bytes": 8537,
+      "sha256": "073ea15f29a6f0f0a76cb71ef714a59548e4468fbcd92636c11951db8c23254f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2650.png",
+      "bytes": 8618,
+      "sha256": "25e492ff49043cadc4d807b2911636b5c6cde13e6e481f7cd3158024701392c0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2750.png",
+      "bytes": 8347,
+      "sha256": "cf460f22ffc2b8ea182fa6155da05e8225879760755cc1212991ef63a51b9ed9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2850.png",
+      "bytes": 8588,
+      "sha256": "4afab6596de9afe8dfe365f7e1ad39e50c4ff7540efab13e33297c1ed065d538"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p2950.png",
+      "bytes": 8586,
+      "sha256": "f9430dde399300b06dcf9efae96106bb00ef4c963c7fc3d7eabdeaaf0eb7652d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3050.png",
+      "bytes": 8718,
+      "sha256": "b056c1eb625b160173570ec9b56cb17181679652bc66a0536b5d6306a8e6a43a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3150.png",
+      "bytes": 8645,
+      "sha256": "c34b73dfc71ce27b5f6bcb75c3352ca31e8d2a258b26b39d260d25016d11201b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3250.png",
+      "bytes": 8530,
+      "sha256": "9ae4e7fb803ccaef17e28bf3cc5dbba054450295c6806035bf418ff9a2381060"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3350.png",
+      "bytes": 8600,
+      "sha256": "941f185d3016d1266f0ad5895507190f7c041ba83f6e81c793be33934adb82c8"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3450.png",
+      "bytes": 289,
+      "sha256": "2baeb79c2847b14cbc6864d64102fbaa891f54d9134da84c9c7b8a7e34fddcd6"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p3550.png",
+      "bytes": 5133,
+      "sha256": "5ae844a247f9945e274b55a31a7f2253cab9d476b014b75f1095300d15c17f22"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/p950.png",
+      "bytes": 1767,
+      "sha256": "e636c72609f31f47aa4f1016eb3dcf93dddc325572259392d0f04498045fb3d6"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/pill-breakthrough-check.png",
+      "bytes": 1331,
+      "sha256": "095285fb9ad26a1de6d1b46381cadd024bdaa9a8775734291e75a76ba29238d3"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/pill-control.png",
+      "bytes": 18992,
+      "sha256": "eba818e6825cc9f1c9f682fd860a204560cde26fda2fda753e56f7d45f0dc7ef"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/pill-menu.png",
+      "bytes": 72827,
+      "sha256": "eb1d9b32a8611027e3ee0995bbe3e23b2c275290f4e5a7b8b821e968c58afbba"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/pill-select.png",
+      "bytes": 44765,
+      "sha256": "ce3d1eefcb59561bc9717de65eca59665254f818d6c48b26955b1560761572cc"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/probe3400.png",
+      "bytes": 13188,
+      "sha256": "afefe1be760a81c6b3ba08117c78779ddefad1901ad5046603de93dc88517274"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/punctuation-9ce0-9cef.png",
+      "bytes": 995,
+      "sha256": "8fc66b528532233cbb478ccfceec5ed7ad52b362b3a7b407cf5f57b647902941"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q1600.png",
+      "bytes": 9838,
+      "sha256": "4108095d4f2c94235f94b9f496c09cb6b820c797be7c5d110350c738205bf5a9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q1700.png",
+      "bytes": 8523,
+      "sha256": "c897c0038f6f05298da4abfa5cdda3897aa9984f5dda2ba48e6afb2d326e1130"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q1800.png",
+      "bytes": 8866,
+      "sha256": "af9d467c7fb2a6ec5f51873a11999462c556c950026c1ce7c1988ed2ca63f89a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q1900.png",
+      "bytes": 2616,
+      "sha256": "25110beb929b57b39f65735228aac1ed32b8d7f302a65df7a3627c38ab229d09"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2000.png",
+      "bytes": 2616,
+      "sha256": "25110beb929b57b39f65735228aac1ed32b8d7f302a65df7a3627c38ab229d09"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2100.png",
+      "bytes": 2616,
+      "sha256": "25110beb929b57b39f65735228aac1ed32b8d7f302a65df7a3627c38ab229d09"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2200.png",
+      "bytes": 2616,
+      "sha256": "25110beb929b57b39f65735228aac1ed32b8d7f302a65df7a3627c38ab229d09"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2300.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2400.png",
+      "bytes": 13028,
+      "sha256": "103a81c09eb3ee5f28630fd7335a13a67400c2bf389f905fcef89dc297640d8e"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2500.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2600.png",
+      "bytes": 7438,
+      "sha256": "a672c7043d030166033025fa02608c97f157a40bd1e45146ae2518d457bf3be9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2700.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2800.png",
+      "bytes": 9459,
+      "sha256": "fd33ad3ebcd08cec7a135ea3f1c1ca81c91f235e4135f06e095124fff395a496"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q2900.png",
+      "bytes": 8079,
+      "sha256": "dbdc2dc8a612460d9b4f1b69799f411ca418cfc35a69d00619a0ebb029b035ac"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3000.png",
+      "bytes": 17063,
+      "sha256": "23f261ccbb138d80e853109965717629fc2ab191bf6e0fb73bf8ca8111a6627d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3100.png",
+      "bytes": 10210,
+      "sha256": "dbbff00d1bd7118f0842c3bd76a4753197ac55f5dcd71093a86e39751c9f0b8a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3200.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3300.png",
+      "bytes": 12987,
+      "sha256": "eb8f99259dadbf13f5e099e0356339ef67ac4cc5b9c54f01a83b3347773f3829"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3400.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3500.png",
+      "bytes": 7438,
+      "sha256": "a672c7043d030166033025fa02608c97f157a40bd1e45146ae2518d457bf3be9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3600.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3700.png",
+      "bytes": 9459,
+      "sha256": "fd33ad3ebcd08cec7a135ea3f1c1ca81c91f235e4135f06e095124fff395a496"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3800.png",
+      "bytes": 8079,
+      "sha256": "dbdc2dc8a612460d9b4f1b69799f411ca418cfc35a69d00619a0ebb029b035ac"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q3900.png",
+      "bytes": 17063,
+      "sha256": "23f261ccbb138d80e853109965717629fc2ab191bf6e0fb73bf8ca8111a6627d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4000.png",
+      "bytes": 10210,
+      "sha256": "dbbff00d1bd7118f0842c3bd76a4753197ac55f5dcd71093a86e39751c9f0b8a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4100.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4200.png",
+      "bytes": 12987,
+      "sha256": "eb8f99259dadbf13f5e099e0356339ef67ac4cc5b9c54f01a83b3347773f3829"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4300.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4400.png",
+      "bytes": 7438,
+      "sha256": "a672c7043d030166033025fa02608c97f157a40bd1e45146ae2518d457bf3be9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4500.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4600.png",
+      "bytes": 9459,
+      "sha256": "fd33ad3ebcd08cec7a135ea3f1c1ca81c91f235e4135f06e095124fff395a496"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4700.png",
+      "bytes": 8123,
+      "sha256": "2a4a471d160bd268dfe40b7ee7a5e6bcc133a4e83d6fa84fd4c91dbe8a258540"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4800.png",
+      "bytes": 17063,
+      "sha256": "23f261ccbb138d80e853109965717629fc2ab191bf6e0fb73bf8ca8111a6627d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q4900.png",
+      "bytes": 10210,
+      "sha256": "dbbff00d1bd7118f0842c3bd76a4753197ac55f5dcd71093a86e39751c9f0b8a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5000.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5100.png",
+      "bytes": 12987,
+      "sha256": "eb8f99259dadbf13f5e099e0356339ef67ac4cc5b9c54f01a83b3347773f3829"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5200.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5300.png",
+      "bytes": 7438,
+      "sha256": "a672c7043d030166033025fa02608c97f157a40bd1e45146ae2518d457bf3be9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5400.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5500.png",
+      "bytes": 9459,
+      "sha256": "fd33ad3ebcd08cec7a135ea3f1c1ca81c91f235e4135f06e095124fff395a496"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5600.png",
+      "bytes": 8079,
+      "sha256": "dbdc2dc8a612460d9b4f1b69799f411ca418cfc35a69d00619a0ebb029b035ac"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5700.png",
+      "bytes": 17063,
+      "sha256": "23f261ccbb138d80e853109965717629fc2ab191bf6e0fb73bf8ca8111a6627d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5800.png",
+      "bytes": 10210,
+      "sha256": "dbbff00d1bd7118f0842c3bd76a4753197ac55f5dcd71093a86e39751c9f0b8a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q5900.png",
+      "bytes": 17046,
+      "sha256": "8ddb8630f36fa8788bbc04f1c73aecc93e7aea6a19246a78de6be8bc241df02f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/q6000.png",
+      "bytes": 12987,
+      "sha256": "eb8f99259dadbf13f5e099e0356339ef67ac4cc5b9c54f01a83b3347773f3829"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2400.png",
+      "bytes": 13152,
+      "sha256": "da9949cb7a4db2db80f69be782a0e13d3b33a18517067b976dec57e6c6757905"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2500.png",
+      "bytes": 13281,
+      "sha256": "febc7fbf866d1ba2d04dc7808558b64421021fc0ba12b75f92980deefd6cc2ca"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2600.png",
+      "bytes": 289,
+      "sha256": "2baeb79c2847b14cbc6864d64102fbaa891f54d9134da84c9c7b8a7e34fddcd6"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2700.png",
+      "bytes": 289,
+      "sha256": "2baeb79c2847b14cbc6864d64102fbaa891f54d9134da84c9c7b8a7e34fddcd6"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2800.png",
+      "bytes": 9418,
+      "sha256": "89e5c840362d7312d50d7fffc36a10a54c0705e03ba5f73055d99e4c9085061f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r2900.png",
+      "bytes": 9782,
+      "sha256": "7d2e0232fae28ef5c05b7bd9422e06200eae2856e572681e3c5d252ba5f28c8f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3000.png",
+      "bytes": 10181,
+      "sha256": "7dc5506b464c1cc7973ea138b4f7b3bb771e94deec99a1301d83cb67275326b4"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3100.png",
+      "bytes": 10211,
+      "sha256": "09c30a74f1067928304f18f89da50148c25ee1d330737aeff3edfa34fc0e70df"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3200.png",
+      "bytes": 11589,
+      "sha256": "9964e37229c6c3546bca09de5a9e737c476a7f0161432e8fea73f68168337fc5"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3300.png",
+      "bytes": 12743,
+      "sha256": "ef7955af61658d0ab4391033ff6ad19167765859d9b14095aa83b252c6ebaed9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3400.png",
+      "bytes": 13228,
+      "sha256": "6e99412658060f77c600dfb664b1151d340e60caf5f363a81d1001351eeaa9b1"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3500.png",
+      "bytes": 12748,
+      "sha256": "f6854a5910f99ceafa3fc61fb59b6181dcce0332ed995db59b5f77bdb3157b92"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3600.png",
+      "bytes": 11190,
+      "sha256": "14fa04f440bb9b22f95c8dd7ece7d759d4cb682cf6fafbe8a9071dfaaa1977aa"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3700.png",
+      "bytes": 10030,
+      "sha256": "b51d09aee2dc26895bfebb2ca5366ab92ffcd3035d2aad5faf664c21ea7a2106"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3800.png",
+      "bytes": 10223,
+      "sha256": "dbbcbbf0658bbb343bdac641f27e3c6292a6f7fbe9b0d2860bd126d0e4a73a48"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r3900.png",
+      "bytes": 9804,
+      "sha256": "21aae63aabdfbb955986f006bd9984df070d42e9721da73d2e648d909dc8453b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4000.png",
+      "bytes": 9893,
+      "sha256": "12513e375f6c57f567aa311521c5cddc17ec14150c268bdb15ebe4e2fea564ee"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4100.png",
+      "bytes": 9440,
+      "sha256": "9c59d48dde22e3d12a89c7afbdc6f5e8a5df5ac7eee1a711381c0edf0d7734e9"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4200.png",
+      "bytes": 11822,
+      "sha256": "61361a16273ded2eaa1752487f82b06c60898653b9a86ff3ecd7759b7df74906"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4300.png",
+      "bytes": 9290,
+      "sha256": "728e21f839b6576ee25618cbf5e8a2efb7e264f7722d48800d0ff265551ad3f0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4400.png",
+      "bytes": 9472,
+      "sha256": "c4370ed557f48019a813bdf9173050dac4512c75ddf065bfebdf888a638d3fa6"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4500.png",
+      "bytes": 9491,
+      "sha256": "714b28a8f2c6b97b5bfc138965ebb026f9d5fe4dbfe99f55531ef60aa0214c8d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4600.png",
+      "bytes": 9317,
+      "sha256": "29f71ce2db1faeb271244367ec5ed2f81f8fd61fe58d2bade5ae1af3b2297b45"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4700.png",
+      "bytes": 2071,
+      "sha256": "8bd8125dc5c15b5ae95abc64a957def1d3131f015bf3ea4df381a64ebd0fd5bd"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4800.png",
+      "bytes": 9200,
+      "sha256": "8b2bcbc1b3af5cbd3f9bcd683cc98436ec1c3705e7665cc3a789d603722ad0ac"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r4900.png",
+      "bytes": 10971,
+      "sha256": "8060d23c140187cf674e1eb379386457d419bf2c587b1a1dc60a3609fbe5140f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5000.png",
+      "bytes": 8654,
+      "sha256": "73bd73927e4c714ab93f97bf293885807bfe277a9bb23e90598e7f8ee232eb89"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5100.png",
+      "bytes": 10826,
+      "sha256": "a66a041440d9b74ee40f795647462dfae1b85f3399f8c63c88e649dce2b65cf0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5200.png",
+      "bytes": 11154,
+      "sha256": "e89a52984eac2a42e3fa01af00681a00ff127d342a50fcef62e144af5e93729f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5300.png",
+      "bytes": 11820,
+      "sha256": "056e61d50aaf51d517b45ecbe7c9ab1404f8a284c5419fb69d3a9f022df1e57b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5400.png",
+      "bytes": 10522,
+      "sha256": "bc1911fe83ceb1e6aa7de28af0ab1cd6887a196b5094c2c0fb4e6b3c7abd64c5"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5500.png",
+      "bytes": 8776,
+      "sha256": "d1c72b0c10b7c386ff48fa49175e6debe884497b89245d008005b26254def040"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5600.png",
+      "bytes": 9316,
+      "sha256": "22b51501ad528a6b66592390293e94a785fe4695b40ca1fa72d1b807e9a96929"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5700.png",
+      "bytes": 9321,
+      "sha256": "22971eec5a2663b6fc96e77071e04a80561bbf7d843ba26789fb535027e84c9a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5800.png",
+      "bytes": 9324,
+      "sha256": "86799ec32e62af709f5007287ddaf4164fc7e4265f8c702cff9737ada14f950b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r5900.png",
+      "bytes": 9302,
+      "sha256": "b792d4387f8760715fdb62872531455e22ba1bd592eccf5298dc04db58bcbefd"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6000.png",
+      "bytes": 9298,
+      "sha256": "43d357790641ddb68904502ba3dc09556001f904b25dccd80d6c60f8dca73cbb"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6100.png",
+      "bytes": 9291,
+      "sha256": "124d31facff4363c67708455381b4f1d68e27eb9c71d44258adbbf2c3ccd51f5"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6200.png",
+      "bytes": 9325,
+      "sha256": "a2091c7b48317a969ef8c073a49b1549699ccb35523d7052dbb61a679e5f82b8"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6300.png",
+      "bytes": 9300,
+      "sha256": "38aa3d0c73b0359f5cdce8b085a86606111d3cab288e602dfde13ae54be9ea7f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6400.png",
+      "bytes": 9300,
+      "sha256": "38aa3d0c73b0359f5cdce8b085a86606111d3cab288e602dfde13ae54be9ea7f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6500.png",
+      "bytes": 9337,
+      "sha256": "e7f615c26554de47c1abe7260da2fc40a18ae9e10787c784b8cb5d495988620c"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6600.png",
+      "bytes": 9378,
+      "sha256": "06e43e66cf8693bf8ad7a09a6bfe40c6b5034bae3679f0f136909e8a21c40cc2"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6700.png",
+      "bytes": 9293,
+      "sha256": "e8c455887d45508441e82428f77d83d21b251e1d606f4442e4294b6a846414d0"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6800.png",
+      "bytes": 9314,
+      "sha256": "9d771a5672b4e34fa7682cbc59e2d70fb92fc1ac6da425ac608316d7b877245d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r6900.png",
+      "bytes": 9335,
+      "sha256": "90236d23c5e2ca95f025668d42b50b9e92afdd02a685b2cdc6eda082734db6ff"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7000.png",
+      "bytes": 9355,
+      "sha256": "5286024d8d1d86179d3396a1954ebe9b7e8174403ca4850f5325322661715f8f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7100.png",
+      "bytes": 9326,
+      "sha256": "437565980ff2751a6508b4a95bb351d842e6c308113f6ca71c07e4c46fa9aa69"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7200.png",
+      "bytes": 9391,
+      "sha256": "e529b9f652d5e14e3d44d9833cb2de4bda02cbe16a4bc2f96b796ce1dc0174e7"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7300.png",
+      "bytes": 9354,
+      "sha256": "9e0851318959fa9ccdf5ab3510de092001eaae9256e31b3f20ae4d1abd5ab005"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7400.png",
+      "bytes": 9334,
+      "sha256": "e4499919343468fa0f69fb53d2ce916706f77f85f3de4cf5fb5104cc651f0c4d"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7500.png",
+      "bytes": 9289,
+      "sha256": "2ecdf5867ccc65f65a27d2535bb19279c4f06346797afc82147e7d16cbb88df5"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7600.png",
+      "bytes": 9299,
+      "sha256": "bcdd2ef62889d4d136afa0226865fc80e0a8c227b003f5a3ad00f3255f31c895"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7700.png",
+      "bytes": 9291,
+      "sha256": "124d31facff4363c67708455381b4f1d68e27eb9c71d44258adbbf2c3ccd51f5"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7800.png",
+      "bytes": 9337,
+      "sha256": "0d3da23367a0fb38c2b8c345791bbca396973377809125f2d444e6936a279c9b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r7900.png",
+      "bytes": 9348,
+      "sha256": "ccb531b1717ef36b64de0aea6558a7e6e87f779b52ec80e75fa48a37ab712003"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8000.png",
+      "bytes": 9393,
+      "sha256": "025b7a24cb559a0a1888c7b9601f8edbe5707d3c2a5d370c85a6936068bc87bf"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8100.png",
+      "bytes": 9315,
+      "sha256": "840658b9103fd1c52f1c1ba40bd57d8a4cce3d20cd260f7f898a05b083fcd077"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8200.png",
+      "bytes": 9333,
+      "sha256": "42906c7a8ffd132eb5c9c366e2295a7bbe1ab56a9e04ed4cca11edab72e2e4c4"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8300.png",
+      "bytes": 9295,
+      "sha256": "30e571c54df6579caf45f37615bd330356db80136f69d5d511c2f0bb3c86229b"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8400.png",
+      "bytes": 9352,
+      "sha256": "1d97cb1fc2f9cce3a425d6924582daf96785b213fb251ebff03f190c6697c0cd"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8500.png",
+      "bytes": 9307,
+      "sha256": "5a1cdc8d61431e755667f5512f5ac6b6e286cb1e64dfaabdefa07e875e19fdb2"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8600.png",
+      "bytes": 9327,
+      "sha256": "c9503cd86597039f1d8e3f4dd7c663c4d74b8711aac8e233666f9a0c66de9b56"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8700.png",
+      "bytes": 9349,
+      "sha256": "827737be40889865d88b6a968499f94f09c2d979f81a753e10624d87548b2fd2"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8800.png",
+      "bytes": 9320,
+      "sha256": "c0552090967883f67f3bc5293a367713c441ef5bee06ef611c2fa635c88109ba"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r8900.png",
+      "bytes": 9319,
+      "sha256": "89a8dbc0f2ba6f491349b775fa8b7f6edc096ef8f9a6a68a4e5a336ffebd0b8a"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/r9000.png",
+      "bytes": 9349,
+      "sha256": "f3b781edcbc1f5d7f823a003c8a384f925d23b69fa612deaedf998f37a0f9ab7"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/rendered-8100-9cff.png",
+      "bytes": 261851,
+      "sha256": "7a7b88503e8cc2f0884033e19e255d627700a706032bb02dc8cd6f34de6cfd56"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/save-check.png",
+      "bytes": 43407,
+      "sha256": "0375c41f1975290c0c5976ced13e4be4f00d15132fbf0be72d68683006f8fe9f"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/save-upper-check.png",
+      "bytes": 44640,
+      "sha256": "5053d271715af02830f7fbaf6b897c982e75b00194ff941b7a7abee148936432"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/ship-level-check.png",
+      "bytes": 44799,
+      "sha256": "046fc4ba855e1c9f02d7efc87271aa7cb452571e6c40c9869412f44dac8fbebb"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/ship-menu-check.png",
+      "bytes": 39500,
+      "sha256": "f797df3effa5f7890a02b0faa8f9c85f62d13ce6cf0e55ff97b8c9a489642e61"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/srm-coldboot.png",
+      "bytes": 37497,
+      "sha256": "98515da90e4a91fd8e0dec329c8ba6aecf73155eea614f86bfd5f343cedc7baa"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/srm-reload.png",
+      "bytes": 26806,
+      "sha256": "9cf04dadb81fc7b310029e7724ea40c4b02274ec8cb7730e8fd6f7a7568dcc95"
+    },
+    {
+      "path": "截图/01_MD_PicoDrive/unmatched-check.png",
+      "bytes": 13684,
+      "sha256": "c8b70a420fd99db7dcfb30970fe88f9a41a93f985e02061d38c8daeb6487c429"
+    },
+    {
+      "path": "截图/02_MD_早期资料/临时目录找回/vram_0000.png",
+      "bytes": 4055,
+      "sha256": "6df4f1e5f630bb694e31ad5a3018f4d4d0fe77cc1640f97c6c46c10a62616faa"
+    },
+    {
+      "path": "截图/02_MD_早期资料/临时目录找回/vram_2000.png",
+      "bytes": 2654,
+      "sha256": "ce4ce91010f1382fc8f3d1c4f9249abd9cd766ddbe474f5437a72c391961af47"
+    },
+    {
+      "path": "截图/02_MD_早期资料/临时目录找回/vram_4000.png",
+      "bytes": 2751,
+      "sha256": "5a83143777cd81b709f81136513df62f6e685bf622dd3911f9147f2300c2dea4"
+    },
+    {
+      "path": "截图/02_MD_早期资料/临时目录找回/vram_full_tiles.png",
+      "bytes": 47644,
+      "sha256": "05f26258b97c809b57c82b2f12d8c988f615e1cf3d08252c6618c48c33c601cb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/aggr_final.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/anim_01.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/anim_02.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/anim_03.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/anim_04.png",
+      "bytes": 986,
+      "sha256": "3b82310eaff61beff49fb4097ccf43042459d14235945a6c68c2ed323ae8f4eb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/anim_05.png",
+      "bytes": 1169,
+      "sha256": "d24bd0fbca587b92e88ac21d946d43424ad71b827ec93f1386d0b19e54b9be32"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/deepnav_final.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/deepnav_r1.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/deepnav_r2.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/deepnav_r3.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_01.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_02.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_03.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_04.png",
+      "bytes": 986,
+      "sha256": "3b82310eaff61beff49fb4097ccf43042459d14235945a6c68c2ed323ae8f4eb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_05.png",
+      "bytes": 1169,
+      "sha256": "d24bd0fbca587b92e88ac21d946d43424ad71b827ec93f1386d0b19e54b9be32"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_06.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_07.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_08.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_09.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_10.png",
+      "bytes": 297,
+      "sha256": "6be1250c4f701aa84d921c77f05d8f95753b441f06f39e55d233d4de0ee9fbc0"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_11.png",
+      "bytes": 4490,
+      "sha256": "35a205e76fb74d377e844fd17b37e4e25e3cc9c099bac256e6299c2d9fd162d5"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_12.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_13.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_14.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_15.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_16.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_17.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_18.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_19.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_20.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_21.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_22.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_23.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_24.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_25.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_26.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_27.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_28.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_29.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/longrun_30.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_after_keys.png",
+      "bytes": 6721,
+      "sha256": "f38f7f8e076c2fa96666df0ba278e44358c42a7aa465dbf2339d833742d8762b"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_boot.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_boot2.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_boot_title.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_cap.png",
+      "bytes": 1870,
+      "sha256": "44f078c5e845400e1d4d1835a56078b9a8b6bbe131bcf218ce4a1a38513bd69e"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_cap2.png",
+      "bytes": 2106,
+      "sha256": "25122e4f94a72ad6a6a8ff6351741642fd9cd42ff523eb9daadef5c95ef7dec8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_cap3.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_d3d11.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_game_area.png",
+      "bytes": 101,
+      "sha256": "fe699731edb8ea2b424ae1007dab8e3be1ef0cdd0d8f0845f5607e73d95e8b81"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_game_run.png",
+      "bytes": 6623,
+      "sha256": "f0b55a3d1d1e4f0b98855719c04730aea34e91719b6efc18c380aff684db3069"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_null_ss.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_state_cap.png",
+      "bytes": 1550,
+      "sha256": "0cbccffd0c4760c979ed4f4205427ad807617e2f33b5a80dbb4bc7b38b0083a8"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/md_window2.png",
+      "bytes": 6623,
+      "sha256": "f0b55a3d1d1e4f0b98855719c04730aea34e91719b6efc18c380aff684db3069"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step01.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step02.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step03.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step04.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step05.png",
+      "bytes": 1046,
+      "sha256": "4b2fb49079d2fbab507f5fd30f1616d73755f25a49cf57b84970935dd85a355b"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step06.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step07.png",
+      "bytes": 1176,
+      "sha256": "55239a180fa14585f7025e11aab816f61fd6f171c046a5585e6e45a1a5c43921"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step08.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step09.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step10.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step11.png",
+      "bytes": 1170,
+      "sha256": "d1f519f1ac9a1b578cf2609d640a12c7239dff79fd8c1759883b7b0894873520"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step12.png",
+      "bytes": 297,
+      "sha256": "6be1250c4f701aa84d921c77f05d8f95753b441f06f39e55d233d4de0ee9fbc0"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step13.png",
+      "bytes": 338,
+      "sha256": "b26cb101414e0c651d43f3551723b324cf062c978bbbe2437f5ac9f79e9c39c6"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step14.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step15.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step16.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step17.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step18.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step19.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step20.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step21.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step22.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step23.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step24.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step25.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step26.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/nav_shots/step27.png",
+      "bytes": 4494,
+      "sha256": "e3ca07611725caaaae178e54ec370e275ef22443e236641c5f0fc1e61a405cbb"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/shot2.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/shot2_big.png",
+      "bytes": 6609,
+      "sha256": "b5050ac6d947a72987c7e745c43095d9f9d25609caac9019210fd376678a8816"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/shot_client.png",
+      "bytes": 4206,
+      "sha256": "e4e2bf6ac121b77081eae6d145b9bbb1ae362c66815af7cbe07f368d759556de"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/shot_client_big.png",
+      "bytes": 6609,
+      "sha256": "b5050ac6d947a72987c7e745c43095d9f9d25609caac9019210fd376678a8816"
+    },
+    {
+      "path": "截图/02_MD_早期资料/实验/simple_title.png",
+      "bytes": 1169,
+      "sha256": "d24bd0fbca587b92e88ac21d946d43424ad71b827ec93f1386d0b19e54b9be32"
     },
     {
       "path": "报告/02_MD_早期资料/报告/BizHawk动态抓取实验报告.md",
@@ -857,6 +2985,11 @@
       "sha256": "202313b1e391a07ff72bfecba28963465153eb71f1def935dc9c7c745030647d"
     },
     {
+      "path": "数据表/01_MD_PicoDrive/rom-text-review.tsv",
+      "bytes": 1847835,
+      "sha256": "00f779e38400690a9b2ecc1fd58063eb2f086cd1704290ab30842dbdc96b58b8"
+    },
+    {
       "path": "数据表/01_MD_PicoDrive/samples.tsv",
       "bytes": 705,
       "sha256": "987e1687b799977d527ac42ce2ce68809432eb3f0a124dce2650a30dcea727a7"
@@ -885,6 +3018,11 @@
       "path": "数据表/01_MD_PicoDrive/simsun-exact.tsv",
       "bytes": 68777,
       "sha256": "8eb9b1efbca08d501e5c15f8a7231a4ea4c2ff17bf9939bf7b45080421986f02"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/sndt-c8-candidates.tsv",
+      "bytes": 972258,
+      "sha256": "1e3bdb94be9d19b3a266d022b3e8b6ccc2b0d3ea6310512d3da7e2055c409126"
     },
     {
       "path": "数据表/01_MD_PicoDrive/sndt-groups.tsv",
@@ -920,6 +3058,21 @@
       "path": "数据表/01_MD_PicoDrive/trade-goods-80.tsv",
       "bytes": 5276,
       "sha256": "50a8f0e31156bc6283f1047b71f862b23674c5340b135d2d956ad5625cfdd4a0"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-all-67689.tsv",
+      "bytes": 4017288,
+      "sha256": "40b758ec1a246b5ff5ba2c0bdf40229f44d2d654752a90639a47ca00c83a9d5f"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-oneway-3900.tsv",
+      "bytes": 791377,
+      "sha256": "f59c16b6ecdb094cf2ba40e4e1b879c66a2bc00736a2063f10003611e2525ae0"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/trade-li-oneway-70.tsv",
+      "bytes": 752976,
+      "sha256": "d2059491327abb359b974ae28827af1d3fe25cf930719d5cbf71f0ec7ec655d0"
     },
     {
       "path": "数据表/01_MD_PicoDrive/trade-li-quanzhou-3900.tsv",
@@ -987,6 +3140,11 @@
       "sha256": "b9940e8ae2cc390eb1de82dffd98457dcc0c87b7cdb75c79cb19ad1b863f843e"
     },
     {
+      "path": "数据表/01_MD_PicoDrive/world/blocks.tsv",
+      "bytes": 2457075,
+      "sha256": "db743633e42d5a4e736e35a0c9854af7026024d75321e319c3f0bf34c582165d"
+    },
+    {
       "path": "数据表/01_MD_PicoDrive/world/environment/monthly-index.tsv",
       "bytes": 2341,
       "sha256": "06a40f4b8649f26c839c06afff9999df107895e69ef20162ab092ecb977bd9b1"
@@ -1000,6 +3158,11 @@
       "path": "数据表/01_MD_PicoDrive/world/environment/raw-fields.tsv",
       "bytes": 46973,
       "sha256": "88c6095510f6f9a8ab320548b52fb3dc3d0c39d323fddb518f60b5fc5af68c9c"
+    },
+    {
+      "path": "数据表/01_MD_PicoDrive/world/environment/samples.tsv",
+      "bytes": 3354118,
+      "sha256": "3ffc6dc9c5b8691af0fd329eddcec2577b2945227bed10062696f52ae10e6a55"
     },
     {
       "path": "数据表/01_MD_PicoDrive/world/environment/special-zones.tsv",
@@ -1055,6 +3218,11 @@
       "path": "数据表/01_MD_PicoDrive/wuxing-port-check.tsv",
       "bytes": 230,
       "sha256": "4364282eb54cdf3e1f9d8afef55b011e4e2c8f386d7669f7464bd44cb44a962a"
+    },
+    {
+      "path": "数据表/08_外传_交叉参考/tables/zword_sweep_export.tsv",
+      "bytes": 3214300,
+      "sha256": "ff745b74213aa008a0d1ebdf71e03826af645abca97b50d7f0970ccac0baa06d"
     },
     {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
@@ -1205,6 +3373,11 @@
       "path": "数据表/18_MD_设施分派/dispatch.tsv",
       "bytes": 1244,
       "sha256": "adde909a7992613eb6b6aced1b7e875d265989b55cc387244bd6dd71000f5279"
+    },
+    {
+      "path": "数据表/18_MD_设施分派/facility-access.tsv",
+      "bytes": 624920,
+      "sha256": "52b04f0a9c7a0a5ec3b12a0d77d7fe1f56ab509b6e0b64d3a02e48b2d6dc18f0"
     },
     {
       "path": "数据表/18_MD_设施分派/residents.tsv",
@@ -1627,6 +3800,11 @@
       "sha256": "99101425adfb37b168333197ee583e3a96e43d2768a3baac2acfef5c543d18cb"
     },
     {
+      "path": "数据表/33_MD_单挑数值条与结算/transition-native.tsv",
+      "bytes": 1954016,
+      "sha256": "6e86013ca2e39d1dffd513f31e1e686243882267be62a87f56949f8aee3e5d49"
+    },
+    {
       "path": "数据表/34_MD_单挑发牌与选牌/auto.tsv",
       "bytes": 387,
       "sha256": "a459316e6e814ff24669075cb74b10a7937d0318b52466d29510e9a2841f076c"
@@ -2010,6 +4188,11 @@
       "path": "数据表/51_MD_剧情变量与分支/sound-links.tsv",
       "bytes": 10491,
       "sha256": "89c68dfd65ad74bd7f1ad6a57b85aff2f9a58f960f348792053b4396137444f9"
+    },
+    {
+      "path": "数据表/51_MD_剧情变量与分支/text-links.tsv",
+      "bytes": 919488,
+      "sha256": "937287fbc27397b4f54b093a92dfeb7bbd210b811281a53df4d5af7ea315ed43"
     },
     {
       "path": "数据表/52_MD_剧情D9二级分派/calls.tsv",
@@ -2918,8 +5101,8 @@
     },
     {
       "path": "未收录大TSV.tsv",
-      "bytes": 687,
-      "sha256": "0275e87eddd742ac0b39e09b3e1a672499e6cad64431bda9841593d33f622084"
+      "bytes": 33,
+      "sha256": "bf4a0ed069010ce92265c3dc8f7b43c763878b810aa6207cff17c95770984244"
     },
     {
       "path": "未收录统计.tsv",
@@ -3335,6 +5518,271 @@
       "path": "索引/目录计数_01至85.tsv",
       "bytes": 3534,
       "sha256": "3ad2f83961b1613327db47937b73e0b060fc2ac8432eb71fbb84a36ff2ba5c62"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/endings/music/ending-0.ogg",
+      "bytes": 1823244,
+      "sha256": "327bacf6e59131ccd40d758b48d10e96233b951c7f8213e700d0e50106e17f0a"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/endings/music/ending-1.ogg",
+      "bytes": 2647911,
+      "sha256": "82580bcfa8691de9b4760df0c9824d2a9e07aa948ea3565c4986282e7c8fb05e"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/capturing-enemies-ships.ogg",
+      "bytes": 332521,
+      "sha256": "ec2952dcaa81cc9636a514e33c421763c65e4521ef8d705e68e4c3bf49ee0381"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/defeated-game-over.ogg",
+      "bytes": 583140,
+      "sha256": "9591f70ed079f62dba7fe829d4515be16ead79cc927a4c68b15a36718f724f19"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/duke.ogg",
+      "bytes": 489191,
+      "sha256": "b7efc4eede4f2f3162e7143afab62184fc8a09f8d6aa13a530dd1d339223ad46"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/empty-eyes.ogg",
+      "bytes": 960995,
+      "sha256": "eb4cace3c3933c47aca251fc21910f8bbaa19122442158f7210bec1f46b9493b"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/fiddlers-green.ogg",
+      "bytes": 588550,
+      "sha256": "645dfd835eba15f4fcb35b7ff1aacc24b466413890214cb558ac92b0470fe9fa"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/land-of-luxury.ogg",
+      "bytes": 443361,
+      "sha256": "c8ecfd648225b5d5d7c627fc62871e3a5210f2c212fbb95fd0d4d945f384376a"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/mast-in-the-mist.ogg",
+      "bytes": 1130371,
+      "sha256": "84b8bdc253b3f141481be2055a98ea9dbf1032c90a44f77c8f5ca9a6cb4e8a58"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/moslem-dance.ogg",
+      "bytes": 626938,
+      "sha256": "685d59b1bd1e063151c6c5fae258b39fb72e6fb13d50119ba16069bd4a2cdfc7"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/opening-menu.ogg",
+      "bytes": 309071,
+      "sha256": "ea58abea0fde8fd09f756479a79b58514cba422e91c804db779e1fa2a0b11604"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/royal-palace.ogg",
+      "bytes": 924384,
+      "sha256": "f092da9df114b2fd83b187a8cd7fc93130c832ef6f802da69e7217a97a6640dd"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/supply-port.ogg",
+      "bytes": 335221,
+      "sha256": "c3382a9995d197d5203684e1918075dec7d0f9c1f06e55f48f6c992c8bd6a38d"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/the-chase.ogg",
+      "bytes": 700661,
+      "sha256": "19d2d296ff91ac74794ddb0024149053627486796869551e1945f3bbb90ba356"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/the-mahout.ogg",
+      "bytes": 1198441,
+      "sha256": "41986d45f5c23d3c02f52f202421c4fdb5f7290ca3a02ced2117ef4a67e684d6"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-ali.ogg",
+      "bytes": 710418,
+      "sha256": "04d8f181f2be8b349ab5da7f813f8da7dbb161d35773a26b7f9358a395660ecb"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-catalina.ogg",
+      "bytes": 628779,
+      "sha256": "0c4d10b886fcdcbb5699b477363d2d27a755b5605eb0ba97e6435d527d3de0b6"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-ernst.ogg",
+      "bytes": 792780,
+      "sha256": "0c577e7c5778638e85e92d47fe508b95b5ac0a79c851ae9839f0bcf940a673ef"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-joão.ogg",
+      "bytes": 830426,
+      "sha256": "31fb80f1e63f55e850b8636d239b3cbfeb38d1791c54d6d60eb707497faa64e6"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-otto.ogg",
+      "bytes": 770468,
+      "sha256": "4e3ee424c13e0ac8d7bb0fa6c517395772514e8f953e4ab674bf902ba90002ec"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/theme-of-pietro.ogg",
+      "bytes": 997735,
+      "sha256": "2111976bf9162e0454b854472eb65c0e1a2f0adc0d6b6eade27cd5104cdfb9e8"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/victory-in-a-naval-battle.ogg",
+      "bytes": 78302,
+      "sha256": "c2764e6876faa7f9b510e2c6611a95eea2c321e8f52eb522fbc36c900ac9cca3"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/converted/wind-ahead.ogg",
+      "bytes": 1119506,
+      "sha256": "91f5041225e389c6c0cd7f06d9a4964d13ef6a686493e82198573a009dc0c9c5"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Capturing Enemies’ Ships.mid",
+      "bytes": 2765,
+      "sha256": "b1c352de30c4fe137d764ebc22e5be491e15e5c5b09b7f7d93b3affbe4e4cb1a"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Defeated (Game Over).mid",
+      "bytes": 3864,
+      "sha256": "1afa5b195e79d6bc0df2b36ba7400bc8a868908c0540e97941ff392f0a76b6a8"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Duke.mid",
+      "bytes": 4731,
+      "sha256": "94842822d099d9ff8fad1a0997d05e7444a51b16252086c750afc236121ac3e6"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Empty Eyes.mid",
+      "bytes": 12198,
+      "sha256": "46bf250c69764d065e88def28755211acbfc731dc9d6140c0eee8ed21ce6cff1"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Fiddler’s Green.mid",
+      "bytes": 6506,
+      "sha256": "1bf55b45adbfdce5129438e3a00d43a0afa437c0a74893be9c369bf6818ce80c"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Land of Luxury.mid",
+      "bytes": 7682,
+      "sha256": "c98b34407a660c6ef5dd2d8bc90d57e52a52ec74287abe325c19bee9c1650dbd"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Mast In The Mist.mid",
+      "bytes": 27906,
+      "sha256": "cd2f833ad258d1c220817fecd6131706ffa13db2847505e28493735f731c1ebc"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Moslem Dance.mid",
+      "bytes": 9232,
+      "sha256": "f7f7525056c0a3de3a486b96f93f3b8d43b7a418aef23b30161e978ff10b8d72"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Opening Menu.mid",
+      "bytes": 2988,
+      "sha256": "617604a1abe04550958d1620c8db6d55c12d19673af563cd80b67fcd0ddbc39f"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Royal Palace.mid",
+      "bytes": 3913,
+      "sha256": "e8368242f4158fc8f4c12ba43828b3d4b5fd2b9cc6350aeee4503b67313cba44"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Supply Port.mid",
+      "bytes": 5579,
+      "sha256": "dc134046925b4823e8827322af53181465b1e5dc7e9157f3638ab2ac257e99d8"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/The Chase.mid",
+      "bytes": 5660,
+      "sha256": "1894b3e5077c209b869ae3d606860250ce6a0ffc5314a5ae5c9fb6a5d2c1f1b4"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/The Mahout.mid",
+      "bytes": 53720,
+      "sha256": "f22cc5e4082e96661311a5f47690cf27547cfe7cd63f3ff8014b1155d39a233e"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of Ali.mid",
+      "bytes": 10591,
+      "sha256": "22d64ec81680f4f9eedf56bf3b4eb2bf528f9be98c76128bfccc0911fcf66f3c"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of Catalina.mid",
+      "bytes": 10057,
+      "sha256": "6d97b3558d1ed087c0c47f27b88b6145914349fb39f27794e5ffe67070aec4fb"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of Ernst.mid",
+      "bytes": 11402,
+      "sha256": "4762f30ea6bc1bcb91801baf8e8f715b6c1830f8871a5b20217d2648863736cc"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of João.mid",
+      "bytes": 21451,
+      "sha256": "172a01a6004f5e9841c435e6288a0e7cb0995ed9028e2be2675e83cb9f09267e"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of Otto.mid",
+      "bytes": 7408,
+      "sha256": "fe1f77773db01454fd63682c383055828e0b957c64bb2417ce1fff92d8c55b2f"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Theme of Pietro.mid",
+      "bytes": 25011,
+      "sha256": "d041ff7c381a6be7b25687431178d771c8a2f5c23fdff987f8719aed79b23ab7"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Victory in a Naval Battle.mid",
+      "bytes": 1618,
+      "sha256": "71716bd50d4100746946d1a016a926df445d8811515cb73a02e15bdeaa887d83"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/generated/Wind Ahead.mid",
+      "bytes": 19833,
+      "sha256": "5b3487114346ede2c0081910d395288ccde62ebc4df8ea5ef90b525475eab311"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/boarding.ogg",
+      "bytes": 55290,
+      "sha256": "731a08725a3017fb5b157424ade7d7fec02bdb578a639c9f79fd1a296672e118"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/cannon.ogg",
+      "bytes": 55723,
+      "sha256": "3e0731e9986e75ee0ac00eb09779d492f33b6d8fc0675f9d30ebf038df153e01"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/discovery.ogg",
+      "bytes": 28594,
+      "sha256": "1bbfcd20ddc84ed3c33726a29ae05cd8ab0921594a026b7c15ee620682d9adf4"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/duel-hit.ogg",
+      "bytes": 42261,
+      "sha256": "78e23ac3d6711d641542540e00e4b343192bb42c8823bcfe2d74af8806906a97"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/duel-miss.ogg",
+      "bytes": 41225,
+      "sha256": "6c74ad95da0d40a04a213263c0fdedc8f013ad4bcf26cc9fd9775668942ea876"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/level-up.ogg",
+      "bytes": 9524,
+      "sha256": "0aa8e8b866f1ca7ee27d3deb79b1c5a6cd700ba9e3a6d168b5848d6933f26efa"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/shout.ogg",
+      "bytes": 12099,
+      "sha256": "fd9d86d09432fd89a09a68e34a58f8a1dc7419faf9b57492018bea46831c076d"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/music/sound-effects/storm.ogg",
+      "bytes": 532767,
+      "sha256": "2392f51dcc346f57d82a553833b9e766d694341811ccfeff8394f1e26b82dfdb"
+    },
+    {
+      "path": "音频/11_英文研究_LFS实体/opening/music/opening.ogg",
+      "bytes": 3233882,
+      "sha256": "4404cd2ed329669f7744bacfda2a3b9d75551b80c4fa072aea5f9ad244bd717c"
     }
   ]
 }

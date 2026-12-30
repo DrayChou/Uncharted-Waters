@@ -1,0 +1,126 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+import {
+  decodeCString,
+  prepareOutput,
+  repoRoot,
+  writeJson,
+} from "../shared.js";
+import { extractPortMetadata } from "../ports/index.js";
+import { writeShipsPng } from "./graph-ships.js";
+import { writeFigureheads } from "./figureheads.js";
+
+type Ship = Record<string, unknown> & { name: string };
+async function ships(): Promise<Record<string, Ship>> {
+  const data = await readFile(join(repoRoot, "raw/DATA1/DATA1.015"));
+  const result: Record<string, Ship> = {};
+  let cursor = 19388;
+  for (let id = 0; id < 25; id++, cursor += 24)
+    result[id] = {
+      name: decodeCString(data.subarray(cursor, cursor + 16)),
+      usedGuns: data[cursor + 19]!,
+      usedCrew: data.readUInt16LE(cursor + 20),
+    };
+  cursor = 19988;
+  for (let id = 0; id < 25; id++, cursor += 12)
+    Object.assign(result[id]!, {
+      industryRequirement: data[cursor]! * 10,
+      durability: data[cursor + 1]!,
+      tacking: data[cursor + 2]!,
+      power: data[cursor + 3]!,
+      maximumCrew: data[cursor + 4]! * 10,
+      minimumCrew: data[cursor + 5]!,
+      capacity: data.readUInt16LE(cursor + 6),
+      maximumGuns: data[cursor + 8]!,
+      sailType: data[cursor + 9]!,
+      basePrice: data.readUInt16LE(cursor + 10) * 10,
+    });
+  const messages = await readFile(join(repoRoot, "raw/MESSAGE.DAT"));
+  cursor = 9683;
+  for (let id = 0; id < 25; id++) {
+    const end = messages.indexOf(0, cursor);
+    result[id]!.description = new TextDecoder()
+      .decode(messages.subarray(cursor, end))
+      .replaceAll("'", "’");
+    cursor = end + 1;
+  }
+  return result;
+}
+async function shipyards(allShips: Record<string, Ship>) {
+  const ports = await extractPortMetadata();
+  const lines = (
+    await readFile(join(repoRoot, "scripts/ships/shipyard_data.txt"), "utf8")
+  ).split(/(?<=\n)/);
+  const portToShipyard: Record<string, string> = {},
+    shipyardToShips: Record<string, unknown[]> = {};
+  let yard = -1;
+  for (const [lineIndex, line] of lines.entries()) {
+    if (lineIndex === 0) continue;
+    if (line === "\n") {
+      yard++;
+      shipyardToShips[yard] = [];
+    }
+    const port = line.slice(1, 15).trim(),
+      ship = line.slice(35, 51).trim(),
+      requirement = line.slice(52, 56).trim();
+    if (port) {
+      const id = ports.findIndex((value) => value.name === port);
+      if (id >= 0) portToShipyard[id] = String(yard);
+      else console.warn(`"${port}" was not found in the list of ports`);
+    }
+    if (ship) {
+      const entry = Object.entries(allShips).find(
+        ([, value]) => value.name === ship,
+      );
+      if (entry)
+        shipyardToShips[yard]!.push({
+          shipId: entry[0],
+          industryRequirement: Number(requirement),
+        });
+      else console.warn(`"${ship}" was not found in the list of ships`);
+    }
+  }
+  return {
+    portToShipyard: Object.fromEntries(
+      Object.entries(portToShipyard).sort(([a], [b]) => Number(a) - Number(b)),
+    ),
+    shipyardToShips,
+  };
+}
+// MAIN.EXE's data segment, and the sailing table in it at DS:0x08DA: eight
+// rows by the angle between the wind and the heading (0 = sailing downwind,
+// 4 = into the wind), eight columns by sail type (game-details/at-sea.md#fleet-speed).
+const DATA_SEGMENT = 0x3657;
+const SAIL_WIND_TABLE = 0x08da;
+
+async function sailWindTable(): Promise<number[][]> {
+  const exe = await readFile(join(repoRoot, "raw/MAIN.EXE"));
+  const start = exe.readUInt16LE(8) * 16 + DATA_SEGMENT * 16 + SAIL_WIND_TABLE;
+  return Array.from({ length: 8 }, (_, row) => [
+    ...exe.subarray(start + row * 8, start + row * 8 + 8),
+  ]);
+}
+
+export async function run(): Promise<void> {
+  const output = await prepareOutput("ships"),
+    allShips = await ships();
+  await writeJson(join(output, "ships.json"), allShips);
+  await writeJson(join(output, "sail-wind.json"), await sailWindTable());
+  const yards = await shipyards(allShips);
+  await writeJson(join(output, "portToShipyard.json"), yards.portToShipyard);
+  await writeJson(join(output, "shipyardToShips.json"), yards.shipyardToShips);
+  await writeShipsPng(
+    join(repoRoot, "raw/GRAPH.DAT"),
+    join(output, "ships.png"),
+  );
+  await writeFigureheads(
+    join(repoRoot, "raw/TRANSIT.DAT"),
+    join(repoRoot, "raw/MAIN.EXE"),
+    join(output, "figureheads"),
+  );
+}
+if (
+  process.argv[1] &&
+  import.meta.url === new URL(`file://${process.argv[1]}`).href
+)
+  await run();

@@ -5,7 +5,7 @@
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
     "files": 1768,
-    "bytes": 103199134,
+    "bytes": 103199195,
     "reports_md": 133,
     "data_tsv": 568,
     "module_manifests": 102,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5063,
-      "sha256": "218dd17bf9848d2a029c2248d4fb384ca07e138b07946b18c5cc9141a6cd2113"
+      "bytes": 5124,
+      "sha256": "480b7bfec8b6820c8a9ba4e85d715ca493374d304040298984d1470be6b743f3"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",

@@ -1,0 +1,43 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "代码0x0EC6E2–0x0EC706/0x0EC7AA索引公式；0xC91FA–0xCBA7A ROM原文；67号unknown并集。",
+  "scope": "确认0xC91FA起为72×144世界地图单元格网格表(144列×72行=10368B，值域0–12/0xFF)；导出单元格TSV、行HEX、统计与代码证据；重算覆盖。",
+  "counts": {
+    "rows": 72,
+    "cols": 144,
+    "bytes": 10368,
+    "distinct_values": 14,
+    "resolved_after": 881272,
+    "remaining_after": 584075
+  },
+  "limits": [
+    "网格值语义(0–12/0xFF对应地形/区域等)未逐值命名，仅按代码索引公式与整数网格结构确认边界。",
+    "代码说明d0来自像素坐标/15与纵坐标/15组合；未做运行时验证。"
+  ],
+  "files": {
+    "world-map-grid-72x144.bin": {
+      "bytes": 10368,
+      "sha256": "61404a4a95ef320668fad65e721b028e3aec0cc66d6c658c20345d9aac06831c"
+    },
+    "grid-cells.tsv": {
+      "bytes": 192951,
+      "sha256": "745145b5fefd457e504ffdbf7ab9241d365619c23ec9e26fc01379c0327beb01"
+    },
+    "grid-rows.tsv": {
+      "bytes": 21856,
+      "sha256": "8a0dbbb1ab59ce4cc9a4e0ae840f8376f8645713aca6a2fc68e59cd278a81422"
+    },
+    "grid-summary.tsv": {
+      "bytes": 387,
+      "sha256": "0c34abc9974b4e4dc8d29ccd9e6f690f9e6d8e4daeaf7af7e36a77df8abd71da"
+    },
+    "grid-code-evidence.tsv": {
+      "bytes": 388,
+      "sha256": "e5d426029eb13f8c813e26a1371ffd9a8e0adba62fa39fc1507a42381be47384"
+    },
+    "coverage-correction-v13.tsv": {
+      "bytes": 203,
+      "sha256": "3f40b70ad7983991bfa61d330df7fb61ec8c5d5c2174ec4419266e47146ea96b"
+    }
+  }
+}

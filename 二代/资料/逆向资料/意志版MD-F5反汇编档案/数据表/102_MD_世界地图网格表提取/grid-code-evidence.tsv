@@ -1,0 +1,8 @@
+﻿代码地址	指令	说明
+0x0EC6E2	divu.w #$F,d0	纵坐标/15（bit5 $FF0813 时先 lsr.w #1）
+0x0EC6E6	mulu.w #$90,d0	行×144
+0x0EC6FA	divu.w #$F,d1	横坐标/15
+0x0EC6FE	add.w d1,d0	索引=行×144+列
+0x0EC700	movea.l #$C91FA,a1	基准地址0xC91FA
+0x0EC706	move.b (a1,d0.w),$1e(a0)	读取网格字节写入对象+0x1E
+0x0EC7AA	movea.l #$C91FA,a0	第二处同样用0xC91FA查表

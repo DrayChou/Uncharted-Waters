@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1730,
-    "bytes": 102806560,
+    "files": 1736,
+    "bytes": 103024136,
     "reports_md": 133,
-    "data_tsv": 538,
-    "module_manifests": 94,
+    "data_tsv": 543,
+    "module_manifests": 95,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6120,
-      "sha256": "e4d34ea6b7bd9ccb96d188660cfc3b12b354b76346a52875601a4ab59367aa5e"
+      "bytes": 6215,
+      "sha256": "240e15bc5e3833bdb129ce8456bd5cfce07d82bc9a85cea8eb62be9b7d7ae52e"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5642,6 +5642,31 @@
       "sha256": "9e70c1baef22af9a37ac2ae07c4abf760d2b62893bccee6df226ba41bc49e75a"
     },
     {
+      "path": "数据表/102_MD_世界地图网格表提取/coverage-correction-v13.tsv",
+      "bytes": 203,
+      "sha256": "3f40b70ad7983991bfa61d330df7fb61ec8c5d5c2174ec4419266e47146ea96b"
+    },
+    {
+      "path": "数据表/102_MD_世界地图网格表提取/grid-cells.tsv",
+      "bytes": 192951,
+      "sha256": "745145b5fefd457e504ffdbf7ab9241d365619c23ec9e26fc01379c0327beb01"
+    },
+    {
+      "path": "数据表/102_MD_世界地图网格表提取/grid-code-evidence.tsv",
+      "bytes": 388,
+      "sha256": "e5d426029eb13f8c813e26a1371ffd9a8e0adba62fa39fc1507a42381be47384"
+    },
+    {
+      "path": "数据表/102_MD_世界地图网格表提取/grid-rows.tsv",
+      "bytes": 21856,
+      "sha256": "8a0dbbb1ab59ce4cc9a4e0ae840f8376f8645713aca6a2fc68e59cd278a81422"
+    },
+    {
+      "path": "数据表/102_MD_世界地图网格表提取/grid-summary.tsv",
+      "bytes": 387,
+      "sha256": "0c34abc9974b4e4dc8d29ccd9e6f690f9e6d8e4daeaf7af7e36a77df8abd71da"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -7945,6 +7970,11 @@
       "path": "模块清单/101_MD_全面提取核对报告/manifest.json",
       "bytes": 1645,
       "sha256": "98b8cf573bce897561c1fb59fc90c2361ff074c39a421244c950a0c89f00b3c6"
+    },
+    {
+      "path": "模块清单/102_MD_世界地图网格表提取/manifest.json",
+      "bytes": 1696,
+      "sha256": "14145e304a78065deb0f71647bff80503e2928b91b07d3ac630c50f449a625d6"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

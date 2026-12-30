@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1715,
-    "bytes": 102324974,
+    "files": 1723,
+    "bytes": 102786798,
     "reports_md": 132,
-    "data_tsv": 526,
-    "module_manifests": 92,
+    "data_tsv": 533,
+    "module_manifests": 93,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5987,
-      "sha256": "4dbf8023bab2cc44cff01456d8aa9507735952a96fe607b5919013210355965f"
+      "bytes": 6041,
+      "sha256": "1b263e810c3a1a1cbacbb04025d9bd09976946377b68a496ba7044cf5174a468"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5577,6 +5577,41 @@
       "sha256": "ff745b74213aa008a0d1ebdf71e03826af645abca97b50d7f0970ccac0baa06d"
     },
     {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/functions-annotated-v2.tsv",
+      "bytes": 396168,
+      "sha256": "35bb0db0f2522e8e7a3b6f90f7f68f6cb9e19feb4b535ac967051f430cad567c"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/helper-dictionary-v2.tsv",
+      "bytes": 10419,
+      "sha256": "0b3ea595665b1d43109f600235dd8233453cb1b2682c2f216cc4b8fb5fe2bddc"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/helper-usage-v2.tsv",
+      "bytes": 15592,
+      "sha256": "d59a42f02e22459d64d7010950af25a7f24f19a83bd81556fdba62a345ca94fb"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/newly-annotated.tsv",
+      "bytes": 35743,
+      "sha256": "efedee06f2c4172182435993d2ec16fd7cd39476501664e75c6f7fba7b795193"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/notes.tsv",
+      "bytes": 286,
+      "sha256": "2aedeeaf2b66cc4fd3095bf54bdc609acda3152991f71342699332108eb61d42"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/reannotation-summary.tsv",
+      "bytes": 297,
+      "sha256": "8f494814fa8740226cd81b440dee4a8f3fb92cca1c9d2129f0af0f78cd8e0eac"
+    },
+    {
+      "path": "数据表/100_MD_接口字典扩容与函数重标注/subsystem-summary-v2.tsv",
+      "bytes": 1272,
+      "sha256": "00ddb780f43adcb234bf46454d45b91fff23d07e8ed1b8747895fb6f29f8b0f0"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -7870,6 +7905,11 @@
       "path": "模块清单/08_外传_交叉参考/manifest.json",
       "bytes": 234173,
       "sha256": "8ac847f99bf1dc4819a3def1c3f890a5dc0d88d0f3a2a91d4ff421d85a10ed70"
+    },
+    {
+      "path": "模块清单/100_MD_接口字典扩容与函数重标注/manifest.json",
+      "bytes": 1993,
+      "sha256": "d7b390812e8821f2e58901b39fe2c41257d4bee8c7cc88429d6923acded01e22"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

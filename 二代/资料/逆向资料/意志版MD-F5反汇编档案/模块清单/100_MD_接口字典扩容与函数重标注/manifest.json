@@ -1,0 +1,49 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "85号functions-annotated/function-calls-all/helper-dictionary；95号code-gaps-functions/calls；68/69/70/76号命名例程/helper/命令处理器表。",
+  "scope": "将接口字典从85号的68项扩展到合并68/69/70/76已定名入口的新字典；对全部3614个函数候选重新标注已知接口并归并子系统，统计新命中函数。",
+  "counts": {
+    "helper_dict_v2": 207,
+    "functions": 3614,
+    "old_annotated": 1136,
+    "new_annotated": 1687,
+    "newly_annotated": 551,
+    "resolved": 877773,
+    "remaining": 587574
+  },
+  "limits": [
+    "仅按既有直接jsr/bsr调用记录与合并字典重新匹配，未解析间接/动态调用。",
+    "接口名称来自前序模块命名；子系统归类按关键字，交叉子系统用|连接。",
+    "覆盖账本不变；未做动态验证。"
+  ],
+  "files": {
+    "helper-dictionary-v2.tsv": {
+      "bytes": 10419,
+      "sha256": "0b3ea595665b1d43109f600235dd8233453cb1b2682c2f216cc4b8fb5fe2bddc"
+    },
+    "functions-annotated-v2.tsv": {
+      "bytes": 396168,
+      "sha256": "35bb0db0f2522e8e7a3b6f90f7f68f6cb9e19feb4b535ac967051f430cad567c"
+    },
+    "helper-usage-v2.tsv": {
+      "bytes": 15592,
+      "sha256": "d59a42f02e22459d64d7010950af25a7f24f19a83bd81556fdba62a345ca94fb"
+    },
+    "newly-annotated.tsv": {
+      "bytes": 35743,
+      "sha256": "efedee06f2c4172182435993d2ec16fd7cd39476501664e75c6f7fba7b795193"
+    },
+    "reannotation-summary.tsv": {
+      "bytes": 297,
+      "sha256": "8f494814fa8740226cd81b440dee4a8f3fb92cca1c9d2129f0af0f78cd8e0eac"
+    },
+    "subsystem-summary-v2.tsv": {
+      "bytes": 1272,
+      "sha256": "00ddb780f43adcb234bf46454d45b91fff23d07e8ed1b8747895fb6f29f8b0f0"
+    },
+    "notes.tsv": {
+      "bytes": 286,
+      "sha256": "2aedeeaf2b66cc4fd3095bf54bdc609acda3152991f71342699332108eb61d42"
+    }
+  }
+}

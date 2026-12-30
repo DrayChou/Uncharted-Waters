@@ -1,0 +1,208 @@
+﻿地址	名称	来源	调用函数数	示例函数
+0x0de80c	人物记录指针	85号helper字典	209	F0027@0x116578;F0095@0x11b3d6;F0110@0x11bb12
+0x15fdce	取模/除法辅助	69号shared-routines	209	F0027@0x116578;F0064@0x119838;F0066@0x11993e
+0x14be2c	场景命令块装载/推进	69号shared-routines	173	F0960@0x14c214;F0961@0x14c288;F0966@0x14c6d2
+0x14bd14	场景命令逐帧推进	69号shared-routines	172	F0960@0x14c214;F0961@0x14c288;F0966@0x14c6d2
+0x15fcf4	未命名共享例程	69号shared-routines	162	F0085@0x11a986;F0087@0x11ab32;F0091@0x11afc2
+0x0de23c	系统消息读取	85号helper字典	160	F0001@0x1150f2;F0077@0x11a40e;F0083@0x11a8b2
+0x0d9dfc	绘制/效果分派	85号helper字典	148	F0032@0x116fd8;F0744@0x13dc7a;F0747@0x13dd2a
+0x0de5c6	随机辅助	85号helper字典	141	F0001@0x1150f2;F0023@0x1160c0;F0027@0x116578
+0x0de886	舰队船记录指针	85号helper字典	134	F0129@0x11d392;F0130@0x11d3f0;F0131@0x11d57c
+0x0de222	格式化文本打印	85号helper字典	123	F0154@0x11e52c;F0156@0x11ea68;F0159@0x11ee00
+0x0dd484	窗口/文本布局	85号helper字典	122	F0154@0x11e52c;F0159@0x11ee00;F0166@0x11f4f4
+0x0de874	货舱记录指针	85号helper字典	122	F0129@0x11d392;F0130@0x11d3f0;F0131@0x11d57c
+0x0de8c0	船型记录指针	85号helper字典	121	F0027@0x116578;F0109@0x11b9d4;F0133@0x11d746
+0x0dd6bc	文本位置/打印	85号helper字典	118	F0154@0x11e52c;F0156@0x11ea68;F0159@0x11ee00
+0x14bf4e	港町场景状态初始化/复用	69号shared-routines	116	F1003@0x14ce72;F1004@0x14cf34;F1007@0x14cfd4
+0x14c14e	场景槽放置对象	69号shared-routines	94	F1028@0x14d61e;F1030@0x14d698;F1041@0x14d7da
+0x14a468	场景精灵绘制	85号helper字典	90	F0963@0x14c2b8;F1003@0x14ce72;F1024@0x14d56c
+0x0ef24a	未命名共享例程	69号shared-routines	81	F0027@0x116578;F0083@0x11a8b2;F0085@0x11a986
+0x14c05e	写回场景视角偏移	69号shared-routines	76	F1042@0x14d86c;F1046@0x14d92a;F1048@0x14d98e
+0x0e44ce	消息窗口2	85号helper字典	66	F0001@0x1150f2;F0027@0x116578;F0077@0x11a40e
+0x0ef270	未命名共享例程	69号shared-routines	66	F0027@0x116578;F0083@0x11a8b2;F0085@0x11a986
+0x0e0c64	选择/输入对话框	85号helper字典	55	F0170@0x11fa48;F0171@0x11fd06;F0172@0x11fddc
+0x14c214	播放场景演出脚本	69号shared-routines	54	F1032@0x14d714;F1033@0x14d72a;F1034@0x14d742
+0x0de53a	UI/清屏恢复	85号helper字典	51	F0194@0x1214ac;F0196@0x12157a;F0286@0x126194
+0x0dcc56	未命名共享例程	69号shared-routines	44	F0004@0x11555c;F0069@0x119b1c;F0174@0x11fe9e
+0x0df468	未命名共享例程	69号shared-routines	43	F0039@0x117c74;F0051@0x118e3e;F0141@0x11dc0e
+0x14c036	初始化玩家船场景槽(槽7)	69号shared-routines	42	F1042@0x14d86c;F1043@0x14d886;F1046@0x14d92a
+0x0db150	LZ解压(内存)	85号helper字典	41	F0034@0x117006;F0046@0x118522;F0174@0x11fe9e
+0x0f9df6	声音请求	85号helper字典	41	F0186@0x120db0;F0473@0x12e530;F0617@0x1364fa
+0x0df426	未命名共享例程	69号shared-routines	39	F0080@0x11a5c0;F0179@0x12082c;F0190@0x120ef4
+0x0dea3c	物品属性记录指针	85号helper字典	37	F0190@0x120ef4;F0350@0x12867a;F0472@0x12e3d4
+0x0e7944	菜单显示	85号helper字典	37	F0310@0x127046;F0315@0x127554;F0446@0x12cfd0
+0x0dccaa	未命名共享例程	69号shared-routines	36	F0179@0x12082c;F0182@0x120c46;F0190@0x120ef4
+0x14c00a	写场景槽7(0xFFA9B8)参数	69号shared-routines	34	F1004@0x14cf34;F1008@0x14d00a;F1009@0x14d044
+0x14c6d2	继续当前场景命令并等待	69号shared-routines	34	F1042@0x14d86c;F1043@0x14d886;F1044@0x14d8f2
+0x0de966	住宅记录指针	85号helper字典	32	F0027@0x116578;F0039@0x117c74;F0088@0x11abb6
+0x0de318	内存填充	85号helper字典	29	F0091@0x11afc2;F0174@0x11fe9e;F0253@0x12494c
+0x0de2c6	内存拷贝	85号helper字典	27	F0030@0x116f04;F0262@0x124df8;F0357@0x128a56
+0x14a582	24帧移动/闪烁精灵动画	69号shared-routines	27	F1258@0x150aa0;F1262@0x150ba0;F1265@0x150c18
+0x1213f8	6参数事件入队	69号shared-routines	26	F0427@0x12b960;F0690@0x13b0ee;F0854@0x142396
+0x0de97e	港口经济记录指针	85号helper字典	25	F0027@0x116578;F0088@0x11abb6;F0091@0x11afc2
+0x0db514	LZ解压到VRAM	85号helper字典	24	F0034@0x117006;F0160@0x11f322;F0319@0x1276e2
+0x14c2b4	场景对象16帧移动/交互动画	69号shared-routines	24	F1001@0x14cdec;F1002@0x14ce2a;F1003@0x14ce72
+0x0df1b2	未命名共享例程	69号shared-routines	23	F0305@0x126f86;F0310@0x127046;F0371@0x1293dc
+0x14c502	场景槽归位并逐帧刷新	69号shared-routines	21	F1064@0x14dc6e;F1065@0x14dc7c;F1066@0x14dc8a
+0x0f1816	背包校验刷新2	85号helper字典	20	F0082@0x11a7de;F0083@0x11a8b2;F0363@0x128bba
+0x0f185c	背包校验刷新	85号helper字典	20	F0083@0x11a8b2;F0364@0x128f9c;F0472@0x12e3d4
+0x0dca2a	场景/显示调用	85号helper字典	18	F0046@0x118522;F0047@0x118b42;F0320@0x1276f8
+0x0deaaa	船载重计算	85号helper字典	18	F0154@0x11e52c;F0216@0x122a6c;F0420@0x12b546
+0x0eb7dc	货舱刷新	85号helper字典	18	F0136@0x11d9e6;F0252@0x12474c;F0275@0x125ad6
+0x0dc322	未命名共享例程	69号shared-routines	18	F0046@0x118522;F0179@0x12082c;F0190@0x120ef4
+0x0dea4c	物品表记录	85号helper字典	17	F0083@0x11a8b2;F0198@0x1216e8;F0472@0x12e3d4
+0x0db968	场景/显示调用	85号helper字典	16	F0174@0x11fe9e;F0190@0x120ef4;F0250@0x12466a
+0x0e4494	消息窗口3	85号helper字典	16	F0027@0x116578;F0083@0x11a8b2;F0085@0x11a986
+0x0de4e0	坐标偏移辅助	69号shared-routines	16	F0114@0x11c150;F0126@0x11d18a;F0428@0x12bd50
+0x0eb6e8	货舱检查	85号helper字典	15	F0252@0x12474c;F0275@0x125ad6;F0364@0x128f9c
+0x0ef22a	银行余额读取/接口	85号helper字典	13	F0084@0x11a974;F0085@0x11a986;F0556@0x133470
+0x1294a2	未命名共享例程	69号shared-routines	13	F0179@0x12082c;F0190@0x120ef4;F0196@0x12157a
+0x0ef23a	银行扣款/写入	85号helper字典	12	F0085@0x11a986;F0354@0x12881c;F0556@0x133470
+0x14c084	港口状态推进/刷新	69号shared-routines	11	F1072@0x14e05a;F1095@0x14eac0;F1120@0x14f43e
+0x0df0de	未命名共享例程	69号shared-routines	11	F0305@0x126f86;F1268@0x15119c;F1723@0x157d12
+0x104f6a	未命名共享例程	69号shared-routines	9	F1020@0x14d3a2;F1021@0x14d404;F1022@0x14d464
+0x14b198	未命名共享例程	69号shared-routines	9	F0920@0x14a586;F1051@0x14d9b2;F1088@0x14e806
+0x0dc13a	未命名共享例程	69号shared-routines	9	F0949@0x14bc6a;F1414@0x15300c;F1416@0x15306e
+0x0de830	酒馆记录指针	85号helper字典	8	F0077@0x11a40e;F0620@0x136ba6;F0621@0x136d24
+0x0eba58	货物位图重建	85号helper字典	8	F0136@0x11d9e6;F0252@0x12474c;F0440@0x12c746
+0x0f182e	住宅月度helper	85号helper字典	8	F0088@0x11abb6;F0427@0x12b960;F0440@0x12c746
+0x14a3be	两坐标方向码	85号helper字典	8	F0965@0x14c506;F1060@0x14db86;F1204@0x14fd5c
+0x14fa32	场景精灵参数设置	69号shared-routines	8	F1004@0x14cf34;F1008@0x14d00a;F1009@0x14d044
+0x0f17f8	住宅月度helper	85号helper字典	7	F0088@0x11abb6;F0442@0x12cb94;F0678@0x13a748
+0x14a280	对象落位/占格	85号helper字典	7	F1067@0x14dc98;F1069@0x14de0a;F1095@0x14eac0
+0x14c288	播放固定场景脚本(0xBF31A)	69号shared-routines	7	F1040@0x14d7d2;F1193@0x14fbbc;F1369@0x1528f6
+0x100e52	未命名共享例程	69号shared-routines	7	F1407@0x152f14;F2251@0x109904;F2273@0x10afbc
+0x14731e	未命名共享例程	69号shared-routines	7	F0477@0x12ea2c;F0481@0x12ebd0;F0506@0x130786
+0x0e5630	界面/绘制辅助	69号shared-routines	7	F0563@0x133cca;F0564@0x133d44;F0747@0x13dd2a
+0x0e638a	界面/绘制辅助	69号shared-routines	7	F0160@0x11f322;F0747@0x13dd2a;F1599@0x155222
+0x0e92ac	VDP字流解压	85号helper字典	6	F0338@0x127df4;F0766@0x13ec54;F1786@0x159dbc
+0x0f18a6	住宅月度helper	85号helper字典	6	F0088@0x11abb6;F0146@0x11de6c;F0427@0x12b960
+0x0f1950	住宅月度helper	85号helper字典	6	F0088@0x11abb6;F0146@0x11de6c;F0427@0x12b960
+0x0df220	未命名共享例程	69号shared-routines	6	F0027@0x116578;F1068@0x14ddea;F2335@0x10e36a
+0x0db434	XOR复制到VRAM	85号helper字典	5	F0034@0x117006;F1895@0x0fb08e;F1955@0x0fd8ca
+0x14a0b6	插值(加权平均)	85号helper字典	5	F0846@0x141854;F0963@0x14c2b8;F0965@0x14c506
+0x15294e	未命名共享例程	69号shared-routines	5	F1006@0x14cfb0;F1012@0x14d132;F1013@0x14d180
+0x10a014	未命名共享例程	69号shared-routines	5	F1355@0x1527da;F1391@0x152d98;F2287@0x10c2c4
+0x118e3e	未命名共享例程	69号shared-routines	5	F0374@0x1294a2;F0619@0x1368f0;F0954@0x14bf4e
+0x0f0a0a	背包物品存在检查	85号helper字典	4	F0580@0x134604;F3076@0x1455b8;F3117@0x0f8482
+0x10c1b8	未命名共享例程	69号shared-routines	4	F1355@0x1527da;F1391@0x152d98;F2690@0x0ecf12
+0x0e44b8	消息窗口	85号helper字典	3	F3116@0x0f8360;F3124@0x0f87d2;F3270@0x0f7204
+0x0e9452	VDP解压(16位字)	85号helper字典	3	F0034@0x117006;F0046@0x118522;F2141@0x104f6e
+0x14db86	两场景槽坐标对齐/重绘	69号shared-routines	3	F1001@0x14cdec;F1002@0x14ce2a;F1003@0x14ce72
+0x0eb870	货舱聚合	85号helper字典	2	F0440@0x12c746;F3122@0x0f86cc
+0x0eb8ec	货舱扣减	85号helper字典	2	F0440@0x12c746;F3122@0x0f86cc
+0x0eb978	货舱汇总	85号helper字典	2	F0440@0x12c746;F3122@0x0f86cc
+0x0eb9d8	货舱回验	85号helper字典	2	F0440@0x12c746;F3122@0x0f86cc
+0x0eba40	货物位图设置	85号helper字典	2	F0427@0x12b960;F3118@0x0f8544
+0x0f72aa	住宅校验和快照	85号helper字典	2	F0088@0x11abb6;F3031@0x113ef6
+0x155222	未命名共享例程	69号shared-routines	2	F0473@0x12e530;F0980@0x14ca96
+0x14a192	场景对象查找/定位辅助	69号shared-routines	2	F0963@0x14c2b8;F1616@0x155890
+0x14a1ba	场景对象迭代辅助	69号shared-routines	2	F0963@0x14c2b8;F1616@0x155890
+0x14a260	场景对象判定辅助	69号shared-routines	2	F0963@0x14c2b8;F1616@0x155890
+0x14a3f6	场景对象校验辅助	69号shared-routines	2	F0963@0x14c2b8;F1616@0x155890
+0x0db49a	XOR补丁复制	85号helper字典	1	F0034@0x117006
+0x0f0d9e	触发重绘	85号helper字典	1	F0580@0x134604
+0x0f71ba	住宅失窃事件入口	85号helper字典	1	F0088@0x11abb6
+0x0f72b4	住宅校验和检测	85号helper字典	1	F0088@0x11abb6
+0x0f9004	仓储检查helper	85号helper字典	1	F0088@0x11abb6
+0x0f8554	货物分摊入各船	68号routines	1	F0427@0x12b960
+0x14fecc	设置场景槽附加tile并绘制	69号shared-routines	1	F1023@0x14d4c4
+0x152924	播放指定ROM指针场景脚本	69号shared-routines	1	F1354@0x152774
+0x14ffa6	场景槽循环切帧并复位	69号shared-routines	1	F1005@0x14cf96
+0x15588c	未命名共享例程	69号shared-routines	1	F1265@0x150c18
+0x14cfd4	未命名共享例程	69号shared-routines	1	F3139@0x0f9340
+0x14f5b2	未命名共享例程	69号shared-routines	1	F1003@0x14ce72
+0x0dd846	字形解码器	85号helper字典	0	
+0x0dd964	汉字字形绘制	85号helper字典	0	
+0x0dd9ca	半宽字形绘制	85号helper字典	0	
+0x0dda0c	字符集合检查	85号helper字典	0	
+0x0f87a6	仓储容量计算	85号helper字典	0	
+0x0f88ee	写入仓储槽	85号helper字典	0	
+0x0f8acc	可存道具筛选	85号helper字典	0	
+0x14b21a	命令0x4D/0x51移动	85号helper字典	0	
+0x14b4fa	命令0x4A移动	85号helper字典	0	
+0x0f72c4	住宅校验和	68号routines	0	
+0x0f73fa	住宅倉位一覽显示	68号routines	0	
+0x0f752c	住宅信息面板	68号routines	0	
+0x0f763a	房价计算	68号routines	0	
+0x0f76b8	房价系数表	68号routines	0	
+0x0f824a	仓储菜单循环	68号routines	0	
+0x0f82d4	取出存物	68号routines	0	
+0x0f8482	取回道具入背包	68号routines	0	
+0x0f8544	取回货物入舱包装	68号routines	0	
+0x0f85ea	取回道具数量上限	68号routines	0	
+0x0f8650	取回货物可用载重	68号routines	0	
+0x0f86cc	存放货物	68号routines	0	
+0x0f87d2	存放数量输入与确认	68号routines	0	
+0x0f895c	存放道具	68号routines	0	
+0x0f8b46	管家候选人收集	68号routines	0	
+0x0f8b94	菜单/消息指针表	68号routines	0	
+0x0f8bcc	管家薪资计算	68号routines	0	
+0x150006	槽对齐并写入附加tile	69号shared-routines	0	
+0x14fe72	3参数转调0x14FD58	69号shared-routines	0	
+0x14f960	未命名共享例程	69号shared-routines	0	
+0x14c8b0	未命名共享例程	69号shared-routines	0	
+0x14fa74	未命名共享例程	69号shared-routines	0	
+0x14ff6e	清除场景槽并放绘制命令	69号shared-routines	0	
+0x14fc5e	场景对象多参数移动/绘制	69号shared-routines	0	
+0x14d5de	放置槽7并设置精灵参数	69号shared-routines	0	
+0x14fb14	未命名共享例程	69号shared-routines	0	
+0x150262	未命名共享例程	69号shared-routines	0	
+0x1504f8	未命名共享例程	69号shared-routines	0	
+0x1500d2	未命名共享例程	69号shared-routines	0	
+0x15051e	未命名共享例程	69号shared-routines	0	
+0x1505ec	未命名共享例程	69号shared-routines	0	
+0x150976	未命名共享例程	69号shared-routines	0	
+0x152dfa	未命名共享例程	69号shared-routines	0	
+0x14d64a	未命名共享例程	69号shared-routines	0	
+0x14d65a	未命名共享例程	69号shared-routines	0	
+0x14d664	未命名共享例程	69号shared-routines	0	
+0x15284e	未命名共享例程	69号shared-routines	0	
+0x1528f6	未命名共享例程	69号shared-routines	0	
+0x1528fe	未命名共享例程	69号shared-routines	0	
+0x15299c	未命名共享例程	69号shared-routines	0	
+0x155b04	未命名共享例程	69号shared-routines	0	
+0x14bea8	未命名共享例程	69号shared-routines	0	
+0x14d614	未命名共享例程	69号shared-routines	0	
+0x14d644	未命名共享例程	69号shared-routines	0	
+0x14fba4	未命名共享例程	69号shared-routines	0	
+0x14fbda	未命名共享例程	69号shared-routines	0	
+0x14fe9e	未命名共享例程	69号shared-routines	0	
+0x150296	未命名共享例程	69号shared-routines	0	
+0x150590	未命名共享例程	69号shared-routines	0	
+0x1505d2	未命名共享例程	69号shared-routines	0	
+0x15084e	未命名共享例程	69号shared-routines	0	
+0x1509a2	未命名共享例程	69号shared-routines	0	
+0x150bd0	未命名共享例程	69号shared-routines	0	
+0x152916	场景槽4归位刷新	69号shared-routines	0	
+0x152dda	播放场景脚本0xC0A62	69号shared-routines	0	
+0x152e0e	未命名共享例程	69号shared-routines	0	
+0x154130	未命名共享例程	69号shared-routines	0	
+0x155cde	未命名共享例程	69号shared-routines	0	
+0x14d60e	未命名共享例程	69号shared-routines	0	
+0x14d654	未命名共享例程	69号shared-routines	0	
+0x14f87e	未命名共享例程	69号shared-routines	0	
+0x14ff20	场景槽按标志重绘	69号shared-routines	0	
+0x15006a	未命名共享例程	69号shared-routines	0	
+0x150300	未命名共享例程	69号shared-routines	0	
+0x150418	未命名共享例程	69号shared-routines	0	
+0x15056a	清空场景槽0/4/5附加tile	69号shared-routines	0	
+0x1505bc	未命名共享例程	69号shared-routines	0	
+0x15092a	未命名共享例程	69号shared-routines	0	
+0x1509ce	未命名共享例程	69号shared-routines	0	
+0x150c18	未命名共享例程	69号shared-routines	0	
+0x152866	未命名共享例程	69号shared-routines	0	
+0x152896	未命名共享例程	69号shared-routines	0	
+0x152dca	未命名共享例程	69号shared-routines	0	
+0x152e18	未命名共享例程	69号shared-routines	0	
+0x153f7a	未命名共享例程	69号shared-routines	0	
+0x1213a4	事件队列入队内部例程	69号shared-routines	0	
+0x14a398	清空场景命令槽	69号shared-routines	0	
+0x14f9b6	场景精灵参数内部例程	69号shared-routines	0	
+0x14a244	按类型7转调0x14A1BA	76号helpers	0	
+0x14b02e	移动命令落位/步进	76号helpers	0	
+0x14b124	取命令字段方向码	76号helpers	0	
+0x14b46e	命令0x4b:循环帧动画	70号command-opcodes	0	
+0x14b93a	命令0x52:追踪/接近目标	70号command-opcodes	0	
+0x14b7de	命令0x54:随机/循环待机动画	70号command-opcodes	0	
+0x14b3ec	命令0x57:等待/计数	70号command-opcodes	0	

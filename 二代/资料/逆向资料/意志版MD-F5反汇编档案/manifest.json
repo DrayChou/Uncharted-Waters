@@ -4,22 +4,22 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1768,
-    "bytes": 103199195,
+    "files": 1778,
+    "bytes": 103350819,
     "reports_md": 133,
     "data_tsv": 568,
     "module_manifests": 102,
     "scripts": 167,
     "audio": 53,
-    "screenshots": 258,
+    "screenshots": 259,
     "texts": 10,
-    "images": 470
+    "images": 478
   },
   "files": [
     {
       "path": "README.md",
-      "bytes": 5124,
-      "sha256": "480b7bfec8b6820c8a9ba4e85d715ca493374d304040298984d1470be6b743f3"
+      "bytes": 5552,
+      "sha256": "89d4135c3347643a478a77cdfaf05114c05b58c02a4891e813759bf7448a5bc5"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -855,6 +855,11 @@
       "path": "分析脚本/08_外传_交叉参考/tools/sndt_disasm.py",
       "bytes": 9886,
       "sha256": "409b2b48d57fd50243e2c702bcd3a049d878e37a8f89fcdb9a9524f378150469"
+    },
+    {
+      "path": "图像/NPC图鉴.md",
+      "bytes": 6061,
+      "sha256": "b063845205732ef3cc11b3d66ec5d5f62cc30e77568eba28a80764b67d5e615e"
     },
     {
       "path": "图像/sea2_assets/events/calm_sea.png",
@@ -3207,6 +3212,41 @@
       "sha256": "4b7ea04218ca639b975d970472201526fd4db26b2652f7906dbae75024c999fd"
     },
     {
+      "path": "图像/世界地图图鉴.md",
+      "bytes": 140,
+      "sha256": "21dcd2ad7c731dd73e63c2f2b25a1ad192eb91575a4726acbb0088039a2e8e1c"
+    },
+    {
+      "path": "图像/事件图鉴.md",
+      "bytes": 628,
+      "sha256": "016fa0df13a4021ec07e0fcb81b4ac97011e2db6899e9fa10fdf5bd6c2c8bd14"
+    },
+    {
+      "path": "图像/人物头像图鉴.md",
+      "bytes": 6499,
+      "sha256": "d818231fb27a41238faba22931fd54c18bab2d8320477a55bb08d01d4bb74822"
+    },
+    {
+      "path": "图像/图文总览.md",
+      "bytes": 562,
+      "sha256": "9f5399ebe2395470bac68e455a783411432c8ff6b66a0ea43bbb2d79f3f27f94"
+    },
+    {
+      "path": "图像/港口图鉴.md",
+      "bytes": 6310,
+      "sha256": "ead634903299d93f88833279be4e18d3dbf3ed90c005bb14f719cd769a27a937"
+    },
+    {
+      "path": "图像/船只图鉴.md",
+      "bytes": 1925,
+      "sha256": "ed8f39830ad18583262041216e36e3b7f3084985a8b40aabae1b60db822125cb"
+    },
+    {
+      "path": "图像/道具图鉴.md",
+      "bytes": 6002,
+      "sha256": "b6cad38b810b46fa290af0c0f281b911538ce2c55266cb983f99046ae5a139fc"
+    },
+    {
       "path": "截图/01_MD_PicoDrive/achievement-probes.png",
       "bytes": 38045,
       "sha256": "dab98da75e9f19ac810903db3e55090844b15ce3a88f5057f238fa8c9c0acad1"
@@ -4495,6 +4535,11 @@
       "path": "截图/02_MD_早期资料/实验/simple_title.png",
       "bytes": 1169,
       "sha256": "d24bd0fbca587b92e88ac21d946d43424ad71b827ec93f1386d0b19e54b9be32"
+    },
+    {
+      "path": "截图/截图浏览.md",
+      "bytes": 19213,
+      "sha256": "009d090dd5adaec3f53b1dc62a0b0d71ae55620183ac7269295328fcf6c66f3c"
     },
     {
       "path": "报告/02_MD_早期资料/报告/BizHawk动态抓取实验报告.md",
@@ -8000,6 +8045,11 @@
       "path": "数据表/99_MD_终版全档案核验/unknown-preservation.tsv",
       "bytes": 88123,
       "sha256": "27a3906e145064c9a6c8cf8f45e63922643dc8615eb038f6546d80a453db2681"
+    },
+    {
+      "path": "文字数据浏览索引.md",
+      "bytes": 103856,
+      "sha256": "a1e5d8933ac047620083694a28dbd9025b18ff05ebc3396a5ab0acee925f40e8"
     },
     {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",

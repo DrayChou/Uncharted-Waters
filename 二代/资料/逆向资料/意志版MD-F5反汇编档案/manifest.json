@@ -4,20 +4,22 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1154,
-    "bytes": 84894459,
+    "files": 1634,
+    "bytes": 101461319,
     "reports_md": 132,
     "data_tsv": 459,
     "module_manifests": 78,
     "scripts": 167,
     "audio": 53,
-    "screenshots": 258
+    "screenshots": 258,
+    "texts": 10,
+    "images": 470
   },
   "files": [
     {
       "path": "README.md",
-      "bytes": 4315,
-      "sha256": "b8e40317bc9836c07bd7b33044c139a651c513fd6642362088f533d148f1ce1c"
+      "bytes": 4591,
+      "sha256": "d7af70693c2de79d05eae83ba12590a15c69212ec9490b6a78de0998ed6d415b"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -853,6 +855,2356 @@
       "path": "分析脚本/08_外传_交叉参考/tools/sndt_disasm.py",
       "bytes": 9886,
       "sha256": "409b2b48d57fd50243e2c702bcd3a049d878e37a8f89fcdb9a9524f378150469"
+    },
+    {
+      "path": "图像/sea2_assets/events/calm_sea.png",
+      "bytes": 3299,
+      "sha256": "00e695d1104eade7d6961904f7905720ab4d94ac40c310fe6a1e6c985013badc"
+    },
+    {
+      "path": "图像/sea2_assets/events/good_winds.png",
+      "bytes": 2302,
+      "sha256": "8637510c4f2072ea4d18444987185af19d2a1b0e2574c02682bdda4adb6ce514"
+    },
+    {
+      "path": "图像/sea2_assets/events/merchant_meet.png",
+      "bytes": 5331,
+      "sha256": "599fcf87fdec978773f6ce9b42e860526459077389531a9bc8cf6b92c0c44167"
+    },
+    {
+      "path": "图像/sea2_assets/events/noble_request.png",
+      "bytes": 5294,
+      "sha256": "ce3658b6799c662aab6391d81a9d897483ed5d321405d8a8de4e56a291d2cdf4"
+    },
+    {
+      "path": "图像/sea2_assets/events/pirate_attack.png",
+      "bytes": 5148,
+      "sha256": "1b2e26a0136445fbe428b97f1cb4a56e3b09354b45c33124d44d742f5c31f656"
+    },
+    {
+      "path": "图像/sea2_assets/events/scholar.png",
+      "bytes": 18124,
+      "sha256": "1fcc2926fa2458692c6eb6fb5ecdf8e12b31be45d4784df86b09204afe81d591"
+    },
+    {
+      "path": "图像/sea2_assets/events/storm.png",
+      "bytes": 2141,
+      "sha256": "ddc1d3d0e458c3c791f10dcf6ca66b32797a364130c385e62abb5600b0d5a09a"
+    },
+    {
+      "path": "图像/sea2_assets/events/uncharted_island.png",
+      "bytes": 2087,
+      "sha256": "df24454baa86ff4a37ddf00adf4f663de48dd394f39698a52e4e26cd98e8caaf"
+    },
+    {
+      "path": "图像/sea2_assets/items/000.png",
+      "bytes": 1327,
+      "sha256": "aea46a83eda64ac8d6bb7678f5c3695eec5e64783a386522b48bc718a47f35ff"
+    },
+    {
+      "path": "图像/sea2_assets/items/001.png",
+      "bytes": 1771,
+      "sha256": "1773db9a0763f5add4708bd3fb69976b32b5841b0bfadc1ae0046097b9ed78c6"
+    },
+    {
+      "path": "图像/sea2_assets/items/002.png",
+      "bytes": 1630,
+      "sha256": "3fc92efcd688388e8d8db994ede152850894a4a37399f8823e591293222b1cf0"
+    },
+    {
+      "path": "图像/sea2_assets/items/003.png",
+      "bytes": 2501,
+      "sha256": "e4b0b55fa75e92bec2e597d711aab3a311b2ce2734698b1977e7ec70866baf6a"
+    },
+    {
+      "path": "图像/sea2_assets/items/004.png",
+      "bytes": 1882,
+      "sha256": "7972fc76f6f067a4755f191e62a92107e1180e0619ca697908683262e62a8ac7"
+    },
+    {
+      "path": "图像/sea2_assets/items/005.png",
+      "bytes": 1980,
+      "sha256": "f9fe29ac88668721689860d29b90fc458eee3c4724f666217f12ca2933cc386f"
+    },
+    {
+      "path": "图像/sea2_assets/items/006.png",
+      "bytes": 2230,
+      "sha256": "3dbbd2a281de6a63b0402d39a3beeb466dc0fae37b5d665a1a54015aed00628f"
+    },
+    {
+      "path": "图像/sea2_assets/items/007.png",
+      "bytes": 2294,
+      "sha256": "61d89646cbc0a2d164f23ea22ba7f59b627bfcad5e4b3bc388b748520c94411a"
+    },
+    {
+      "path": "图像/sea2_assets/items/008.png",
+      "bytes": 1832,
+      "sha256": "a77bfd656dbffd27dba594450dd2b8f4867c0c1122eb949c76041a03efce01b8"
+    },
+    {
+      "path": "图像/sea2_assets/items/009.png",
+      "bytes": 1816,
+      "sha256": "6fde13e566cf86ece8729a4171c14167146c3fbccc492822558922cea7c704b1"
+    },
+    {
+      "path": "图像/sea2_assets/items/010.png",
+      "bytes": 1985,
+      "sha256": "e388fc6e156003abf006efafae6caa294c0dcb760095b910205d22b72ea3f3a2"
+    },
+    {
+      "path": "图像/sea2_assets/items/011.png",
+      "bytes": 2430,
+      "sha256": "f0574b609bd5a7103837f2f854cd291fa80880b0d6cc9ba27f6700f99e99e86a"
+    },
+    {
+      "path": "图像/sea2_assets/items/012.png",
+      "bytes": 1869,
+      "sha256": "e7988631380136f02fdd8c4cac58ae7938e44d52f8cae2d3360778d9ffb62c68"
+    },
+    {
+      "path": "图像/sea2_assets/items/013.png",
+      "bytes": 2100,
+      "sha256": "80d4d5f546e0ebce4a2ec9758c07bc0cd3f8ee3652fa669a39bcc2d136c977b1"
+    },
+    {
+      "path": "图像/sea2_assets/items/014.png",
+      "bytes": 2180,
+      "sha256": "b1322f3fe76247bee2f5092783895df67d01af48fec7ca2d97e5bd2c3ef4345d"
+    },
+    {
+      "path": "图像/sea2_assets/items/015.png",
+      "bytes": 2334,
+      "sha256": "b20fe3be0ce20f8949d393b5041d3a8be0059a9cf425061dcdc964f58f230e39"
+    },
+    {
+      "path": "图像/sea2_assets/items/016.png",
+      "bytes": 2237,
+      "sha256": "74ed8abad1e86e6990a13da7aca99738a3693210488378234f45aefe141eca6f"
+    },
+    {
+      "path": "图像/sea2_assets/items/017.png",
+      "bytes": 2432,
+      "sha256": "33e761146cbc43d3cb9419717317445bc44f7e02280b1d6c8e29119134256ef3"
+    },
+    {
+      "path": "图像/sea2_assets/items/018.png",
+      "bytes": 2147,
+      "sha256": "d13ef5ff032a2a02d0f9c757c4c117b7f18d92809b9ae9676643757351c51536"
+    },
+    {
+      "path": "图像/sea2_assets/items/019.png",
+      "bytes": 2095,
+      "sha256": "ca59f3bae03c1f697eff2f9f14b2681b0429603a3980846e8c44904edfb106e8"
+    },
+    {
+      "path": "图像/sea2_assets/items/020.png",
+      "bytes": 1862,
+      "sha256": "1d52fd567322274a90e01f17d99e5c8c5d0839f48c087bc3891b8469ad053ead"
+    },
+    {
+      "path": "图像/sea2_assets/items/021.png",
+      "bytes": 1980,
+      "sha256": "c63e076384803fd1bc1fe51bd1ddb0fc7b4215fb453e64f1617218ef3dade7f6"
+    },
+    {
+      "path": "图像/sea2_assets/items/022.png",
+      "bytes": 2194,
+      "sha256": "73f93b561a9d3f85faf7cee0fc6f981baa7d52015aa60aea572fb15aee9d888b"
+    },
+    {
+      "path": "图像/sea2_assets/items/023.png",
+      "bytes": 2643,
+      "sha256": "c3b7c40b06e5054bf76e03b8aab35f65acac5b7e8748712b23c80135664bf2f0"
+    },
+    {
+      "path": "图像/sea2_assets/items/024.png",
+      "bytes": 2166,
+      "sha256": "372866304904e3fc8c1c38f57c480f23ba49a637c82456eae2c9895bc840832c"
+    },
+    {
+      "path": "图像/sea2_assets/items/025.png",
+      "bytes": 1591,
+      "sha256": "c618410c045efeabeca0c133ff4114ed2b06b0c5bbf48865b324d70384c67c61"
+    },
+    {
+      "path": "图像/sea2_assets/items/026.png",
+      "bytes": 1014,
+      "sha256": "d3d9f858b95185ed3a764d2a1bf19e7f0bfeb34470e2b92d4e07c6f51f7ab3b5"
+    },
+    {
+      "path": "图像/sea2_assets/items/027.png",
+      "bytes": 1369,
+      "sha256": "5ebbdc4e681592e038feda3a44a0eed8ef884210d04440432386c8e1d793d0e5"
+    },
+    {
+      "path": "图像/sea2_assets/items/028.png",
+      "bytes": 1578,
+      "sha256": "9254072d671ac25732002dc46c2241ad8aeda92bd1b4f6cdddc5eb71fd03ca78"
+    },
+    {
+      "path": "图像/sea2_assets/items/029.png",
+      "bytes": 1775,
+      "sha256": "8f0c206a5f649e001c1da68a93e65f2e6a00c6f53a47e3b03bf2fc6a9c3415a1"
+    },
+    {
+      "path": "图像/sea2_assets/items/030.png",
+      "bytes": 1821,
+      "sha256": "21985715011e0074cac2b327144cda9c59c5612a1fd482b850e761da85692d41"
+    },
+    {
+      "path": "图像/sea2_assets/items/031.png",
+      "bytes": 1135,
+      "sha256": "8033eb9d2453115f301053c26c1d955295254c3543e886ab0a819cc8e40f2f23"
+    },
+    {
+      "path": "图像/sea2_assets/items/032.png",
+      "bytes": 1438,
+      "sha256": "ea2bc3d58770d78d6ff882d36e694c0307016141ef0b5585614c8a2694f2798d"
+    },
+    {
+      "path": "图像/sea2_assets/items/033.png",
+      "bytes": 1364,
+      "sha256": "c145f4361291c007fb2953bc83a15221d3499382c2ffa8e6751b0dffa2b1b0e9"
+    },
+    {
+      "path": "图像/sea2_assets/items/034.png",
+      "bytes": 1295,
+      "sha256": "fae0145f6a643d4b0d90a97d74aa83da01fad496aef8e53d433bc49313549034"
+    },
+    {
+      "path": "图像/sea2_assets/items/035.png",
+      "bytes": 1070,
+      "sha256": "0189b568b302e8590d3bd4edd70d00bb98bb0f76cf854a8fde8bbb00c179cf15"
+    },
+    {
+      "path": "图像/sea2_assets/items/036.png",
+      "bytes": 1558,
+      "sha256": "97d4263adc73b53d56f66318730e014f48095b595d21a7246ad7b145afec2b06"
+    },
+    {
+      "path": "图像/sea2_assets/items/037.png",
+      "bytes": 1980,
+      "sha256": "8182616042f643fe9428a6a1a3b9d26096380b0f7fb3733ce0fb223ef5d607ac"
+    },
+    {
+      "path": "图像/sea2_assets/items/038.png",
+      "bytes": 1442,
+      "sha256": "a3cae54d1fc40b45c157ebf42abe3463de2ff1e524633c5df327ae5665b5be59"
+    },
+    {
+      "path": "图像/sea2_assets/items/039.png",
+      "bytes": 1233,
+      "sha256": "8ae91fe60c98858545a58a055affc903eaa84e749c4983d502cf3480c31d88b7"
+    },
+    {
+      "path": "图像/sea2_assets/items/040.png",
+      "bytes": 2247,
+      "sha256": "c51856f348c8d29608c70362f7e89fb95fda09f4b3d5c69d1e6de973d98eff74"
+    },
+    {
+      "path": "图像/sea2_assets/items/041.png",
+      "bytes": 1645,
+      "sha256": "36a9132b04eb16aae848737a0df9da973f06cf7b89844f68d1027bc35f54790d"
+    },
+    {
+      "path": "图像/sea2_assets/items/042.png",
+      "bytes": 1429,
+      "sha256": "1d7090b89fc6ab5873ed515226a0b99b4acc8052a86464867a3e599b6f1bfcaa"
+    },
+    {
+      "path": "图像/sea2_assets/items/043.png",
+      "bytes": 1078,
+      "sha256": "995d1ca1469b86c8e27e380a5f12c95937968564bc7fd7712b6a51927bbae59a"
+    },
+    {
+      "path": "图像/sea2_assets/items/044.png",
+      "bytes": 1659,
+      "sha256": "b9178bf5d591450cef9ecaa22ff50a509de8f6b2c79b297731755287e4ff4971"
+    },
+    {
+      "path": "图像/sea2_assets/items/045.png",
+      "bytes": 1425,
+      "sha256": "a7bb7b12c437901b362ae2c93e0ae99b529ebfd4392b387bc0da0b84440f8ab0"
+    },
+    {
+      "path": "图像/sea2_assets/items/046.png",
+      "bytes": 1858,
+      "sha256": "319dce74d9ebeee7f411f3e2b8259105eafc402f51fae5b1a84605e021d406a9"
+    },
+    {
+      "path": "图像/sea2_assets/items/047.png",
+      "bytes": 1917,
+      "sha256": "8e6fbc15fa030a57552dce980928008205ed40245d276a36a40beb3d0f3ff4a0"
+    },
+    {
+      "path": "图像/sea2_assets/items/048.png",
+      "bytes": 1289,
+      "sha256": "5e3b61563cb36e32d283b78cf01269715714f195309a71a2907d86c8ca168a5d"
+    },
+    {
+      "path": "图像/sea2_assets/items/049.png",
+      "bytes": 1228,
+      "sha256": "529b7c682320b1acfab14c8d101f05f900d78fcc9909668d831ff6cd288a6dbf"
+    },
+    {
+      "path": "图像/sea2_assets/items/050.png",
+      "bytes": 1434,
+      "sha256": "13cec2106d833b4179cecc5efc11cf7f1438d58eb040ece4fb0bab792a837fb0"
+    },
+    {
+      "path": "图像/sea2_assets/items/051.png",
+      "bytes": 1710,
+      "sha256": "2047f7ab1271c0879236758292462b4e84f34cabe1e148685262e193752ad2b0"
+    },
+    {
+      "path": "图像/sea2_assets/items/052.png",
+      "bytes": 1343,
+      "sha256": "f33b23911e9b660cf2ac43dab511d6220ace10002732b2fba791a70b3a460f8f"
+    },
+    {
+      "path": "图像/sea2_assets/items/053.png",
+      "bytes": 1628,
+      "sha256": "e92de91dfa0a74f1241c950950d9c0e5bda499ed4d1707344026f5e3e9a08caa"
+    },
+    {
+      "path": "图像/sea2_assets/items/054.png",
+      "bytes": 1160,
+      "sha256": "ec6158aa1e11f3efdfd0ddfb7960522b19d15bc3694eab87ee394630be6e69c8"
+    },
+    {
+      "path": "图像/sea2_assets/items/055.png",
+      "bytes": 1832,
+      "sha256": "98d72fe052bb1611b444c01cd8a371b4595a654030582b5e911938532a607804"
+    },
+    {
+      "path": "图像/sea2_assets/items/056.png",
+      "bytes": 1481,
+      "sha256": "ee6f45999a485325f5a0e9d72b2af2174f43aefab19432df567a5a29bc66c996"
+    },
+    {
+      "path": "图像/sea2_assets/items/057.png",
+      "bytes": 1561,
+      "sha256": "125872ec966d22d549c2cd81a8ef11a0d0fa36fb17b94cf6035b8d30a1bc5e3e"
+    },
+    {
+      "path": "图像/sea2_assets/items/058.png",
+      "bytes": 2057,
+      "sha256": "af28f7f14cfce49c86ba074c7bdcd6c97f332889ceb35c386beca2bc39693996"
+    },
+    {
+      "path": "图像/sea2_assets/items/059.png",
+      "bytes": 1047,
+      "sha256": "41d240e2dec9340d066a1d384a96db5437392dcb5fd1e9afc2b3eb8f183a000c"
+    },
+    {
+      "path": "图像/sea2_assets/items/060.png",
+      "bytes": 1487,
+      "sha256": "4e4f38c3a3f5c7c0dc90839ab349daf6727ce7e5c801362ebc859f6eb43e2819"
+    },
+    {
+      "path": "图像/sea2_assets/items/061.png",
+      "bytes": 1919,
+      "sha256": "d531cd1c920781ef29adce1fed5feb0c9abd48fd00147ba38c04e31689a0ba8c"
+    },
+    {
+      "path": "图像/sea2_assets/items/062.png",
+      "bytes": 1978,
+      "sha256": "72147b85cac4f9fd895c9db8c5f85b6db8c3d4b042e78feac9decd102a0da466"
+    },
+    {
+      "path": "图像/sea2_assets/items/063.png",
+      "bytes": 1543,
+      "sha256": "f3eebb717d059a10a11f388d3ce06ebec50f07931c7bdfc2ac28554d52176c19"
+    },
+    {
+      "path": "图像/sea2_assets/items/064.png",
+      "bytes": 2264,
+      "sha256": "3883df3d6d1f72de8e475a7b263782515f72e0159eb81ba400f253571c56e3e5"
+    },
+    {
+      "path": "图像/sea2_assets/items/065.png",
+      "bytes": 1858,
+      "sha256": "8b79af9feea6205b76cf605c29ed5ea29502b2c35bc2468173769d3b5b91b99a"
+    },
+    {
+      "path": "图像/sea2_assets/items/066.png",
+      "bytes": 1736,
+      "sha256": "828bd2eee67cb2a83429e5183467b61568e9007eab6454def769c4c0430ae4f9"
+    },
+    {
+      "path": "图像/sea2_assets/items/067.png",
+      "bytes": 1664,
+      "sha256": "4d4db8a1f1c122fd20e0a5d6cb8d0ef310500b7d7ac3933b3f8231db06d5a37e"
+    },
+    {
+      "path": "图像/sea2_assets/items/068.png",
+      "bytes": 1632,
+      "sha256": "03b6d2b411dc9d1bbf5fa6a1b3e8a1e4a2ac0a9e2dcb6f6b61b05b8e0c2a0f6f"
+    },
+    {
+      "path": "图像/sea2_assets/items/069.png",
+      "bytes": 2040,
+      "sha256": "2f8860d55536f77a798d218a1f2705d1acf4f875ee0775e53c9dcb7cef20efd3"
+    },
+    {
+      "path": "图像/sea2_assets/items/070.png",
+      "bytes": 2090,
+      "sha256": "bc3a24fa8c85ac524e688eb75e06acdbc5c23ca3d5d57b19732d7e574cd20ef8"
+    },
+    {
+      "path": "图像/sea2_assets/items/071.png",
+      "bytes": 2191,
+      "sha256": "cebefd320ada6a3dc2b08fe3c403915c056d7baf4fb544c9def444e8d1906075"
+    },
+    {
+      "path": "图像/sea2_assets/items/072.png",
+      "bytes": 2220,
+      "sha256": "83b672ca0922cdf8c399f15be95e942b721074aaad6ccd139a257ffcb14a0668"
+    },
+    {
+      "path": "图像/sea2_assets/items/073.png",
+      "bytes": 1291,
+      "sha256": "5d1c43522d5b9047e1a2dc7f2fd9fdd40c651b91c07164660fd5cc67dc4996ce"
+    },
+    {
+      "path": "图像/sea2_assets/items/074.png",
+      "bytes": 1542,
+      "sha256": "35ddb6d3470dcf1c87047a5adc82cdeb17b4d2578b5fb4ce5dfa0b92df1ed7e6"
+    },
+    {
+      "path": "图像/sea2_assets/items/075.png",
+      "bytes": 1575,
+      "sha256": "d74b388e3620f9d3702c82f7599c6a38c27e9bb303c6558fe0e69d95d699b1a2"
+    },
+    {
+      "path": "图像/sea2_assets/items/076.png",
+      "bytes": 1578,
+      "sha256": "493b3ff2cb5cdbf2f4ada1fed7d8429b8c4a4586a8f5625d3c047fd429156118"
+    },
+    {
+      "path": "图像/sea2_assets/items/077.png",
+      "bytes": 1353,
+      "sha256": "4aa3fb99df32613162e4c01e2155b09fabe44fb5fd68f53c5d290313416ce0dc"
+    },
+    {
+      "path": "图像/sea2_assets/items/078.png",
+      "bytes": 1423,
+      "sha256": "b94b31a6c896cbc4d5de5d6d709bfa4580a12ab0bd07a17ad11c18613ee7ced6"
+    },
+    {
+      "path": "图像/sea2_assets/items/079.png",
+      "bytes": 1815,
+      "sha256": "0d56467696bb66336209ffb83f2e489a8fd35627de84c2a450798ee8e8db48eb"
+    },
+    {
+      "path": "图像/sea2_assets/items/080.png",
+      "bytes": 2217,
+      "sha256": "81134470d33476d6e571d333093ff7d3ee30915e86dac5545a40f0d306ebdb4d"
+    },
+    {
+      "path": "图像/sea2_assets/items/081.png",
+      "bytes": 1718,
+      "sha256": "c595f520adfdfec30ab6b8b7875b44db04f994b9dfbc974640a21326eb347200"
+    },
+    {
+      "path": "图像/sea2_assets/items/082.png",
+      "bytes": 1733,
+      "sha256": "738fcd461e4cb65a097bd22ca4140e0e02d4a3aee56f7ff10bb805b36d8f4eb4"
+    },
+    {
+      "path": "图像/sea2_assets/items/083.png",
+      "bytes": 1932,
+      "sha256": "f1e633ab00ac523aa573692c1f37e2b09de8570a62bde19d4598a28cd6f521b1"
+    },
+    {
+      "path": "图像/sea2_assets/items/084.png",
+      "bytes": 2300,
+      "sha256": "0763fee21239ec589628adebb94d28128556e516973e7582a5fd668a2bab8b20"
+    },
+    {
+      "path": "图像/sea2_assets/items/085.png",
+      "bytes": 1123,
+      "sha256": "b633c59ea2d5c64a36d0c5fcf935309a9eb18bd821ad1aa6de6651dc164c6949"
+    },
+    {
+      "path": "图像/sea2_assets/items/086.png",
+      "bytes": 1061,
+      "sha256": "af4506137b40a10c18eb0e15717a035bafa1b049a9fa1851c2ca2a02b26fbe84"
+    },
+    {
+      "path": "图像/sea2_assets/items/087.png",
+      "bytes": 1095,
+      "sha256": "57ee73e05afa36875e91626c3271e10f0b09f998f0a781c0cb1bf0d805309f0a"
+    },
+    {
+      "path": "图像/sea2_assets/items/088.png",
+      "bytes": 982,
+      "sha256": "c36621d5228d8edaf7b8a6c37bd15b05d22f74b9d84108413a292276369c0beb"
+    },
+    {
+      "path": "图像/sea2_assets/items/089.png",
+      "bytes": 1164,
+      "sha256": "75dbc9a03ce8845c60af7f9ce37ed6a05112d89f38fa2cc23a12efb1909dce6e"
+    },
+    {
+      "path": "图像/sea2_assets/items/090.png",
+      "bytes": 1120,
+      "sha256": "19a52eace068339b9cc32692afeb6ca5c2433afb5a18c8794d7c03fe707c3dd6"
+    },
+    {
+      "path": "图像/sea2_assets/items/091.png",
+      "bytes": 1180,
+      "sha256": "7e1d5fa3ffcc1163da4e8d2a8237054f3e6301d65d6df568d8858ea9a4eb83e1"
+    },
+    {
+      "path": "图像/sea2_assets/items/092.png",
+      "bytes": 1275,
+      "sha256": "2d3b5671b5d7edf10ce7f197c41a2dcb26d4b926ca25fc1b152ecaf6a137ab27"
+    },
+    {
+      "path": "图像/sea2_assets/items/093.png",
+      "bytes": 1364,
+      "sha256": "0f5a2616c107aa70ffbe1274ac87919f6908845cf8bfec92d24fbfc860b13861"
+    },
+    {
+      "path": "图像/sea2_assets/items/094.png",
+      "bytes": 1397,
+      "sha256": "a4d999f03db57fae8327849c71280219e6f49077a2b580ea8e583af1a7e122c6"
+    },
+    {
+      "path": "图像/sea2_assets/items/095.png",
+      "bytes": 1230,
+      "sha256": "46891a46d5ea0ec3e37a33eae3743ae2ce1cec6fb4d6ef82188d498b8ea72f3d"
+    },
+    {
+      "path": "图像/sea2_assets/items/096.png",
+      "bytes": 1773,
+      "sha256": "99162f855943255404addaf2c450a25fd38a89392d63c513762a034d98fd0ea1"
+    },
+    {
+      "path": "图像/sea2_assets/items/097.png",
+      "bytes": 1554,
+      "sha256": "e0ecc8a7b5594be4f4a60276336ce227225709eb67c90d6476bb4c00f05dc71a"
+    },
+    {
+      "path": "图像/sea2_assets/items/098.png",
+      "bytes": 1640,
+      "sha256": "8e9740964d4afcd82c7bb52b60746784c6782ad43dfb3556281a4ac7ca3479d5"
+    },
+    {
+      "path": "图像/sea2_assets/items/099.png",
+      "bytes": 1974,
+      "sha256": "ebaa5f5d70fb6f68cc40d4cf46be8e1acbcade220cbebca93114839332b5da73"
+    },
+    {
+      "path": "图像/sea2_assets/items/100.png",
+      "bytes": 1709,
+      "sha256": "c67e0496fb4f86ede9d4ccbb117cf888fc80ebae93664717b8058586e90fc342"
+    },
+    {
+      "path": "图像/sea2_assets/items/101.png",
+      "bytes": 1916,
+      "sha256": "c30f95120dcb73584513e80f5c137dc3dc8db687e8c96c9795046906f5e53609"
+    },
+    {
+      "path": "图像/sea2_assets/items/102.png",
+      "bytes": 1527,
+      "sha256": "dd42ecef485fda5e0128ade56d31bb33d6348744cf6bac6cbf86e74838a3095d"
+    },
+    {
+      "path": "图像/sea2_assets/items/103.png",
+      "bytes": 1977,
+      "sha256": "e0f7bc179493cefa246644bf9d474e8560d8fb2f45c1de47444d51f7a90293fb"
+    },
+    {
+      "path": "图像/sea2_assets/items/104.png",
+      "bytes": 1485,
+      "sha256": "d720972b0298692280f3acfee1e2e3750c0059068927474a78f00a426589588b"
+    },
+    {
+      "path": "图像/sea2_assets/items/105.png",
+      "bytes": 1629,
+      "sha256": "d4d97d88a224f79a7d79ab5a510dc6ea6b8849a96fc9d1fb5cb0f1347ba978c0"
+    },
+    {
+      "path": "图像/sea2_assets/items/106.png",
+      "bytes": 1261,
+      "sha256": "e08f9d63757f43fbf316f18e990f7cb04677e8dca0048abdfa81d161ffb9fe1a"
+    },
+    {
+      "path": "图像/sea2_assets/items/107.png",
+      "bytes": 1181,
+      "sha256": "bdc4fcd6ce6b57588d73218bc5afffcf736c6751715e26b4fb28d56bbe956ede"
+    },
+    {
+      "path": "图像/sea2_assets/items/108.png",
+      "bytes": 1440,
+      "sha256": "d0b7813eb4951c4fb9161d5975b6215ba0884335873c284601a9cea109169ca8"
+    },
+    {
+      "path": "图像/sea2_assets/items/109.png",
+      "bytes": 1178,
+      "sha256": "099a7cfb519b7707227610ff259f2e4c22d209b99058d618bd596e4906ce00dd"
+    },
+    {
+      "path": "图像/sea2_assets/items/110.png",
+      "bytes": 1107,
+      "sha256": "51ddd6060cd351606ff93a29ae6b42f045a89e81362d931db81075cf6f9a3cb5"
+    },
+    {
+      "path": "图像/sea2_assets/items/111.png",
+      "bytes": 1580,
+      "sha256": "544974be1377b37c9f8848c87e3ef23cfdf7d1ca93fb898de4111a6a82357a6f"
+    },
+    {
+      "path": "图像/sea2_assets/items/112.png",
+      "bytes": 1702,
+      "sha256": "e3e45c2e92be32ea27a41cf8b337f76f536aaac1636dad5d4a30c1b9ebd700cc"
+    },
+    {
+      "path": "图像/sea2_assets/items/113.png",
+      "bytes": 1657,
+      "sha256": "06a8c8e76944339d4ee97450fed5db4b833ac01fcbe799e69dd17b74410c8102"
+    },
+    {
+      "path": "图像/sea2_assets/items/114.png",
+      "bytes": 1612,
+      "sha256": "f93fea8900435da14f2fc182c7bd17fc2668fbe1bfae8e6760b848e5e22e588f"
+    },
+    {
+      "path": "图像/sea2_assets/items/115.png",
+      "bytes": 1777,
+      "sha256": "f15107d7dc152ce75e3297b581a248c9d186550fd1e41ee3d34582cbd8d96ad0"
+    },
+    {
+      "path": "图像/sea2_assets/items/116.png",
+      "bytes": 1613,
+      "sha256": "9d17eed3bdba514bde772f229f093c53ccd9e81c9759d80f8ee8c42102540213"
+    },
+    {
+      "path": "图像/sea2_assets/items/117.png",
+      "bytes": 1388,
+      "sha256": "ebdefb54e61472d7c385b12667b435fc425303d0d6040828dc8b7e11a28fbc35"
+    },
+    {
+      "path": "图像/sea2_assets/items/118.png",
+      "bytes": 1752,
+      "sha256": "a76d64db011f1d51c3eae457bdcbdc38acd52897f11c1ee5b2de74de507f228e"
+    },
+    {
+      "path": "图像/sea2_assets/items/119.png",
+      "bytes": 1502,
+      "sha256": "3a2800da0702c0cb33a2922b6e9bf92e0cb79444f0fe1f8b6846d29bc2facce3"
+    },
+    {
+      "path": "图像/sea2_assets/items/120.png",
+      "bytes": 1274,
+      "sha256": "222732d7a97860cdbda3041bbc2c8be66be3f091c9b81d788c972d19135f31d4"
+    },
+    {
+      "path": "图像/sea2_assets/items/121.png",
+      "bytes": 1633,
+      "sha256": "b946255636fe683e45d31000b3d66dd1f1ef55b2650e1b918e69aa339cc8009b"
+    },
+    {
+      "path": "图像/sea2_assets/items/122.png",
+      "bytes": 1850,
+      "sha256": "a4ed14fd43384f759bd486647db11ae4b405181a99a1c09a73a0ddf64b285969"
+    },
+    {
+      "path": "图像/sea2_assets/items/123.png",
+      "bytes": 1461,
+      "sha256": "df1a03dc5ef0587dbb9bdf1dd9f85ff481847eef3cda9c4e2bfd4357fb26c102"
+    },
+    {
+      "path": "图像/sea2_assets/items/124.png",
+      "bytes": 1039,
+      "sha256": "7f3c6cf121cea35d539ac58152bc7f5d22c73214954f6388059b71d10952d694"
+    },
+    {
+      "path": "图像/sea2_assets/items/125.png",
+      "bytes": 1277,
+      "sha256": "7a087a828db350af2142a99b917a745dd30201308ae567ae47ce49156dd6dd80"
+    },
+    {
+      "path": "图像/sea2_assets/items/126.png",
+      "bytes": 1506,
+      "sha256": "a05b2a2782b5f1850b8518e5d748596d4b4769ea617c82c3d23e61156c95866b"
+    },
+    {
+      "path": "图像/sea2_assets/items/127.png",
+      "bytes": 1496,
+      "sha256": "939412f2abb1dd2e6a333f0a145a75566c67158b27bb97b34c79ebdf260b3edc"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame00.png",
+      "bytes": 550,
+      "sha256": "39a75481325254a80d683287829908be34ddfa5a817f414834b39cb444ad892c"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame01.png",
+      "bytes": 565,
+      "sha256": "8f0c0b3f74732668c3c8a73a8dfecb2bf98246d8f8145f82f55097b227242cbd"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame02.png",
+      "bytes": 576,
+      "sha256": "ebbb578370d8ab924235d176fcc7e97dcf0c4cd9fcf5c451017d2ebed510ca73"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame03.png",
+      "bytes": 524,
+      "sha256": "29fe7702988c76021bbc2329d884ae06acbf2383d79fd358c4bcd8c42b2b3b6d"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame04.png",
+      "bytes": 588,
+      "sha256": "d079c498988c3fa2a1b5a1a9e612102f613029c2534ef8d2dd851b769683012f"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame05.png",
+      "bytes": 588,
+      "sha256": "2cbd352b9287d74b9356829ce8a3ec38258b9c207658240c17bd2bc4ec0a3980"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame06.png",
+      "bytes": 527,
+      "sha256": "f080e84b6fa18cc589f784921a355e89f28ab2918dde627bec26539c35caba45"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char0/frame07.png",
+      "bytes": 520,
+      "sha256": "1a30643a50c84243c05051b25f1e14ecb155c4ede4fb23421afb4143569415d2"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame00.png",
+      "bytes": 520,
+      "sha256": "4b92f7af57406261c4e41fcd11850d6d4ecc8879aa8a0bfee4652ec02161d0cf"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame01.png",
+      "bytes": 515,
+      "sha256": "71250443e829859c023855d019429e831985b77983942c7dee80776bc74633c9"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame02.png",
+      "bytes": 524,
+      "sha256": "ee090e7b1a65c2169cf18fe812bf1cd815821d8dab45e55db5085a6944daa54d"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame03.png",
+      "bytes": 530,
+      "sha256": "449ac9be6c173943cbfb6b8cfd3e63533a50d993c17e381c230921e2de997c12"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame04.png",
+      "bytes": 587,
+      "sha256": "1541c049209850c8e79e3b721600e32f7984b87cd9bd366da9963fd013af3e90"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame05.png",
+      "bytes": 579,
+      "sha256": "a6a2bdaee003b8775f7a7538c751c13cfc7cbf3f1fd8f502243a05cdcef849d5"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame06.png",
+      "bytes": 557,
+      "sha256": "67e8e7d760318d44efc5c09c6ecd538184876fe3a711e6c4b8bb6b5bd20f5899"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char1/frame07.png",
+      "bytes": 551,
+      "sha256": "d1721b64c11afac536e458625b0a86c47f5c34e2e6ee5777261af81f3cc13dbd"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame00.png",
+      "bytes": 485,
+      "sha256": "204958ffaeaebfce6ce54670244b37ad0933c525d18dd361736c677b30e52ba4"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame01.png",
+      "bytes": 476,
+      "sha256": "a1f93805455dc22f4015f3d0e5d3545fa84c996693ceaf5fb844706a20885070"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame02.png",
+      "bytes": 455,
+      "sha256": "941bf7903bf4a5a84f8f32f6d4e0557f1a92adc3a3663c9fcfedea283a6eaa4d"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame03.png",
+      "bytes": 482,
+      "sha256": "c1bf621d8d55587cc117f05f94b7924fb151c09c80f5790ed506b03a73271d23"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame04.png",
+      "bytes": 546,
+      "sha256": "591779cf1df320ad2e52f2847c89758e6afb782d7fae5d07abd3e8cc78baed11"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame05.png",
+      "bytes": 546,
+      "sha256": "d0cf2dc38ed6455a3567fb8f6044cae8b8e494c150bc7b328a08030e63b91c8b"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame06.png",
+      "bytes": 461,
+      "sha256": "586be999f3e5c5147c98cd71d0fcc2e73b5eda30e66bb9ab18f7af51b1744e4e"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char2/frame07.png",
+      "bytes": 489,
+      "sha256": "75679c387c85dd8d51a045e5e7d1ff44c6b2eab95d2c53e0229b7460f9e681b4"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame00.png",
+      "bytes": 594,
+      "sha256": "83e9b91efe96fed3792ac30a36401c960d8a245a39ea1f9ffd73acedbb446278"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame01.png",
+      "bytes": 597,
+      "sha256": "abcba0c12b6ac41d773c371286fbb2bce965f8d4df01ee5c00982b9f20208974"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame02.png",
+      "bytes": 582,
+      "sha256": "0c10a478b66cd5b5a843cf0ea6b55d07a59068ab37481d743ec7eceeb1520da2"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame03.png",
+      "bytes": 593,
+      "sha256": "531a8676a96be8bc4c52007fc7db7a5670df4c7b7e9a0ccce39aaa2a27a65348"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame04.png",
+      "bytes": 596,
+      "sha256": "e7286d76581ee9b45cda6e16f52fed9ebd11bd97de89d5371de3a8867540a4eb"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame05.png",
+      "bytes": 612,
+      "sha256": "3b659143dae755ac9beb3c78c1c9cb874538962d7c648ff1f0e1610b0ed55359"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame06.png",
+      "bytes": 581,
+      "sha256": "cd6271ad683df512d0a82d1db2b5423ecf47cca0de0af5c174f8960a692f1e79"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char3/frame07.png",
+      "bytes": 613,
+      "sha256": "4f52c14dd32e292df9c8638f2ec4a63af23c3eb63f3221df7d7a08afb023bc6e"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame00.png",
+      "bytes": 481,
+      "sha256": "1b80fe39d61ddd815b75d126f14c388483892511541f02b648645b4389697bdc"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame01.png",
+      "bytes": 462,
+      "sha256": "d0c2153715e261183cb865d93c33b9e4e6f91ee436ed6792398beb044645511c"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame02.png",
+      "bytes": 490,
+      "sha256": "393415a2c6a3ec34a1a34a1c69d980806b01048c1fca2f07cf3e3f453eb98643"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame03.png",
+      "bytes": 513,
+      "sha256": "a1c64b4b730e2c7209c7e3fbd1953a5876897b2370cd304bbe499ff2c03ca3c5"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame04.png",
+      "bytes": 567,
+      "sha256": "a868d329bccd773686d47bf16ee2053c6bb3b7373eaffd74440135d3b1021920"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame05.png",
+      "bytes": 546,
+      "sha256": "f33596160dbbc49015a0c88fae47973bf47f98d5ef4f6e171b3a7cb5ceb1ca8d"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame06.png",
+      "bytes": 503,
+      "sha256": "93abac93e854f60d405e51174993f3bae19656f31f5ae72d2ae64bab95a7e680"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char4/frame07.png",
+      "bytes": 506,
+      "sha256": "63d6bbb53e5bd666c2d4cb8f3c0d1ecad4f09bb4e59d90fb8893e17869a4e4d8"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame00.png",
+      "bytes": 549,
+      "sha256": "a3e7cd98c4de4c46e112ea337ffdb7041d31789091820c295782a8839811ad38"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame01.png",
+      "bytes": 529,
+      "sha256": "0004176688814358c109c4cb83ca078b33091d8657545565c8ce7a8f179e8365"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame02.png",
+      "bytes": 515,
+      "sha256": "a025970adec0542af3ce760a69505e939a4f1945470b67836a40308b1fa008bd"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame03.png",
+      "bytes": 523,
+      "sha256": "34585fd858e5956f53dfeca1d1842d614734ca53a03d9bf10d88788b4e81c929"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame04.png",
+      "bytes": 603,
+      "sha256": "cb21b62e6eff176375f34e745ff36ded10632bdad23b0e45010de6378fe765c4"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame05.png",
+      "bytes": 582,
+      "sha256": "9fe8988dfb883c480a57853704013c2b973e5a1e1eb81bcfb453cc3e915a5cc5"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame06.png",
+      "bytes": 532,
+      "sha256": "af03f5a81e0c9657088f7801a07d0d072622fc8f1d7224edc3b48f174826710b"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char5/frame07.png",
+      "bytes": 545,
+      "sha256": "44dc987a45148175123f1c089f07af92f20378646543c9d05f6dabc9830bccb7"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame00.png",
+      "bytes": 484,
+      "sha256": "506d5c49a31226301917780aab99d8a1ace19beb48ff405117f731274b08919f"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame01.png",
+      "bytes": 460,
+      "sha256": "65317ae19e44ce8eda63a2d7e26ab29a7bb98f8629de3bfbfddc87439b26f507"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame02.png",
+      "bytes": 509,
+      "sha256": "ec942162fbe4daf72001b14f73414c03f6b8108c9910035f90a1b34a868e0d48"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame03.png",
+      "bytes": 489,
+      "sha256": "ac1772a4580b21dad0f20d9f40e4fae27871e11561b78d7865df9c8df5c6c7d9"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame04.png",
+      "bytes": 501,
+      "sha256": "6b0e76a817f114f633e52bb5725ec40823cd22a6070b251d043f3390c6d110a5"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame05.png",
+      "bytes": 512,
+      "sha256": "d6cf27c1f3846870a96f1427c109f3fd71db2f296574cc956afa64c6024f2747"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame06.png",
+      "bytes": 511,
+      "sha256": "de4c323500ab3c3e9de62269d26a08254a378223ed803d09e492316b0407e824"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame07.png",
+      "bytes": 503,
+      "sha256": "8839dd0ca9c4ce8336941a8a92120b3353fdafc37fb2b4ac1d2a54f4c11029a2"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame08.png",
+      "bytes": 483,
+      "sha256": "7c4b5c9fefd2782f35f87d0c9724c0debc0641a4ce8e86d685545c410b66ab02"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame09.png",
+      "bytes": 511,
+      "sha256": "b3986bdc928baef153259f93ee0bc28d9d9eff6d8911341959d144a89f74541a"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame10.png",
+      "bytes": 487,
+      "sha256": "8a74a72d4415739bb403cb31d08f1146eb581299e444c3bccb7b014f65e80630"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame11.png",
+      "bytes": 480,
+      "sha256": "79c114dadb1f210f356ca6c715614a429dfd61379b010fe73ebc02f36657bb27"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame12.png",
+      "bytes": 550,
+      "sha256": "18de4f3680e834204b71f7e8caa50f4ce918ee8a360400313991002a3a2cb558"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame13.png",
+      "bytes": 545,
+      "sha256": "5add3edd5fa0bea4ca4e9b42adf74a239b314c898313be62d4d3784b58a9e195"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame14.png",
+      "bytes": 478,
+      "sha256": "f0f58cd50ef154abfeb4bb88ee515b85dae8067112e18eaeba51a0be329b3bd5"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame15.png",
+      "bytes": 476,
+      "sha256": "7a8091a88fe6532273ec8125a55be55a0054fed08ae26db8d19e193af65e1969"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame16.png",
+      "bytes": 535,
+      "sha256": "fca1562c4d94416be4cb208496accf3467baf38124d4a803b5c59e6e56f40904"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame17.png",
+      "bytes": 536,
+      "sha256": "f8a564c351ba94ec223ce5d9fe7015b81534f61efee619890d9bf53e5a031943"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame18.png",
+      "bytes": 357,
+      "sha256": "3e56db1de8f300c35b0ee2eda5eb73e10d5e5d9ffab433d1cf36c15ffc75fe8f"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame19.png",
+      "bytes": 358,
+      "sha256": "9dcf7c75c1cb3a1dee47d0e50cf7b09f24de429e6cc9a3fa26f9aab80480985c"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame20.png",
+      "bytes": 637,
+      "sha256": "fcedd837b24fd1a93f8c8a3055acdfd063ad2f2fcc6d587d2e9f9e9ab6b54613"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame21.png",
+      "bytes": 652,
+      "sha256": "8fac0675c1683a5d4dcfc4b1512d48f0daa57748eb06dff0f0067fd6f37a63e0"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame22.png",
+      "bytes": 545,
+      "sha256": "138f27df1e1c729cc7183a3bcd46045a182a9a9be16df18c211fddabeb15097c"
+    },
+    {
+      "path": "图像/sea2_assets/npcs/char6/frame23.png",
+      "bytes": 532,
+      "sha256": "c2bdfc73b26581587444bc3edbf0b055f5925cb5f0ee1e22d57b4740d0cf9a39"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/000.png",
+      "bytes": 3574,
+      "sha256": "ace629e15c2e5d286212776cfd45f6df35a60dfad56d66728a55676c92915bf2"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/001.png",
+      "bytes": 3430,
+      "sha256": "708460fe4743b0172773984adbf76aef0f1c9f7b03a0ea0179f736ee64953352"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/002.png",
+      "bytes": 4081,
+      "sha256": "3f01443b953496f9e71e3af82f7b4e5923d616a23e9050128f3d945792c7ad81"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/003.png",
+      "bytes": 4161,
+      "sha256": "548e5e512c7ae338013d3662cf716ba5ffc3ea4013285a0586beac3905c3f595"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/004.png",
+      "bytes": 3286,
+      "sha256": "07a05e5e7d65a682803b8524ff37714f9fee66ed2d663b1db36ddb8a2f0efaa6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/005.png",
+      "bytes": 3377,
+      "sha256": "b2d339de79f39ee8599209c8f4aaa85ed26c6e699ec42435f9a39a872dc42750"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/006.png",
+      "bytes": 3227,
+      "sha256": "96677f033b6a7c8e2d909cbb57d8517cc20fb603e81f10371f15bfda3f48680b"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/007.png",
+      "bytes": 3491,
+      "sha256": "b201319bf86b752d95d99de616156a4110b6eee27f9b68bdc91d25da59370749"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/008.png",
+      "bytes": 3681,
+      "sha256": "cd5c830db1ed511ccd3a2594037f8162cf98bb449604ea82d88361313a2c204e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/009.png",
+      "bytes": 3610,
+      "sha256": "b579547fa9a6e11a0be632d241e21142f4fe867ce77e75068709e0895431d914"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/010.png",
+      "bytes": 3987,
+      "sha256": "d764bebc7099101d5708007cd1c5fd452fcb0f2b7fb09df392936bb44afbd7df"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/011.png",
+      "bytes": 3072,
+      "sha256": "1a06b6bc5de33533ad26405a1180b16e17720afb1578a35bb988e0a61336fb47"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/012.png",
+      "bytes": 3321,
+      "sha256": "e6402f2ce4e48fefb09c33f0df276e3f81d9e8a1ed2da3a3a2cee910f4b38f05"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/013.png",
+      "bytes": 2981,
+      "sha256": "f434c6465fc91bf019214546c7e18beb4585a9cb1ff843fbd85b20d6823fbaea"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/014.png",
+      "bytes": 3455,
+      "sha256": "13eeda5e7c0dc245e4f1c9245bc8b0f062235f46ddfc5c4d0702fb5e082412ec"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/015.png",
+      "bytes": 3877,
+      "sha256": "e1e6985453f3d955949de3cff50f57ab9bd07bb5266bc2758d7f5740169bf93a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/016.png",
+      "bytes": 4329,
+      "sha256": "aa51621b9b2210f0924e420d4a5f67108001b62b0b088a69fd1b4cf51ea4c889"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/017.png",
+      "bytes": 3618,
+      "sha256": "c29fc8323cb24edfc34ed62d2cf473f96304efbb5efe9c1b155e2afa93e7d21a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/018.png",
+      "bytes": 3443,
+      "sha256": "44d26d7c0ab7346478f24202b14d600121bddcec27a3ee5aa01a9ae0606b38d0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/019.png",
+      "bytes": 3528,
+      "sha256": "70de33d4a6469d2ead3364906b0a641785b824fa7058309ebc6b9999679ba064"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/020.png",
+      "bytes": 3808,
+      "sha256": "7cd2dd5f8819d173ed5d6bd00d3e8680d9195dce127c8f9382693afea24393e7"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/021.png",
+      "bytes": 3566,
+      "sha256": "5c4707a1a276b3eaed7f62bdeb72b9deab4bd726c58343ba078a504fcd2816e1"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/022.png",
+      "bytes": 4674,
+      "sha256": "c628ad2418bc5f09ffa913f9dceead61f265216e6a7531bdfa1b955d1a70c3b5"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/023.png",
+      "bytes": 3409,
+      "sha256": "f944bc54cbef47efda34cca17f2c43fc32741ae5caa0a4962a19a6d5751aef27"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/024.png",
+      "bytes": 3249,
+      "sha256": "3546ddeafca5929620d5334cd6d68aa8f647055ba7186e32a9b1c37c25122e94"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/025.png",
+      "bytes": 3686,
+      "sha256": "46b9c7b42ac1066605f81fce3de4a5b889f08df7ffd1d978aba8ba8d411df3b2"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/026.png",
+      "bytes": 3105,
+      "sha256": "814efd7da331000e8146ebda9bb90ea70e896bb91fbaa2925dca0c51517eb518"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/027.png",
+      "bytes": 3790,
+      "sha256": "264bc27d21da97f7c7e453bb44737de3a170ca2d8207371b31143632ad1e03c5"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/028.png",
+      "bytes": 3498,
+      "sha256": "82d1bf5e9a4cecf428fbcdaec23268cee452bb0883b0d3bee2f611c1826407f6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/029.png",
+      "bytes": 3572,
+      "sha256": "92779c5e4439774cc49f72079d90b0dcdf6842e0ffc6c96cfed4a6209b7ab001"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/030.png",
+      "bytes": 2911,
+      "sha256": "ec7849a35c04f9046ea4d3e8941b7077fa91da5c1bae160fef6418c56c60292c"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/031.png",
+      "bytes": 3139,
+      "sha256": "7820576cfd75a9a0db98c23349e2947f83d64425de2cc54f37a9e63ec9e72efe"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/032.png",
+      "bytes": 2857,
+      "sha256": "307a4e6edde99b2f5e1b8d3ca1715179a82697eaeb025f8666a0f9ac812cdb75"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/033.png",
+      "bytes": 3158,
+      "sha256": "60bb94bb20c324803567bf691553070327ce4403f15922eae44e1bc0e65dcc36"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/034.png",
+      "bytes": 2755,
+      "sha256": "1e49cbd81fde8c1f386a955845b8f5b45f6044769f0d2bb4f852b8f055c69e9d"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/035.png",
+      "bytes": 3265,
+      "sha256": "bfd3a2ca3e50a07df07eb3ebf07b4f9c1d08ae5ce2c5ac2adf375455711cc93f"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/036.png",
+      "bytes": 3242,
+      "sha256": "7da93a19f252aa900727f3d04330d45b295506ddc827f575d5d67495d48ccc1e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/037.png",
+      "bytes": 3472,
+      "sha256": "66260afcde5290c507fba40b741eda6defd65b97dcd958eeb68e38c9b188b421"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/038.png",
+      "bytes": 3172,
+      "sha256": "bb8e01388ff891c78ff43378cdf1dbf971d8597a19b704e8e06b1c5ef8a657c0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/039.png",
+      "bytes": 2944,
+      "sha256": "9cd9db4ccbf7fb752378bd6aa5bd855857c48e8af398ba24cbedb3e26bd16375"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/040.png",
+      "bytes": 3544,
+      "sha256": "87dd8169fb5fd7990514a64833dfff7f9620527ac792a2da2347061ed0c3d85a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/041.png",
+      "bytes": 2766,
+      "sha256": "8bfb916c27d049a28e84b46027be4129a3cbeaea8cd72d7077bb64c8f0361736"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/042.png",
+      "bytes": 3165,
+      "sha256": "b053ac44689da2011e58a9045fb704c04239f1119b63f6d0acb452523de97288"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/043.png",
+      "bytes": 3292,
+      "sha256": "32669b9718831c58df36d7f9cde42bc09d98a4607633c216857016d3f85d386e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/044.png",
+      "bytes": 3010,
+      "sha256": "263aaaff0ab62827b0177f929181997e8563b3d87e6bc14bc2d2bc262681eb14"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/045.png",
+      "bytes": 3581,
+      "sha256": "0ccfa15741af8f1ef6dca673be6bb1c8287865ee051cd052ea73efdb4a54246c"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/046.png",
+      "bytes": 2999,
+      "sha256": "21c6d0beaf65ab6b2282570cc2c6b270fb187b18c032fcd4f419e1be486355ef"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/047.png",
+      "bytes": 3221,
+      "sha256": "0a79ea320962ba2e820c17cf9839c47e31086711fe219bc033a05f5c4abc1204"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/048.png",
+      "bytes": 2790,
+      "sha256": "48b1f87836df3af6c72d0a1d433787182167d17e415f831c28ae9a57d5a7f1b2"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/049.png",
+      "bytes": 3333,
+      "sha256": "5c422e3066e72d3452f50005c27ba5d473a8c0e18435352a151148f553cb63aa"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/050.png",
+      "bytes": 3013,
+      "sha256": "8ea4c1722c21b973905fc37e31e6b7dda74c3b41a01a8b9482ad3e1d90a95ff2"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/051.png",
+      "bytes": 3370,
+      "sha256": "b2e80fd84228383937e5d1da51389ae2b67c6c50feed892784d3988e30be807b"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/052.png",
+      "bytes": 3395,
+      "sha256": "4ebe342faf383291a5338451b052208d689945f59fe5fbd5db3b998810c03fb8"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/053.png",
+      "bytes": 2556,
+      "sha256": "48dc6733d0bfc57118b5810048354f57524f0168ab3afd4909a8402599b3ec05"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/054.png",
+      "bytes": 3117,
+      "sha256": "f265ef2ec4f4181305615183d21ebe325fa0ea38df23c039787c0fcb9caaf933"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/055.png",
+      "bytes": 2760,
+      "sha256": "fe93687f5deed73dd9c765f47b5c85255896858495ee62b7a55be0dafa751fa0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/056.png",
+      "bytes": 2796,
+      "sha256": "a82c21245be056670806fbea6e576caae2ee8563a5a99527947dd7e1598eef9e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/057.png",
+      "bytes": 2927,
+      "sha256": "32eae7363f4a8259fcf0a6fdb1b774f2020463445f228429901e28a35a0fbad0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/058.png",
+      "bytes": 3414,
+      "sha256": "3144a89397ea88a8e802a3f1d3efff151fbab67a3a7a2fd736b7806a43a04a21"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/059.png",
+      "bytes": 2988,
+      "sha256": "6c3b242156b0e480510beb52de334e740c18906743d4ba9801b67e6ec2a8397d"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/060.png",
+      "bytes": 2595,
+      "sha256": "a2c02cc6029564dcf42309d7a88f26ae87af1626e58ceeeb9e51179c7450583f"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/061.png",
+      "bytes": 3133,
+      "sha256": "de837fffea15529af0e0d5795dffcc07b3e628737afa72a9c9a641f96ad3419a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/062.png",
+      "bytes": 3117,
+      "sha256": "289cc475b42fcb8c755c60bf1f5a8c2b0b7782ab799bba73b7afa5d85184a6d0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/063.png",
+      "bytes": 3520,
+      "sha256": "54b06453a7758904dce7658724eb1733c0ee5f31e0427734cd5b92a8751aa29a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/064.png",
+      "bytes": 3110,
+      "sha256": "dcd2e8e3050597bfa5a1a3c7e9102584e8f3d99fe9f36b591a9416b84f4762c6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/065.png",
+      "bytes": 3352,
+      "sha256": "92437ae8dda66c24a00d97e2d2cf76cd3733f9d12b8f6f952946bd6d6106a428"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/066.png",
+      "bytes": 3284,
+      "sha256": "b1430171a591f076389ee74f6a2daa16a14b07bc287b58b900a0c182cd49420b"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/067.png",
+      "bytes": 3694,
+      "sha256": "684bdaaf72c64e473080f37481d2cb511c64754c0911438d89eb49cc2bf1dd02"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/068.png",
+      "bytes": 3091,
+      "sha256": "dc97f7d6de3a181c4c13729acaf6d942b873e18177ce8174324cb05c8ad3b004"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/069.png",
+      "bytes": 2933,
+      "sha256": "07faebf967e40b3a860e61c58a72d55fed7b3402654578c0138c9755879ffd9c"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/070.png",
+      "bytes": 3433,
+      "sha256": "ec0524074d4903dc8cf35f382d4069c2ba59b2f533a5060dd1bb6d68f6449310"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/071.png",
+      "bytes": 2937,
+      "sha256": "b044f6a9018bada0ddff5dfe57c652e8ab45ee7d1ead3f96a3458e70b1eac832"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/072.png",
+      "bytes": 3333,
+      "sha256": "deefa70f6f336ae7db73f66ee605bf73d4c6f1e5c8f742d8f7834f27fd4f8db6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/073.png",
+      "bytes": 3179,
+      "sha256": "81ed5ed95db3ae3655153f8a74ffbd0634dfb2c768bd5417731e7bb6bf72d7cb"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/074.png",
+      "bytes": 3856,
+      "sha256": "b1c15043bb3ecfae683173422cedf0503c822eb0f3535985a30fa5eb94be5f82"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/075.png",
+      "bytes": 3643,
+      "sha256": "b2d76c19454f0b70b37453c63233048c84dd9161158f74716bbd798b236c55cd"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/076.png",
+      "bytes": 3672,
+      "sha256": "94189914847b7fbbe4d0bdf81c446b27811398d9b6818866e9815398d024b440"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/077.png",
+      "bytes": 3683,
+      "sha256": "85cedb0f74e2d341b1674387cd340f4c078a09f6cf129decf4222cb13c0c568a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/078.png",
+      "bytes": 3621,
+      "sha256": "208dcf9db403e292d9d007b7f3a27b88f2f20efd960d13a9120076a7203c217f"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/079.png",
+      "bytes": 3222,
+      "sha256": "2498858019478964965dcf4ef1b361eefd030a5a16a1f3b5262b96455f521ad1"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/080.png",
+      "bytes": 3114,
+      "sha256": "6fd8931d9d3326e65a050930ead394438a7cc19f53b7f941db8f8197b1da212b"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/081.png",
+      "bytes": 3291,
+      "sha256": "0614cbb9985cb4bfb9275c66c2025506172f4a7457c5af4a851705e4def765dd"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/082.png",
+      "bytes": 3381,
+      "sha256": "e5fb14c4a9dac94c8fb1efdd3da8ec4325ae174b80fda6019637fbdec19065d4"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/083.png",
+      "bytes": 2978,
+      "sha256": "5981ccb339c4cfb6ba76beae14bc7079b8375bf2b71d941554b18cbc9d079897"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/084.png",
+      "bytes": 3485,
+      "sha256": "da2bfee450971bfa903daf9b049c28b658169298ca338821ae49ef2784e1641e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/085.png",
+      "bytes": 3478,
+      "sha256": "a970ef26e8288f70c7f37dd93a6cd8aa319024be8807cd10367b9481f973319a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/086.png",
+      "bytes": 3298,
+      "sha256": "d07bfe11ade20710d50847f85f41a554f0359bc5e8579b966a8285ac69f73825"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/087.png",
+      "bytes": 3898,
+      "sha256": "7569754fdac5508e2ef1da5a4586f58e14499403e0a9f74cd2d55d95f2bab836"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/088.png",
+      "bytes": 3405,
+      "sha256": "8d06b42241eecc77182ebac3c64cc9e388c79cd9f979f71b84159af415c520a7"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/089.png",
+      "bytes": 2947,
+      "sha256": "c8af022fb97860b22fd3706a60263af40508111d0b6ead47abfad11dac812e88"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/090.png",
+      "bytes": 3009,
+      "sha256": "8c3bb39202881b7e0c71edfde52a72fdcd11187db22e0821661cd0f7d879deb0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/091.png",
+      "bytes": 3571,
+      "sha256": "dcd78d44b839983539a567245620ac44bd4ba02cdca4f7bb054c34e7673dcd09"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/092.png",
+      "bytes": 3530,
+      "sha256": "63fe5aac428608941c83aa49dd771f2eb8ce73e008941c7d4076972c67b05522"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/093.png",
+      "bytes": 3790,
+      "sha256": "b1743f928ad8a9cb43d53813a4ac9c680dba54a1a183629ebcc53d631d29bbdd"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/094.png",
+      "bytes": 4681,
+      "sha256": "b0fdd065ffe525c4db9a58ffa767d2861035982574cf355551067016c83155d6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/095.png",
+      "bytes": 3226,
+      "sha256": "f4e8130ceed4bc8aac0a933fffc2188db9a846b0d44d24d1eca40d1f93e1d57e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/096.png",
+      "bytes": 2573,
+      "sha256": "5d9df44757f4de36506928ca63e8067620345128f460a8e4d5559a163089aec8"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/097.png",
+      "bytes": 3584,
+      "sha256": "43287f659915c7402becb2745815137b0bae5273535e9ff5f816f404557102d9"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/098.png",
+      "bytes": 3894,
+      "sha256": "40dfd4ebc6daec54b9d7b7b5d6e0ebeea3e8a04abbc84f485be8871f929f2684"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/099.png",
+      "bytes": 3257,
+      "sha256": "1963d3c42f48250997d55468d054cc9efc7b562cd103b74f8250d09f93bdbcb0"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/100.png",
+      "bytes": 2942,
+      "sha256": "7ae4d94df1c1f41fa2b6fe788703c262ddd5007462c88eabbdfbfa36527383ba"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/101.png",
+      "bytes": 3648,
+      "sha256": "4d1d8a3bbeed16a426b106ca2d92240724cf2bc7e8bf1f98c8be48ae2649f0ea"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/102.png",
+      "bytes": 3064,
+      "sha256": "e96f5616c712291e6f19105c3187030989f62d149c5dbe45136161c966774a1a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/103.png",
+      "bytes": 3538,
+      "sha256": "a697f045e71dfacaf2a0ee9f9f76d5cd30ec98c37fc92cad8419409112406e7f"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/104.png",
+      "bytes": 3831,
+      "sha256": "3d9bcc149b8f19dbefbab4b9eaf9dfa9c95c0853f3a9a109ff6a25ad2435b340"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/105.png",
+      "bytes": 3071,
+      "sha256": "28bcf10ff2d8e0f3680dbf8e9c38ea0c99fe54876d42a2f33e12062bc1bf656f"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/106.png",
+      "bytes": 3254,
+      "sha256": "fc967d05118c8d5668d3b9a21ef8472098e8075249c39de1ed72a6ab881633f9"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/107.png",
+      "bytes": 3442,
+      "sha256": "5e9d0b3be015470e0090632cb617d2a32b7173b8430bd08b30519c950aa7b442"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/108.png",
+      "bytes": 4040,
+      "sha256": "fdf9eba51de6390a22de24144fc137390ec8da4c10cef13d51486315fb87ac3c"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/109.png",
+      "bytes": 3116,
+      "sha256": "61d9a1be7933fbf48aa6d9dd03078be6bfb02ce20eceb49f2f91c90c250e9468"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/110.png",
+      "bytes": 3906,
+      "sha256": "fd062d8a097ea001302c78f7fc28fa5882cec1cb3d02a443dcdf2d6d68bcab95"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/111.png",
+      "bytes": 3711,
+      "sha256": "a30e7c1fb861c3af405de04fcef2b4dc7aa62ae09f93396b227cac319ec209aa"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/112.png",
+      "bytes": 3651,
+      "sha256": "2b2bfdf61c1fcda71e02371c742bebc90b9063817a4b8142050366339f7a8d66"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/113.png",
+      "bytes": 3271,
+      "sha256": "932f1f5bcdc9b258b4f4f3acb970287d23521fb050beded6d304d040a2df8925"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/114.png",
+      "bytes": 2333,
+      "sha256": "293e470bfa7e3c8dacffb8cf1bb7d64df6ea43b1a3ffe8baa0558e5d9a3a81d2"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/115.png",
+      "bytes": 2732,
+      "sha256": "d3bb7699a2541c839c5b97a7428baf0c3616c4ab881c33513b659933df71f0cc"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/116.png",
+      "bytes": 3554,
+      "sha256": "26ab200445099e777a79974795f4ad565cd026f68c465ebfc52c035fec877fb6"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/117.png",
+      "bytes": 3095,
+      "sha256": "afb8f683d79110614ec688ee90b5bda0bb2cf6efa6b029bd46a684ce4870f38a"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/118.png",
+      "bytes": 3178,
+      "sha256": "a7b57145f0ba61c75e8db7366470ee6c948690bd9df729a0e8e503ea565e26e1"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/119.png",
+      "bytes": 2924,
+      "sha256": "433262441b9f645f09f3667b9f41194f05e687975326ac597f2876ace8807624"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/120.png",
+      "bytes": 3375,
+      "sha256": "4214b485f3ca691b75ffc69f3bf9a4bcc58526b0a984f603922e3232fe3376a9"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/121.png",
+      "bytes": 3958,
+      "sha256": "4e5764f8907ad637445515c264c2be7cca7ba0f93d5098ce04333165d5e8e6c7"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/122.png",
+      "bytes": 3938,
+      "sha256": "2b0e3b83ab19e515734e7944f00c3205e2b77262acee944c6d5ee214890b58db"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/123.png",
+      "bytes": 2788,
+      "sha256": "b69f35c81b2b600194c25746441ee3054d874dc01a1fb9936b4277ab8357cfff"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/124.png",
+      "bytes": 2806,
+      "sha256": "f4d4d7939e43e5538afb0dff907320350fbd6fc0ecb21d166484ce8b664c3b5e"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/125.png",
+      "bytes": 3302,
+      "sha256": "89dfd6836dcf945db77d1e2933ac7dde342d886d5d8560b9b7ff61c82316ef44"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/126.png",
+      "bytes": 3070,
+      "sha256": "4b319a2f5dd1a7fd62b006951767321ad36b0fb531a6ebb08b203e8b6ff207a5"
+    },
+    {
+      "path": "图像/sea2_assets/portraits/127.png",
+      "bytes": 3564,
+      "sha256": "98e734c2f2e988efe7114165325e79d33edb142bb4661a586415a2b3b34930d5"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_000.png",
+      "bytes": 53500,
+      "sha256": "201db910f54bcc150932f95f16614cc7596c43225368b26ddb46cef562687467"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_001.png",
+      "bytes": 44494,
+      "sha256": "05fc0bb86c3cde008cb6a6b5a1dc0cc4a2e9880e84aab836e0a50c23679ace04"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_002.png",
+      "bytes": 59099,
+      "sha256": "aa858fd8e45d67c46864823bc207a1c4b6c2f5ee8cb4bad278505aa8eecdf807"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_003.png",
+      "bytes": 53690,
+      "sha256": "7ff44b2b8aa8cf39bc4ed023f584d6bddf9f3b97033323358454c7c554b45364"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_004.png",
+      "bytes": 22072,
+      "sha256": "9609a541ed7b904a57f0fcbcec3c170875419c7b5d3c1c168b7bcd3fab5bba61"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_005.png",
+      "bytes": 25464,
+      "sha256": "25a4722451c11e31849418dba7a088c32fd6941ccd7d7948fadc57445c0df735"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_006.png",
+      "bytes": 57719,
+      "sha256": "88b5e1c67ff6b791bc29a4f169725ace724907ba6dffb55ac7193a4cc59ed9ae"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_007.png",
+      "bytes": 62294,
+      "sha256": "bb42cfc6b71fcc5deba9902405e1d2345a1171c19190b6c2b2b7c824891a736a"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_008.png",
+      "bytes": 51425,
+      "sha256": "6e3006920a16f6802a30a36ddcf91b5f702d7e233d5c85d97f46358239d927f9"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_009.png",
+      "bytes": 52966,
+      "sha256": "5516ada1daf52e60011fe8522fd25c87b0d088ad25f62ccb26a5e03f267f2ad3"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_010.png",
+      "bytes": 65557,
+      "sha256": "d94abf29fb1377fc650ebde44d8914ec126c17d3be23c5b38f6d5453ad3da0c2"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_011.png",
+      "bytes": 61613,
+      "sha256": "a11b287df54624f9e7ffaf6e028ca3a4945833987a8b4d011e15e4b2b4f29164"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_012.png",
+      "bytes": 43563,
+      "sha256": "0f24db75361b3a1258be205d39ef6526e902f0dafc8f76ed35bc17f84c374cf4"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_013.png",
+      "bytes": 71162,
+      "sha256": "9370fb4cf9bf581ed718d94c0c8cea7c1d04fa2e74c9421d4934e2ed54994d7c"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_014.png",
+      "bytes": 53580,
+      "sha256": "498591fef66f4678acd53a787f96a85c3f5f7300bae4f8780b9d7ecdd44353ca"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_015.png",
+      "bytes": 34928,
+      "sha256": "e2577beb67ce7489788225097359743ba2371d1c834170748feef65578ff9ed4"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_016.png",
+      "bytes": 51661,
+      "sha256": "56da9e27f87e78e4c9a974fda8e49edd26adb18dfe735e8f4f7578422a1aa049"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_017.png",
+      "bytes": 46539,
+      "sha256": "6688471f3f8af68e9353866e7b6aa0ba62b77b9cdfc46c9a1b1cd49c7d58b4c1"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_018.png",
+      "bytes": 37766,
+      "sha256": "e8a36f8e8dba1c5a50eb7c0614e2cb878456cc1870f44fad3ba0dfcf011d75ab"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_019.png",
+      "bytes": 26726,
+      "sha256": "ad6fc650b3e760dbf8e41c2b50c5e75adcaa98274e81a595656caf9f353c9d37"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_020.png",
+      "bytes": 38930,
+      "sha256": "1d262977a69e1b496d0750f29ff0ffa7c10ada8a71d1725f2564f9b676b42f6c"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_021.png",
+      "bytes": 24559,
+      "sha256": "7e6899a941e6a9f4567e27baf3491bea3c0618a5a4cc4904644ffe77f4002a3a"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_022.png",
+      "bytes": 27199,
+      "sha256": "cca2e6d85d6605ad84262377458e77652a6fdf1a685e38b5c9cfc52ae62caec7"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_023.png",
+      "bytes": 45299,
+      "sha256": "b843dfdc9b6e4fdb88e847cefb2896e18174518d69395e486019b340705bb91b"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_024.png",
+      "bytes": 46368,
+      "sha256": "7b30b0c9c696b1cf8d9ce5a204eba3586ff645b12118b7ac2987f55dd9d66592"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_025.png",
+      "bytes": 34956,
+      "sha256": "61c54ac9fb85acd2b64596fa21a5e8278d222ffc5eedb319f6530f1c254f25d1"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_026.png",
+      "bytes": 37409,
+      "sha256": "84fb015747b3a6df3b2356e287fabc30b123f5971e6fa04d81a85e8e368a3cda"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_027.png",
+      "bytes": 37103,
+      "sha256": "ce91a62a7a4a7e55c6c95853051cf8d0bd6a16346f69dfff38c9fe21595dde3b"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_028.png",
+      "bytes": 41923,
+      "sha256": "86ee39691ac4375f763298166a3c1f9eb58ae6a693696799ce8a0b08612691fc"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_029.png",
+      "bytes": 59756,
+      "sha256": "7a9e5c92d4b47ef1a8191313d90d72d7e5d57a6df2e9a4905961f4fb4fdaaa81"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_030.png",
+      "bytes": 45233,
+      "sha256": "1c2d79dd88b58e633700bd29ce23d632acff68632a1217c9236933b03c5b9faa"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_031.png",
+      "bytes": 45527,
+      "sha256": "c5b1d49570af66679065883e4d4d7264dd58b1dba03d6edb1e1e846706cfa230"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_032.png",
+      "bytes": 38828,
+      "sha256": "bc0e1419814e84c24d007c3c6da761d715d1bfd13b2ecb77af0588f289846a95"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_033.png",
+      "bytes": 52101,
+      "sha256": "ba4b5ee290c3bff42183598eaef316d17fd180d40f430a8312cdbf2a44d70001"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_034.png",
+      "bytes": 50714,
+      "sha256": "0f77c5e7ed514bd165a1a2252479b4ba65236661432b108c62b34170379f0418"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_035.png",
+      "bytes": 40286,
+      "sha256": "aa1d7111945b4f7f7bce20192256b7c6f3942d0b1430dbf7fdd886c533ee3c9b"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_036.png",
+      "bytes": 37070,
+      "sha256": "e3aa6fe214686e11f7a660a453a90acac04d66cb28de479e39ec6b2ad1b0667b"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_037.png",
+      "bytes": 50820,
+      "sha256": "e43344abb3d2d3b2a00122d86e589693e7f3cc0e534d8f6f5924f2287017265d"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_038.png",
+      "bytes": 40073,
+      "sha256": "8e5d783d3c0ed2e3e7ee018cc3a088050655f00b9af349e8e661600c7e7f0a07"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_039.png",
+      "bytes": 42862,
+      "sha256": "49365744095820faafe8e25bee4be3113529a95b4a384bd6ac831d6b18ddbc09"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_040.png",
+      "bytes": 36772,
+      "sha256": "9dd0b614a7939e3f6e38b44c50399ac0770002f530c9fd35e10692148e57b913"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_041.png",
+      "bytes": 32352,
+      "sha256": "f48eb2c46c5215af16f50b074eb4253c994c33ade6b40bdfdaeb440c3a5f95f8"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_042.png",
+      "bytes": 32909,
+      "sha256": "4cae1490f7b038c75cbff21a80a63b3bc6047978f573d6644986c1c09f7064f4"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_043.png",
+      "bytes": 38908,
+      "sha256": "9eb64eff0b518eb8bc5c0529f103f22c3d200046f91a9266a68440eb51a3c0e5"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_044.png",
+      "bytes": 28894,
+      "sha256": "94be7f7ec216772b0f42ee864eb4110e3511f9233df2778788810f62d40aa4ba"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_045.png",
+      "bytes": 37481,
+      "sha256": "aecfb52c134cbdc1c52d5d4ed0aa5f5cd409d599fb92af827620f4c10b259de5"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_046.png",
+      "bytes": 39170,
+      "sha256": "3f96c5295bc2cc8bdd7ab32470cddb5adbd0358934a4fd055a30e2ceb18171b8"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_047.png",
+      "bytes": 27458,
+      "sha256": "f499cfe24be4d0c235605e576aeaad6bce3020241a67a2b03075e3d1fab9916b"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_048.png",
+      "bytes": 40822,
+      "sha256": "abbd825a064990d1da600d8c9486b5b4491398a71272873a085e143f3f6d763a"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_049.png",
+      "bytes": 30072,
+      "sha256": "721e311d58bd896f699da2e30eada033eee0371119067aabbd3cf86ff4bad191"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_050.png",
+      "bytes": 39715,
+      "sha256": "048338140f708923f824c90e7abb36193d00d634f912f2889d09c76dbf3f271f"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_051.png",
+      "bytes": 36585,
+      "sha256": "0877c3fe48e4c490576463d81c9f2b02c580bb497d96ac8e71ab18c5b074357c"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_052.png",
+      "bytes": 31526,
+      "sha256": "4f3f6b0abc7f1f29c9fe7b5635f181b6991e8914b60f7bf2e25596fdf70bb7ea"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_053.png",
+      "bytes": 27107,
+      "sha256": "671bb16f8ed25bf03755b757191d26f6b4f4dcf7705a170ceafe6996ff084e8e"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_054.png",
+      "bytes": 32078,
+      "sha256": "3f8c2ff5a26d25d6ad12e384f8b8e9d23ebe9f6c413288873302e39c9de573a0"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_055.png",
+      "bytes": 31575,
+      "sha256": "9ba0a957cd27ea9a64c88d332c2353ae71680b15d98946ddf973d6bdd2433065"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_056.png",
+      "bytes": 32644,
+      "sha256": "a9d9bf461b50ddc6a04b7793a0c60363ff796e08c11c280753e3e35d21729719"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_057.png",
+      "bytes": 31971,
+      "sha256": "9f598f88fcdd35bea233a16498760dc1a080145359c6b49765312ccbee2f5610"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_058.png",
+      "bytes": 28654,
+      "sha256": "124b225e244863187cbeaac6a45977b0acdc6f161fd7300192f6fca572885338"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_059.png",
+      "bytes": 39183,
+      "sha256": "93c63930eed8d4097faaa42ce09ea52d2a4a7b988cf0e8c951ad7a4e6c3d98cc"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_060.png",
+      "bytes": 30071,
+      "sha256": "d9d06a6acff15e1016201b97ff1056a14a9db35dadc528ddc7974606887063ad"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_061.png",
+      "bytes": 31729,
+      "sha256": "142dc34f07ceda418ec39627c2736153d29aa59da4a44690b9ec9be04abfadd0"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_062.png",
+      "bytes": 31722,
+      "sha256": "bc9c414b3984acea82d8011dfb39a93da9c37678c83cedeb09cd18202a445e48"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_063.png",
+      "bytes": 24591,
+      "sha256": "7f5c3f8fa5d0e9d5ee4ec8b6c52b7e497a9a000e2565c4bf0b4e81e8411b9c5f"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_064.png",
+      "bytes": 45738,
+      "sha256": "78940b3fd0dfc193a8cd082894af0a3ebe4b9c2d48e0e42467d6bb16e64628e7"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_065.png",
+      "bytes": 42223,
+      "sha256": "df71d1982d38ef3ef9a4d02ca9c69dc8df716b1e759f32f43ad0a34528b295c5"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_066.png",
+      "bytes": 32045,
+      "sha256": "7fe477121a24545e559bb2af508443cf432b6fd59fa94a60a348577093db4c1d"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_067.png",
+      "bytes": 26623,
+      "sha256": "77ceef0bb8ed2d3f3d9d7f7879f655b5f409796423627595abd479fb00841d6c"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_068.png",
+      "bytes": 20487,
+      "sha256": "405fb35f4b6c016ebe9eb583a208ad1c5da470cb5f1bb1318ef1c4f0273f78a6"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_069.png",
+      "bytes": 33064,
+      "sha256": "e435dc8ec049e359ed28a1d9ad78e360466ceac8e7f4bc1a46f75cda6a501d23"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_070.png",
+      "bytes": 32762,
+      "sha256": "661a4478c840de876f0ddc16e3ca465cfb81b0c8c47bbd65357466fcb84db90a"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_071.png",
+      "bytes": 23342,
+      "sha256": "2ce00c3b16ec3e15196454806f02cdde393eca9661acd4bf6e08ed41fda10029"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_072.png",
+      "bytes": 18749,
+      "sha256": "0db450cf897752336ba50ab2e1116b4e6c949a8812cb56f8d46bb67d9a1d0dd3"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_073.png",
+      "bytes": 25722,
+      "sha256": "5a2a14b1374f0072a68ab40f64014a15577ed956a4d8ce5051edbe6709def4a1"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_074.png",
+      "bytes": 36483,
+      "sha256": "0d6daf8361f534924a06a0741f89e0469783d660798ea7af1610da30b03c0a8a"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_075.png",
+      "bytes": 34167,
+      "sha256": "49b1631217322b61fec169b282d57cc2bbe17b26d9ed7466920ac49bf8856ea7"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_076.png",
+      "bytes": 26461,
+      "sha256": "55fc6ac45d39ebe76e44264372bc1e5d8c3dea447dc65a7e4a29896b288e9018"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_077.png",
+      "bytes": 30232,
+      "sha256": "b17306e1a1f780ebba45d019c09e5270d40077412e2d0cfa0f930a839a963c16"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_078.png",
+      "bytes": 18859,
+      "sha256": "c90ca3b0e14378fc34a0e9773e630238553183125c4babd5309e96e3dda06331"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_079.png",
+      "bytes": 25763,
+      "sha256": "af7fc9aa72919efcfb57c221514db180ab354d250bc8d2f90517dcf60887fc47"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_080.png",
+      "bytes": 28777,
+      "sha256": "c031676796a2cdb2d3ea84563d44b2ef31493c0aa1ef9c38a03c9e29afcb95cf"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_081.png",
+      "bytes": 14097,
+      "sha256": "aa4f673afe5ae419be2d014333400ef4157e7bcb95893ede36574cdd337c8803"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_082.png",
+      "bytes": 26836,
+      "sha256": "cc6a7be47d68a24f9de275da9065296fe123cdc788d358efaec07455f792f739"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_083.png",
+      "bytes": 28104,
+      "sha256": "0c634348c177b98d3654d79931185777225607cbd867e5b4c84fc3959f1275c1"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_084.png",
+      "bytes": 31609,
+      "sha256": "a98ab7429c062d38eca3117ca8cb9f1dc869ba43c732107f722446041f7f5588"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_085.png",
+      "bytes": 34362,
+      "sha256": "6545fc9394078a750415268e02ebf60527e058c6732f3ce54c0d3ee868070324"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_086.png",
+      "bytes": 29040,
+      "sha256": "c04ab270e5e66204f1b1e662a4e237259ea9277084c4579543480041702541ac"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_087.png",
+      "bytes": 32548,
+      "sha256": "25f97cd653138e04e060fb491173a15e448756fe6af36708c629b7ee1ba7609d"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_088.png",
+      "bytes": 29847,
+      "sha256": "050584b20147e6c1789d675f8b32c48676ff828af5b193a80a9c0dd5842f58a8"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_089.png",
+      "bytes": 18861,
+      "sha256": "dfa18ac2be882743c5e107e1b1b4f22e13e1ca3189b886fa72a29fc8a1c6e199"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_090.png",
+      "bytes": 28224,
+      "sha256": "dbf05c7d79ef1e32854677782691ad3940b90dcfde072d3fbf92b4bcd539fce4"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_091.png",
+      "bytes": 22251,
+      "sha256": "37f836d3e36258c023df4d73f1e7aab2097fdfe88d7f3043207baeec62d64f01"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_092.png",
+      "bytes": 32173,
+      "sha256": "2c925207b32291f5acdc263aea978a1affb924e4a66947e8bc4fedac3c43850c"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_093.png",
+      "bytes": 26254,
+      "sha256": "b29a7a33cbc2d344c3fb565f08a40342b76e18ad92bf175d7a455814e9251b38"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_094.png",
+      "bytes": 27023,
+      "sha256": "85c429baa4f27c5340107ed895b29198a33d766d85cd366e96e04600c61072e7"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_095.png",
+      "bytes": 33967,
+      "sha256": "331def807794988d763a88cea85b304551df10b303965338bfc8d55cc245f8df"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_096.png",
+      "bytes": 21920,
+      "sha256": "5101c2bf5d37c5f9c711abf016ebb671dd3e642745e556853d8976c1b4b5e18f"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_097.png",
+      "bytes": 32207,
+      "sha256": "b151ca81d7c9532021c09ecf7b36b5b9db50330977e6f9dedd0b62b1ddf96fd3"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_098.png",
+      "bytes": 32565,
+      "sha256": "7032b67b339cd3c1baa00859165e6aca339188711feb8c25d45cef5cd7290b91"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_099.png",
+      "bytes": 31454,
+      "sha256": "6dc01da701863ba62a4a26295b3e5b7be43f6b4784733c43b4fd0ccc8c423474"
+    },
+    {
+      "path": "图像/sea2_assets/ports/port_100.png",
+      "bytes": 27900,
+      "sha256": "0ea887a58d0f3333226d8d3de35ea6b412124dd9258b203fa2c309a168f12d52"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_00.png",
+      "bytes": 598,
+      "sha256": "0189fd0281d35d2362ba9d1468a910195b0b03912cebe97c586a3ed4a31bd102"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_01.png",
+      "bytes": 596,
+      "sha256": "c8f311fa3d6589065e4b86408c5e5263835c87458a5950a8e28c59e6a196bfa5"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_02.png",
+      "bytes": 697,
+      "sha256": "9d21f02749b0e1f532d4d30a9fb6c753231f45deb6975764d1ee4f8dc9c0b63c"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_03.png",
+      "bytes": 695,
+      "sha256": "243516d825e52602825bae966d5550f595ba13bd01f2d527293e31ac7bfebebd"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_04.png",
+      "bytes": 611,
+      "sha256": "26d868d94ab0ec3b1510756a578a19a1cd28cc0f95cb44c61a900830dc050c1f"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_05.png",
+      "bytes": 632,
+      "sha256": "dabd291b68098bf1c18c7fa308a303d513377d00d7d9aeebda74534ca8153378"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_06.png",
+      "bytes": 677,
+      "sha256": "55c52de07c3028b2d5ed158f57c3f3f62ba9a3dface9430b626217ee1e56efed"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_07.png",
+      "bytes": 669,
+      "sha256": "a77af18b6011362cd25206a3625a1c9b1ed5ee35e361dd710cbc88e1d7a9a08d"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_08.png",
+      "bytes": 614,
+      "sha256": "ea05e201146c05d770b288230b1cc67aceff0b9f35c42e3716fe89fa014bd225"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_09.png",
+      "bytes": 607,
+      "sha256": "645747f26581079bac9d920d597d785685a5b8baea0d48047ec29592e66a4ca5"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_10.png",
+      "bytes": 694,
+      "sha256": "92b2af62993bff296376abbe1d1f7ae4d305baacbcc8c035935bd89e894c3ca6"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_11.png",
+      "bytes": 692,
+      "sha256": "1732fd38d7d949aabee187a988fd8ddc5c51597b49679cff0192953e34270a65"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_12.png",
+      "bytes": 518,
+      "sha256": "d590eb60a5df0acf1f0e959e5c5ac92df2fe22ac17b10c1607908feb3b807d53"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_13.png",
+      "bytes": 506,
+      "sha256": "06ec5d606bce219569fb10ab686b625cdc5a11408d67eb018df96066ae8c1b26"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_14.png",
+      "bytes": 683,
+      "sha256": "de2da11ad1e7d0724be11795b23f39e6733f9911472bc58f70150eab7add75d5"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_15.png",
+      "bytes": 703,
+      "sha256": "7762a7e349639f166d8758c119f3173c10578a276fb48809cf122f6d2009c817"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_16.png",
+      "bytes": 600,
+      "sha256": "b498f525ae7ea43aabaf892e8978e5e6f52440416c524069cbc8b4bcf7fbbd8d"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_17.png",
+      "bytes": 601,
+      "sha256": "b572e26133e385c994fc4816ba17e737208522bdcd6fa3f9b21710d8a3d3695b"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_18.png",
+      "bytes": 665,
+      "sha256": "c13e8521b16e220a7625c2d9a1987bc185a2434c3e54c13ded60295cd9057c8c"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_19.png",
+      "bytes": 690,
+      "sha256": "8e70a0de7bbbb1de09890a7eef93177593c6fef0f3229b659026105cb0cd4320"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_20.png",
+      "bytes": 625,
+      "sha256": "ec14d0343641388c625152b711a177502165fb7032c064b85ec5151cc4630fad"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_21.png",
+      "bytes": 631,
+      "sha256": "3b4b246a1b96e1509f2d32fafd230c98d983d2b1db90772f79298bb16d683ea7"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_22.png",
+      "bytes": 696,
+      "sha256": "e2d149d73f09cd123eb42e61988bd51f3cf9a2f8bca552bdd235181a022e2f67"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_23.png",
+      "bytes": 714,
+      "sha256": "7232bc0dc354e1dfd98b48e28e35b0d5b17946cba27572a7cb692ecd89ff7cca"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_24.png",
+      "bytes": 589,
+      "sha256": "6d0376e2dfbd41d3624f97dd70d645f05227eaa5260286a1b7a93a76b5f3b232"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_25.png",
+      "bytes": 590,
+      "sha256": "fcc4b536528e609f22f22cdcd0aaadb75eeaf9d9a5f2098b45c42eafd2216e6a"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_26.png",
+      "bytes": 720,
+      "sha256": "d53637ec5eb309e443fb7e8b2fcc7ad8aac4af5ce446e9a91f01f55339d8ffeb"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_27.png",
+      "bytes": 734,
+      "sha256": "5bba87c38b2a7c6a3c03a5974067ad1f08c533dce170007173e64a7167eccc82"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_28.png",
+      "bytes": 470,
+      "sha256": "95a16c40e267b5a24354f8595d6b1d0e22f02c4c25cdb902010737118618baf4"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_29.png",
+      "bytes": 469,
+      "sha256": "bf960637c3c4d2941e1d1d05ecdc3962a72b01a3dac97c4d7fa5b9cd11b845d0"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_30.png",
+      "bytes": 681,
+      "sha256": "4bfe7faaee982ba7f9f9e1d091f2e57cd4fb1d640b746ef976f784da8be58d01"
+    },
+    {
+      "path": "图像/sea2_assets/ships/ship_31.png",
+      "bytes": 686,
+      "sha256": "2dcbabb9c95b4f851f73a07742a76b7ab069206a10304b5bba12f018096d9c7b"
+    },
+    {
+      "path": "图像/sea2_assets/world/worldmap_hi.png",
+      "bytes": 1263449,
+      "sha256": "4b7ea04218ca639b975d970472201526fd4db26b2652f7906dbae75024c999fd"
     },
     {
       "path": "截图/01_MD_PicoDrive/achievement-probes.png",
@@ -5098,6 +7450,56 @@
       "path": "数据表/85_MD_代码语义注解与R2代码拆解/r2-code-disasm.tsv",
       "bytes": 293926,
       "sha256": "df6c086b791248ccf66f962b5f80da3aefedfee50295b1ed94079c03928b0344"
+    },
+    {
+      "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
+      "bytes": 701187,
+      "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
+    },
+    {
+      "path": "文本语料/02_MD_早期资料/实验/md_clean_ptr_strings.txt",
+      "bytes": 154759,
+      "sha256": "15927fbbb4e44c50bd3bdc99a12f185501f73a077e82ee8871d070283600ae0e"
+    },
+    {
+      "path": "文本语料/02_MD_早期资料/实验/md_dialogue_messages.txt",
+      "bytes": 3924823,
+      "sha256": "bb69c260ecb54d938c7a5362a1416b6b898da90862c17c42603848b5fc28c001"
+    },
+    {
+      "path": "文本语料/02_MD_早期资料/实验/md_ptr_strings_v3.txt",
+      "bytes": 3593540,
+      "sha256": "f97fce803aee93979df2d6a5dbc873afdf9d13eb9541127b504321f3abcf5b02"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_SFC完整文本提取.txt",
+      "bytes": 1083993,
+      "sha256": "5f357ab2c48434c57c84cebf280bb05dead7ed90226cd2bd9d96da6b6cb628f7"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_SFC文本_严格过滤.txt",
+      "bytes": 381707,
+      "sha256": "583fbda879566591687be7360f951d1ef134752ef980918b10f970b0dc49ca9b"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_SFC文本_纯净版.txt",
+      "bytes": 248421,
+      "sha256": "c8c3ac4e3393309f644fb4c33ba0ecd97da08d573c2068ca2e5b5b1975cf6efa"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_SFC文本块提取.txt",
+      "bytes": 173295,
+      "sha256": "708451f74d25049eff3ec3596c7510f121666db7d6f4e431190007b71a3c3218"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_SFC文本提取_76块.txt",
+      "bytes": 346524,
+      "sha256": "7a0fe929f530d8639ad3f64dd95f71fce4a4a38c9c1c2c97d01e7ab879805ef8"
+    },
+    {
+      "path": "文本语料/04_SFC_对照/大航海时代2_译文_full.txt",
+      "bytes": 282253,
+      "sha256": "97d1cb25c789ccd1fa10f349935cff46e0506754cb03147ede8ae99dfac59c6e"
     },
     {
       "path": "未收录大TSV.tsv",

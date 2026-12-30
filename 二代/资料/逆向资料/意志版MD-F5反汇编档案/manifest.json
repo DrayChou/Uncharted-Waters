@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1695,
-    "bytes": 101745614,
+    "files": 1701,
+    "bytes": 101888002,
     "reports_md": 132,
-    "data_tsv": 509,
-    "module_manifests": 89,
+    "data_tsv": 514,
+    "module_manifests": 90,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5738,
-      "sha256": "3eb9f11167709fda5838d788e03b73614337fb5f973869144ceab193fe6a47b4"
+      "bytes": 5798,
+      "sha256": "63d7bc5578451453704810a6ca99480c703768756a08898012eb4629d5778ee2"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7702,6 +7702,31 @@
       "sha256": "fac5b23e3368dcaa6f7a5adac0322c6492f7377a548ba52b9d00ab1bf0c074f9"
     },
     {
+      "path": "数据表/97_MD_全零填充间隙与代码样小空洞/code-like-disasm.tsv",
+      "bytes": 2554,
+      "sha256": "d11082c1805219fd0dbe134821bf8610ffe31ca4200fd2778238d260397e4438"
+    },
+    {
+      "path": "数据表/97_MD_全零填充间隙与代码样小空洞/code-like-holes.tsv",
+      "bytes": 367,
+      "sha256": "0752c92e67f8eec89fdaf8e7e55263bbd96dce8fefcb8a5634fc73acf9769b01"
+    },
+    {
+      "path": "数据表/97_MD_全零填充间隙与代码样小空洞/coverage-correction-v12.tsv",
+      "bytes": 314,
+      "sha256": "4b58de2462ff2ed67fb4d398bd99db986218de236c714584faaef32771265f19"
+    },
+    {
+      "path": "数据表/97_MD_全零填充间隙与代码样小空洞/zero-fill-gaps.tsv",
+      "bytes": 137181,
+      "sha256": "97d1f33acbabf415d78bdf6a3e6287d8bfce067128919b18808bc5d36bc78319"
+    },
+    {
+      "path": "数据表/97_MD_全零填充间隙与代码样小空洞/zero-summary.tsv",
+      "bytes": 212,
+      "sha256": "ca7b2e175d7372df5c12e5e42a0325bc305ba263a111469c3611989ceae888cd"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8205,6 +8230,11 @@
       "path": "模块清单/96_MD_ROM头部与剩余引用小数据区/manifest.json",
       "bytes": 2086,
       "sha256": "156bd7bfa44ae0877046cd91599b31005b424b99c4d14243071b2b4253fe85c8"
+    },
+    {
+      "path": "模块清单/97_MD_全零填充间隙与代码样小空洞/manifest.json",
+      "bytes": 1700,
+      "sha256": "0f8b6bc04cc0e0257b5a480cf9aedeb852dffcee3e84784fc42d66347d77601e"
     },
     {
       "path": "索引/00_资料总览.json",

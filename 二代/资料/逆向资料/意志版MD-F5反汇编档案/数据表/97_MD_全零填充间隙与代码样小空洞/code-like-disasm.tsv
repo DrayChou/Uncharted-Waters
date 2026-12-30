@@ -1,0 +1,63 @@
+﻿段起点	地址	机器码HEX	助记符/操作数
+0x0deb12	0x0deb12	48e72020	movem.l d2/a2, -(a7)
+0x0deb12	0x0deb16	242f000c	move.l $c(a7), d2
+0x0deb12	0x0deb1a	3002	move.w d2, d0
+0x0deb12	0x0deb1c	2f00	move.l d0, -(a7)
+0x0deb12	0x0deb1e	6100fd66	bsr.w $de886
+0x0deb12	0x0deb22	2440	movea.l d0, a2
+0x0deb12	0x0deb24	3002	move.w d2, d0
+0x0deb12	0x0deb26	2f00	move.l d0, -(a7)
+0x0deb12	0x0deb28	6100ff80	bsr.w $deaaa
+0x0deb12	0x0deb2c	508f	addq.l #$8, a7
+0x0deb12	0x0deb2e	7200	moveq #$0, d1
+0x0deb12	0x0deb30	122a0006	move.b $6(a2), d1
+0x0deb12	0x0deb34	d041	add.w d1, d0
+0x0deb12	0x0deb36	d052	add.w (a2), d0
+0x0deb12	0x0deb38	4cdf0404	movem.l (a7)+, d2/a2
+0x0deb12	0x0deb3c	4e75	rts
+0x0deb12	0x0deb3e	48e72020	movem.l d2/a2, -(a7)
+0x0deb12	0x0deb42	242f000c	move.l $c(a7), d2
+0x0deb12	0x0deb46	3002	move.w d2, d0
+0x0deb12	0x0deb48	2f00	move.l d0, -(a7)
+0x0deb12	0x0deb4a	6100fd3a	bsr.w $de886
+0x0deb12	0x0deb4e	2440	movea.l d0, a2
+0x0deb12	0x0deb50	3002	move.w d2, d0
+0x0deb12	0x0deb52	2f00	move.l d0, -(a7)
+0x0deb12	0x0deb54	6100ff54	bsr.w $deaaa
+0x0deb12	0x0deb58	508f	addq.l #$8, a7
+0x0deb12	0x0deb5a	3400	move.w d0, d2
+0x0deb12	0x0deb5c	700f	moveq #$f, d0
+0x0deb12	0x0deb5e	c02a0008	and.b $8(a2), d0
+0x0deb12	0x0deb62	d040	add.w d0, d0
+0x0deb12	0x0deb64	207c000c4b1e	movea.l #$c4b1e, a0
+0x0deb12	0x0deb6a	30300000	move.w (a0, d0.w), d0
+0x0deb12	0x0deb6e	48c0	ext.l d0
+0x0deb12	0x0deb70	7200	moveq #$0, d1
+0x0deb12	0x0deb72	122a0006	move.b $6(a2), d1
+0x0deb12	0x0deb76	4eb90015fcf4	jsr $15fcf4.l
+0x0deb12	0x0deb7c	720a	moveq #$a, d1
+0x0deb12	0x0deb7e	4eb90015fd1e	jsr $15fd1e.l
+0x0deb12	0x0deb84	d440	add.w d0, d2
+0x0deb12	0x0deb86	d452	add.w (a2), d2
+0x0deb12	0x0deb88	3002	move.w d2, d0
+0x0deb12	0x0deb8a	4cdf0404	movem.l (a7)+, d2/a2
+0x0deb12	0x0deb8e	4e75	rts
+0x0f4c66	0x0f4c66	207900ff8ae0	movea.l $ff8ae0.l, a0
+0x0f4c66	0x0f4c6c	30280008	move.w $8(a0), d0
+0x0f4c66	0x0f4c70	024001ff	andi.w #$1ff, d0
+0x0f4c66	0x0f4c74	7207	moveq #$7, d1
+0x0f4c66	0x0f4c76	c240	and.w d0, d1
+0x0f4c66	0x0f4c78	e648	lsr.w #$3, d0
+0x0f4c66	0x0f4c7a	41f9000bab32	lea.l $bab32.l, a0
+0x0f4c66	0x0f4c80	03300000	btst.l d1, (a0, d0.w)
+0x0f4c66	0x0f4c84	4e75	rts
+0x0f4c66	0x0f4c86	207900ff8ae0	movea.l $ff8ae0.l, a0
+0x0f4c66	0x0f4c8c	30280008	move.w $8(a0), d0
+0x0f4c66	0x0f4c90	024001ff	andi.w #$1ff, d0
+0x0f4c66	0x0f4c94	7207	moveq #$7, d1
+0x0f4c66	0x0f4c96	c240	and.w d0, d1
+0x0f4c66	0x0f4c98	e648	lsr.w #$3, d0
+0x0f4c66	0x0f4c9a	41f9000baafe	lea.l $baafe.l, a0
+0x0f4c66	0x0f4ca0	03300000	btst.l d1, (a0, d0.w)
+0x0f4c66	0x0f4ca4	4e75	rts
+0x0f7bb2	0x0f7bb2	4e75	rts

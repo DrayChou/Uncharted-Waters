@@ -1,0 +1,42 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "97号前剩余未知间隙扫描(coverage_state.base_spans)；capstone M68K反汇编。",
+  "scope": "登记全部全零未知间隙为全零填充/保留(1920个间隙/4976B)；补反汇编3处代码样小空洞(192B)并计入代码候选；重算覆盖与剩余分类。",
+  "counts": {
+    "zero_gaps": 1920,
+    "zero_bytes": 4976,
+    "code_holes": 3,
+    "code_hole_bytes": 192,
+    "resolved_after": 877773,
+    "remaining_after": 587574,
+    "code_candidates_after": 536073,
+    "noncode_remaining_after": 51501
+  },
+  "limits": [
+    "全零间隙仅按字节内容全0x00登记为填充/保留，运行时用途未证。",
+    "3处代码样小空洞补反汇编；覆盖口径按代码候选不计已归类。",
+    "剩余非代码主要是0x0B03F5–0x0B9110(36123B无引用)与其余零散间隙；无动态验证。"
+  ],
+  "files": {
+    "zero-fill-gaps.tsv": {
+      "bytes": 137181,
+      "sha256": "97d1f33acbabf415d78bdf6a3e6287d8bfce067128919b18808bc5d36bc78319"
+    },
+    "zero-summary.tsv": {
+      "bytes": 212,
+      "sha256": "ca7b2e175d7372df5c12e5e42a0325bc305ba263a111469c3611989ceae888cd"
+    },
+    "code-like-disasm.tsv": {
+      "bytes": 2554,
+      "sha256": "d11082c1805219fd0dbe134821bf8610ffe31ca4200fd2778238d260397e4438"
+    },
+    "code-like-holes.tsv": {
+      "bytes": 367,
+      "sha256": "0752c92e67f8eec89fdaf8e7e55263bbd96dce8fefcb8a5634fc73acf9769b01"
+    },
+    "coverage-correction-v12.tsv": {
+      "bytes": 314,
+      "sha256": "4b58de2462ff2ed67fb4d398bd99db986218de236c714584faaef32771265f19"
+    }
+  }
+}

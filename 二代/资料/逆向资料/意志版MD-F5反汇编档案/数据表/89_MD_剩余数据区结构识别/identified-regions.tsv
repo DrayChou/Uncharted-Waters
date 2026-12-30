@@ -1,0 +1,4 @@
+﻿区域	起点	终点不含	字节数	说明	bin_offset	sha256	代码引用数
+D1108_RECORD_TABLE	0x0d1108	0x0d8f56	32334	177×182定长记录表+索引字表+6B头(0xD8F50起3字，随后接override指针对)	bin+0	627f0abb6e7ff88b39c4bb55cd20f2efaec677764f45db0708168b0b91da7dbb	6
+C0FE5_SCENE_DATA	0x0c0fe5	0x0c255a	5493	扩展场景脚本/显示数据区(多处直接pea/立即数引用，14A468/14C00A/14C14E/D9DFC/DB968/F9DF6等)	bin+32334	1498570eb079ce82fc273d81812aa39e5f0197413b6884a0c26e38fa0ec940ac	99
+10F60_LOW_DATA	0x010f60	0x012ce7	7559	低区图块/字符索引与界面数据区(多处代码引用，含16位ID序列与nibble数据)	bin+37827	c993d28f3d93b42bd8086f7f119cae7e30f133550f26c9978294eb324d0f23ec	18

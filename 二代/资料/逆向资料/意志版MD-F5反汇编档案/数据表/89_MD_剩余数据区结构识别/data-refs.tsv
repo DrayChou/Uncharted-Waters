@@ -1,0 +1,124 @@
+﻿区域	代码地址	指令	引用值	前一条指令
+10F60_LOW_DATA	0x12162a	pea.l $124d6.l	0x0124d6	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x12164c	pea.l $124e6.l	0x0124e6	lea.l $1c(a7), a7
+D1108_RECORD_TABLE	0x1299b4	movea.l #$d8f50, a0	0x0d8f50	bra.b $129a1a
+D1108_RECORD_TABLE	0x129a02	movea.l #$d8f50, a0	0x0d8f50	bra.b $129a1a
+D1108_RECORD_TABLE	0x12a66c	movea.l #$d8efc, a0	0x0d8efc	beq.b $12a682
+D1108_RECORD_TABLE	0x12a68c	movea.l #$d8f38, a0	0x0d8f38	beq.b $12a6a2
+D1108_RECORD_TABLE	0x12a6d0	movea.l #$d1126, a2	0x0d1126	add.l (a7)+, d0
+10F60_LOW_DATA	0x13fbd8	pea.l $12476.l	0x012476	lea.l $24(a7), a7
+10F60_LOW_DATA	0x13fbfa	pea.l $12486.l	0x012486	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fc1c	pea.l $12496.l	0x012496	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fc3e	pea.l $124a6.l	0x0124a6	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fc60	pea.l $124b6.l	0x0124b6	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fc82	pea.l $124c6.l	0x0124c6	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fcc4	pea.l $124d6.l	0x0124d6	lea.l $24(a7), a7
+10F60_LOW_DATA	0x13fce6	pea.l $124e6.l	0x0124e6	lea.l $1c(a7), a7
+10F60_LOW_DATA	0x13fd08	pea.l $124c6.l	0x0124c6	lea.l $1c(a7), a7
+C0FE5_SCENE_DATA	0x154130	pea.l $c102c.l	0x0c102c	rts
+C0FE5_SCENE_DATA	0x1541b8	pea.l $c0ffe.l	0x0c0ffe	jsr $14c00a.l
+C0FE5_SCENE_DATA	0x154218	pea.l $c105e.l	0x0c105e	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154260	pea.l $c108c.l	0x0c108c	jsr $14c00a.l
+C0FE5_SCENE_DATA	0x154284	pea.l $c10d0.l	0x0c10d0	rts
+C0FE5_SCENE_DATA	0x1542e6	pea.l $c10d0.l	0x0c10d0	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x1543a0	pea.l $c0ffe.l	0x0c0ffe	jsr $14a468.l
+C0FE5_SCENE_DATA	0x1543c6	pea.l $c10fa.l	0x0c10fa	rts
+C0FE5_SCENE_DATA	0x154452	pea.l $c1122.l	0x0c1122	jsr $14c00a.l
+C0FE5_SCENE_DATA	0x1544c2	pea.l $c1154.l	0x0c1154	jsr $14a468.l
+C0FE5_SCENE_DATA	0x15452a	pea.l $c1186.l	0x0c1186	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154592	pea.l $c11b8.l	0x0c11b8	jsr $14a468.l
+C0FE5_SCENE_DATA	0x1545b6	pea.l $c11dc.l	0x0c11dc	rts
+C0FE5_SCENE_DATA	0x1545d8	pea.l $c1202.l	0x0c1202	rts
+C0FE5_SCENE_DATA	0x1545fa	pea.l $c122e.l	0x0c122e	rts
+C0FE5_SCENE_DATA	0x15475a	pea.l $c128a.l	0x0c128a	lea.l $2c(a7), a7
+C0FE5_SCENE_DATA	0x154772	pea.l $c128a.l	0x0c128a	bne.b $154768
+C0FE5_SCENE_DATA	0x154792	pea.l $c128a.l	0x0c128a	rts
+C0FE5_SCENE_DATA	0x1547b0	pea.l $c128a.l	0x0c128a	rts
+C0FE5_SCENE_DATA	0x1547ce	pea.l $c128a.l	0x0c128a	rts
+C0FE5_SCENE_DATA	0x154838	pea.l $c12cc.l	0x0c12cc	lea.l $2c(a7), a7
+C0FE5_SCENE_DATA	0x154854	pea.l $c12cc.l	0x0c12cc	rts
+C0FE5_SCENE_DATA	0x154872	pea.l $c12cc.l	0x0c12cc	rts
+C0FE5_SCENE_DATA	0x1548bc	pea.l $c1302.l	0x0c1302	jsr $14a468.l
+C0FE5_SCENE_DATA	0x1548ec	pea.l $c1302.l	0x0c1302	jsr $d9dfc.l
+C0FE5_SCENE_DATA	0x15493c	pea.l $c1348.l	0x0c1348	jsr $14a468.l
+C0FE5_SCENE_DATA	0x15495a	pea.l $c1348.l	0x0c1348	rts
+C0FE5_SCENE_DATA	0x154978	pea.l $c1348.l	0x0c1348	rts
+C0FE5_SCENE_DATA	0x1549ce	pea.l $c13a4.l	0x0c13a4	jsr $14a468.l
+C0FE5_SCENE_DATA	0x1549ec	pea.l $c13a4.l	0x0c13a4	rts
+C0FE5_SCENE_DATA	0x154a2a	pea.l $c13a4.l	0x0c13a4	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x154a4a	pea.l $c13a4.l	0x0c13a4	rts
+C0FE5_SCENE_DATA	0x154a84	pea.l $c13e6.l	0x0c13e6	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x154b0c	pea.l $c13e6.l	0x0c13e6	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154b32	pea.l $c141e.l	0x0c141e	jsr $14bf4e.l
+C0FE5_SCENE_DATA	0x154b56	pea.l $c141e.l	0x0c141e	movea.l #$ff0026, a2
+C0FE5_SCENE_DATA	0x154bc0	pea.l $c1450.l	0x0c1450	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154c18	pea.l $c1494.l	0x0c1494	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154c36	pea.l $c1494.l	0x0c1494	rts
+C0FE5_SCENE_DATA	0x154c54	pea.l $c1494.l	0x0c1494	rts
+C0FE5_SCENE_DATA	0x154cc4	pea.l $c14f2.l	0x0c14f2	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x154ce0	pea.l $c14f2.l	0x0c14f2	rts
+C0FE5_SCENE_DATA	0x154cfe	pea.l $c14f2.l	0x0c14f2	rts
+C0FE5_SCENE_DATA	0x154d6c	pea.l $c1544.l	0x0c1544	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x154d88	pea.l $c1544.l	0x0c1544	rts
+C0FE5_SCENE_DATA	0x154e1c	pea.l $c15cc.l	0x0c15cc	jsr $14a468.l
+C0FE5_SCENE_DATA	0x154e3c	pea.l $c15cc.l	0x0c15cc	rts
+C0FE5_SCENE_DATA	0x154ee2	pea.l $c15cc.l	0x0c15cc	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x154f0e	pea.l $c15cc.l	0x0c15cc	rts
+C0FE5_SCENE_DATA	0x154f7a	pea.l $c162c.l	0x0c162c	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x154f98	pea.l $c162c.l	0x0c162c	rts
+C0FE5_SCENE_DATA	0x154fee	pea.l $c1660.l	0x0c1660	jsr $14a468.l
+C0FE5_SCENE_DATA	0x15501e	pea.l $c1660.l	0x0c1660	jsr $d9dfc.l
+C0FE5_SCENE_DATA	0x15505a	pea.l $c16ae.l	0x0c16ae	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x155072	pea.l $c16ae.l	0x0c16ae	bne.b $155068
+C0FE5_SCENE_DATA	0x155092	pea.l $c16ae.l	0x0c16ae	rts
+C0FE5_SCENE_DATA	0x1550b0	pea.l $c16ae.l	0x0c16ae	rts
+C0FE5_SCENE_DATA	0x1550fa	pea.l $c16e4.l	0x0c16e4	rts
+C0FE5_SCENE_DATA	0x1551be	pea.l $c1744.l	0x0c1744	jsr (a3)
+C0FE5_SCENE_DATA	0x1551e0	pea.l $c1744.l	0x0c1744	rts
+C0FE5_SCENE_DATA	0x1551fe	pea.l $c1744.l	0x0c1744	rts
+C0FE5_SCENE_DATA	0x155a08	movea.l #$c1764, a0	0x0c1764	move.w $2(a4, a0.l), d2
+C0FE5_SCENE_DATA	0x155bfa	movea.l #$c1768, a0	0x0c1768	move.w $2(a3, a0.l), d2
+C0FE5_SCENE_DATA	0x155d42	pea.l $c1772.l	0x0c1772	jsr $14bf4e.l
+C0FE5_SCENE_DATA	0x155dc6	pea.l $c179e.l	0x0c179e	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x155e88	pea.l $c179e.l	0x0c179e	jsr $14c036.l
+C0FE5_SCENE_DATA	0x155f3c	pea.l $c182e.l	0x0c182e	jsr $14a468.l
+C0FE5_SCENE_DATA	0x155f5c	pea.l $c182e.l	0x0c182e	rts
+C0FE5_SCENE_DATA	0x155f7a	pea.l $c182e.l	0x0c182e	rts
+C0FE5_SCENE_DATA	0x155fac	pea.l $c182e.l	0x0c182e	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x155fcc	pea.l $c182e.l	0x0c182e	rts
+C0FE5_SCENE_DATA	0x155fea	pea.l $c182e.l	0x0c182e	rts
+C0FE5_SCENE_DATA	0x1560b6	pea.l $c186a.l	0x0c186a	lea.l $30(a7), a7
+C0FE5_SCENE_DATA	0x1561d0	pea.l $c18a2.l	0x0c18a2	jsr (a3)
+C0FE5_SCENE_DATA	0x156250	pea.l $c18a2.l	0x0c18a2	jsr $14c502.l
+C0FE5_SCENE_DATA	0x1564a6	pea.l $c18c8.l	0x0c18c8	jsr $14c036.l
+C0FE5_SCENE_DATA	0x1565be	pea.l $c1962.l	0x0c1962	jsr (a3)
+C0FE5_SCENE_DATA	0x1565e0	pea.l $c1962.l	0x0c1962	rts
+C0FE5_SCENE_DATA	0x1565fe	pea.l $c1962.l	0x0c1962	rts
+C0FE5_SCENE_DATA	0x15661c	pea.l $c1962.l	0x0c1962	rts
+C0FE5_SCENE_DATA	0x15663a	pea.l $c1962.l	0x0c1962	rts
+C0FE5_SCENE_DATA	0x156658	pea.l $c1962.l	0x0c1962	rts
+C0FE5_SCENE_DATA	0x15668a	pea.l $c1962.l	0x0c1962	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x156718	pea.l $c1962.l	0x0c1962	jsr (a2)
+C0FE5_SCENE_DATA	0x1567fc	pea.l $c19aa.l	0x0c19aa	jsr $d9dfc.l
+C0FE5_SCENE_DATA	0x156828	pea.l $c19aa.l	0x0c19aa	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x156848	pea.l $c19aa.l	0x0c19aa	rts
+C0FE5_SCENE_DATA	0x15687a	pea.l $c19aa.l	0x0c19aa	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x1568ae	pea.l $c19aa.l	0x0c19aa	jsr $14c14e.l
+C0FE5_SCENE_DATA	0x1569f8	pea.l $c19d6.l	0x0c19d6	rts
+C0FE5_SCENE_DATA	0x156a2e	pea.l $c19d6.l	0x0c19d6	jsr $d9dfc.l
+C0FE5_SCENE_DATA	0x156c12	pea.l $c19fe.l	0x0c19fe	jsr $f9df6.l
+C0FE5_SCENE_DATA	0x156dea	pea.l $c1a30.l	0x0c1a30	rts
+C0FE5_SCENE_DATA	0x156e92	pea.l $c1a58.l	0x0c1a58	jsr $14a582.l
+C0FE5_SCENE_DATA	0x156eba	pea.l $c19fe.l	0x0c19fe	rts
+C0FE5_SCENE_DATA	0x157716	movea.l #$c1ad8, a3	0x0c1ad8	clr.w (a1)
+10F60_LOW_DATA	0x157a7a	pea.l $11cda.l	0x011cda	pea.l $20.w
+10F60_LOW_DATA	0x157ab2	pea.l $11d1a.l	0x011d1a	pea.l $5.w
+10F60_LOW_DATA	0x158968	pea.l $1212e.l	0x01212e	bne.w $1589ec
+C0FE5_SCENE_DATA	0x158c50	movea.l #$c1a90, a0	0x0c1a90	add.w d2, d0
+C0FE5_SCENE_DATA	0x158ce2	movea.l #$c1ab4, a0	0x0c1ab4	add.w d3, d0
+C0FE5_SCENE_DATA	0x159846	movea.l #$c1a78, a0	0x0c1a78	lsl.w #$2, d0
+10F60_LOW_DATA	0x100bfe	pea.l $12636.l	0x012636	move.l #$8524, -(a7)
+10F60_LOW_DATA	0x100c0a	pea.l $124f6.l	0x0124f6	jsr $db968.l
+10F60_LOW_DATA	0x0e5ef0	pea.l $1204e.l	0x01204e	pea.l $d400.w
+D1108_RECORD_TABLE	0x0f05fc	move.l #$d64e2, d0	0x0d64e2	move.b #$a, $ff4fba.l
+10F60_LOW_DATA	0x0f45cc	move.l #$124f8, d1	0x0124f8	blt.b $f4626

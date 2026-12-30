@@ -1,0 +1,48 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "capstone已反汇编代码的操作数引用扫描；0xD1126记录表按mulu 0xB6结构切分；0xD8EFC/0xD8F38字表按代码循环锚点切分；67号unknown.tsv并集重算。",
+  "scope": "对剩余三块数据区做结构识别：0xD1108–0xD8F56拆为177×182记录表+映射字表+6B头；0xC0FE5–0xC255A与0x010F60–0x012CE7按代码直接引用登记为场景/低区数据并导出原文切片；重算覆盖。",
+  "counts": {
+    "regions_identified": 3,
+    "bytes_identified": 45386,
+    "records_177x182": 177,
+    "code_refs_total": 123,
+    "resolved_after": 727179,
+    "remaining_after": 738168
+  },
+  "limits": [
+    "0xD1126 177×182记录表已按mulu 0xB6/索引表结构确认边界，但记录内各字段语义未逐项命名。",
+    "0xC0FE5–0xC255A与0x010F60–0x012CE7由直接代码引用与局部结构定名，未逐入口/逐图块完整反编译。",
+    "剩余高熵区(0x3142E9等)、R2低代码区与小型间隙仍未定名；未做动态执行验证。"
+  ],
+  "files": {
+    "identified-slices.bin": {
+      "bytes": 45386,
+      "sha256": "36193b9476c9788b5bea749705058f4724fcfe772ad7fb8c88e5d859f35fe4cc"
+    },
+    "identified-regions.tsv": {
+      "bytes": 729,
+      "sha256": "dbe2055f9d93b8a390cbfef16e88973ca7b26c9e60166e92563ecbcffb5f76d5"
+    },
+    "structure-analysis.tsv": {
+      "bytes": 868,
+      "sha256": "a2330a9c66d626c6936b9089ef5aac5fe6589f7afb07ab9304232350620e91b9"
+    },
+    "record-table-177x182.tsv": {
+      "bytes": 20304,
+      "sha256": "98200c8012b3b518fc9185d5b61afd5142ab913939ab9e3914804b4b9d250670"
+    },
+    "index-word-maps.tsv": {
+      "bytes": 606,
+      "sha256": "2072a26ee9c0eceb4074f8a55aa7a59364762d83179aa9ae42105d087ac3889f"
+    },
+    "data-refs.tsv": {
+      "bytes": 7640,
+      "sha256": "6643683162439c8dff647b0ec06359c5339241a1dcdbf102d61963a0a2c39fe4"
+    },
+    "coverage-correction-v4.tsv": {
+      "bytes": 215,
+      "sha256": "ff69f10d413857c9ff8d68c10e1c397c0d9394e0502d439ce8011412d8cdfad7"
+    }
+  }
+}

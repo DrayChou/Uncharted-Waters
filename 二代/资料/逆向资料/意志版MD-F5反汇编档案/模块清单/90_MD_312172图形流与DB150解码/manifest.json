@@ -1,0 +1,48 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0xDB150/0xDB514/0xDB29E反汇编翻译；代码引用扫描(0x0E5ED8/0x0FB610/0x159B24/0x15DAF0/0x15DC14..5C)；67号unknown.tsv并集重算。",
+  "scope": "拆解bank3余量0x312172–0x3136FE：2条DB514流+7条DB150流全部解码退出，修复DB150解码器；流间22B全0填充；剩余1687B未识别子块另存。修正覆盖。",
+  "counts": {
+    "streams": 9,
+    "db514_streams": 2,
+    "db150_streams": 7,
+    "decoded_bytes_sum": 9344,
+    "stream_used_bytes": 3806,
+    "covered_bytes": 3829,
+    "unknown_gap_bytes": 1687,
+    "resolved_after": 731008,
+    "remaining_after": 734339
+  },
+  "limits": [
+    "8条流均只验证到结束码与输出长度为32B倍数，未做VDP/内存运行验证或逐图渲染。",
+    "0x312349–0x3129E0 1687B无直接代码引用且未能归入任一已引用流，保留原文为未识别子块。",
+    "流间全0短填充(共22B)按对齐/填充处理。",
+    "其余高熵区(0x3142E9等)与此前小间隙仍未定名。"
+  ],
+  "files": {
+    "streams-312172.tsv": {
+      "bytes": 2100,
+      "sha256": "def02c8975e7d6e6a87943b534c4641fff23a7ddae95be1f099d4223e5a61080"
+    },
+    "streams-312172-decoded.bin": {
+      "bytes": 9344,
+      "sha256": "b37b603cd2f7bfc26aff3ce141fc93e20bc4d778d58488614337f7990039a3f3"
+    },
+    "gaps-312172.tsv": {
+      "bytes": 527,
+      "sha256": "673637d2ca755a441f2c687cf2e8a84737ba652c4b70de39b65911e5adde7580"
+    },
+    "unknown-gap-1687.bin": {
+      "bytes": 1687,
+      "sha256": "75ac11f180f77aaa2ceaa174a40b63f29e3f8829b1c070c49e02b6de69df1c63"
+    },
+    "decoder-db150.tsv": {
+      "bytes": 690,
+      "sha256": "1a1825f6de831e3064335b008517cd755aca150d9c6bd67d7bba0e0cbd7e4d53"
+    },
+    "coverage-correction-v5.tsv": {
+      "bytes": 256,
+      "sha256": "7f85f46275d967c470b9bd5359d42d7811f3467cdfcc274229bcc2f1ff137a78"
+    }
+  }
+}

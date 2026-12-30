@@ -1,4 +1,4 @@
-# NPC 图鉴（64）
+# NPC 图鉴（72）
 
 来源：`图像/sea2_assets/npcs/`（char0–char6）。
 

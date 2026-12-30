@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1689,
-    "bytes": 101733180,
+    "files": 1695,
+    "bytes": 101745614,
     "reports_md": 132,
-    "data_tsv": 504,
-    "module_manifests": 88,
+    "data_tsv": 509,
+    "module_manifests": 89,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5588,
-      "sha256": "2debc4b32ad34e1aca0921b98145614b2a78c83139985db25ebbbe48f403305e"
+      "bytes": 5738,
+      "sha256": "3eb9f11167709fda5838d788e03b73614337fb5f973869144ceab193fe6a47b4"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7677,6 +7677,31 @@
       "sha256": "3922abd3b6f6287793782aab21208c0f168570c3d1a2caf4539b15f8ef067e07"
     },
     {
+      "path": "数据表/96_MD_ROM头部与剩余引用小数据区/code-like-small-holes.tsv",
+      "bytes": 267,
+      "sha256": "fe6543963f54a4727c314cc539e2f83ba496d24a2d8239834d4a0b5e9bfcd226"
+    },
+    {
+      "path": "数据表/96_MD_ROM头部与剩余引用小数据区/coverage-correction-v11.tsv",
+      "bytes": 309,
+      "sha256": "85b1e6a0a2d6ddc4ef1a1c3e8b70d765edb64d7726bd5292318708a29d55bd02"
+    },
+    {
+      "path": "数据表/96_MD_ROM头部与剩余引用小数据区/remaining-noncode-top.tsv",
+      "bytes": 2232,
+      "sha256": "0ce3bdea07dd8354064bf2004423bf788f4ef4bfffd8f797c1f292e0f040f324"
+    },
+    {
+      "path": "数据表/96_MD_ROM头部与剩余引用小数据区/rom-header-fields.tsv",
+      "bytes": 945,
+      "sha256": "1b2c37a1be26404a25808c04cf5c6388708bcd91bce12c59c91e7db6bddd9e86"
+    },
+    {
+      "path": "数据表/96_MD_ROM头部与剩余引用小数据区/small-referenced-regions.tsv",
+      "bytes": 6445,
+      "sha256": "fac5b23e3368dcaa6f7a5adac0322c6492f7377a548ba52b9d00ab1bf0c074f9"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8175,6 +8200,11 @@
       "path": "模块清单/95_MD_3fe000记录表与漏判代码补全/manifest.json",
       "bytes": 2492,
       "sha256": "5b638bcd2cfae7358bceaec897cf35bf2804ee41bb53c8bc30b45ee9e6a23c17"
+    },
+    {
+      "path": "模块清单/96_MD_ROM头部与剩余引用小数据区/manifest.json",
+      "bytes": 2086,
+      "sha256": "156bd7bfa44ae0877046cd91599b31005b424b99c4d14243071b2b4253fe85c8"
     },
     {
       "path": "索引/00_资料总览.json",

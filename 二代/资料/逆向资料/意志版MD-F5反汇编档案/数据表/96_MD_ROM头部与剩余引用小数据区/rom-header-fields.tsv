@@ -1,0 +1,17 @@
+﻿起点	终点不含	字段	值/HEX
+0x000	0x040	68K异常向量表(初始SSP=0xFFF000, 初始PC=0x0D927A, 其余异常入口)	00fff000000d927a000d9fcc000d9fd2000d9fee000d9ff4000d9ffa000da000000da006000da00c000da012000da018000da066000da06c000da072000da078
+0x100	0x110	ROM控制台名称	SEGA MEGA DRIVE 
+0x110	0x120	版权/日期	(C)YZZL 2024.APR
+0x120	0x150	日文/本地名称(GBK)	大航海时代２意志中文加强版v1.9F5修正版 By KenTse
+0x150	0x180	英文/海外名称	Daikoukai Jidai II Plus(ReMake)v1.9F5+ By KenTse
+0x180	0x18E	序列号	GM T-76163 -00
+0x18E	0x190	区域码	C
+0x190	0x1A0	外设支持	J               
+0x1A0	0x1A4	ROM起始	00000000
+0x1A4	0x1A8	ROM结束	003fffff
+0x1A8	0x1AC	RAM起始	00ff0000
+0x1AC	0x1B0	RAM结束	00ffffff
+0x1B0	0x1BC	SRAM信息	5241e020002000010020ffff
+0x1BC	0x1C8	Modem信息	            
+0x1C8	0x1F0	备注区	                                        
+0x1F0	0x200	区域名	JUE             

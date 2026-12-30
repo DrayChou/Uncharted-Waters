@@ -1,0 +1,50 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "ROM 0x0–0x200标准MD头/向量表；81/85号代码操作数引用扫描；67号unknown并集重算。",
+  "scope": "解析标准MD ROM头部0x0–0x200并登记覆盖；登记其余被代码直接引用的非代码小数据区(约35处)并导出切片；列出代码样空洞与剩余非代码Top40。",
+  "counts": {
+    "header_bytes": 512,
+    "small_regions": 31,
+    "small_region_bytes": 2158,
+    "code_like_holes": 2,
+    "resolved_after": 872797,
+    "remaining_after": 592550,
+    "remaining_code_candidates": 535881,
+    "remaining_noncode": 56669
+  },
+  "limits": [
+    "小数据区按代码直接引用登记并切片，未逐表定名语义；代码样空洞(首字节呈函数序言/调用形态)未按数据登记。",
+    "剩余非代码主要是0x0B03F5–0x0B9110(36123B无引用)与零散小间隙；ROM头名称含GBK中文按GBK解码。",
+    "无动态执行验证。"
+  ],
+  "files": {
+    "rom-header-0x200.bin": {
+      "bytes": 512,
+      "sha256": "55f00775853336d27658d3958277a5b752631ba69085cf4395c0af6d7daf759e"
+    },
+    "rom-header-fields.tsv": {
+      "bytes": 945,
+      "sha256": "1b2c37a1be26404a25808c04cf5c6388708bcd91bce12c59c91e7db6bddd9e86"
+    },
+    "small-referenced-slices.bin": {
+      "bytes": 2158,
+      "sha256": "f4cc380050641ff27757e11f45e7f924a8ae2bf6487e5938c3de161313d122f1"
+    },
+    "small-referenced-regions.tsv": {
+      "bytes": 6445,
+      "sha256": "fac5b23e3368dcaa6f7a5adac0322c6492f7377a548ba52b9d00ab1bf0c074f9"
+    },
+    "code-like-small-holes.tsv": {
+      "bytes": 267,
+      "sha256": "fe6543963f54a4727c314cc539e2f83ba496d24a2d8239834d4a0b5e9bfcd226"
+    },
+    "coverage-correction-v11.tsv": {
+      "bytes": 309,
+      "sha256": "85b1e6a0a2d6ddc4ef1a1c3e8b70d765edb64d7726bd5292318708a29d55bd02"
+    },
+    "remaining-noncode-top.tsv": {
+      "bytes": 2232,
+      "sha256": "0ce3bdea07dd8354064bf2004423bf788f4ef4bfffd8f797c1f292e0f040f324"
+    }
+  }
+}

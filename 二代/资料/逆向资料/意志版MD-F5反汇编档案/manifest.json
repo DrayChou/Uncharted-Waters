@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1701,
-    "bytes": 101888002,
+    "files": 1707,
+    "bytes": 102233118,
     "reports_md": 132,
-    "data_tsv": 514,
-    "module_manifests": 90,
+    "data_tsv": 519,
+    "module_manifests": 91,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5798,
-      "sha256": "63d7bc5578451453704810a6ca99480c703768756a08898012eb4629d5778ee2"
+      "bytes": 5891,
+      "sha256": "5ec224952e4bb487d84707c1b71ecff70a154490e231a60820ef36d7a89dd0eb"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7727,6 +7727,31 @@
       "sha256": "ca7b2e175d7372df5c12e5e42a0325bc305ba263a111469c3611989ceae888cd"
     },
     {
+      "path": "数据表/98_MD_函数子系统目录与剩余清单/function-subsystems.tsv",
+      "bytes": 329267,
+      "sha256": "6107496eb7ee4dc3918dd91d27411b13a1c4c4d06388dd3ae219689d005fa1b7"
+    },
+    {
+      "path": "数据表/98_MD_函数子系统目录与剩余清单/notes.tsv",
+      "bytes": 475,
+      "sha256": "feefec65f342bc819a668f51e8363488df429a4e454c0fffdac5d8a4df30a586"
+    },
+    {
+      "path": "数据表/98_MD_函数子系统目录与剩余清单/remaining-noncode-groups.tsv",
+      "bytes": 422,
+      "sha256": "45c134c46d1c59f57693401d14ac5826b8975d74bad2905e9cecc8bcd99c4e2c"
+    },
+    {
+      "path": "数据表/98_MD_函数子系统目录与剩余清单/remaining-noncode-inventory.tsv",
+      "bytes": 11973,
+      "sha256": "de4a66b2a63cec85f5ffae57bf05c9e55ae9176b33654f9ad4d7142eaeedb2d1"
+    },
+    {
+      "path": "数据表/98_MD_函数子系统目录与剩余清单/subsystem-summary.tsv",
+      "bytes": 1181,
+      "sha256": "fa5935af80d9305beaa3542486853970751b17c6873759661dc9575af3d3207b"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8235,6 +8260,11 @@
       "path": "模块清单/97_MD_全零填充间隙与代码样小空洞/manifest.json",
       "bytes": 1700,
       "sha256": "0f8b6bc04cc0e0257b5a480cf9aedeb852dffcee3e84784fc42d66347d77601e"
+    },
+    {
+      "path": "模块清单/98_MD_函数子系统目录与剩余清单/manifest.json",
+      "bytes": 1705,
+      "sha256": "f79432b7495bda1959fb45cc9e7df39819263761bbcb1706026c29f3cd51689f"
     },
     {
       "path": "索引/00_资料总览.json",

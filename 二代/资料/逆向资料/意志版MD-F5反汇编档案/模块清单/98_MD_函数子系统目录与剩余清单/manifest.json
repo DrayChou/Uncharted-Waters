@@ -1,0 +1,40 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "85号functions-annotated.tsv；95号code-gaps-functions.tsv；97号零间隙补登记后的剩余非代码间隙扫描。",
+  "scope": "将全部3614个已反汇编函数候选按已知接口归并子系统并统计；输出当前剩余非代码136区间清单与分组(最大0x0B03F5 36123B)；不改变覆盖账本(维持877,773/587,574)。",
+  "counts": {
+    "functions": 3614,
+    "remaining_noncode_intervals": 136,
+    "remaining_noncode_bytes": 51502,
+    "resolved": 877773,
+    "remaining_total": 587574,
+    "code_candidates": 536073
+  },
+  "limits": [
+    "子系统分类只依据已知helper标签关键字；无标签函数归“无已知接口调用”，不代表无功能。",
+    "剩余非代码分组按地址邻域/字节形态粗略归组，非逐块语义定名。",
+    "未做动态执行验证。"
+  ],
+  "files": {
+    "function-subsystems.tsv": {
+      "bytes": 329267,
+      "sha256": "6107496eb7ee4dc3918dd91d27411b13a1c4c4d06388dd3ae219689d005fa1b7"
+    },
+    "subsystem-summary.tsv": {
+      "bytes": 1181,
+      "sha256": "fa5935af80d9305beaa3542486853970751b17c6873759661dc9575af3d3207b"
+    },
+    "remaining-noncode-inventory.tsv": {
+      "bytes": 11973,
+      "sha256": "de4a66b2a63cec85f5ffae57bf05c9e55ae9176b33654f9ad4d7142eaeedb2d1"
+    },
+    "remaining-noncode-groups.tsv": {
+      "bytes": 422,
+      "sha256": "45c134c46d1c59f57693401d14ac5826b8975d74bad2905e9cecc8bcd99c4e2c"
+    },
+    "notes.tsv": {
+      "bytes": 475,
+      "sha256": "feefec65f342bc819a668f51e8363488df429a4e454c0fffdac5d8a4df30a586"
+    }
+  }
+}

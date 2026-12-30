@@ -1,0 +1,41 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "ROM 0xC255A–0xC3F49；67号unknown并集。",
+  "scope": "将0xC255A–0xC3F49整块识别为16位阶梯渐变/曲线数据表区(带零填充)，导出全部word与统计；登记区间内原未知4218B。",
+  "counts": {
+    "bytes": 6639,
+    "words": 3319,
+    "inside_unknown_bytes": 5162,
+    "inside_unknown_slots": 34,
+    "resolved_after": 890096,
+    "remaining_after": 575251,
+    "noncode_after": 39179,
+    "noncode_intervals": 22
+  },
+  "limits": [
+    "仅按16位阶梯曲线模式/邻接场景表区做结构识别，无直接引用，具体运行时用途未证。",
+    "0x0B03F5高熵块、0x179F6–0x18100、0x1ADFC4–0x1AE1D4等仍未定名。"
+  ],
+  "files": {
+    "scene-ramp-tables.bin": {
+      "bytes": 6639,
+      "sha256": "4b2dd0246001fed006fa5394063de6578f06e7973374220caff17d6a5fe48de7"
+    },
+    "scene-ramp-words.tsv": {
+      "bytes": 60982,
+      "sha256": "5bba996a3454772b88537e4fb02e2b9681665b82e3f43b607ab2cacb34183231"
+    },
+    "scene-ramp-summary.tsv": {
+      "bytes": 587,
+      "sha256": "32c4f32a0dc8232f79bf31f32fe5293f768dfe41774964dbe391136483fbd855"
+    },
+    "scene-ramp-inside-gaps.tsv": {
+      "bytes": 1887,
+      "sha256": "c09ebf3eb31e9c26a2ae81d8a1e3e461dd414b9b47135fcabe4bd08a3dcf91a8"
+    },
+    "coverage-correction-v18.tsv": {
+      "bytes": 277,
+      "sha256": "a971e7a6b21d307f5c4ffb0ed076c5f6b38e6344c42a3366ba1482dda792be13"
+    }
+  }
+}

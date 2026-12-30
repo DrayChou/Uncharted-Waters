@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1759,
-    "bytes": 103073454,
+    "files": 1764,
+    "bytes": 103138806,
     "reports_md": 133,
-    "data_tsv": 561,
-    "module_manifests": 100,
+    "data_tsv": 565,
+    "module_manifests": 101,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6516,
-      "sha256": "1f1ebcc8c3fb6cc61182a2ba73d09efc8e39ad168ca60e35166bb5556d88e6b7"
+      "bytes": 6581,
+      "sha256": "477426d98c3fbc408abf7705f31e78f6e16a31b75f6cc4345d718b3d113f540b"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5757,6 +5757,26 @@
       "sha256": "eabe5b95235e8b8a41e870bd38a16d4e804234436c4465962658ad74f2a578e4"
     },
     {
+      "path": "数据表/108_MD_场景渐变曲线表提取/coverage-correction-v18.tsv",
+      "bytes": 277,
+      "sha256": "a971e7a6b21d307f5c4ffb0ed076c5f6b38e6344c42a3366ba1482dda792be13"
+    },
+    {
+      "path": "数据表/108_MD_场景渐变曲线表提取/scene-ramp-inside-gaps.tsv",
+      "bytes": 1887,
+      "sha256": "c09ebf3eb31e9c26a2ae81d8a1e3e461dd414b9b47135fcabe4bd08a3dcf91a8"
+    },
+    {
+      "path": "数据表/108_MD_场景渐变曲线表提取/scene-ramp-summary.tsv",
+      "bytes": 587,
+      "sha256": "32c4f32a0dc8232f79bf31f32fe5293f768dfe41774964dbe391136483fbd855"
+    },
+    {
+      "path": "数据表/108_MD_场景渐变曲线表提取/scene-ramp-words.tsv",
+      "bytes": 60982,
+      "sha256": "5bba996a3454772b88537e4fb02e2b9681665b82e3f43b607ab2cacb34183231"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -8090,6 +8110,11 @@
       "path": "模块清单/107_MD_低区位掩码模式表提取/manifest.json",
       "bytes": 1640,
       "sha256": "9a125d0a005b525d8960e61f8bf01deb373bc51e792185c6bcf5a1445d78d8d9"
+    },
+    {
+      "path": "模块清单/108_MD_场景渐变曲线表提取/manifest.json",
+      "bytes": 1554,
+      "sha256": "e97ad17ed32b8ecdc5a4bdbe625c499149059cb965dbca302a5e1f018b3aa28b"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

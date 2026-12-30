@@ -1,0 +1,383 @@
+﻿区域	代码地址	指令	引用值
+R_BA52D	0x116fae	lea.l $ba674.l, a1	0x0ba674
+R_19660	0x1170ba	pea.l $19720.l	0x019720
+R_19660	0x1170cc	pea.l $19720.l	0x019720
+R_19660	0x1170e4	pea.l $19740.l	0x019740
+R_19660	0x1170fc	pea.l $196e0.l	0x0196e0
+R_19660	0x11710e	pea.l $196e0.l	0x0196e0
+R_19660	0x117126	pea.l $19700.l	0x019700
+R_19660	0x11713c	pea.l $19760.l	0x019760
+R_19660	0x11714e	pea.l $19760.l	0x019760
+R_19660	0x117166	pea.l $19780.l	0x019780
+R_19660	0x11717c	pea.l $197a0.l	0x0197a0
+R_19660	0x11718e	pea.l $197a0.l	0x0197a0
+R_19660	0x1171a6	pea.l $197c0.l	0x0197c0
+R_19660	0x1177c0	pea.l $19680.l	0x019680
+R_19660	0x1177f0	pea.l $19720.l	0x019720
+R_19660	0x1177fe	pea.l $19720.l	0x019720
+R_19660	0x117810	pea.l $19740.l	0x019740
+R_19660	0x117828	pea.l $196e0.l	0x0196e0
+R_19660	0x117836	pea.l $196e0.l	0x0196e0
+R_19660	0x117848	pea.l $19700.l	0x019700
+R_19660	0x11785e	pea.l $19760.l	0x019760
+R_19660	0x11786c	pea.l $19760.l	0x019760
+R_19660	0x11787e	pea.l $19780.l	0x019780
+R_19660	0x117894	pea.l $197a0.l	0x0197a0
+R_19660	0x1178a2	pea.l $197a0.l	0x0197a0
+R_19660	0x1178b4	pea.l $197c0.l	0x0197c0
+R_19660	0x118132	pea.l $19680.l	0x019680
+R_19660	0x118162	pea.l $19720.l	0x019720
+R_19660	0x118170	pea.l $19720.l	0x019720
+R_19660	0x118182	pea.l $19740.l	0x019740
+R_19660	0x11819a	pea.l $196e0.l	0x0196e0
+R_19660	0x1181a8	pea.l $196e0.l	0x0196e0
+R_19660	0x1181ba	pea.l $19700.l	0x019700
+R_19660	0x1181d0	pea.l $19760.l	0x019760
+R_19660	0x1181de	pea.l $19760.l	0x019760
+R_19660	0x1181f0	pea.l $19780.l	0x019780
+R_19660	0x118206	pea.l $197a0.l	0x0197a0
+R_19660	0x118214	pea.l $197a0.l	0x0197a0
+R_19660	0x118226	pea.l $197c0.l	0x0197c0
+R_19660	0x118bc0	pea.l $19680.l	0x019680
+R_BD3F8	0x11b08e	move.b $bd3f8.l, d1	0x0bd3f8
+R_BD3F8	0x11b0ce	movea.l #$bd3f8, a0	0x0bd3f8
+R_BD3F8	0x11b124	move.b $bd3fb.l, d1	0x0bd3fb
+R_15FF2E	0x11b5cc	movea.l #$15ff2e, a0	0x15ff2e
+R_BD3F8	0x11b748	movea.l #$bd400, a0	0x0bd400
+R_B94FB	0x11bcca	movea.l #$b9500, a0	0x0b9500
+R_B94FB	0x11bcfa	movea.l #$b98a8, a0	0x0b98a8
+R_B94FB	0x11be7c	movea.l #$b956c, a0	0x0b956c
+R_B94FB	0x11be8a	movea.l #$b95a2, a0	0x0b95a2
+R_B94FB	0x11bed4	movea.l #$b98d2, a0	0x0b98d2
+R_B94FB	0x11c078	movea.l #$b9536, a0	0x0b9536
+R_B94FB	0x11c0aa	movea.l #$b98fc, a0	0x0b98fc
+R_B94FB	0x11cdd4	lea.l $b9982.l, a0	0x0b9982
+R_B94FB	0x11cf04	lea.l $b9982.l, a0	0x0b9982
+R_B94FB	0x11d148	movea.l #$b9926, a0	0x0b9926
+R_B94FB	0x11d2b2	movea.l #$b99ae, a0	0x0b99ae
+R_BD3F8	0x11ef56	movea.l #$bd446, a0	0x0bd446
+R_BD3F8	0x11ef68	movea.l #$bd43c, a0	0x0bd43c
+R_1AEE2E	0x11f326	move.l $1aef22.l, -(a7)	0x1aef22
+R_BD3F8	0x11f3da	movea.l #$bd450, a0	0x0bd450
+R_BD3F8	0x11f3ee	movea.l #$bd456, a0	0x0bd456
+R_BD3F8	0x11f40c	movea.l #$bd450, a0	0x0bd450
+R_BD3F8	0x11f4c0	movea.l #$bd450, a0	0x0bd450
+R_BD3F8	0x11f73c	movea.l #$bd45c, a4	0x0bd45c
+R_1AEE2E	0x11fedc	move.l $1aef42.l, -(a7)	0x1aef42
+R_1AEE2E	0x11ff74	move.l $1aef32.l, -(a7)	0x1aef32
+R_BB67A	0x120160	movea.l #$bb753, a0	0x0bb753
+R_BB67A	0x12016e	movea.l #$bb752, a0	0x0bb752
+R_BD3F8	0x12075e	movea.l #$bd460, a0	0x0bd460
+R_BD3F8	0x120786	movea.l #$bd460, a0	0x0bd460
+R_BD3F8	0x120d32	pea.l $bd4ce.l	0x0bd4ce
+R_1AEE2E	0x1210c6	move.l $1aef1e.l, -(a7)	0x1aef1e
+R_1AEE2E	0x121496	move.l $1aef36.l, -(a7)	0x1aef36
+R_313A9C	0x1214e2	pea.l $313e2a.l	0x313e2a
+R_313A9C	0x1215e4	pea.l $313e2a.l	0x313e2a
+R_BD3F8	0x121b80	movea.l #$bd424, a0	0x0bd424
+R_BD3F8	0x1221de	pea.l $bd4b8.l	0x0bd4b8
+R_BD3F8	0x12220e	move.l #$bd484, $ff8d74.l	0x0bd484
+R_BD3F8	0x12247a	move.l #$bd49e, $ff8d74.l	0x0bd49e
+R_BD3F8	0x1226e8	pea.l $bd4b8.l	0x0bd4b8
+R_BD3F8	0x122b0a	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x122d9e	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x122eca	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x12308c	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x1233ee	movea.l #$bd566, a0	0x0bd566
+R_BD3F8	0x123708	pea.l $bd4fa.l	0x0bd4fa
+R_BD3F8	0x1237d4	pea.l $bd4fa.l	0x0bd4fa
+R_BD3F8	0x123836	pea.l $bd4fa.l	0x0bd4fa
+R_BD3F8	0x123b2c	pea.l $bd532.l	0x0bd532
+R_BD3F8	0x123c52	movea.l #$bd572, a0	0x0bd572
+R_BD3F8	0x123db2	move.l $bd572.l, -(a7)	0x0bd572
+R_BD3F8	0x123de2	move.l $bd576.l, -(a7)	0x0bd576
+R_BD3F8	0x123e0e	move.l $bd57a.l, -(a7)	0x0bd57a
+R_BD3F8	0x123e36	move.l $bd57e.l, -(a7)	0x0bd57e
+R_BD3F8	0x1246c8	pea.l $bd582.l	0x0bd582
+R_BD3F8	0x12508c	movea.l #$bd65a, a0	0x0bd65a
+R_BD3F8	0x12594e	movea.l #$bd664, a0	0x0bd664
+R_BD3F8	0x125e28	movea.l #$bd688, a0	0x0bd688
+R_1AEE2E	0x1261b6	movea.l #$1aeee2, a0	0x1aeee2
+R_B94FB	0x12637e	movea.l #$b99ae, a0	0x0b99ae
+R_15FF2E	0x1268ec	movea.l #$15ff4a, a1	0x15ff4a
+R_15FF2E	0x12695c	movea.l #$15ff56, a1	0x15ff56
+R_15FF2E	0x1269b6	movea.l #$15ff62, a1	0x15ff62
+R_15FF2E	0x126a8a	movea.l #$15ff76, a1	0x15ff76
+R_15FF2E	0x126b0c	movea.l #$15ff8e, a1	0x15ff8e
+R_1AEE2E	0x1276e2	move.l $1aef06.l, -(a7)	0x1aef06
+R_B94FB	0x127946	movea.l #$b9a36, a0	0x0b9a36
+R_B94FB	0x127958	movea.l #$b9a36, a0	0x0b9a36
+R_B94FB	0x1279be	movea.l #$b9952, a0	0x0b9952
+R_19660	0x127a0a	pea.l $196c0.l	0x0196c0
+R_19660	0x127a9e	pea.l $196c0.l	0x0196c0
+R_B94FB	0x127ab4	movea.l #$b992a, a0	0x0b992a
+R_B94FB	0x127aee	movea.l #$b998f, a0	0x0b998f
+R_B94FB	0x127b5a	movea.l #$b992a, a0	0x0b992a
+R_B94FB	0x127c68	movea.l #$b9952, a0	0x0b9952
+R_B94FB	0x127ce6	movea.l #$b992a, a0	0x0b992a
+R_BD3F8	0x127d52	movea.l #$bd714, a0	0x0bd714
+R_19660	0x127e06	pea.l $19660.l	0x019660
+R_1AEE2E	0x127e12	move.l $1aef02.l, -(a7)	0x1aef02
+R_B94FB	0x1280e4	movea.l #$b992a, a0	0x0b992a
+R_B94FB	0x128130	movea.l #$b9982, a0	0x0b9982
+R_B94FB	0x12813e	movea.l #$b998f, a0	0x0b998f
+R_B94FB	0x12814c	movea.l #$b992a, a0	0x0b992a
+R_B94FB	0x1282a2	movea.l #$b9982, a0	0x0b9982
+R_B94FB	0x12849e	movea.l #$b992a, a0	0x0b992a
+R_1B3BDE	0x12851c	move.l #$1b3f50, d0	0x1b3f50
+R_1B567E	0x12852c	move.l #$1b59f0, d0	0x1b59f0
+R_BD3F8	0x129268	pea.l $bd738.l	0x0bd738
+R_15FF2E	0x12944a	movea.l #$15ffa2, a1	0x15ffa2
+R_19660	0x12976c	pea.l $19680.l	0x019680
+R_19660	0x12977c	pea.l $19660.l	0x019660
+R_19660	0x12978c	pea.l $196c0.l	0x0196c0
+R_19660	0x1297a0	pea.l $196a0.l	0x0196a0
+R_BD3F8	0x12a808	movea.l #$bd77e, a0	0x0bd77e
+R_BD3F8	0x12a820	movea.l #$bd77e, a0	0x0bd77e
+R_BD3F8	0x12a932	movea.l #$bd73e, a0	0x0bd73e
+R_BD3F8	0x12a942	movea.l #$bd74e, a0	0x0bd74e
+R_BD3F8	0x12abf8	movea.l #$bd73e, a0	0x0bd73e
+R_BD3F8	0x12abfe	movea.l #$bd74e, a1	0x0bd74e
+R_BD3F8	0x12ad4e	movea.l #$bd73e, a2	0x0bd73e
+R_BD3F8	0x12ad54	movea.l #$bd74e, a4	0x0bd74e
+R_BD3F8	0x12ad5a	movea.l #$bd76e, a3	0x0bd76e
+R_BD3F8	0x12adaa	movea.l #$bd76e, a0	0x0bd76e
+R_BD3F8	0x12adc8	movea.l #$bd73e, a0	0x0bd73e
+R_BD3F8	0x12add6	movea.l #$bd74e, a0	0x0bd74e
+R_BD3F8	0x12ae28	movea.l #$bd78e, a0	0x0bd78e
+R_BD3F8	0x12ae36	movea.l #$bd798, a0	0x0bd798
+R_BD3F8	0x12ae40	movea.l #$bd7a8, a0	0x0bd7a8
+R_BD3F8	0x12ae92	movea.l #$bd798, a0	0x0bd798
+R_BD3F8	0x12ae9c	movea.l #$bd7a8, a0	0x0bd7a8
+R_BD3F8	0x12aece	movea.l #$bd798, a0	0x0bd798
+R_BD3F8	0x12aed8	movea.l #$bd7a8, a0	0x0bd7a8
+R_BD3F8	0x12af92	movea.l #$bd7b8, a0	0x0bd7b8
+R_BD3F8	0x12afa0	movea.l #$bd7ba, a0	0x0bd7ba
+R_BD3F8	0x12b32c	movea.l #$bd77e, a0	0x0bd77e
+R_BD3F8	0x12b48e	movea.l #$bd77e, a0	0x0bd77e
+R_B94FB	0x12b52c	movea.l #$b99d0, a0	0x0b99d0
+R_15FF2E	0x12d136	movea.l #$15ffaa, a1	0x15ffaa
+R_BD3F8	0x12d5b0	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x12d6ae	pea.l $bd4dc.l	0x0bd4dc
+R_BD3F8	0x12d766	pea.l $bd4dc.l	0x0bd4dc
+R_B94FB	0x12e1c2	lea.l $b999a.l, a0	0x0b999a
+R_15FF2E	0x12f4e4	movea.l #$15ffba, a1	0x15ffba
+R_15FF2E	0x130578	movea.l #$15ffca, a1	0x15ffca
+R_15FF2E	0x13072e	movea.l #$15ffda, a1	0x15ffda
+R_15FF2E	0x130b5e	movea.l #$15ffea, a1	0x15ffea
+R_15FF2E	0x130ba0	movea.l #$15fff6, a1	0x15fff6
+R_15FF2E	0x130c1c	movea.l #$15fffe, a1	0x15fffe
+R_BD3F8	0x130e88	pea.l $bd518.l	0x0bd518
+R_B94FB	0x13229e	movea.l #$b94fb, a0	0x0b94fb
+R_B94FB	0x13241c	movea.l #$b94fb, a0	0x0b94fb
+R_B94FB	0x1326c2	movea.l #$b94fb, a0	0x0b94fb
+R_B94FB	0x1327bc	movea.l #$b94fb, a0	0x0b94fb
+R_15FF2E	0x132886	movea.l #$16000e, a1	0x16000e
+R_15FF2E	0x1329dc	movea.l #$16001e, a1	0x16001e
+R_15FF2E	0x132e4e	movea.l #$16002e, a1	0x16002e
+R_15FF2E	0x13311e	movea.l #$160042, a1	0x160042
+R_15FF2E	0x13341e	movea.l #$16004a, a1	0x16004a
+R_15FF2E	0x133462	movea.l #$160052, a1	0x160052
+R_15FF2E	0x133aa2	movea.l #$16005e, a1	0x16005e
+R_15FF2E	0x1355c8	movea.l #$16006e, a1	0x16006e
+R_BD3F8	0x1357fa	movea.l #$bd3f8, a0	0x0bd3f8
+R_15FF2E	0x1361c2	movea.l #$160076, a1	0x160076
+R_15FF2E	0x136e46	movea.l #$160086, a1	0x160086
+R_15FF2E	0x13a4b4	movea.l #$16009a, a1	0x16009a
+R_15FF2E	0x13aa2c	movea.l #$1600ae, a1	0x1600ae
+R_15FF2E	0x13ac80	movea.l #$1600c6, a1	0x1600c6
+R_15FF2E	0x13bb3a	movea.l #$1600d6, a1	0x1600d6
+R_B94FB	0x13bb80	movea.l #$b9a16, a0	0x0b9a16
+R_B94FB	0x13bbfe	movea.l #$b99f8, a0	0x0b99f8
+R_B94FB	0x13bc18	movea.l #$b9a0c, a0	0x0b9a0c
+R_B94FB	0x13bc4c	movea.l #$b9a2a, a0	0x0b9a2a
+R_15FF2E	0x13c006	movea.l #$1600ee, a1	0x1600ee
+R_15FF2E	0x13c7a2	movea.l #$16010e, a1	0x16010e
+R_15FF2E	0x13cf82	movea.l #$16011a, a1	0x16011a
+R_1AEE2E	0x13d47c	move.l $1aef4a.l, -(a7)	0x1aef4a
+R_1AEE2E	0x13db2a	movea.l #$1af04a, a0	0x1af04a
+R_1AEE2E	0x13e7ce	movea.l #$1aef52, a2	0x1aef52
+R_1AEE2E	0x13ecc0	move.l $1aef52.l, -(a7)	0x1aef52
+R_313A9C	0x13ed24	pea.l $313adc.l	0x313adc
+R_1AEE2E	0x13f802	move.l $1aef46.l, -(a7)	0x1aef46
+R_1AEE2E	0x13fb76	move.l $1aef0a.l, -(a7)	0x1aef0a
+R_1B3BDE	0x1436d6	movea.l #$1b3bea, a0	0x1b3bea
+R_1B567E	0x1436e6	movea.l #$1b568a, a0	0x1b568a
+R_1B567E	0x14371e	cmpa.l #$1b568a, a1	0x1b568a
+R_1AEE2E	0x157470	movea.l #$1aef62, a3	0x1aef62
+R_1AEE2E	0x15748a	move.l $1aef62.l, -(a7)	0x1aef62
+R_B94FB	0x1574a2	lea.l $b998f.l, a0	0x0b998f
+R_1AEE2E	0x157502	move.l $1aef72.l, -(a7)	0x1aef72
+R_1AEE2E	0x157512	move.l $1aeff6.l, -(a7)	0x1aeff6
+R_1AEE2E	0x157530	movea.l #$1aef62, a2	0x1aef62
+R_313A9C	0x157a86	pea.l $313b24.l	0x313b24
+R_313A9C	0x157adc	pea.l $313cfe.l	0x313cfe
+R_1AEE2E	0x158c6e	movea.l #$1aef62, a0	0x1aef62
+R_19660	0x15a7a2	pea.l $197e0.l	0x0197e0
+R_19660	0x15a7a8	pea.l $196a0.l	0x0196a0
+R_B94FB	0x15acc2	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15c4da	movea.l #$b999a, a0	0x0b999a
+R_19660	0x15d970	pea.l $19960.l	0x019960
+R_1AEE2E	0x15d97c	move.l $1af01a.l, -(a7)	0x1af01a
+R_1AEE2E	0x15d98c	move.l $1af016.l, -(a7)	0x1af016
+R_19660	0x15d9fc	pea.l $19980.l	0x019980
+R_1AEE2E	0x15da08	move.l $1af046.l, -(a7)	0x1af046
+R_19660	0x15daca	pea.l $19940.l	0x019940
+R_1AEE2E	0x15dad6	move.l $1af012.l, -(a7)	0x1af012
+R_19660	0x15dbd8	movea.l #$19800, a0	0x019800
+R_1AEE2E	0x15dbee	movea.l #$1af01e, a0	0x1af01e
+R_B94FB	0x15dc92	movea.l #$b99e4, a0	0x0b99e4
+R_B94FB	0x15dcd4	movea.l #$b99e4, a0	0x0b99e4
+R_B94FB	0x15ddae	movea.l #$b99e4, a0	0x0b99e4
+R_B94FB	0x15e166	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e222	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e2fa	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e406	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e4d2	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e5f2	movea.l #$b99be, a0	0x0b99be
+R_B94FB	0x15e84e	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15ea4e	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15ec52	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15ee8c	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15f07c	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15f276	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15f622	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15f684	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x15f944	movea.l #$b999a, a0	0x0b999a
+R_B94FB	0x0fb872	movea.l #$b99ae, a0	0x0b99ae
+R_BB81A	0x0fcdc4	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x0fcf9e	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x0fd0ac	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x0feea0	pea.l $bb822.l	0x0bb822
+R_BB81A	0x0feea8	pea.l $bb81a.l	0x0bb81a
+R_BB81A	0x0ff5dc	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x0ff808	movea.l #$bb8e6, a0	0x0bb8e6
+R_BB81A	0x0ff8c2	movea.l #$bb8f2, a0	0x0bb8f2
+R_BB81A	0x0ff954	movea.l #$bb8e6, a0	0x0bb8e6
+R_BB81A	0x0ff980	movea.l #$bb8e6, a0	0x0bb8e6
+R_BB81A	0x0ffcca	pea.l $bb922.l	0x0bb922
+R_BB81A	0x0ffd9c	pea.l $bb922.l	0x0bb922
+R_BB81A	0x100372	movea.l #$bb932, a0	0x0bb932
+R_BB81A	0x100a2e	pea.l $bb8d6.l	0x0bb8d6
+R_BB81A	0x101570	pea.l $bb856.l	0x0bb856
+R_BB81A	0x1032dc	movea.l #$bb832, a0	0x0bb832
+R_B94FB	0x1041fe	movea.l #$b99da, a0	0x0b99da
+R_BBC7E	0x10425e	pea.l $bbc7e.l	0x0bbc7e
+R_BA962	0x104328	lea.l $ba962.l, a0	0x0ba962
+R_BA962	0x104406	lea.l $ba962.l, a0	0x0ba962
+R_BBC7E	0x1044bc	movea.l #$bbc8e, a0	0x0bbc8e
+R_BBC7E	0x1044c4	movea.l #$bbc96, a0	0x0bbc96
+R_BBC7E	0x1045fe	movea.l #$bbc9e, a0	0x0bbc9e
+R_BBC7E	0x10468a	pea.l $bbc86.l	0x0bbc86
+R_BBC7E	0x104a44	movea.l #$bbca8, a0	0x0bbca8
+R_BBC7E	0x104b3e	movea.l #$bbca8, a0	0x0bbca8
+R_BBC7E	0x104bd4	movea.l #$bbca9, a0	0x0bbca9
+R_BBC7E	0x104c2e	movea.l #$bbca9, a0	0x0bbca9
+R_BBC7E	0x104c5e	movea.l #$bbca9, a0	0x0bbca9
+R_BBC7E	0x104cbc	movea.l #$bbcaf, a0	0x0bbcaf
+R_BBC7E	0x104f26	move.b $bbcdb.l, d0	0x0bbcdb
+R_BBC7E	0x104f38	move.b $bbcdf.l, d0	0x0bbcdf
+R_BBC7E	0x10523e	movea.l #$bbd08, a0	0x0bbd08
+R_BB81A	0x106116	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x10626e	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x10665e	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x1067bc	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x106a72	movea.l #$bb832, a0	0x0bb832
+R_BB81A	0x106c32	movea.l #$bb832, a0	0x0bb832
+R_BBC7E	0x10aec2	movea.l #$bbd1c, a3	0x0bbd1c
+R_BBC7E	0x10e6dc	pea.l $bbd54.l	0x0bbd54
+R_BBC7E	0x10eb54	pea.l $bbd54.l	0x0bbd54
+R_BBC7E	0x10ecb6	pea.l $bbd54.l	0x0bbd54
+R_19660	0x0df4f0	pea.l $19680.l	0x019680
+R_BB67A	0x0df736	pea.l $bb6ae.l	0x0bb6ae
+R_C55A4	0x0e0ca8	movea.l #$c55a4, a0	0x0c55a4
+R_1AEE2E	0x0e1b92	add.l $1aef2a.l, d0	0x1aef2a
+R_BB67A	0x0e1e06	movea.l #$bb6b6, a2	0x0bb6b6
+R_BB67A	0x0e1ece	movea.l #$bb6d4, a2	0x0bb6d4
+R_19660	0x0e1f8c	pea.l $196c0.l	0x0196c0
+R_19660	0x0e2010	pea.l $196a0.l	0x0196a0
+R_19660	0x0e25a0	pea.l $196a0.l	0x0196a0
+R_BB67A	0x0e2eb4	movea.l #$bb6b6, a0	0x0bb6b6
+R_BB67A	0x0e30bc	move.w $bb6b6.l, d4	0x0bb6b6
+R_BB67A	0x0e30c2	move.w $bb6b8.l, d5	0x0bb6b8
+R_BB67A	0x0e319a	move.w $bb6c0.l, d4	0x0bb6c0
+R_BB67A	0x0e31a0	move.w $bb6c2.l, d5	0x0bb6c2
+R_BB67A	0x0e363a	movea.l #$bb6b6, a0	0x0bb6b6
+R_BB67A	0x0e37fa	movea.l #$bb6b6, a0	0x0bb6b6
+R_BB67A	0x0e401e	movea.l #$bb6f8, a0	0x0bb6f8
+R_BB67A	0x0e4486	pea.l $bb6fe.l	0x0bb6fe
+R_BB67A	0x0e44aa	pea.l $bb704.l	0x0bb704
+R_BB67A	0x0e44c0	pea.l $bb703.l	0x0bb703
+R_BB67A	0x0e4514	movea.l #$bb70a, a0	0x0bb70a
+R_BB67A	0x0e456e	movea.l #$bb70c, a0	0x0bb70c
+R_BA962	0x0e4592	lea.l $ba962.l, a0	0x0ba962
+R_BB67A	0x0e45be	pea.l $bb70e.l	0x0bb70e
+R_C55A4	0x0e4c0e	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4c64	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4c9a	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4d08	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4d6c	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4dca	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e4ef6	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e504e	movea.l #$c587c, a0	0x0c587c
+R_C55A4	0x0e50e6	movea.l #$c587c, a0	0x0c587c
+R_1AEE2E	0x0e5ea8	move.l $1aef1e.l, -(a7)	0x1aef1e
+R_1AEE2E	0x0e5eba	move.l $1aef0e.l, -(a7)	0x1aef0e
+R_1AEE2E	0x0e5f0e	movea.l #$1aeefe, a5	0x1aeefe
+R_1AEE2E	0x0e5fd6	movea.l #$1aee42, a4	0x1aee42
+R_1AEE2E	0x0e60ce	movea.l #$1aee42, a3	0x1aee42
+R_1AEE2E	0x0e6180	move.l $1aef42.l, -(a7)	0x1aef42
+R_1AEE2E	0x0e6194	move.l $1aef26.l, -(a7)	0x1aef26
+R_1AEE2E	0x0e622a	movea.l #$1aeefe, a0	0x1aeefe
+R_1AEE2E	0x0e6270	move.l $1aef16.l, -(a7)	0x1aef16
+R_BB67A	0x0e64b8	movea.l #$bb720, a0	0x0bb720
+R_BB67A	0x0e64c6	movea.l #$bb72a, a0	0x0bb72a
+R_1AEE2E	0x0e64f4	movea.l #$1aee42, a0	0x1aee42
+R_1AEE2E	0x0e6b88	move.l $1aef2e.l, -(a7)	0x1aef2e
+R_1AEE2E	0x0e725a	add.l $1aef1a.l, d0	0x1aef1a
+R_BB67A	0x0e79ec	movea.l #$bb73e, a0	0x0bb73e
+R_BB67A	0x0e7a04	movea.l #$bb740, a0	0x0bb740
+R_1AEE2E	0x0e7a7a	movea.l #$1aeefe, a0	0x1aeefe
+R_BB67A	0x0e7d38	movea.l #$bb73e, a0	0x0bb73e
+R_BB67A	0x0e7f1c	movea.l #$bb73e, a0	0x0bb73e
+R_BB67A	0x0e80ec	movea.l #$bb752, a0	0x0bb752
+R_BB67A	0x0e8152	movea.l #$bb752, a0	0x0bb752
+R_B94FB	0x0e887e	movea.l #$b9982, a0	0x0b9982
+R_BD3F8	0x0ebf0e	movea.l #$bd45c, a4	0x0bd45c
+R_B94FB	0x0ecd64	movea.l #$b99ae, a1	0x0b99ae
+R_B94FB	0x0ece2a	movea.l #$b99ae, a1	0x0b99ae
+R_BD3F8	0x0efff4	pea.l $bd532.l	0x0bd532
+R_B94FB	0x0f2580	movea.l #$b99ae, a0	0x0b99ae
+R_B94FB	0x0f2972	movea.l #$b99ae, a0	0x0b99ae
+R_B94FB	0x0f3534	lea.l $b9982.l, a0	0x0b9982
+R_BD3F8	0x0f35f0	pea.l $bd550.l	0x0bd550
+R_B94FB	0x10fb86	lea.l $b9982.l, a0	0x0b9982
+R_B94FB	0x110320	movea.l #$b99ae, a0	0x0b99ae
+R_BB67A	0x112e22	movea.l #$bb6b6, a0	0x0bb6b6
+R_BB67A	0x0f87ec	pea.l $bb703.l	0x0bb703
+R_B94FB	0x0f8b60	movea.l #$b99ae, a0	0x0b99ae
+R_BD3F8	0x0f9610	pea.l $bd532.l	0x0bd532
+R_BB81A	0x0f5600	movea.l #$bb832, a0	0x0bb832
+R_B94FB	0x0f645a	movea.l #$b99ae, a1	0x0b99ae
+R_BA962	0x0f683a	lea.l $ba962.l, a0	0x0ba962
+R_15FF2E	0x0e9c08	movea.l #$1600fe, a1	0x1600fe
+R_B94FB	0x0eb0b4	movea.l #$b95f6, a3	0x0b95f6
+R_B94FB	0x0eb0c6	movea.l #$b9500, a3	0x0b9500
+R_B94FB	0x0eb0d2	movea.l #$b9536, a3	0x0b9536
+R_B94FB	0x0eb0de	movea.l #$b956c, a3	0x0b956c
+R_B94FB	0x0eb0ec	movea.l #$b95a2, a3	0x0b95a2
+R_B94FB	0x0eb222	movea.l #$b95fc, a3	0x0b95fc
+R_B94FB	0x0eb22e	movea.l #$b96d4, a3	0x0b96d4
+R_B94FB	0x0eb23a	movea.l #$b97ac, a3	0x0b97ac
+R_B94FB	0x0eb3a4	movea.l #$b95f6, a3	0x0b95f6
+R_B94FB	0x0eb3b6	movea.l #$b9500, a3	0x0b9500
+R_B94FB	0x0eb3c2	movea.l #$b9536, a3	0x0b9536
+R_B94FB	0x0eb3ce	movea.l #$b956c, a3	0x0b956c
+R_B94FB	0x0eb3dc	movea.l #$b95a2, a3	0x0b95a2
+R_B94FB	0x0eb4e2	movea.l #$b95fc, a3	0x0b95fc
+R_B94FB	0x0eb4ee	movea.l #$b96d4, a3	0x0b96d4
+R_B94FB	0x0eb4fa	movea.l #$b97ac, a3	0x0b97ac
+R_1AEE2E	0x0dcfb2	move.l $1aef3e.l, -(a7)	0x1aef3e
+R_1AEE2E	0x0dd2cc	move.l $1aef2e.l, -(a7)	0x1aef2e
+R_BB67A	0x0dd506	movea.l #$bb67a, a0	0x0bb67a
+R_BB67A	0x0de768	movea.l #$bb69e, a0	0x0bb69e

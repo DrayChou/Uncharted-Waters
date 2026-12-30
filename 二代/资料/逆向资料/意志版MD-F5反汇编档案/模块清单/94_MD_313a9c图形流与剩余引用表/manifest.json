@@ -1,0 +1,53 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x313A9C–0x313ECA指针/流扫描与0xDB150解码器；81/85号代码操作数引用扫描；67号unknown并集重算。",
+  "scope": "解出0x313A9C–0x313ECA为6条DB150流+18B零填充(含未直接引用的0x313D92)，解码12032B；批量登记13块高引用剩余数据区9686B；重算覆盖。",
+  "counts": {
+    "streams_313a9c": 6,
+    "decoded_313a9c": 12032,
+    "data_regions": 13,
+    "data_region_bytes": 9686,
+    "bytes_registered_total": 10756,
+    "resolved_after": 862096,
+    "remaining_after": 603251
+  },
+  "limits": [
+    "0x313A9C区6条流均exit且长度32B倍数；0x313D92为在区间内按边界/长度%32试解发现的无直接引用流。",
+    "13块高引用数据区按代码引用与访问方式登记为数据/索引/指针表区，未逐表逐字段语义命名。",
+    "0x0B03F5–0x0B9110、0x3FE000–0x400000及其余无引用小间隙仍未定名；代码候选语义未逐函数命名。"
+  ],
+  "files": {
+    "streams-313a9c.tsv": {
+      "bytes": 1080,
+      "sha256": "4f972723763b334be8f1be5905137987c70f85b55c03bded74e7de3bcb239f16"
+    },
+    "streams-313a9c-decoded.bin": {
+      "bytes": 12032,
+      "sha256": "80426fc4d2d33916c528aa8303d621918f6b4281b8c015d0588c3ea3aa048f11"
+    },
+    "gaps-313a9c.tsv": {
+      "bytes": 290,
+      "sha256": "7b0f74dd885e7e01c79e180af7846234ef1bb74df4c71f07add15c77c3bed8f8"
+    },
+    "region-313a9c.tsv": {
+      "bytes": 227,
+      "sha256": "786f35aff9a299ea6936f583278c7b85a5ba98ffafa18782f2018ff224f7172a"
+    },
+    "referenced-data-slices.bin": {
+      "bytes": 9686,
+      "sha256": "2ae9be592d23e1d25f9569d8d3d402bd26360a7f560f5cd2327f0b2bed0427b4"
+    },
+    "referenced-regions.tsv": {
+      "bytes": 2447,
+      "sha256": "a8a6324104763370e5cc0f8929a851a1a473c0a5c28209e0ec9fb717e57790fe"
+    },
+    "data-refs.tsv": {
+      "bytes": 17379,
+      "sha256": "ac889362819ee655eb61d92e3881e67b90865bec8c15aef66b68cfca8393555e"
+    },
+    "coverage-correction-v9.tsv": {
+      "bytes": 215,
+      "sha256": "301c4edb1b62197774de0ad19bf9d92c706aeaaa771665ce01c4f38cd2500e9b"
+    }
+  }
+}

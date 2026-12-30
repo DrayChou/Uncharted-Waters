@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1669,
-    "bytes": 101550614,
+    "files": 1673,
+    "bytes": 101564455,
     "reports_md": 132,
-    "data_tsv": 487,
-    "module_manifests": 85,
+    "data_tsv": 490,
+    "module_manifests": 86,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5369,
-      "sha256": "99f1433003c94665e0e3ab6cad6c391d156913052dd8dbd71f53010dd5f4ba10"
+      "bytes": 5417,
+      "sha256": "d4e3a19be291206728c64d3b0fae96aa691d5d8c74681157e5a31ee8c950e523"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7592,6 +7592,21 @@
       "sha256": "0cffcf9da793b87a0fa9d3723c608275883d165dbd471657ad14db61e63e2451"
     },
     {
+      "path": "数据表/93_MD_剩余引用数据区批量登记/coverage-correction-v8.tsv",
+      "bytes": 215,
+      "sha256": "e010f0bb73bc91b154a85381c7fafccd901b6440a22e68bfe97c3af2e065be3a"
+    },
+    {
+      "path": "数据表/93_MD_剩余引用数据区批量登记/data-refs.tsv",
+      "bytes": 9303,
+      "sha256": "b82168d5af6a954344c6306f02f9eafa2af116328be3a1eba3d716dfe955c29b"
+    },
+    {
+      "path": "数据表/93_MD_剩余引用数据区批量登记/referenced-regions.tsv",
+      "bytes": 2769,
+      "sha256": "de580d48de880af7f468cb7fdfbe76929c4cce281dc36d13efb9f6ed9528ec4a"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8075,6 +8090,11 @@
       "path": "模块清单/92_MD_30f7f0_DB434四流区/manifest.json",
       "bytes": 1393,
       "sha256": "36137d0f50a1634df303aadef67a8ba9d37a269fc60cdf592ca751bc1f61ad41"
+    },
+    {
+      "path": "模块清单/93_MD_剩余引用数据区批量登记/manifest.json",
+      "bytes": 1506,
+      "sha256": "d992b7b365c3edbb1a626337846995cd0d3527ad6e23dea507b07bd0c5ef4f6f"
     },
     {
       "path": "索引/00_资料总览.json",

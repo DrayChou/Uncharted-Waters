@@ -1,0 +1,35 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "81/85号反汇编的操作数引用扫描；67号unknown.tsv并集重算；各区间原文切片。",
+  "scope": "批量登记11块被代码直接引用的剩余数据区(共25450B)：字库前置表/扩展数据表/界面参数表/场景数据/数值索引表/低区文本引用块；导出切片与全部引用行；重算覆盖。",
+  "counts": {
+    "regions": 11,
+    "bytes_registered": 25450,
+    "code_refs": 153,
+    "resolved_after": 851340,
+    "remaining_after": 614007
+  },
+  "limits": [
+    "本模块按代码直接引用与访问方式登记为已引用数据区，未对每个子表逐字段反编译定名。",
+    "0x0B03F5–0x0B9110与0x3FE000–0x400000仍为未识别高熵区；代码候选语义与小间隙未定名。",
+    "无动态执行验证。"
+  ],
+  "files": {
+    "referenced-data-slices.bin": {
+      "bytes": 25450,
+      "sha256": "cb918c138a6952f05eeda9cd694e6306ed3af49cabdc4be0ae339e68f0b7cc3c"
+    },
+    "referenced-regions.tsv": {
+      "bytes": 2769,
+      "sha256": "de580d48de880af7f468cb7fdfbe76929c4cce281dc36d13efb9f6ed9528ec4a"
+    },
+    "data-refs.tsv": {
+      "bytes": 9303,
+      "sha256": "b82168d5af6a954344c6306f02f9eafa2af116328be3a1eba3d716dfe955c29b"
+    },
+    "coverage-correction-v8.tsv": {
+      "bytes": 215,
+      "sha256": "e010f0bb73bc91b154a85381c7fafccd901b6440a22e68bfe97c3af2e065be3a"
+    }
+  }
+}

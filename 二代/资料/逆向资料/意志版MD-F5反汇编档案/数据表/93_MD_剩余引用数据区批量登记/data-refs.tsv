@@ -1,0 +1,154 @@
+﻿区域	代码地址	指令	引用值	下一条指令
+R_1641C	0x11ff8a	pea.l $1669c.l	0x01669c	pea.l $a.w
+R_BD7EF	0x1208f4	pea.l $bd888.l	0x0bd888	jsr (a4)
+R_BD7EF	0x120920	pea.l $bd8a8.l	0x0bd8a8	jsr (a4)
+R_BD7EF	0x120a50	pea.l $bd848.l	0x0bd848	jsr $dc0ec.l
+R_BD7EF	0x12148a	pea.l $bd868.l	0x0bd868	jsr $dc0ec.l
+R_BD7EF	0x122802	pea.l $bd848.l	0x0bd848	jsr (a2)
+R_BD7EF	0x122ac4	pea.l $bd848.l	0x0bd848	jsr $dc0ec.l
+R_BD7EF	0x1236de	pea.l $bd848.l	0x0bd848	jsr (a2)
+R_BDFC8	0x12b8cc	pea.l $bdfe8.l	0x0bdfe8	pea.l $1.w
+R_BDFC8	0x12f754	movea.l #$bdffa, a0	0x0bdffa	move.w (a0, d0.w), d1
+R_BDFC8	0x13104c	movea.l #$be018, a0	0x0be018	move.w (a0, d0.w), d1
+R_BDFC8	0x131144	movea.l #$be018, a0	0x0be018	move.w (a0, d0.w), d1
+R_BDFC8	0x131322	pea.l $be028.l	0x0be028	pea.l $a.w
+R_BDFC8	0x131404	pea.l $be028.l	0x0be028	pea.l $1.w
+R_BDFC8	0x13154e	movea.l #$be042, a0	0x0be042	move.w (a0, d0.w), d1
+R_BDFC8	0x132f52	movea.l #$be04a, a0	0x0be04a	move.w (a0, d0.w), d1
+R_1B4A9B	0x136714	movea.l #$1b4a9c, a0	0x1b4a9c	moveq #$0, d2
+R_BD7EF	0x13772a	pea.l $bd848.l	0x0bd848	jsr $dbc08.l
+R_BDFC8	0x1393c4	movea.l #$be050, a0	0x0be050	move.w (a0, d0.w), d3
+R_BDFC8	0x1396fe	movea.l #$be0a6, a0	0x0be0a6	move.w (a0, d0.w), d1
+R_BDFC8	0x139722	movea.l #$be092, a0	0x0be092	move.w (a0, d0.w), d0
+R_BDFC8	0x13997e	movea.l #$be0c0, a0	0x0be0c0	move.w (a0, d0.w), d1
+R_BDFC8	0x1399a2	movea.l #$be0b0, a0	0x0be0b0	move.w (a0, d0.w), d0
+R_BDFC8	0x13ac1c	movea.l #$be0c8, a0	0x0be0c8	cmpi.b #$2, (a0, d0.w)
+R_BDFC8	0x13bd0c	movea.l #$be12c, a0	0x0be12c	move.w (a0, d0.w), d0
+R_BDFC8	0x13bd22	movea.l #$be12c, a0	0x0be12c	move.w (a0, d0.w), d0
+R_BDFC8	0x13be1a	move.l #$be13e, $ff8d74.l	0x0be13e	pea.l $bf.w
+R_BDFC8	0x13c8bc	movea.l #$be158, a0	0x0be158	moveq #$0, d0
+R_BDFC8	0x13d04e	movea.l #$be15c, a0	0x0be15c	moveq #$0, d0
+R_BDFC8	0x13d070	movea.l #$be160, a0	0x0be160	cmp.b (a0, d1.l), d0
+R_BDFC8	0x13d07e	movea.l #$be15c, a0	0x0be15c	move.b (a0, d1.l), d0
+R_BDFC8	0x13d0a4	movea.l #$be160, a0	0x0be160	moveq #$0, d1
+R_BDFC8	0x13d270	movea.l #$be164, a0	0x0be164	moveq #$0, d0
+R_BDFC8	0x13d292	movea.l #$be168, a0	0x0be168	cmp.b (a0, d1.l), d0
+R_BDFC8	0x13d2a0	movea.l #$be164, a0	0x0be164	move.b (a0, d1.l), d0
+R_BDFC8	0x13d2c6	movea.l #$be168, a0	0x0be168	moveq #$0, d1
+R_BDFC8	0x13db70	pea.l $be16c.l	0x0be16c	pea.l $18.w
+R_BD7EF	0x13e7e2	pea.l $bd808.l	0x0bd808	jsr $dc0ec.l
+R_BD7EF	0x13e7f6	pea.l $bd828.l	0x0bd828	jsr $dc0ec.l
+R_BDFC8	0x13ea14	pea.l $be238.l	0x0be238	pea.l $2.w
+R_BDFC8	0x13fab2	movea.l #$be5c4, a0	0x0be5c4	lea.l (a0, d0.w), a0
+R_BDFC8	0x13ff62	movea.l #$be5c4, a0	0x0be5c4	move.w (a0, d0.w), d5
+R_BDFC8	0x13ffc4	movea.l #$be5b0, a0	0x0be5b0	add.l (a0, d1.w), d0
+R_BDFC8	0x13fffe	movea.l #$be5ce, a0	0x0be5ce	move.w (a0, d0.w), d0
+R_BDFC8	0x1407c8	movea.l #$be5b0, a0	0x0be5b0	add.l (a0, d1.w), d0
+R_BDFC8	0x140db8	movea.l #$be5dc, a0	0x0be5dc	move.w (a0, d0.w), d2
+R_BEA2E	0x141b72	movea.l #$befc4, a0	0x0befc4	mulu.w (a0, d0.w), d6
+R_BEA2E	0x141b8a	movea.l #$befc6, a0	0x0befc6	mulu.w (a0, d0.w), d5
+R_BEA2E	0x141ba6	movea.l #$befa4, a0	0x0befa4	lea.l (a0, d0.w), a0
+R_BEA2E	0x141d4a	movea.l #$befc4, a0	0x0befc4	mulu.w (a0, d0.w), d1
+R_BEA2E	0x141d66	movea.l #$befc6, a0	0x0befc6	mulu.w (a0, d0.w), d1
+R_BDFC8	0x142102	movea.l #$be5e6, a0	0x0be5e6	move.w (a0, d0.w), d2
+R_BDFC8	0x1421d0	movea.l #$be5fa, a0	0x0be5fa	move.w (a0, d0.w), d1
+R_1B3218	0x142518	movea.l #$1b3766, a0	0x1b3766	movea.l #$1b3218, a3
+R_1B3218	0x14251e	movea.l #$1b3218, a3	0x1b3218	btst.b #$5, $ff0813.l
+R_1B4A9B	0x14252e	movea.l #$1b4aa8, a3	0x1b4aa8	movea.l #$1b5206, a0
+R_1B4A9B	0x142534	movea.l #$1b5206, a0	0x1b5206	tst.w (a0, d0.l)
+R_BEA2E	0x142c8c	movea.l #$befec, a0	0x0befec	move.w (a0, d0.w), d0
+R_BEA2E	0x143002	movea.l #$beff6, a0	0x0beff6	lea.l (a0, d0.w), a0
+R_BAD70	0x1577e6	pea.l $bb490.l	0x0bb490	pea.l $8.w
+R_BD7EF	0x157884	movea.l #$bdbc8, a0	0x0bdbc8	pea.l (a0, d0.w)
+R_BD7EF	0x157892	movea.l #$bdba8, a0	0x0bdba8	pea.l (a0, d0.w)
+R_BD7EF	0x15790e	movea.l #$bd9a8, a0	0x0bd9a8	pea.l (a0, d3.w)
+R_BD7EF	0x157924	movea.l #$bdaa8, a0	0x0bdaa8	pea.l (a0, d3.w)
+R_BD7EF	0x157a38	pea.l $bdc68.l	0x0bdc68	bsr.w $156fb4
+R_BD7EF	0x157b50	movea.l #$bdc88, a0	0x0bdc88	pea.l (a0, d0.w)
+R_BD7EF	0x157bce	pea.l $bddc8.l	0x0bddc8	jsr (a2)
+R_BD7EF	0x157bde	pea.l $bd988.l	0x0bd988	jsr (a2)
+R_BAD70	0x157fbe	pea.l $badc8.l	0x0badc8	pea.l $3.w
+R_BAD70	0x1581f6	movea.l #$badb0, a3	0x0badb0	tst.w $ffb212.l
+R_BAD70	0x1582da	movea.l #$bad70, a3	0x0bad70	movea.l #$f9df6, a4
+R_BAD70	0x1585d2	pea.l $bb4f0.l	0x0bb4f0	pea.l $f.w
+R_BAD70	0x1589b2	pea.l $bb568.l	0x0bb568	pea.l $3.w
+R_BAD70	0x1589cc	pea.l $bb580.l	0x0bb580	pea.l $3.w
+R_BDFC8	0x1589fc	movea.l #$bdfc8, a3	0x0bdfc8	movea.l #$bdfc8, a4
+R_BDFC8	0x158a02	movea.l #$bdfc8, a4	0x0bdfc8	movea.l #$dca2a, a5
+R_BD7EF	0x158aa0	pea.l $bd988.l	0x0bd988	jsr (a3)
+R_BD7EF	0x158ab4	pea.l $bdde8.l	0x0bdde8	jsr (a3)
+R_BD7EF	0x158ad0	movea.l #$bde08, a0	0x0bde08	pea.l (a0, d0.w)
+R_BD7EF	0x158aec	movea.l #$bdec8, a0	0x0bdec8	pea.l (a0, d3.w)
+R_BAD70	0x158b7e	movea.l #$bafe0, a0	0x0bafe0	move.l (a0, d0.w), -(a7)
+R_BAD70	0x158bb2	movea.l #$baff8, a0	0x0baff8	move.l (a0, d0.w), -(a7)
+R_BAD70	0x158bec	movea.l #$bafe0, a0	0x0bafe0	move.l (a0, d0.w), -(a7)
+R_BAD70	0x158c1c	pea.l $bb4d0.l	0x0bb4d0	pea.l $4.w
+R_BD7EF	0x1599da	pea.l $bdaa8.l	0x0bdaa8	jsr $dca2a.l
+R_BD7EF	0x1599f2	pea.l $bd9a8.l	0x0bd9a8	jsr $dca2a.l
+R_1641C	0x159e0a	pea.l $169bc.l	0x0169bc	pea.l $6.w
+R_C3F49	0x159e78	movea.l #$c43bc, a0	0x0c43bc	move.w (a0, d0.w), d0
+R_C3F49	0x159e84	movea.l #$c423c, a0	0x0c423c	pea.l (a0, d0.w)
+R_C3F49	0x159eae	movea.l #$c43ce, a0	0x0c43ce	lea.l (a0, d0.w), a0
+R_C3F49	0x15a01e	movea.l #$c43bc, a0	0x0c43bc	move.w (a0, d0.w), d0
+R_C3F49	0x15a02a	movea.l #$c423c, a0	0x0c423c	pea.l (a0, d0.w)
+R_C3F49	0x15a054	movea.l #$c43bc, a0	0x0c43bc	move.w (a0, d0.w), d0
+R_C3F49	0x15a060	movea.l #$c423c, a0	0x0c423c	pea.l (a0, d0.w)
+R_C3F49	0x15a0a6	movea.l #$c423c, a0	0x0c423c	pea.l (a0, d0.w)
+R_1641C	0x15a110	pea.l $16aac.l	0x016aac	pea.l $2.w
+R_C3F49	0x15a14c	pea.l $c439c.l	0x0c439c	jsr $dca2a.l
+R_C3F49	0x15a160	pea.l $c423c.l	0x0c423c	jsr $dca2a.l
+R_C3F49	0x15a178	pea.l $c423c.l	0x0c423c	bsr.w $159d6a
+R_1641C	0x15a1be	pea.l $16ae4.l	0x016ae4	pea.l $3.w
+R_C3F49	0x15a1ec	pea.l $c423c.l	0x0c423c	bsr.w $159d6a
+R_1641C	0x15a20c	pea.l $16b50.l	0x016b50	pea.l $2.w
+R_C3F49	0x15a24a	pea.l $c423c.l	0x0c423c	bsr.w $159d1e
+R_1641C	0x15a334	pea.l $16a34.l	0x016a34	pea.l $6.w
+R_1641C	0x15a35a	pea.l $16bc0.l	0x016bc0	pea.l $7.w
+R_C3F49	0x15a390	pea.l $c423c.l	0x0c423c	jsr $dbd8e.l
+R_C3F49	0x15a3ba	pea.l $c423c.l	0x0c423c	jsr $dbd8e.l
+R_C3F49	0x15a416	pea.l $c423c.l	0x0c423c	jsr $dca2a.l
+R_C3F49	0x15a42a	pea.l $c423c.l	0x0c423c	jsr $dca2a.l
+R_C3F49	0x15b88e	pea.l $c442c.l	0x0c442c	pea.l $1.w
+R_C3F49	0x15b8b0	pea.l $c4498.l	0x0c4498	clr.l -(a7)
+R_C3F49	0x15b8bc	pea.l $c4498.l	0x0c4498	pea.l $1.w
+R_C3F49	0x15de6e	movea.l #$c451a, a0	0x0c451a	move.w (a0, d0.w), d1
+R_C3F49	0x15de7e	movea.l #$c44f6, a0	0x0c44f6	move.w (a0, d0.w), d1
+R_C3F49	0x15f45e	pea.l $c458a.l	0x0c458a	clr.l -(a7)
+R_37410E	0x0fb4ba	movea.l #$374512, a0	0x374512	jsr $ef086.l
+R_BD7EF	0x0fc5ec	pea.l $bd908.l	0x0bd908	jsr $dc0ec.l
+R_BD7EF	0x0fc604	pea.l $bd948.l	0x0bd948	jsr $dc0ec.l
+R_BD7EF	0x0fd4ee	pea.l $bd848.l	0x0bd848	jsr $dc0ec.l
+R_BD7EF	0x0fd6ae	pea.l $bd848.l	0x0bd848	jsr $dc0ec.l
+R_BD7EF	0x0fd9ce	pea.l $bd848.l	0x0bd848	jsr $dc0ec.l
+R_BD7EF	0x101a6a	movea.l #$bd8e8, a2	0x0bd8e8	movea.l #$d9dfc, a3
+R_BC87C	0x104aec	movea.l #$bc87c, a0	0x0bc87c	move.w (a0, d0.w), d0
+R_BC87C	0x104b9c	move.w $bc8fe.l, d2	0x0bc8fe	addi.w #$200, d2
+R_BC87C	0x104bf6	move.w $bc8b8.l, d2	0x0bc8b8	addi.w #$200, d2
+R_BC87C	0x104c84	move.w $bc8fc.l, d2	0x0bc8fc	addi.w #$200, d2
+R_BC87C	0x105112	move.w $bc87e.l, d2	0x0bc87e	addi.w #$200, d2
+R_BC87C	0x10524a	movea.l #$bc87c, a4	0x0bc87c	moveq #$0, d0
+R_BD7EF	0x10a3ca	pea.l $bd908.l	0x0bd908	jsr $dc0ec.l
+R_BD7EF	0x10a9f2	pea.l $bd908.l	0x0bd908	jsr $dc0ec.l
+R_BD7EF	0x10aa06	pea.l $bd948.l	0x0bd948	jsr $dc0ec.l
+R_1641C	0x10d68c	pea.l $16cbc.l	0x016cbc	pea.l $2.w
+R_BEA2E	0x0e2564	movea.l #$bf007, a0	0x0bf007	moveq #$0, d5
+R_BD7EF	0x0ef75c	pea.l $bd888.l	0x0bd888	jsr (a4)
+R_BD7EF	0x0ef788	pea.l $bd8a8.l	0x0bd8a8	jsr (a4)
+R_1A8465	0x0f0668	lea.l $1a8964.l, a1	0x1a8964	lea.l $ff0f20.l, a0
+R_BEA2E	0x14413c	move.l #$bf02e, $ff7044.l	0x0bf02e	clr.w d4
+R_BEA2E	0x14529e	pea.l $bf05e.l	0x0bf05e	pea.l $a.w
+R_BEA2E	0x145318	pea.l $bf05e.l	0x0bf05e	pea.l $1.w
+R_BEA2E	0x146574	movea.l #$bf088, a0	0x0bf088	lea.l (a0, d0.w), a0
+R_BEA2E	0x146584	movea.l #$bf078, a0	0x0bf078	lea.l (a0, d0.w), a0
+R_BAD70	0x0db0da	movea.l #$bb598, a2	0x0bb598	moveq #$0, d3
+R_BAD70	0x0db114	movea.l #$bb598, a2	0x0bb598	and.w (a2, d1.w), d0
+R_BAD70	0x0db2ec	movea.l #$bb5ba, a2	0x0bb5ba	moveq #$0, d3
+R_BAD70	0x0db326	movea.l #$bb5ba, a2	0x0bb5ba	and.w (a2, d1.w), d0
+R_BAD70	0x0dc498	movea.l #$bb5dc, a0	0x0bb5dc	moveq #$0, d4
+R_BAD70	0x0dd13a	movea.l #$bade0, a0	0x0bade0	adda.l d0, a0
+R_BAD70	0x0dd2bc	pea.l $bade0.l	0x0bade0	pea.l $e0.w
+R_37410E	0x0ddab2	movea.l #$374fe4, a0	0x374fe4	move.w (a0, d0.w), d2
+R_37410E	0x0ddc2a	movea.l #$3751e4, a0	0x3751e4	or.w (a0, d1.w), d0
+R_37410E	0x0ddc7e	movea.l #$375224, a0	0x375224	or.w (a0, d1.w), d0
+R_37410E	0x0ddd00	movea.l #$375144, a0	0x375144	move.w (a0, d0.w), d4
+R_37410E	0x0ddd1a	movea.l #$375144, a0	0x375144	moveq #$0, d4

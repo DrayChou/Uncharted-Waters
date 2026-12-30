@@ -1,0 +1,31 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "代码0x0EC19E/0x117D00/0x149B3E引用0x1A71EC表；模块10 monk_ports.bin边界；ROM原文。",
+  "scope": "确认0x1A71F6–0x1A720A为0x1A71EC表偏移+10..+29延续(20B)，与monk_ports前10B合成30B表头；登记覆盖。",
+  "counts": {
+    "bytes": 20,
+    "resolved_after": 890116,
+    "remaining_after": 575231
+  },
+  "limits": [
+    "字段语义未全解；其余残余未变。"
+  ],
+  "files": {
+    "monk-table-extension.bin": {
+      "bytes": 20,
+      "sha256": "97cc56a64f1f81e19577556c34d429b2512451e3372ae09549b190382febb167"
+    },
+    "monk-table-extension.tsv": {
+      "bytes": 177,
+      "sha256": "fca0df7d0a896be2a2c09ac9790d216cd6127ad5fda33381996f816b7323ba67"
+    },
+    "monk-table-evidence.tsv": {
+      "bytes": 595,
+      "sha256": "f160f683e25b667bd8e4c2736d1865687cec383dc936202fdd902ee9deb2a50d"
+    },
+    "coverage-correction-v19.tsv": {
+      "bytes": 227,
+      "sha256": "d978dcea24f2bf464e0545e9831f5779b25c4a5d2acee7c6ed5c2d503654a079"
+    }
+  }
+}

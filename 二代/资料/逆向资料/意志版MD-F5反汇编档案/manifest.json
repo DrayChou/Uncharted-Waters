@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1764,
-    "bytes": 103138806,
+    "files": 1768,
+    "bytes": 103140996,
     "reports_md": 133,
-    "data_tsv": 565,
-    "module_manifests": 101,
+    "data_tsv": 568,
+    "module_manifests": 102,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6581,
-      "sha256": "477426d98c3fbc408abf7705f31e78f6e16a31b75f6cc4345d718b3d113f540b"
+      "bytes": 6647,
+      "sha256": "4c2bf304776a534fae9abd2e086cc78415dfc89a0b037189f07a3dafa286245f"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5777,6 +5777,21 @@
       "sha256": "5bba996a3454772b88537e4fb02e2b9681665b82e3f43b607ab2cacb34183231"
     },
     {
+      "path": "数据表/109_MD_1A71EC表延续提取/coverage-correction-v19.tsv",
+      "bytes": 227,
+      "sha256": "d978dcea24f2bf464e0545e9831f5779b25c4a5d2acee7c6ed5c2d503654a079"
+    },
+    {
+      "path": "数据表/109_MD_1A71EC表延续提取/monk-table-evidence.tsv",
+      "bytes": 595,
+      "sha256": "f160f683e25b667bd8e4c2736d1865687cec383dc936202fdd902ee9deb2a50d"
+    },
+    {
+      "path": "数据表/109_MD_1A71EC表延续提取/monk-table-extension.tsv",
+      "bytes": 177,
+      "sha256": "fca0df7d0a896be2a2c09ac9790d216cd6127ad5fda33381996f816b7323ba67"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -8115,6 +8130,11 @@
       "path": "模块清单/108_MD_场景渐变曲线表提取/manifest.json",
       "bytes": 1554,
       "sha256": "e97ad17ed32b8ecdc5a4bdbe625c499149059cb965dbca302a5e1f018b3aa28b"
+    },
+    {
+      "path": "模块清单/109_MD_1A71EC表延续提取/manifest.json",
+      "bytes": 1125,
+      "sha256": "7feea7fb33e6c6df8743a96ca9c61cd18f9202809b76abd5bcfe5c71ea4c46c7"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

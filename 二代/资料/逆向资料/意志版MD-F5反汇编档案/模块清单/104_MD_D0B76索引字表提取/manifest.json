@@ -1,0 +1,36 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "代码0x12A6A2–0x12A6AA索引D0B76字表；终点0xD1126衔接89号记录表；67号unknown并集重算。",
+  "scope": "确认0xD0B76–0xD1126为728个word的ID→中间序号映射表(135个非FFFF值0–0x86)，导出完整字表/统计；登记表内原未知间隙896B。",
+  "counts": {
+    "bytes": 1456,
+    "words": 728,
+    "non_ffff": 135,
+    "resolved_after": 884086,
+    "remaining_after": 581261,
+    "noncode_after": 45189,
+    "noncode_intervals": 75
+  },
+  "limits": [
+    "表内word到中间序号的语义未进一步解释；仅按代码索引方式与边界衔接确认整表。",
+    "剩余高熵块0x0B03F5等未定名；未做动态验证。"
+  ],
+  "files": {
+    "d0b76-index-map.bin": {
+      "bytes": 1456,
+      "sha256": "6632ba5f026fac899b53001241651a22d36f514896e98473db0bcf79526b3ae7"
+    },
+    "d0b76-index-map.tsv": {
+      "bytes": 22206,
+      "sha256": "f43f89b830d7374bd084963ee5066bce6ebf1d7dfe12b38a6490a9d166f4b22b"
+    },
+    "d0b76-summary.tsv": {
+      "bytes": 387,
+      "sha256": "b874b04f5d971ea6b39dba0cc37c2fe7f2a20aea69a1a86d8b5d11e6a7208f4c"
+    },
+    "coverage-correction-v15.tsv": {
+      "bytes": 248,
+      "sha256": "febf46584654a536ed8c7981e0a5849e55011ea455491f0821db916da1704678"
+    }
+  }
+}

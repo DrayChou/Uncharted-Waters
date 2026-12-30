@@ -1,0 +1,10 @@
+﻿项目	值
+区间	0xD0B76–0xD1126
+字节数	1456
+word数	728
+非FFFF条目	135
+非FFFF值范围	0–134
+FFFF条目	593
+衔接	终点0xD1126为module89的177×182记录表起点
+代码证据	0x12A6A2 add.w d0,d0; 0x12A6A4 movea.l #$D0B76,a0; 0x12A6AA move.w (a0,d0.w),d7；按原始word ID索引到中间序号
+sha256	6632ba5f026fac899b53001241651a22d36f514896e98473db0bcf79526b3ae7

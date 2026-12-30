@@ -1,0 +1,40 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "98号remaining-noncode-inventory.tsv；102–104号新提取跨度；ROM原文。",
+  "scope": "把当前剩余全部非代码未知区间(75个/45,189B，含0x0B03F5 36,123B)统一切片导出并分组说明；覆盖账本不变。",
+  "counts": {
+    "slots": 75,
+    "bytes": 45189,
+    "groups": 8,
+    "resolved_after": 884086,
+    "remaining_after": 581261,
+    "code_candidates": 536072,
+    "noncode_remaining": 45189
+  },
+  "limits": [
+    "本模块仅为剩余非代码字节的全量切片与审查记录，不声称完成语义识别。",
+    "0x0B03F5高熵块与场景曲线残余等仍未定名；无动态验证。"
+  ],
+  "files": {
+    "residual-slices.bin": {
+      "bytes": 45189,
+      "sha256": "508df6b30f7b6dbe5e816a4e55dbdc6ef4995c6c5d9251b62612851a9ad754eb"
+    },
+    "residual-slices.tsv": {
+      "bytes": 12070,
+      "sha256": "09cf4649f63965c1009ebe21680d8064b882fd70f773227003715d36b20dc04d"
+    },
+    "residual-groups.tsv": {
+      "bytes": 307,
+      "sha256": "b9eee21c3c3ece536f9ba64efc71f7708e2e782d6ad6808202a77ce8f77832cc"
+    },
+    "residual-notes.tsv": {
+      "bytes": 1056,
+      "sha256": "b9f16cf4be31330d94b879045521ede6991d8e94fb3670becc4221bb9b32ebbf"
+    },
+    "notes.tsv": {
+      "bytes": 263,
+      "sha256": "d5e93f2298d09245f6919be363ec74e7c37b73ca363caf70920ee4a0e4f93d9a"
+    }
+  }
+}

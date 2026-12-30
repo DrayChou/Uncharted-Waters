@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1745,
-    "bytes": 103052436,
+    "files": 1750,
+    "bytes": 103067688,
     "reports_md": 133,
-    "data_tsv": 550,
-    "module_manifests": 97,
+    "data_tsv": 554,
+    "module_manifests": 98,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6333,
-      "sha256": "fcef5c7671fc345226bee058effb5851821fe3f02bbf017dc54daaa4ac432d2d"
+      "bytes": 6405,
+      "sha256": "59d13a7e37dd6bdcda878bc7003cf3bd0c535faee44dcccfdcd71ffc95ad0b4c"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5702,6 +5702,26 @@
       "sha256": "b874b04f5d971ea6b39dba0cc37c2fe7f2a20aea69a1a86d8b5d11e6a7208f4c"
     },
     {
+      "path": "数据表/105_MD_剩余非代码残片全量切片/notes.tsv",
+      "bytes": 263,
+      "sha256": "d5e93f2298d09245f6919be363ec74e7c37b73ca363caf70920ee4a0e4f93d9a"
+    },
+    {
+      "path": "数据表/105_MD_剩余非代码残片全量切片/residual-groups.tsv",
+      "bytes": 307,
+      "sha256": "b9eee21c3c3ece536f9ba64efc71f7708e2e782d6ad6808202a77ce8f77832cc"
+    },
+    {
+      "path": "数据表/105_MD_剩余非代码残片全量切片/residual-notes.tsv",
+      "bytes": 1056,
+      "sha256": "b9f16cf4be31330d94b879045521ede6991d8e94fb3670becc4221bb9b32ebbf"
+    },
+    {
+      "path": "数据表/105_MD_剩余非代码残片全量切片/residual-slices.tsv",
+      "bytes": 12070,
+      "sha256": "09cf4649f63965c1009ebe21680d8064b882fd70f773227003715d36b20dc04d"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -8020,6 +8040,11 @@
       "path": "模块清单/104_MD_D0B76索引字表提取/manifest.json",
       "bytes": 1396,
       "sha256": "db613e6a87018130af7edf91841fecc62517d9a59631d1f86f9fa1e53d247b48"
+    },
+    {
+      "path": "模块清单/105_MD_剩余非代码残片全量切片/manifest.json",
+      "bytes": 1484,
+      "sha256": "5031e605c38850a884a309f7f2a961dd6679468515701a62c1b66b8b6d901047"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

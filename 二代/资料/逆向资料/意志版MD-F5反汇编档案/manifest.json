@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1736,
-    "bytes": 103024136,
+    "files": 1741,
+    "bytes": 103028140,
     "reports_md": 133,
-    "data_tsv": 543,
-    "module_manifests": 95,
+    "data_tsv": 547,
+    "module_manifests": 96,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6215,
-      "sha256": "240e15bc5e3833bdb129ce8456bd5cfce07d82bc9a85cea8eb62be9b7d7ae52e"
+      "bytes": 6274,
+      "sha256": "17b6c135c04995e294a7f0311bd21ba41aeb176b1812a97ddf7698bada4fbc3d"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5667,6 +5667,26 @@
       "sha256": "0c34abc9974b4e4dc8d29ccd9e6f690f9e6d8e4daeaf7af7e36a77df8abd71da"
     },
     {
+      "path": "数据表/103_MD_312349场景数据块与A64C1流/a64c1-summary.tsv",
+      "bytes": 355,
+      "sha256": "69e2430091e46e7961d4e2f2259d95391cfb2a509bcd56bca2e4a5165e0b10ef"
+    },
+    {
+      "path": "数据表/103_MD_312349场景数据块与A64C1流/coverage-correction-v14.tsv",
+      "bytes": 254,
+      "sha256": "b6a52fd9d286025541242b32d86850a507dad79f9c0ff23c7624d0ac4dc4e57f"
+    },
+    {
+      "path": "数据表/103_MD_312349场景数据块与A64C1流/scene-blocks-evidence.tsv",
+      "bytes": 388,
+      "sha256": "02158ee69453c448a6eeacfa2c5f124aa267a6c06168c58aa016166c6fc182a6"
+    },
+    {
+      "path": "数据表/103_MD_312349场景数据块与A64C1流/scene-blocks.tsv",
+      "bytes": 929,
+      "sha256": "1e3ca4903475a96740cd4d8d59a5c413c05e3ba52be23d137d816fcf1e67c359"
+    },
+    {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
       "bytes": 10878,
       "sha256": "bc1e842f66fe7c2b1947224f2b57ddfd34f1419d21e36941023e2d3f2cb767a8"
@@ -7975,6 +7995,11 @@
       "path": "模块清单/102_MD_世界地图网格表提取/manifest.json",
       "bytes": 1696,
       "sha256": "14145e304a78065deb0f71647bff80503e2928b91b07d3ac630c50f449a625d6"
+    },
+    {
+      "path": "模块清单/103_MD_312349场景数据块与A64C1流/manifest.json",
+      "bytes": 2019,
+      "sha256": "e6452cfa65baa0a472a6af27dce51027e7619b3d17bf15a8014128ee993d5e38"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

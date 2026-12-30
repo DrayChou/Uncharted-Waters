@@ -1,0 +1,51 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0xC1A78六指针表指向0x312349–0x3129E0；表0x1AEF1E指向0xA64C4；DB150/DB514解码器；67号unknown并集重算。",
+  "scope": "提取0x312349–0x3129E0为6个指针引用子块(1684B+3B零前缀)；提取0xA64C1–0xA65A8为DB150/DB514流(0xA64C4,226B->384B)+3B/2B零填充；重算覆盖。",
+  "counts": {
+    "scene_312349_bytes": 1687,
+    "scene_blocks": 6,
+    "a64c1_bytes": 231,
+    "a64c1_decoded": 384,
+    "resolved_after": 883190,
+    "remaining_after": 582157,
+    "code_in_gaps": 536072,
+    "noncode_in_gaps": 46085,
+    "noncode_intervals": 81
+  },
+  "limits": [
+    "0x312349的6个子块按指针表边界提取，但子块内部语义未逐项命名。",
+    "0xA64C4流仅静态验证exit/输出32B倍数/DB150与DB514一致，未做VDP运行验证。",
+    "0x0B03F5高熵块与其余残余间隙仍未定名；无动态验证。"
+  ],
+  "files": {
+    "scene-blocks-312349.bin": {
+      "bytes": 1687,
+      "sha256": "75ac11f180f77aaa2ceaa174a40b63f29e3f8829b1c070c49e02b6de69df1c63"
+    },
+    "scene-blocks.tsv": {
+      "bytes": 929,
+      "sha256": "1e3ca4903475a96740cd4d8d59a5c413c05e3ba52be23d137d816fcf1e67c359"
+    },
+    "scene-blocks-evidence.tsv": {
+      "bytes": 388,
+      "sha256": "02158ee69453c448a6eeacfa2c5f124aa267a6c06168c58aa016166c6fc182a6"
+    },
+    "a64c1-block.bin": {
+      "bytes": 231,
+      "sha256": "bc069bdd7fcd15248cf0c7b26c8e9014ba6d798f6d1a83c5d1ace4c5e2ecf956"
+    },
+    "a64c1-decoded.bin": {
+      "bytes": 384,
+      "sha256": "01e1a67710df35bca77986b4c2beb24e8be03d8f4c3a3766be1fd2bb36b8766c"
+    },
+    "a64c1-summary.tsv": {
+      "bytes": 355,
+      "sha256": "69e2430091e46e7961d4e2f2259d95391cfb2a509bcd56bca2e4a5165e0b10ef"
+    },
+    "coverage-correction-v14.tsv": {
+      "bytes": 254,
+      "sha256": "b6a52fd9d286025541242b32d86850a507dad79f9c0ff23c7624d0ac4dc4e57f"
+    }
+  }
+}

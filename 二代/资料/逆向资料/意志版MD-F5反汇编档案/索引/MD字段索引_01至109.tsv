@@ -454,3 +454,112 @@
 85_MD_代码语义注解与R2代码拆解/helper-dictionary.tsv	68	3	0	地址 | 名称 | 来源
 85_MD_代码语义注解与R2代码拆解/helper-usage.tsv	55	3	0	接口名 | 调用函数数 | 示例函数
 85_MD_代码语义注解与R2代码拆解/r2-code-disasm.tsv	7267	4	0	区域起点 | 地址 | 机器码HEX | 助记符/操作数
+86_MD_压缩bank解码器验证/bank-verification.tsv	18	11	0	bank | loader | src_rom | decoded_bytes | declared_slice_bytes | used_bytes | residual_bytes | decoded_sha256 | 与tiles.4bpp一致 | bin_offset | tiles_offset
+86_MD_压缩bank解码器验证/bank3-tail.tsv	1	5	0	起点 | 终点不含 | 字节数 | 前32字节HEX | 说明
+86_MD_压缩bank解码器验证/coverage-correction.tsv	6	2	0	项目 | 字节数
+86_MD_压缩bank解码器验证/decoder-notes.tsv	3	7	0	loader | 格式与解码要点 | bank数 | 解码总字节 | 实际消耗源字节 | 源切片余量 | 验证结果
+87_MD_图形解压流与348c30区域/coverage-correction-v2.tsv	5	2	0	项目 | 字节数
+87_MD_图形解压流与348c30区域/decoder-e92ac.tsv	5	2	0	项目 | 说明
+87_MD_图形解压流与348c30区域/graphics-streams.tsv	9	13	0	序号 | 源起点 | 源终点不含 | 源消耗字节 | 解码字节 | decoded_bin_offset | 指针表引用地址 | 指针值 | 调用点 | VRAM目标 | 解码sha256 | 结束状态 | 解码前16字节HEX
+87_MD_图形解压流与348c30区域/region-348c30.tsv	1	9	0	起点 | 终点不含 | 字节数 | 流数 | 流源字节合计 | 头部前缀字节 | 解码总字节 | 空隙 | 前16字节HEX
+88_MD_已知表脚本区覆盖补登记/coverage-correction-v3.tsv	6	2	0	项目 | 字节数
+88_MD_已知表脚本区覆盖补登记/notes.tsv	6	2	0	项目 | 说明
+88_MD_已知表脚本区覆盖补登记/resolved-regions.tsv	4	9	0	序号 | 起点 | 终点不含 | 字节数 | 定名 | 既有证据 | 来源文件 | bin_offset | sha256
+89_MD_剩余数据区结构识别/coverage-correction-v4.tsv	6	2	0	项目 | 字节数
+89_MD_剩余数据区结构识别/data-refs.tsv	123	5	0	区域 | 代码地址 | 指令 | 引用值 | 前一条指令
+89_MD_剩余数据区结构识别/identified-regions.tsv	3	8	0	区域 | 起点 | 终点不含 | 字节数 | 说明 | bin_offset | sha256 | 代码引用数
+89_MD_剩余数据区结构识别/index-word-maps.tsv	2	7	0	名称 | 起点 | 终点不含 | word数 | 值列表 | 对应记录索引范围 | 代码证据
+89_MD_剩余数据区结构识别/record-table-177x182.tsv	177	5	0	record_index | rom_offset | record_bytes | sha256 | first16_hex
+89_MD_剩余数据区结构识别/structure-analysis.tsv	7	4	0	子区间 | 字节数 | 结构/识别 | 代码证据
+90_MD_312172图形流与DB150解码/coverage-correction-v5.tsv	7	2	0	项目 | 字节数
+90_MD_312172图形流与DB150解码/decoder-db150.tsv	4	2	0	项目 | 说明
+90_MD_312172图形流与DB150解码/gaps-312172.tsv	10	4	0	起点 | 终点不含 | 字节数 | 内容HEX/说明
+90_MD_312172图形流与DB150解码/streams-312172.tsv	9	14	0	序号 | loader | 源起点 | 源终点不含 | 源消耗字节 | 解码字节 | decoded_bin_offset | 解码sha256 | 结束状态 | 解码前16字节HEX | 与源相关的调用点 | 目标 | 解码长度%32 | 说明
+91_MD_指针表压缩流与四大区块拆解/coverage-correction-v6.tsv	6	2	0	项目 | 字节数
+91_MD_指针表压缩流与四大区块拆解/inter-stream-gaps.tsv	123	6	0	区域 | 起点 | 终点不含 | 字节数 | 判定 | 前32字节HEX
+91_MD_指针表压缩流与四大区块拆解/pointer-streams.tsv	123	15	0	区域 | 流序号 | loader | 源起点 | 源终点不含 | 源消耗字节 | 解码字节 | decoded_bin_offset | 解码sha256 | 结束状态 | DB514与DB150同解 | 解码长度%32 | 解码前16字节HEX | 指针表引用地址 | loader依据
+91_MD_指针表压缩流与四大区块拆解/region-summary.tsv	4	9	0	区域 | 区间起点 | 区间终点不含 | 区间字节 | 流数 | 源消耗合计 | 解码合计 | 前导未纳入段 | 尾部未纳入段
+92_MD_30f7f0_DB434四流区/coverage-correction-v7.tsv	6	2	0	项目 | 字节数
+92_MD_30f7f0_DB434四流区/db434-extra-streams.tsv	4	15	0	序号 | loader | 源起点 | 源终点不含 | 源消耗字节 | 解码字节 | 头4字节 | decoded_bin_offset | 解码sha256 | 连续铺满/格式核对 | 解码长度%32 | 解码前16字节HEX | 调用点 | VRAM目标 | 证据/说明
+92_MD_30f7f0_DB434四流区/region-30f7f0.tsv	1	7	0	起点 | 终点不含 | 字节数 | 流数 | 解码合计 | 空隙 | 结论
+93_MD_剩余引用数据区批量登记/coverage-correction-v8.tsv	6	2	0	项目 | 字节数
+93_MD_剩余引用数据区批量登记/data-refs.tsv	153	5	0	区域 | 代码地址 | 指令 | 引用值 | 下一条指令
+93_MD_剩余引用数据区批量登记/referenced-regions.tsv	11	8	0	区域 | 起点 | 终点不含 | 字节数 | 定名 | 代码证据 | bin_offset | sha256
+94_MD_313a9c图形流与剩余引用表/coverage-correction-v9.tsv	6	2	0	项目 | 字节数
+94_MD_313a9c图形流与剩余引用表/data-refs.tsv	382	4	0	区域 | 代码地址 | 指令 | 引用值
+94_MD_313a9c图形流与剩余引用表/gaps-313a9c.tsv	6	5	0	起点 | 终点不含 | 字节数 | 判定 | 前16字节HEX
+94_MD_313a9c图形流与剩余引用表/referenced-regions.tsv	13	8	0	区域 | 起点 | 终点不含 | 字节数 | 定名 | 代码证据 | bin_offset | sha256
+94_MD_313a9c图形流与剩余引用表/region-313a9c.tsv	1	8	0	起点 | 终点不含 | 字节数 | 流数 | 源消耗合计 | 填充合计 | 解码合计 | 结论
+94_MD_313a9c图形流与剩余引用表/streams-313a9c.tsv	6	12	0	序号 | loader | 源起点 | 源终点不含 | 源消耗字节 | 解码字节 | decoded_bin_offset | 解码sha256 | 结束状态 | 格式核对 | 解码长度%32 | 解码前16字节HEX
+95_MD_3fe000记录表与漏判代码补全/code-gaps-calls.tsv	49	4	0	函数 | 函数起点 | 调用目标 | 已知接口名
+95_MD_3fe000记录表与漏判代码补全/code-gaps-disasm.tsv	951	4	0	段起点 | 地址 | 机器码HEX | 助记符/操作数
+95_MD_3fe000记录表与漏判代码补全/code-gaps-functions.tsv	30	8	0	函数 | 起点 | 终点不含 | 字节数 | 指令数 | 边界判定 | 首指令 | 已知接口
+95_MD_3fe000记录表与漏判代码补全/code-gaps-summary.tsv	6	2	0	项目 | 值
+95_MD_3fe000记录表与漏判代码补全/coverage-correction-v10.tsv	9	2	0	项目 | 字节数
+95_MD_3fe000记录表与漏判代码补全/table-A-2379x3.tsv	2379	6	0	index | rom_offset | b0 | b1 | b2 | hex
+95_MD_3fe000记录表与漏判代码补全/table-B-793x3.tsv	793	6	0	index | rom_offset | b0 | b1 | b2 | hex
+95_MD_3fe000记录表与漏判代码补全/tables-3fe000.tsv	6	2	0	项目 | 值/说明
+96_MD_ROM头部与剩余引用小数据区/code-like-small-holes.tsv	2	5	0	起点 | 终点不含 | 字节数 | 引用数 | 说明
+96_MD_ROM头部与剩余引用小数据区/coverage-correction-v11.tsv	8	2	0	项目 | 字节数
+96_MD_ROM头部与剩余引用小数据区/remaining-noncode-top.tsv	40	4	0	起点 | 终点不含 | 字节数 | 前16字节HEX
+96_MD_ROM头部与剩余引用小数据区/rom-header-fields.tsv	16	4	0	起点 | 终点不含 | 字段 | 值/HEX
+96_MD_ROM头部与剩余引用小数据区/small-referenced-regions.tsv	31	9	0	序号 | 起点 | 终点不含 | 字节数 | 代码引用数 | bin_offset | sha256 | 前16字节HEX | 引用样例
+97_MD_全零填充间隙与代码样小空洞/code-like-disasm.tsv	62	4	0	段起点 | 地址 | 机器码HEX | 助记符/操作数
+97_MD_全零填充间隙与代码样小空洞/code-like-holes.tsv	3	4	0	起点 | 终点不含 | 字节数 | 说明
+97_MD_全零填充间隙与代码样小空洞/coverage-correction-v12.tsv	9	2	0	项目 | 字节数
+97_MD_全零填充间隙与代码样小空洞/zero-fill-gaps.tsv	1920	5	0	序号 | 起点 | 终点不含 | 字节数 | 判定
+97_MD_全零填充间隙与代码样小空洞/zero-summary.tsv	4	2	0	项目 | 值
+98_MD_函数子系统目录与剩余清单/function-subsystems.tsv	3614	8	0	函数 | 起点 | 终点不含 | 字节数 | 指令数 | 边界判定 | 子系统 | 已知接口
+98_MD_函数子系统目录与剩余清单/notes.tsv	4	2	0	项目 | 说明
+98_MD_函数子系统目录与剩余清单/remaining-noncode-groups.tsv	11	3	0	分组 | 区间数 | 字节数
+98_MD_函数子系统目录与剩余清单/remaining-noncode-inventory.tsv	136	5	0	起点 | 终点不含 | 字节数 | 分组 | 前16字节HEX
+98_MD_函数子系统目录与剩余清单/subsystem-summary.tsv	26	4	0	子系统 | 函数数 | 字节数 | 指令数
+99_MD_终版全档案核验/archive-audit-detail.tsv	3	2	0	项目 | 路径/样例
+99_MD_终版全档案核验/archive-audit.tsv	9	2	0	项目 | 值
+99_MD_终版全档案核验/final-coverage.tsv	7	2	0	项目 | 字节数
+99_MD_终版全档案核验/final-remaining-code-classification.tsv	5	2	0	项目 | 字节数/说明
+99_MD_终版全档案核验/final-summary.tsv	12	2	0	项目 | 值
+99_MD_终版全档案核验/unknown-preservation-summary.tsv	6	2	0	项目 | 值
+99_MD_终版全档案核验/unknown-preservation.tsv	2165	6	0	序号 | 起点 | 终点不含 | 字节数 | bin_offset | 与ROM逐字节一致
+100_MD_接口字典扩容与函数重标注/functions-annotated-v2.tsv	3614	10	0	函数 | 起点 | 终点不含 | 字节数 | 指令数 | 边界判定 | 首指令 | 已知接口调用数 | 已知接口列表 | 子系统
+100_MD_接口字典扩容与函数重标注/helper-dictionary-v2.tsv	207	3	0	地址 | 名称 | 来源
+100_MD_接口字典扩容与函数重标注/helper-usage-v2.tsv	207	5	0	地址 | 名称 | 来源 | 调用函数数 | 示例函数
+100_MD_接口字典扩容与函数重标注/newly-annotated.tsv	551	4	0	函数 | 起点 | 终点不含 | 新命中接口
+100_MD_接口字典扩容与函数重标注/notes.tsv	2	2	0	项目 | 说明
+100_MD_接口字典扩容与函数重标注/reannotation-summary.tsv	7	2	0	项目 | 值
+100_MD_接口字典扩容与函数重标注/subsystem-summary-v2.tsv	27	4	0	子系统 | 函数数 | 字节数 | 指令数
+101_MD_全面提取核对报告/extracted-summary.tsv	15	4	0	类别 | 代表成果/数量 | 涉及模块 | 备注
+101_MD_全面提取核对报告/final-coverage.tsv	9	3	0	项目 | 字节数 | 说明
+101_MD_全面提取核对报告/not-extracted-summary.tsv	10	4	0	类别 | 区间数 | 字节数 | 说明
+101_MD_全面提取核对报告/remaining-noncode-intervals.tsv	136	5	0	起点 | 终点不含 | 字节数 | 分组 | 前16字节HEX
+101_MD_全面提取核对报告/verification-status.tsv	8	3	0	项目 | 状态 | 说明
+102_MD_世界地图网格表提取/coverage-correction-v13.tsv	6	2	0	项目 | 字节数
+102_MD_世界地图网格表提取/grid-cells.tsv	10368	4	0	row | col | rom_offset | value
+102_MD_世界地图网格表提取/grid-code-evidence.tsv	7	3	0	代码地址 | 指令 | 说明
+102_MD_世界地图网格表提取/grid-rows.tsv	72	4	0	row | rom_offset | 144字节HEX | 本行不同值数
+102_MD_世界地图网格表提取/grid-summary.tsv	8	2	0	项目 | 值
+103_MD_312349场景数据块与A64C1流/a64c1-summary.tsv	8	2	0	项目 | 值
+103_MD_312349场景数据块与A64C1流/coverage-correction-v14.tsv	8	2	0	项目 | 字节数
+103_MD_312349场景数据块与A64C1流/scene-blocks-evidence.tsv	5	2	0	项目 | 值
+103_MD_312349场景数据块与A64C1流/scene-blocks.tsv	6	8	0	序号 | 起点 | 终点不含 | 字节数 | 指针表引用地址 | bin_offset | sha256 | 前16字节HEX
+104_MD_D0B76索引字表提取/coverage-correction-v15.tsv	8	2	0	项目 | 字节数
+104_MD_D0B76索引字表提取/d0b76-index-map.tsv	728	5	0	index | rom_offset | word_hex | value_dec | 说明
+104_MD_D0B76索引字表提取/d0b76-summary.tsv	9	2	0	项目 | 值
+105_MD_剩余非代码残片全量切片/notes.tsv	2	2	0	项目 | 说明
+105_MD_剩余非代码残片全量切片/residual-groups.tsv	8	3	0	分组 | 区间数 | 字节数
+105_MD_剩余非代码残片全量切片/residual-notes.tsv	8	2	0	分组 | 审查结论
+105_MD_剩余非代码残片全量切片/residual-slices.tsv	75	8	0	序号 | 起点 | 终点不含 | 字节数 | 分组 | bin_offset | sha256 | 前16字节HEX
+106_MD_A6691双子块指针引用提取/a6691-evidence.tsv	4	2	0	项目 | 值
+106_MD_A6691双子块指针引用提取/a6691-subblocks.tsv	3	9	0	块 | 起点 | 终点不含 | 字节数 | 指针引用地址 | bin_offset | sha256 | 前16字节HEX | 说明
+106_MD_A6691双子块指针引用提取/coverage-correction-v16.tsv	8	2	0	项目 | 字节数
+107_MD_低区位掩码模式表提取/coverage-correction-v17.tsv	8	2	0	项目 | 字节数
+107_MD_低区位掩码模式表提取/low-mask-notes.tsv	4	2	0	项目 | 说明
+107_MD_低区位掩码模式表提取/low-mask-records.tsv	13	6	0	表 | 序号 | 起点 | 终点不含 | 步长/字节 | 字段结构
+107_MD_低区位掩码模式表提取/low-mask-slices.tsv	2	6	0	序号 | 起点 | 终点不含 | 字节数 | sha256 | 前16字节HEX
+108_MD_场景渐变曲线表提取/coverage-correction-v18.tsv	9	2	0	项目 | 字节数
+108_MD_场景渐变曲线表提取/scene-ramp-inside-gaps.tsv	34	4	0	起点 | 终点不含 | 字节数 | 前16字节HEX
+108_MD_场景渐变曲线表提取/scene-ramp-summary.tsv	8	2	0	项目 | 值
+108_MD_场景渐变曲线表提取/scene-ramp-words.tsv	3319	3	0	rom_offset | word_hex | signed_dec
+109_MD_1A71EC表延续提取/coverage-correction-v19.tsv	8	2	0	项目 | 字节数
+109_MD_1A71EC表延续提取/monk-table-evidence.tsv	5	2	0	项目 | 说明
+109_MD_1A71EC表延续提取/monk-table-extension.tsv	1	5	0	起点 | 终点不含 | 字节数 | 内容HEX | sha256

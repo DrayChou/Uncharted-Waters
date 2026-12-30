@@ -1,0 +1,43 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "ROM 0x171F0–0x176B4/0x176F4–0x17935按固定步长160B/96B与零填充结构分析；67号unknown并集重算。",
+  "scope": "识别低区两组位掩码/图案记录表(160B×7 + 96B×5 + 尾段)并导出切片/结构；将其中原未知间隙归入已归类。",
+  "counts": {
+    "slices": 2,
+    "bytes_exported": 1797,
+    "resolved_after": 884934,
+    "remaining_after": 580413,
+    "noncode_after": 44341,
+    "noncode_intervals": 56
+  },
+  "limits": [
+    "仅按固定步长/填充/16位掩码模式确认表结构，具体图形或运行时用途未证。",
+    "0x179F6–0x18100 1802B、0x0B03F5高熵块等仍未定名。"
+  ],
+  "files": {
+    "low-mask-1.bin": {
+      "bytes": 1220,
+      "sha256": "1a939caa20c7015f7edc0a4ca997f0b8a7471e0fa71ef84ef04e178eb1b378be"
+    },
+    "low-mask-2.bin": {
+      "bytes": 577,
+      "sha256": "ef0b0c9141b76e6293120a8fe2f46986ccb308b30a1e6c56820f10b03c7e56f0"
+    },
+    "low-mask-slices.tsv": {
+      "bytes": 307,
+      "sha256": "eabe5b95235e8b8a41e870bd38a16d4e804234436c4465962658ad74f2a578e4"
+    },
+    "low-mask-records.tsv": {
+      "bytes": 773,
+      "sha256": "ad6418c70a12ae5aa14628fcd4e0614be6dbfa4b1b54c2eef46acbf311df7d7e"
+    },
+    "low-mask-notes.tsv": {
+      "bytes": 452,
+      "sha256": "7e65670a72c91d8972a0d93a96e0f2c0b117e1703d5da35d7ce84f5413a8d856"
+    },
+    "coverage-correction-v17.tsv": {
+      "bytes": 228,
+      "sha256": "d2e69d920186bd25ac9e0c9397fbdfd7f897550146da884ff4b998a4d6b4ad44"
+    }
+  }
+}

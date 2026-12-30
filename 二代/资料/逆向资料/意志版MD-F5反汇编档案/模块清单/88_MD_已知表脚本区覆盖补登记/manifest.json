@@ -1,0 +1,34 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "36/70/71/76/84号已有抽取与引用表；84号extracted-tables解释；67号unknown.tsv；重算跨度并集。",
+  "scope": "把已在前序模块定名/抽取但遗漏覆盖登记的四块数据区(场景脚本表流/总览地图表/杂项表/低区场景数据)补登记为已归类并导出原文切片；重算覆盖。",
+  "counts": {
+    "regions_registered": 4,
+    "bytes_registered": 57158,
+    "resolved_after": 681793,
+    "remaining_after": 783554
+  },
+  "limits": [
+    "本模块是覆盖账本补登记+原文切片，不新增逐字节语义解析；定名依据前序模块的引用与抽取结论。",
+    "0xBF146–0xC0FB8包含模块70/71脚本流与表；子流末尾/块数组可能延伸至0xC1A58，本模块只登记0xBF146–0xC0FB8区间。",
+    "未触及高熵未识别区(0x3142E9等)、代码候选语义与动态验证。"
+  ],
+  "files": {
+    "known-region-slices.bin": {
+      "bytes": 57158,
+      "sha256": "29dd2d4152e11cb4c131207332981f9f6370e52da3b09dca99de21a3223c8b02"
+    },
+    "resolved-regions.tsv": {
+      "bytes": 1258,
+      "sha256": "6c6d36a6b0a20d9e90cc6bc9ad38f387f0337ea9ece6a6f8a0f7afecf7e345d6"
+    },
+    "notes.tsv": {
+      "bytes": 901,
+      "sha256": "a24405c381e35452ee62ea0c674c129954d260158cbdb7d905588f4179552b7d"
+    },
+    "coverage-correction-v3.tsv": {
+      "bytes": 218,
+      "sha256": "ab64eb310170d2dd0825f92c32540a19ed86466c63344065727cda7c15fc96bf"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿序号	起点	终点不含	字节数	定名	既有证据	来源文件	bin_offset	sha256
+1	0x0bf146	0x0c0fb8	7794	场景脚本表与流区	70/71/76号：BF146/BF166/BF16E/BF17A..BF18E/BF2FE/BF31A表及BF1CE起脚本流；71号133块/338流	70_MD_场景脚本与命令分派/script-blocks.tsv;71_MD_场景脚本反编译/script-streams.tsv	bin+0	2ad7a8e2dafb76689d322e98a4db1b44f3edd7ae88dc8d92f3a18b576a217d15
+2	0x0c592c	0x0c91fa	14542	世界总览图标记与word表区	36号markers.tsv引用list_rom(0xC5CD7起);84号markers-c595e/map-c5d0c-words切片	36_MD_世界总览图/markers.tsv;84_MD_剩余细部拆解收尾/extracted-tables.tsv	bin+7794	01cfa3c89c6fc50fad7a1532868639baba6996775decc126fbce8bae95735341
+3	0x0cba7a	0x0d0bfa	20864	杂项数据表区	84号cba7a-misc-tables.bin；EC55E/EC66E/EC690/F3F6C/1496EA/12A2D6/12A52A引用	84_MD_剩余细部拆解收尾/extracted-tables.tsv	bin+22336	2837df4ca7c88fa90e0dfe7c00b9094a528415842a9b1bf1173c95a1aa3cab3f
+4	0x012d16	0x01639c	13958	低区场景/显示数据区	84号scene-12d16-data.bin；E520C表引用；DCA2A/DB968对13F7E/141D6/144CE/1461E/1532E等pea参数引用	84_MD_剩余细部拆解收尾/extracted-tables.tsv	bin+43200	7069c864ba06d139d0d3d097485892effb5423c1a3fc1594bc0c897a5a2a4cd9

@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1644,
-    "bytes": 101472407,
+    "files": 1648,
+    "bytes": 101476436,
     "reports_md": 132,
-    "data_tsv": 467,
-    "module_manifests": 80,
+    "data_tsv": 470,
+    "module_manifests": 81,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 4948,
-      "sha256": "cc0abb3632eb3c8a89b428a030972f1725aa54cfda04a96e6fe920a40ac867af"
+      "bytes": 5022,
+      "sha256": "d80c17ea8b059846ddaf8f6cbd035768a172d9679c04bf9df97e1a347a72d244"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7492,6 +7492,21 @@
       "sha256": "bf172bc359d4be4385d3c850cf3275e852c8f9db7b66432ff11c08049deda548"
     },
     {
+      "path": "数据表/88_MD_已知表脚本区覆盖补登记/coverage-correction-v3.tsv",
+      "bytes": 218,
+      "sha256": "ab64eb310170d2dd0825f92c32540a19ed86466c63344065727cda7c15fc96bf"
+    },
+    {
+      "path": "数据表/88_MD_已知表脚本区覆盖补登记/notes.tsv",
+      "bytes": 901,
+      "sha256": "a24405c381e35452ee62ea0c674c129954d260158cbdb7d905588f4179552b7d"
+    },
+    {
+      "path": "数据表/88_MD_已知表脚本区覆盖补登记/resolved-regions.tsv",
+      "bytes": 1258,
+      "sha256": "6c6d36a6b0a20d9e90cc6bc9ad38f387f0337ea9ece6a6f8a0f7afecf7e345d6"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -7950,6 +7965,11 @@
       "path": "模块清单/87_MD_图形解压流与348c30区域/manifest.json",
       "bytes": 2040,
       "sha256": "a1f3ca706c80dd34f45d2fefeeed3c98ce35980dd28585a3ddbf3c75193b5df1"
+    },
+    {
+      "path": "模块清单/88_MD_已知表脚本区覆盖补登记/manifest.json",
+      "bytes": 1578,
+      "sha256": "44f6402439ee20ec059c824037a42d71362d31f079f718fd67c9c2b053350cfc"
     },
     {
       "path": "索引/00_资料总览.json",

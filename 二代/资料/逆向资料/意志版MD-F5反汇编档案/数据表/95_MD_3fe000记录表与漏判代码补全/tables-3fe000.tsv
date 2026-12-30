@@ -1,0 +1,7 @@
+﻿项目	值/说明
+表A	0x3FDAD0起 2379项×3字节=7137B，结束0x3FF6B1；代码 bit5($ff0813)=1 时选此表，d0=0x94B项
+表B	0x3FF6B1起 793项×3字节=2379B，结束0x3FFFFC；代码 bit5=0 时选此表，d0=0x94B/3=793项
+尾部	0x3FFFFC–0x400000 4字节全0
+代码证据	0x0F6CB8 lea $3FDAD0,a4; 0x0F6CBE btst #$5,$FF0813; bne 0x0F6CCE; 0x0F6CC8 lea $3FF6B1,a4; 0x0F6CF4 d0=0x94B; 0x0F6CFA btst #5; bne 0x0F6D08; 0x0F6D04 divu.w #3,d0; 0x0F6D0A jsr (a2=0xDE5C6); 索引×3加到a4；每项3字节：b0经divu #10拆商/余数，连同b1/b2输出4字节到FF6ADA缓冲
+区域	0x3FE000–0x400000整段由表A后段(0x3FE000–0x3FF6B1)+表B(0x3FF6B1–0x3FFFFC)+4B零尾组成
+sha256_slice	673d37e6930557a03a239e522769d4f031cc2c55c4bcd2230dca1af4ea158698

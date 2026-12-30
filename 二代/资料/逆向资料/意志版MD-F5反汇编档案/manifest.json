@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1680,
-    "bytes": 101588423,
+    "files": 1689,
+    "bytes": 101733180,
     "reports_md": 132,
-    "data_tsv": 496,
-    "module_manifests": 87,
+    "data_tsv": 504,
+    "module_manifests": 88,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 5504,
-      "sha256": "0afe2d59e7f404c19f4d42722ecf0153dd816b1047041464aecd0aceca0dd24d"
+      "bytes": 5588,
+      "sha256": "2debc4b32ad34e1aca0921b98145614b2a78c83139985db25ebbbe48f403305e"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -7637,6 +7637,46 @@
       "sha256": "4f972723763b334be8f1be5905137987c70f85b55c03bded74e7de3bcb239f16"
     },
     {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/code-gaps-calls.tsv",
+      "bytes": 1593,
+      "sha256": "5af8ba74108b504d857bb6349cad60bec90a636f67c883b848bc6e25516e1532"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/code-gaps-disasm.tsv",
+      "bytes": 39056,
+      "sha256": "634ecd05937d6922b94023387c42ae0528fbe328bd301fa0233862793551b913"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/code-gaps-functions.tsv",
+      "bytes": 2699,
+      "sha256": "4cf0ad4e0dbf6cedefc98df17fc3f62a3c4a4980d22f3f676daa53a1abaa2ca3"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/code-gaps-summary.tsv",
+      "bytes": 295,
+      "sha256": "fe8b26193112bd8fef7cc08c876b822f0ce24f163c0c6ce04cdc856db0085785"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/coverage-correction-v10.tsv",
+      "bytes": 349,
+      "sha256": "b33cfb0112ce9f955a293f3a0f28298fb175ded45955e4ce2cb8c0d8a3a591c2"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/table-A-2379x3.tsv",
+      "bytes": 73767,
+      "sha256": "ed0fcdb5160cbb9b920e8f1839140723f1ac4cefff002608b7c09b2f7764ae48"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/table-B-793x3.tsv",
+      "bytes": 23652,
+      "sha256": "bbf9935221826f0a99fff0e14a71f5d8a7311942ec25aa4c69287c85c7cfa702"
+    },
+    {
+      "path": "数据表/95_MD_3fe000记录表与漏判代码补全/tables-3fe000.tsv",
+      "bytes": 770,
+      "sha256": "3922abd3b6f6287793782aab21208c0f168570c3d1a2caf4539b15f8ef067e07"
+    },
+    {
       "path": "文本语料/02_MD_早期资料/临时目录找回/md_text_strings.txt",
       "bytes": 701187,
       "sha256": "f6587de89819adabdecf63a090d08c3c25a88c1112b532b889b061c1bf53261a"
@@ -8130,6 +8170,11 @@
       "path": "模块清单/94_MD_313a9c图形流与剩余引用表/manifest.json",
       "bytes": 2243,
       "sha256": "ce0fc5c6fadd75f4dc850c3cf57d5debbe6c865aee56073933b91f4d9e91f821"
+    },
+    {
+      "path": "模块清单/95_MD_3fe000记录表与漏判代码补全/manifest.json",
+      "bytes": 2492,
+      "sha256": "5b638bcd2cfae7358bceaec897cf35bf2804ee41bb53c8bc30b45ee9e6a23c17"
     },
     {
       "path": "索引/00_资料总览.json",

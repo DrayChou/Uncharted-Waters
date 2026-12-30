@@ -1,0 +1,952 @@
+﻿段起点	地址	机器码HEX	助记符/操作数
+0x10f550	0x10f550	48e72020	movem.l d2/a2, -(a7)
+0x10f550	0x10f554	247c00ffa92e	movea.l #$ffa92e, a2
+0x10f550	0x10f55a	4a52	tst.w (a2)
+0x10f550	0x10f55c	6708	beq.b $10f566
+0x10f550	0x10f55e	207900ff7124	movea.l $ff7124.l, a0
+0x10f550	0x10f564	6006	bra.b $10f56c
+0x10f550	0x10f566	203900ff8ff4	move.l $ff8ff4.l, d0
+0x10f550	0x10f56c	2f00	move.l d0, -(a7)
+0x10f550	0x10f56e	6100fc24	bsr.w $10f194
+0x10f550	0x10f572	588f	addq.l #$4, a7
+0x10f550	0x10f574	4cdf0404	movem.l (a7)+, d2/a2
+0x10f550	0x10f578	4e75	rts
+0x10f550	0x10f57a	48e7203c	movem.l d2/a2-a5, -(a7)
+0x10f550	0x10f57e	242f0018	move.l $18(a7), d2
+0x10f550	0x10f582	246f001c	movea.l $1c(a7), a2
+0x10f550	0x10f586	267c00ff741c	movea.l #$ff741c, a3
+0x10f550	0x10f58c	287c00ff8cc0	movea.l #$ff8cc0, a4
+0x10f550	0x10f592	2a7900ffa9c4	movea.l $ffa9c4.l, a5
+0x10f550	0x10f598	2f15	move.l (a5), -(a7)
+0x10f550	0x10f59a	2f12	move.l (a2), -(a7)
+0x10f550	0x10f59c	41f90020e94b	lea.l $20e94b.l, a0
+0x10f550	0x10f5a2	4eb9000ee920	jsr $ee920.l
+0x10f550	0x10f5a8	0c0000c8	cmpi.b #$c8, d0
+0x10f550	0x10f5ac	6704	beq.b $10f5b2
+0x10f550	0x10f5ae	4a00	tst.b d0
+0x10f550	0x10f5b0	6610	bne.b $10f5c2
+0x10f550	0x10f5b2	7264	moveq #$64, d1
+0x10f550	0x10f5b4	1681	move.b d1, (a3)
+0x10f550	0x10f5b6	41f90020e94b	lea.l $20e94b.l, a0
+0x10f550	0x10f5bc	4eb9000ee894	jsr $ee894.l
+0x10f550	0x10f5c2	4a42	tst.w d2
+0x10f550	0x10f5c4	6626	bne.b $10f5ec
+0x10f550	0x10f5c6	48780002	pea.l $2.w
+0x10f550	0x10f5ca	2f3900ff8ae0	move.l $ff8ae0.l, -(a7)
+0x10f550	0x10f5d0	4eb9001041b0	jsr $1041b0.l
+0x10f550	0x10f5d6	4879003e4ea7	pea.l $3e4ea7.l
+0x10f550	0x10f5dc	4eb9000de222	jsr $de222.l
+0x10f550	0x10f5e2	4fef000c	lea.l $c(a7), a7
+0x10f550	0x10f5e6	4eb9001041de	jsr $1041de.l
+0x10f550	0x10f5ec	0c3800fb8e49	cmpi.b #$fb, $8e49.w
+0x10f550	0x10f5f2	6744	beq.b $10f638
+0x10f550	0x10f5f4	48780005	pea.l $5.w
+0x10f550	0x10f5f8	4eb9000dea5c	jsr $dea5c.l
+0x10f550	0x10f5fe	588f	addq.l #$4, a7
+0x10f550	0x10f600	0c0000ff	cmpi.b #$ff, d0
+0x10f550	0x10f604	6732	beq.b $10f638
+0x10f550	0x10f606	48780002	pea.l $2.w
+0x10f550	0x10f60a	2f08	move.l a0, -(a7)
+0x10f550	0x10f60c	4eb9001041c4	jsr $1041c4.l
+0x10f550	0x10f612	4879003e4e92	pea.l $3e4e92.l
+0x10f550	0x10f618	4eb9000de222	jsr $de222.l
+0x10f550	0x10f61e	4eb9000ffc58	jsr $ffc58.l
+0x10f550	0x10f624	4fef000c	lea.l $c(a7), a7
+0x10f550	0x10f628	4a40	tst.w d0
+0x10f550	0x10f62a	670c	beq.b $10f638
+0x10f550	0x10f62c	204d	movea.l a5, a0
+0x10f550	0x10f62e	4a42	tst.w d2
+0x10f550	0x10f630	6602	bne.b $10f634
+0x10f550	0x10f632	204a	movea.l a2, a0
+0x10f550	0x10f634	20affff8	move.l -$8(a7), (a0)
+0x10f550	0x10f638	4a42	tst.w d2
+0x10f550	0x10f63a	661a	bne.b $10f656
+0x10f550	0x10f63c	2015	move.l (a5), d0
+0x10f550	0x10f63e	b094	cmp.l (a4), d0
+0x10f550	0x10f640	6710	beq.b $10f652
+0x10f550	0x10f642	7264	moveq #$64, d1
+0x10f550	0x10f644	1681	move.b d1, (a3)
+0x10f550	0x10f646	41f90020e94b	lea.l $20e94b.l, a0
+0x10f550	0x10f64c	4eb9000ee894	jsr $ee894.l
+0x10f550	0x10f652	2895	move.l (a5), (a4)
+0x10f550	0x10f654	6018	bra.b $10f66e
+0x10f550	0x10f656	2012	move.l (a2), d0
+0x10f550	0x10f658	b094	cmp.l (a4), d0
+0x10f550	0x10f65a	6710	beq.b $10f66c
+0x10f550	0x10f65c	7264	moveq #$64, d1
+0x10f550	0x10f65e	1681	move.b d1, (a3)
+0x10f550	0x10f660	41f90020e94b	lea.l $20e94b.l, a0
+0x10f550	0x10f666	4eb9000ee894	jsr $ee894.l
+0x10f550	0x10f66c	2892	move.l (a2), (a4)
+0x10f550	0x10f66e	23d500ff7124	move.l (a5), $ff7124.l
+0x10f550	0x10f674	23d200ff8ff4	move.l (a2), $ff8ff4.l
+0x10f550	0x10f67a	4a42	tst.w d2
+0x10f550	0x10f67c	6704	beq.b $10f682
+0x10f550	0x10f67e	7000	moveq #$0, d0
+0x10f550	0x10f680	6002	bra.b $10f684
+0x10f550	0x10f682	7001	moveq #$1, d0
+0x10f550	0x10f684	33c000ffa92e	move.w d0, $ffa92e.l
+0x10f550	0x10f68a	6100fec4	bsr.w $10f550
+0x10f550	0x10f68e	33c000ffaa28	move.w d0, $ffaa28.l
+0x10f550	0x10f694	4eb9000df468	jsr $df468.l
+0x10f550	0x10f69a	6100f880	bsr.w $10ef1c
+0x10f550	0x10f69e	249f	move.l (a7)+, (a2)
+0x10f550	0x10f6a0	2a9f	move.l (a7)+, (a5)
+0x10f550	0x10f6a2	23d500ff7124	move.l (a5), $ff7124.l
+0x10f550	0x10f6a8	23d200ff8ff4	move.l (a2), $ff8ff4.l
+0x10f550	0x10f6ae	2a7c00ffffe4	movea.l #$ffffe4, a5
+0x10f550	0x10f6b4	4eb900101a66	jsr $101a66.l
+0x10f550	0x10f6ba	4eb900102bd4	jsr $102bd4.l
+0x10f550	0x10f6c0	4eb900100e4a	jsr $100e4a.l
+0x10f550	0x10f6c6	3002	move.w d2, d0
+0x10f550	0x10f6c8	2f00	move.l d0, -(a7)
+0x10f550	0x10f6ca	6100fc86	bsr.w $10f352
+0x10f550	0x10f6ce	588f	addq.l #$4, a7
+0x10f550	0x10f6d0	41f90020e94b	lea.l $20e94b.l, a0
+0x10f550	0x10f6d6	4eb9000ee920	jsr $ee920.l
+0x10f550	0x10f6dc	4a00	tst.b d0
+0x10f550	0x10f6de	6706	beq.b $10f6e6
+0x10f550	0x10f6e0	0c0000c8	cmpi.b #$c8, d0
+0x10f550	0x10f6e4	6638	bne.b $10f71e
+0x10f550	0x10f6e6	4a42	tst.w d2
+0x10f550	0x10f6e8	6728	beq.b $10f712
+0x10f550	0x10f6ea	4a00	tst.b d0
+0x10f550	0x10f6ec	6606	bne.b $10f6f4
+0x10f550	0x10f6ee	1abc0007	move.b #$7, (a5)
+0x10f550	0x10f6f2	602a	bra.b $10f71e
+0x10f550	0x10f6f4	102a0015	move.b $15(a2), d0
+0x10f550	0x10f6f8	0280000000c0	andi.l #$c0, d0
+0x10f550	0x10f6fe	7240	moveq #$40, d1
+0x10f550	0x10f700	b280	cmp.l d0, d1
+0x10f550	0x10f702	6608	bne.b $10f70c
+0x10f550	0x10f704	206a0004	movea.l $4(a2), a0
+0x10f550	0x10f708	4250	clr.w (a0)
+0x10f550	0x10f70a	6012	bra.b $10f71e
+0x10f550	0x10f70c	1abc0006	move.b #$6, (a5)
+0x10f550	0x10f710	600c	bra.b $10f71e
+0x10f550	0x10f712	4a00	tst.b d0
+0x10f550	0x10f714	6604	bne.b $10f71a
+0x10f550	0x10f716	7006	moveq #$6, d0
+0x10f550	0x10f718	6002	bra.b $10f71c
+0x10f550	0x10f71a	7007	moveq #$7, d0
+0x10f550	0x10f71c	1a80	move.b d0, (a5)
+0x10f550	0x10f71e	267c00ff6b7a	movea.l #$ff6b7a, a3
+0x10f550	0x10f724	4293	clr.l (a3)
+0x10f550	0x10f726	0c150006	cmpi.b #$6, (a5)
+0x10f550	0x10f72a	6602	bne.b $10f72e
+0x10f550	0x10f72c	2694	move.l (a4), (a3)
+0x10f550	0x10f72e	4eb9000df426	jsr $df426.l
+0x10f550	0x10f734	4cdf3c04	movem.l (a7)+, d2/a2-a5
+0x10f550	0x10f738	4e75	rts
+0x10f550	0x10f73a	48e73020	movem.l d2-d3/a2, -(a7)
+0x10f550	0x10f73e	42a7	clr.l -(a7)
+0x10f550	0x10f740	4eb9000de886	jsr $de886.l
+0x10f550	0x10f746	588f	addq.l #$4, a7
+0x10f550	0x10f748	2440	movea.l d0, a2
+0x10f550	0x10f74a	4243	clr.w d3
+0x10f550	0x10f74c	4242	clr.w d2
+0x10f550	0x10f74e	7030	moveq #$30, d0
+0x10f550	0x10f750	c02a0008	and.b $8(a2), d0
+0x10f550	0x10f754	0c000010	cmpi.b #$10, d0
+0x10f550	0x10f758	6610	bne.b $10f76a
+0x10f550	0x10f75a	2003	move.l d3, d0
+0x10f550	0x10f75c	5243	addq.w #$1, d3
+0x10f550	0x10f75e	d040	add.w d0, d0
+0x10f550	0x10f760	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f766	31820000	move.w d2, (a0, d0.w)
+0x10f550	0x10f76a	5242	addq.w #$1, d2
+0x10f550	0x10f76c	45ea000a	lea.l $a(a2), a2
+0x10f550	0x10f770	0c42000a	cmpi.w #$a, d2
+0x10f550	0x10f774	6dd8	blt.b $10f74e
+0x10f550	0x10f776	3003	move.w d3, d0
+0x10f550	0x10f778	4cdf040c	movem.l (a7)+, d2-d3/a2
+0x10f550	0x10f77c	4e75	rts
+0x10f550	0x10f77e	48e73820	movem.l d2-d4/a2, -(a7)
+0x10f550	0x10f782	6100ffb6	bsr.w $10f73a
+0x10f550	0x10f786	3800	move.w d0, d4
+0x10f550	0x10f788	4243	clr.w d3
+0x10f550	0x10f78a	4242	clr.w d2
+0x10f550	0x10f78c	3002	move.w d2, d0
+0x10f550	0x10f78e	d040	add.w d0, d0
+0x10f550	0x10f790	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f796	41f00000	lea.l (a0, d0.w), a0
+0x10f550	0x10f79a	2448	movea.l a0, a2
+0x10f550	0x10f79c	6032	bra.b $10f7d0
+0x10f550	0x10f79e	7000	moveq #$0, d0
+0x10f550	0x10f7a0	102a0001	move.b $1(a2), d0
+0x10f550	0x10f7a4	2f00	move.l d0, -(a7)
+0x10f550	0x10f7a6	4eb9000de874	jsr $de874.l
+0x10f550	0x10f7ac	588f	addq.l #$4, a7
+0x10f550	0x10f7ae	2040	movea.l d0, a0
+0x10f550	0x10f7b0	1028001b	move.b $1b(a0), d0
+0x10f550	0x10f7b4	b03900ff001c	cmp.b $ff001c.l, d0
+0x10f550	0x10f7ba	6710	beq.b $10f7cc
+0x10f550	0x10f7bc	2003	move.l d3, d0
+0x10f550	0x10f7be	5243	addq.w #$1, d3
+0x10f550	0x10f7c0	d040	add.w d0, d0
+0x10f550	0x10f7c2	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f7c8	31920000	move.w (a2), (a0, d0.w)
+0x10f550	0x10f7cc	548a	addq.l #$2, a2
+0x10f550	0x10f7ce	5242	addq.w #$1, d2
+0x10f550	0x10f7d0	b444	cmp.w d4, d2
+0x10f550	0x10f7d2	6dca	blt.b $10f79e
+0x10f550	0x10f7d4	3003	move.w d3, d0
+0x10f550	0x10f7d6	4cdf041c	movem.l (a7)+, d2-d4/a2
+0x10f550	0x10f7da	4e75	rts
+0x10f550	0x10f7dc	48e73020	movem.l d2-d3/a2, -(a7)
+0x10f550	0x10f7e0	4878000a	pea.l $a.w
+0x10f550	0x10f7e4	4eb9000de886	jsr $de886.l
+0x10f550	0x10f7ea	2440	movea.l d0, a2
+0x10f550	0x10f7ec	4243	clr.w d3
+0x10f550	0x10f7ee	4242	clr.w d2
+0x10f550	0x10f7f0	7030	moveq #$30, d0
+0x10f550	0x10f7f2	c02a0008	and.b $8(a2), d0
+0x10f550	0x10f7f6	0c000010	cmpi.b #$10, d0
+0x10f550	0x10f7fa	671a	beq.b $10f816
+0x10f550	0x10f7fc	0c000020	cmpi.b #$20, d0
+0x10f550	0x10f800	6714	beq.b $10f816
+0x10f550	0x10f802	700a	moveq #$a, d0
+0x10f550	0x10f804	d042	add.w d2, d0
+0x10f550	0x10f806	2203	move.l d3, d1
+0x10f550	0x10f808	5243	addq.w #$1, d3
+0x10f550	0x10f80a	d241	add.w d1, d1
+0x10f550	0x10f80c	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f812	31801000	move.w d0, (a0, d1.w)
+0x10f550	0x10f816	5242	addq.w #$1, d2
+0x10f550	0x10f818	45ea000a	lea.l $a(a2), a2
+0x10f550	0x10f81c	0c42001e	cmpi.w #$1e, d2
+0x10f550	0x10f820	6dce	blt.b $10f7f0
+0x10f550	0x10f822	42a7	clr.l -(a7)
+0x10f550	0x10f824	4eb9000de886	jsr $de886.l
+0x10f550	0x10f82a	508f	addq.l #$8, a7
+0x10f550	0x10f82c	2440	movea.l d0, a2
+0x10f550	0x10f82e	4242	clr.w d2
+0x10f550	0x10f830	7030	moveq #$30, d0
+0x10f550	0x10f832	c02a0008	and.b $8(a2), d0
+0x10f550	0x10f836	0c000010	cmpi.b #$10, d0
+0x10f550	0x10f83a	6716	beq.b $10f852
+0x10f550	0x10f83c	0c000020	cmpi.b #$20, d0
+0x10f550	0x10f840	6710	beq.b $10f852
+0x10f550	0x10f842	2003	move.l d3, d0
+0x10f550	0x10f844	5243	addq.w #$1, d3
+0x10f550	0x10f846	d040	add.w d0, d0
+0x10f550	0x10f848	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f84e	31820000	move.w d2, (a0, d0.w)
+0x10f550	0x10f852	5242	addq.w #$1, d2
+0x10f550	0x10f854	45ea000a	lea.l $a(a2), a2
+0x10f550	0x10f858	0c42000a	cmpi.w #$a, d2
+0x10f550	0x10f85c	6dd2	blt.b $10f830
+0x10f550	0x10f85e	3003	move.w d3, d0
+0x10f550	0x10f860	4cdf040c	movem.l (a7)+, d2-d3/a2
+0x10f550	0x10f864	4e75	rts
+0x10f550	0x10f866	48e73800	movem.l d2-d4, -(a7)
+0x10f550	0x10f86a	7601	moveq #$1, d3
+0x10f550	0x10f86c	7000	moveq #$0, d0
+0x10f550	0x10f86e	103900ff001c	move.b $ff001c.l, d0
+0x10f550	0x10f874	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f87a	3080	move.w d0, (a0)
+0x10f550	0x10f87c	4242	clr.w d2
+0x10f550	0x10f87e	207c00ff08b8	movea.l #$ff08b8, a0
+0x10f550	0x10f884	7800	moveq #$0, d4
+0x10f550	0x10f886	18302000	move.b (a0, d2.w), d4
+0x10f550	0x10f88a	0c4400ff	cmpi.w #$ff, d4
+0x10f550	0x10f88e	6724	beq.b $10f8b4
+0x10f550	0x10f890	2f04	move.l d4, -(a7)
+0x10f550	0x10f892	4eb9000de80c	jsr $de80c.l
+0x10f550	0x10f898	588f	addq.l #$4, a7
+0x10f550	0x10f89a	2040	movea.l d0, a0
+0x10f550	0x10f89c	0c280007001c	cmpi.b #$7, $1c(a0)
+0x10f550	0x10f8a2	6710	beq.b $10f8b4
+0x10f550	0x10f8a4	2003	move.l d3, d0
+0x10f550	0x10f8a6	5243	addq.w #$1, d3
+0x10f550	0x10f8a8	d040	add.w d0, d0
+0x10f550	0x10f8aa	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f8b0	31840000	move.w d4, (a0, d0.w)
+0x10f550	0x10f8b4	5242	addq.w #$1, d2
+0x10f550	0x10f8b6	0c42001e	cmpi.w #$1e, d2
+0x10f550	0x10f8ba	6dc2	blt.b $10f87e
+0x10f550	0x10f8bc	3003	move.w d3, d0
+0x10f550	0x10f8be	4cdf001c	movem.l (a7)+, d2-d4
+0x10f550	0x10f8c2	4e75	rts
+0x10f550	0x10f8c4	48e73800	movem.l d2-d4, -(a7)
+0x10f550	0x10f8c8	7601	moveq #$1, d3
+0x10f550	0x10f8ca	7000	moveq #$0, d0
+0x10f550	0x10f8cc	103900ff001c	move.b $ff001c.l, d0
+0x10f550	0x10f8d2	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f8d8	3080	move.w d0, (a0)
+0x10f550	0x10f8da	4242	clr.w d2
+0x10f550	0x10f8dc	207c00ff08b8	movea.l #$ff08b8, a0
+0x10f550	0x10f8e2	7800	moveq #$0, d4
+0x10f550	0x10f8e4	18302000	move.b (a0, d2.w), d4
+0x10f550	0x10f8e8	0c4400ff	cmpi.w #$ff, d4
+0x10f550	0x10f8ec	6710	beq.b $10f8fe
+0x10f550	0x10f8ee	2003	move.l d3, d0
+0x10f550	0x10f8f0	5243	addq.w #$1, d3
+0x10f550	0x10f8f2	d040	add.w d0, d0
+0x10f550	0x10f8f4	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f8fa	31840000	move.w d4, (a0, d0.w)
+0x10f550	0x10f8fe	5242	addq.w #$1, d2
+0x10f550	0x10f900	0c42001e	cmpi.w #$1e, d2
+0x10f550	0x10f904	6dd6	blt.b $10f8dc
+0x10f550	0x10f906	3003	move.w d3, d0
+0x10f550	0x10f908	4cdf001c	movem.l (a7)+, d2-d4
+0x10f550	0x10f90c	4e75	rts
+0x10f550	0x10f90e	48e73800	movem.l d2-d4, -(a7)
+0x10f550	0x10f912	4243	clr.w d3
+0x10f550	0x10f914	4242	clr.w d2
+0x10f550	0x10f916	60c4	bra.b $10f8dc
+0x10f550	0x10f918	48e73800	movem.l d2-d4, -(a7)
+0x10f550	0x10f91c	4243	clr.w d3
+0x10f550	0x10f91e	4242	clr.w d2
+0x10f550	0x10f920	207c00ff08b8	movea.l #$ff08b8, a0
+0x10f550	0x10f926	7800	moveq #$0, d4
+0x10f550	0x10f928	18302000	move.b (a0, d2.w), d4
+0x10f550	0x10f92c	0c4400ff	cmpi.w #$ff, d4
+0x10f550	0x10f930	6724	beq.b $10f956
+0x10f550	0x10f932	2f04	move.l d4, -(a7)
+0x10f550	0x10f934	4eb9000de80c	jsr $de80c.l
+0x10f550	0x10f93a	588f	addq.l #$4, a7
+0x10f550	0x10f93c	2040	movea.l d0, a0
+0x10f550	0x10f93e	0c280007001c	cmpi.b #$7, $1c(a0)
+0x10f550	0x10f944	6710	beq.b $10f956
+0x10f550	0x10f946	2003	move.l d3, d0
+0x10f550	0x10f948	5243	addq.w #$1, d3
+0x10f550	0x10f94a	d040	add.w d0, d0
+0x10f550	0x10f94c	207c00ffd2a0	movea.l #$ffd2a0, a0
+0x10f550	0x10f952	31840000	move.w d4, (a0, d0.w)
+0x10f550	0x10f956	5242	addq.w #$1, d2
+0x10f550	0x10f958	0c42001e	cmpi.w #$1e, d2
+0x10f550	0x10f95c	6dc2	blt.b $10f920
+0x10f550	0x10f95e	3003	move.w d3, d0
+0x10f550	0x10f960	4cdf001c	movem.l (a7)+, d2-d4
+0x10f550	0x10f964	4e75	rts
+0x1479ba	0x1479ba	48e73020	movem.l d2-d3/a2, -(a7)
+0x1479ba	0x1479be	242f0014	move.l $14(a7), d2
+0x1479ba	0x1479c2	262f0010	move.l $10(a7), d3
+0x1479ba	0x1479c6	7000	moveq #$0, d0
+0x1479ba	0x1479c8	1003	move.b d3, d0
+0x1479ba	0x1479ca	2f00	move.l d0, -(a7)
+0x1479ba	0x1479cc	4eb9000de842	jsr $de842.l
+0x1479ba	0x1479d2	2440	movea.l d0, a2
+0x1479ba	0x1479d4	48780064	pea.l $64.w
+0x1479ba	0x1479d8	7000	moveq #$0, d0
+0x1479ba	0x1479da	102a0006	move.b $6(a2), d0
+0x1479ba	0x1479de	7200	moveq #$0, d1
+0x1479ba	0x1479e0	1202	move.b d2, d1
+0x1479ba	0x1479e2	d041	add.w d1, d0
+0x1479ba	0x1479e4	2f00	move.l d0, -(a7)
+0x1479ba	0x1479e6	4eb9000de4c4	jsr $de4c4.l
+0x1479ba	0x1479ec	4fef000c	lea.l $c(a7), a7
+0x1479ba	0x1479f0	15400006	move.b d0, $6(a2)
+0x1479ba	0x1479f4	4cdf040c	movem.l (a7)+, d2-d3/a2
+0x1479ba	0x1479f8	4e75	rts
+0x1479ba	0x1479fa	207900ff8fb0	movea.l $ff8fb0.l, a0
+0x1479ba	0x147a00	52b900ff8fb0	addq.l #$1, $ff8fb0.l
+0x1479ba	0x147a06	7200	moveq #$0, d1
+0x1479ba	0x147a08	1210	move.b (a0), d1
+0x1479ba	0x147a0a	3001	move.w d1, d0
+0x1479ba	0x147a0c	4e75	rts
+0x1479ba	0x147a0e	207900ff8fb0	movea.l $ff8fb0.l, a0
+0x1479ba	0x147a14	52b900ff8fb0	addq.l #$1, $ff8fb0.l
+0x1479ba	0x147a1a	7200	moveq #$0, d1
+0x1479ba	0x147a1c	1210	move.b (a0), d1
+0x1479ba	0x147a1e	3001	move.w d1, d0
+0x1479ba	0x147a20	e148	lsl.w #$8, d0
+0x1479ba	0x147a22	3200	move.w d0, d1
+0x1479ba	0x147a24	207900ff8fb0	movea.l $ff8fb0.l, a0
+0x1479ba	0x147a2a	52b900ff8fb0	addq.l #$1, $ff8fb0.l
+0x1479ba	0x147a30	7000	moveq #$0, d0
+0x1479ba	0x147a32	1010	move.b (a0), d0
+0x1479ba	0x147a34	d240	add.w d0, d1
+0x1479ba	0x147a36	3001	move.w d1, d0
+0x1479ba	0x147a38	4e75	rts
+0x1479ba	0x147a3a	7000	moveq #$0, d0
+0x1479ba	0x147a3c	303900ffa51c	move.w $ffa51c.l, d0
+0x1479ba	0x147a42	d0b900ff8ef4	add.l $ff8ef4.l, d0
+0x1479ba	0x147a48	23c000ff8fb0	move.l d0, $ff8fb0.l
+0x1479ba	0x147a4e	4e75	rts
+0x1479ba	0x147a50	48e72020	movem.l d2/a2, -(a7)
+0x1479ba	0x147a54	242f000c	move.l $c(a7), d2
+0x1479ba	0x147a58	226f0010	movea.l $10(a7), a1
+0x1479ba	0x147a5c	7000	moveq #$0, d0
+0x1479ba	0x147a5e	3002	move.w d2, d0
+0x1479ba	0x147a60	d080	add.l d0, d0
+0x1479ba	0x147a62	d0b900ffa464	add.l $ffa464.l, d0
+0x1479ba	0x147a68	2440	movea.l d0, a2
+0x1479ba	0x147a6a	7400	moveq #$0, d2
+0x1479ba	0x147a6c	142a0001	move.b $1(a2), d2
+0x1479ba	0x147a70	e14a	lsl.w #$8, d2
+0x1479ba	0x147a72	7000	moveq #$0, d0
+0x1479ba	0x147a74	1012	move.b (a2), d0
+0x1479ba	0x147a76	d440	add.w d0, d2
+0x1479ba	0x147a78	48780100	pea.l $100.w
+0x1479ba	0x147a7c	2f09	move.l a1, -(a7)
+0x1479ba	0x147a7e	7000	moveq #$0, d0
+0x1479ba	0x147a80	303900ff8e78	move.w $ff8e78.l, d0
+0x1479ba	0x147a86	e588	lsl.l #$2, d0
+0x1479ba	0x147a88	207c00264b84	movea.l #$264b84, a0
+0x1479ba	0x147a8e	20300800	move.l (a0, d0.l), d0
+0x1479ba	0x147a92	7200	moveq #$0, d1
+0x1479ba	0x147a94	3202	move.w d2, d1
+0x1479ba	0x147a96	d081	add.l d1, d0
+0x1479ba	0x147a98	d081	add.l d1, d0
+0x1479ba	0x147a9a	2f00	move.l d0, -(a7)
+0x1479ba	0x147a9c	4eb9000de2c6	jsr $de2c6.l
+0x1479ba	0x147aa2	4fef000c	lea.l $c(a7), a7
+0x1479ba	0x147aa6	4cdf0404	movem.l (a7)+, d2/a2
+0x1479ba	0x147aaa	4e75	rts
+0x1479ba	0x147aac	48e72020	movem.l d2/a2, -(a7)
+0x1479ba	0x147ab0	242f000c	move.l $c(a7), d2
+0x1479ba	0x147ab4	246f0010	movea.l $10(a7), a2
+0x1479ba	0x147ab8	7010	moveq #$10, d0
+0x1479ba	0x147aba	d5c0	adda.l d0, a2
+0x1479ba	0x147abc	4222	clr.b -(a2)
+0x1479ba	0x147abe	2002	move.l d2, d0
+0x1479ba	0x147ac0	720a	moveq #$a, d1
+0x1479ba	0x147ac2	4eb90015fdce	jsr $15fdce.l
+0x1479ba	0x147ac8	06000030	addi.b #$30, d0
+0x1479ba	0x147acc	1500	move.b d0, -(a2)
+0x1479ba	0x147ace	2002	move.l d2, d0
+0x1479ba	0x147ad0	720a	moveq #$a, d1
+0x1479ba	0x147ad2	4eb90015fd1e	jsr $15fd1e.l
+0x1479ba	0x147ad8	2400	move.l d0, d2
+0x1479ba	0x147ada	4a82	tst.l d2
+0x1479ba	0x147adc	66e0	bne.b $147abe
+0x1479ba	0x147ade	200a	move.l a2, d0
+0x1479ba	0x147ae0	4cdf0404	movem.l (a7)+, d2/a2
+0x1479ba	0x147ae4	4e75	rts
+0x1479ba	0x147ae6	4e56fef0	link.w a6, #$fef0
+0x1479ba	0x147aea	48e72038	movem.l d2/a2-a4, -(a7)
+0x1479ba	0x147aee	486eff00	pea.l -$100(a6)
+0x1479ba	0x147af2	302e000a	move.w $a(a6), d0
+0x1479ba	0x147af6	2f00	move.l d0, -(a7)
+0x1479ba	0x147af8	6100ff56	bsr.w $147a50
+0x1479ba	0x147afc	508f	addq.l #$8, a7
+0x1479ba	0x147afe	267c00ff74cc	movea.l #$ff74cc, a3
+0x1479ba	0x147b04	49eeff00	lea.l -$100(a6), a4
+0x1479ba	0x147b08	600000e6	bra.w $147bf0
+0x1479ba	0x147b0c	1014	move.b (a4), d0
+0x1479ba	0x147b0e	2f00	move.l d0, -(a7)
+0x1479ba	0x147b10	4eb9000dd366	jsr $dd366.l
+0x1479ba	0x147b16	588f	addq.l #$4, a7
+0x1479ba	0x147b18	4a40	tst.w d0
+0x1479ba	0x147b1a	6706	beq.b $147b22
+0x1479ba	0x147b1c	16dc	move.b (a4)+, (a3)+
+0x1479ba	0x147b1e	600000ce	bra.w $147bee
+0x1479ba	0x147b22	0c140024	cmpi.b #$24, (a4)
+0x1479ba	0x147b26	660000c6	bne.w $147bee
+0x1479ba	0x147b2a	528c	addq.l #$1, a4
+0x1479ba	0x147b2c	7000	moveq #$0, d0
+0x1479ba	0x147b2e	101c	move.b (a4)+, d0
+0x1479ba	0x147b30	726e	moveq #$6e, d1
+0x1479ba	0x147b32	b001	cmp.b d1, d0
+0x1479ba	0x147b34	6716	beq.b $147b4c
+0x1479ba	0x147b36	7273	moveq #$73, d1
+0x1479ba	0x147b38	b001	cmp.b d1, d0
+0x1479ba	0x147b3a	6724	beq.b $147b60
+0x1479ba	0x147b3c	7272	moveq #$72, d1
+0x1479ba	0x147b3e	b001	cmp.b d1, d0
+0x1479ba	0x147b40	6732	beq.b $147b74
+0x1479ba	0x147b42	7264	moveq #$64, d1
+0x1479ba	0x147b44	b001	cmp.b d1, d0
+0x1479ba	0x147b46	675e	beq.b $147ba6
+0x1479ba	0x147b48	6000009e	bra.w $147be8
+0x1479ba	0x147b4c	207900ff8ae0	movea.l $ff8ae0.l, a0
+0x1479ba	0x147b52	2450	movea.l (a0), a2
+0x1479ba	0x147b54	6002	bra.b $147b58
+0x1479ba	0x147b56	16da	move.b (a2)+, (a3)+
+0x1479ba	0x147b58	4a12	tst.b (a2)
+0x1479ba	0x147b5a	66fa	bne.b $147b56
+0x1479ba	0x147b5c	60000092	bra.w $147bf0
+0x1479ba	0x147b60	207900ff8ae0	movea.l $ff8ae0.l, a0
+0x1479ba	0x147b66	24680004	movea.l $4(a0), a2
+0x1479ba	0x147b6a	6002	bra.b $147b6e
+0x1479ba	0x147b6c	16da	move.b (a2)+, (a3)+
+0x1479ba	0x147b6e	4a12	tst.b (a2)
+0x1479ba	0x147b70	66fa	bne.b $147b6c
+0x1479ba	0x147b72	607c	bra.b $147bf0
+0x1479ba	0x147b74	7400	moveq #$0, d2
+0x1479ba	0x147b76	141c	move.b (a4)+, d2
+0x1479ba	0x147b78	0642ffd0	addi.w #$ffd0, d2
+0x1479ba	0x147b7c	3002	move.w d2, d0
+0x1479ba	0x147b7e	c0fc000a	mulu.w #$a, d0
+0x1479ba	0x147b82	7200	moveq #$0, d1
+0x1479ba	0x147b84	121c	move.b (a4)+, d1
+0x1479ba	0x147b86	d041	add.w d1, d0
+0x1479ba	0x147b88	0640ffd0	addi.w #$ffd0, d0
+0x1479ba	0x147b8c	3400	move.w d0, d2
+0x1479ba	0x147b8e	48c0	ext.l d0
+0x1479ba	0x147b90	e588	lsl.l #$2, d0
+0x1479ba	0x147b92	d0b900ffa524	add.l $ffa524.l, d0
+0x1479ba	0x147b98	2040	movea.l d0, a0
+0x1479ba	0x147b9a	2450	movea.l (a0), a2
+0x1479ba	0x147b9c	6002	bra.b $147ba0
+0x1479ba	0x147b9e	16da	move.b (a2)+, (a3)+
+0x1479ba	0x147ba0	4a12	tst.b (a2)
+0x1479ba	0x147ba2	66fa	bne.b $147b9e
+0x1479ba	0x147ba4	604a	bra.b $147bf0
+0x1479ba	0x147ba6	7400	moveq #$0, d2
+0x1479ba	0x147ba8	141c	move.b (a4)+, d2
+0x1479ba	0x147baa	0642ffd0	addi.w #$ffd0, d2
+0x1479ba	0x147bae	3002	move.w d2, d0
+0x1479ba	0x147bb0	c0fc000a	mulu.w #$a, d0
+0x1479ba	0x147bb4	7200	moveq #$0, d1
+0x1479ba	0x147bb6	121c	move.b (a4)+, d1
+0x1479ba	0x147bb8	d041	add.w d1, d0
+0x1479ba	0x147bba	0640ffd0	addi.w #$ffd0, d0
+0x1479ba	0x147bbe	3400	move.w d0, d2
+0x1479ba	0x147bc0	486efef0	pea.l -$110(a6)
+0x1479ba	0x147bc4	3002	move.w d2, d0
+0x1479ba	0x147bc6	48c0	ext.l d0
+0x1479ba	0x147bc8	e588	lsl.l #$2, d0
+0x1479ba	0x147bca	d0b900ffa524	add.l $ffa524.l, d0
+0x1479ba	0x147bd0	2040	movea.l d0, a0
+0x1479ba	0x147bd2	2010	move.l (a0), d0
+0x1479ba	0x147bd4	2f00	move.l d0, -(a7)
+0x1479ba	0x147bd6	6100fed4	bsr.w $147aac
+0x1479ba	0x147bda	508f	addq.l #$8, a7
+0x1479ba	0x147bdc	2440	movea.l d0, a2
+0x1479ba	0x147bde	6002	bra.b $147be2
+0x1479ba	0x147be0	16da	move.b (a2)+, (a3)+
+0x1479ba	0x147be2	4a12	tst.b (a2)
+0x1479ba	0x147be4	66fa	bne.b $147be0
+0x1479ba	0x147be6	6008	bra.b $147bf0
+0x1479ba	0x147be8	16ecffff	move.b -$1(a4), (a3)+
+0x1479ba	0x147bec	6002	bra.b $147bf0
+0x1479ba	0x147bee	16dc	move.b (a4)+, (a3)+
+0x1479ba	0x147bf0	4a14	tst.b (a4)
+0x1479ba	0x147bf2	6600ff18	bne.w $147b0c
+0x1479ba	0x147bf6	4213	clr.b (a3)
+0x1479ba	0x147bf8	4cee1c04fee0	movem.l -$120(a6), d2/a2-a4
+0x1479ba	0x147bfe	4e5e	unlk a6
+0x1479ba	0x147c00	4e75	rts
+0x1479ba	0x147c02	48e73020	movem.l d2-d3/a2, -(a7)
+0x1479ba	0x147c06	262f0010	move.l $10(a7), d3
+0x1479ba	0x147c0a	4202	clr.b d2
+0x1479ba	0x147c0c	487900ff74cc	pea.l $ff74cc.l
+0x1479ba	0x147c12	3003	move.w d3, d0
+0x1479ba	0x147c14	2f00	move.l d0, -(a7)
+0x1479ba	0x147c16	6100fe38	bsr.w $147a50
+0x1479ba	0x147c1a	508f	addq.l #$8, a7
+0x1479ba	0x147c1c	203c00ff74cc	move.l #$ff74cc, d0
+0x1479ba	0x147c22	2440	movea.l d0, a2
+0x1479ba	0x147c24	7200	moveq #$0, d1
+0x1479ba	0x147c26	1202	move.b d2, d1
+0x1479ba	0x147c28	5202	addq.b #$1, d2
+0x1479ba	0x147c2a	e549	lsl.w #$2, d1
+0x1479ba	0x147c2c	207c00ff74ac	movea.l #$ff74ac, a0
+0x1479ba	0x147c32	21801000	move.l d0, (a0, d1.w)
+0x1479ba	0x147c36	601c	bra.b $147c54
+0x1479ba	0x147c38	0c1a000a	cmpi.b #$a, (a2)+
+0x1479ba	0x147c3c	6616	bne.b $147c54
+0x1479ba	0x147c3e	7000	moveq #$0, d0
+0x1479ba	0x147c40	1002	move.b d2, d0
+0x1479ba	0x147c42	5202	addq.b #$1, d2
+0x1479ba	0x147c44	e548	lsl.w #$2, d0
+0x1479ba	0x147c46	207c00ff74ac	movea.l #$ff74ac, a0
+0x1479ba	0x147c4c	218a0000	move.l a2, (a0, d0.w)
+0x1479ba	0x147c50	422affff	clr.b -$1(a2)
+0x1479ba	0x147c54	4a12	tst.b (a2)
+0x1479ba	0x147c56	66e0	bne.b $147c38
+0x1479ba	0x147c58	1002	move.b d2, d0
+0x1479ba	0x147c5a	4cdf040c	movem.l (a7)+, d2-d3/a2
+0x1479ba	0x147c5e	4e75	rts
+0x1479ba	0x147c60	227c00264b84	movea.l #$264b84, a1
+0x1479ba	0x147c66	7000	moveq #$0, d0
+0x1479ba	0x147c68	103900ff06ef	move.b $ff06ef.l, d0
+0x1479ba	0x147c6e	e588	lsl.l #$2, d0
+0x1479ba	0x147c70	2040	movea.l d0, a0
+0x1479ba	0x147c72	23f1880400ff8ab8	move.l $4(a1, a0.l), $ff8ab8.l
+0x1479ba	0x147c7a	2040	movea.l d0, a0
+0x1479ba	0x147c7c	23f1883000ffa870	move.l $30(a1, a0.l), $ffa870.l
+0x1479ba	0x147c84	23f900264b8400ffa91c	move.l $264b84.l, $ffa91c.l
+0x1479ba	0x147c8e	23e9002c00ff8e54	move.l $2c(a1), $ff8e54.l
+0x1479ba	0x147c96	4e75	rts
+0x1479ba	0x147c98	48e70030	movem.l a2-a3, -(a7)
+0x1479ba	0x147c9c	227c00ff8eb1	movea.l #$ff8eb1, a1
+0x1479ba	0x147ca2	0c1100ff	cmpi.b #$ff, (a1)
+0x1479ba	0x147ca6	67000098	beq.w $147d40
+0x1479ba	0x147caa	7000	moveq #$0, d0
+0x1479ba	0x147cac	1011	move.b (a1), d0
+0x1479ba	0x147cae	e588	lsl.l #$2, d0
+0x1479ba	0x147cb0	d0b900ff8efc	add.l $ff8efc.l, d0
+0x1479ba	0x147cb6	068000000010	addi.l #$10, d0
+0x1479ba	0x147cbc	2440	movea.l d0, a2
+0x1479ba	0x147cbe	0c1200ff	cmpi.b #$ff, (a2)
+0x1479ba	0x147cc2	661e	bne.b $147ce2
+0x1479ba	0x147cc4	0c2a00ff0001	cmpi.b #$ff, $1(a2)
+0x1479ba	0x147cca	6616	bne.b $147ce2
+0x1479ba	0x147ccc	0c2a00ff0002	cmpi.b #$ff, $2(a2)
+0x1479ba	0x147cd2	660e	bne.b $147ce2
+0x1479ba	0x147cd4	0c2a00ff0003	cmpi.b #$ff, $3(a2)
+0x1479ba	0x147cda	6606	bne.b $147ce2
+0x1479ba	0x147cdc	12bc00ff	move.b #$ff, (a1)
+0x1479ba	0x147ce0	605e	bra.b $147d40
+0x1479ba	0x147ce2	7200	moveq #$0, d1
+0x1479ba	0x147ce4	1212	move.b (a2), d1
+0x1479ba	0x147ce6	e189	lsl.l #$8, d1
+0x1479ba	0x147ce8	7000	moveq #$0, d0
+0x1479ba	0x147cea	102a0001	move.b $1(a2), d0
+0x1479ba	0x147cee	d280	add.l d0, d1
+0x1479ba	0x147cf0	e189	lsl.l #$8, d1
+0x1479ba	0x147cf2	7000	moveq #$0, d0
+0x1479ba	0x147cf4	102a0002	move.b $2(a2), d0
+0x1479ba	0x147cf8	d280	add.l d0, d1
+0x1479ba	0x147cfa	e189	lsl.l #$8, d1
+0x1479ba	0x147cfc	7000	moveq #$0, d0
+0x1479ba	0x147cfe	102a0003	move.b $3(a2), d0
+0x1479ba	0x147d02	d280	add.l d0, d1
+0x1479ba	0x147d04	203900ff8efc	move.l $ff8efc.l, d0
+0x1479ba	0x147d0a	2041	movea.l d1, a0
+0x1479ba	0x147d0c	d1c0	adda.l d0, a0
+0x1479ba	0x147d0e	2648	movea.l a0, a3
+0x1479ba	0x147d10	7000	moveq #$0, d0
+0x1479ba	0x147d12	103900ff7142	move.b $ff7142.l, d0
+0x1479ba	0x147d18	d080	add.l d0, d0
+0x1479ba	0x147d1a	d1c0	adda.l d0, a0
+0x1479ba	0x147d1c	2448	movea.l a0, a2
+0x1479ba	0x147d1e	7200	moveq #$0, d1
+0x1479ba	0x147d20	1212	move.b (a2), d1
+0x1479ba	0x147d22	e149	lsl.w #$8, d1
+0x1479ba	0x147d24	7000	moveq #$0, d0
+0x1479ba	0x147d26	102a0001	move.b $1(a2), d0
+0x1479ba	0x147d2a	d240	add.w d0, d1
+0x1479ba	0x147d2c	41f31000	lea.l (a3, d1.w), a0
+0x1479ba	0x147d30	23c800ff8ef4	move.l a0, $ff8ef4.l
+0x1479ba	0x147d36	427900ffa51c	clr.w $ffa51c.l
+0x1479ba	0x147d3c	6100fcfc	bsr.w $147a3a
+0x1479ba	0x147d40	4cdf0c00	movem.l (a7)+, a2-a3
+0x1479ba	0x147d44	4e75	rts
+0x147448	0x147448	222f0004	move.l $4(a7), d1
+0x147448	0x14744c	7000	moveq #$0, d0
+0x147448	0x14744e	1001	move.b d1, d0
+0x147448	0x147450	2f00	move.l d0, -(a7)
+0x147448	0x147452	4eb9000de60c	jsr $de60c.l
+0x147448	0x147458	588f	addq.l #$4, a7
+0x147448	0x14745a	4e75	rts
+0x147448	0x14745c	48e73000	movem.l d2-d3, -(a7)
+0x147448	0x147460	242f000c	move.l $c(a7), d2
+0x147448	0x147464	7603	moveq #$3, d3
+0x147448	0x147466	c602	and.b d2, d3
+0x147448	0x147468	7000	moveq #$0, d0
+0x147448	0x14746a	1002	move.b d2, d0
+0x147448	0x14746c	e480	asr.l #$2, d0
+0x147448	0x14746e	4a80	tst.l d0
+0x147448	0x147470	662e	bne.b $1474a0
+0x147448	0x147472	4a43	tst.w d3
+0x147448	0x147474	6724	beq.b $14749a
+0x147448	0x147476	0c030001	cmpi.b #$1, d3
+0x147448	0x14747a	6608	bne.b $147484
+0x147448	0x14747c	4eb9000df426	jsr $df426.l
+0x147448	0x147482	601c	bra.b $1474a0
+0x147448	0x147484	0c030002	cmpi.b #$2, d3
+0x147448	0x147488	6608	bne.b $147492
+0x147448	0x14748a	4eb9000ececc	jsr $ececc.l
+0x147448	0x147490	600e	bra.b $1474a0
+0x147448	0x147492	4eb9000ece88	jsr $ece88.l
+0x147448	0x147498	6006	bra.b $1474a0
+0x147448	0x14749a	4eb9000df468	jsr $df468.l
+0x147448	0x1474a0	4cdf000c	movem.l (a7)+, d2-d3
+0x147448	0x1474a4	4e75	rts
+0x147448	0x1474a6	4e56fffc	link.w a6, #$fffc
+0x147448	0x1474aa	48e7383c	movem.l d2-d4/a2-a5, -(a7)
+0x147448	0x1474ae	262e0008	move.l $8(a6), d3
+0x147448	0x1474b2	7000	moveq #$0, d0
+0x147448	0x1474b4	1003	move.b d3, d0
+0x147448	0x1474b6	2f00	move.l d0, -(a7)
+0x147448	0x1474b8	4eb9000de92c	jsr $de92c.l
+0x147448	0x1474be	2a40	movea.l d0, a5
+0x147448	0x1474c0	7028	moveq #$28, d0
+0x147448	0x1474c2	d003	add.b d3, d0
+0x147448	0x1474c4	2f00	move.l d0, -(a7)
+0x147448	0x1474c6	4eb9000de8c0	jsr $de8c0.l
+0x147448	0x1474cc	2d40fffc	move.l d0, -$4(a6)
+0x147448	0x1474d0	4878000a	pea.l $a.w
+0x147448	0x1474d4	4eb9000de886	jsr $de886.l
+0x147448	0x1474da	4fef000c	lea.l $c(a7), a7
+0x147448	0x1474de	2440	movea.l d0, a2
+0x147448	0x1474e0	740a	moveq #$a, d2
+0x147448	0x1474e2	602a	bra.b $14750e
+0x147448	0x1474e4	7030	moveq #$30, d0
+0x147448	0x1474e6	c02a0008	and.b $8(a2), d0
+0x147448	0x1474ea	0c000010	cmpi.b #$10, d0
+0x147448	0x1474ee	6718	beq.b $147508
+0x147448	0x1474f0	0c000020	cmpi.b #$20, d0
+0x147448	0x1474f4	6712	beq.b $147508
+0x147448	0x1474f6	7000	moveq #$0, d0
+0x147448	0x1474f8	1002	move.b d2, d0
+0x147448	0x1474fa	2f00	move.l d0, -(a7)
+0x147448	0x1474fc	4eb9000de874	jsr $de874.l
+0x147448	0x147502	588f	addq.l #$4, a7
+0x147448	0x147504	2840	movea.l d0, a4
+0x147448	0x147506	600c	bra.b $147514
+0x147448	0x147508	5202	addq.b #$1, d2
+0x147448	0x14750a	45ea000a	lea.l $a(a2), a2
+0x147448	0x14750e	0c020028	cmpi.b #$28, d2
+0x147448	0x147512	65d0	bcs.b $1474e4
+0x147448	0x147514	42a7	clr.l -(a7)
+0x147448	0x147516	4eb9000de8c0	jsr $de8c0.l
+0x147448	0x14751c	2640	movea.l d0, a3
+0x147448	0x14751e	4202	clr.b d2
+0x147448	0x147520	6012	bra.b $147534
+0x147448	0x147522	0c2b00ff0004	cmpi.b #$ff, $4(a3)
+0x147448	0x147528	6604	bne.b $14752e
+0x147448	0x14752a	1802	move.b d2, d4
+0x147448	0x14752c	600c	bra.b $14753a
+0x147448	0x14752e	5202	addq.b #$1, d2
+0x147448	0x147530	47eb000c	lea.l $c(a3), a3
+0x147448	0x147534	0c020028	cmpi.b #$28, d2
+0x147448	0x147538	65e8	bcs.b $147522
+0x147448	0x14753a	7000	moveq #$0, d0
+0x147448	0x14753c	102d0001	move.b $1(a5), d0
+0x147448	0x147540	2200	move.l d0, d1
+0x147448	0x147542	e788	lsl.l #$3, d0
+0x147448	0x147544	d081	add.l d1, d0
+0x147448	0x147546	720a	moveq #$a, d1
+0x147448	0x147548	4eb90015fd1e	jsr $15fd1e.l
+0x147448	0x14754e	15400003	move.b d0, $3(a2)
+0x147448	0x147552	156a00030002	move.b $3(a2), $2(a2)
+0x147448	0x147558	156d00020004	move.b $2(a5), $4(a2)
+0x147448	0x14755e	156d00030005	move.b $3(a5), $5(a2)
+0x147448	0x147564	422a0006	clr.b $6(a2)
+0x147448	0x147568	4252	clr.w (a2)
+0x147448	0x14756a	15440007	move.b d4, $7(a2)
+0x147448	0x14756e	157c00200008	move.b #$20, $8(a2)
+0x147448	0x147574	4254	clr.w (a4)
+0x147448	0x147576	426c0002	clr.w $2(a4)
+0x147448	0x14757a	426c0004	clr.w $4(a4)
+0x147448	0x14757e	426c0006	clr.w $6(a4)
+0x147448	0x147582	197c00190008	move.b #$19, $8(a4)
+0x147448	0x147588	197c00320009	move.b #$32, $9(a4)
+0x147448	0x14758e	103900ff0017	move.b $ff0017.l, d0
+0x147448	0x147594	00000080	ori.b #$80, d0
+0x147448	0x147598	1940001b	move.b d0, $1b(a4)
+0x147448	0x14759c	426c000a	clr.w $a(a4)
+0x147448	0x1475a0	4202	clr.b d2
+0x147448	0x1475a2	7000	moveq #$0, d0
+0x147448	0x1475a4	1002	move.b d2, d0
+0x147448	0x1475a6	2040	movea.l d0, a0
+0x147448	0x1475a8	19bc00ff8816	move.b #$ff, $16(a4, a0.l)
+0x147448	0x1475ae	7000	moveq #$0, d0
+0x147448	0x1475b0	1002	move.b d2, d0
+0x147448	0x1475b2	d080	add.l d0, d0
+0x147448	0x1475b4	2040	movea.l d0, a0
+0x147448	0x1475b6	4274880c	clr.w $c(a4, a0.l)
+0x147448	0x1475ba	5202	addq.b #$1, d2
+0x147448	0x1475bc	0c020005	cmpi.b #$5, d2
+0x147448	0x1475c0	65e0	bcs.b $1475a2
+0x147448	0x1475c2	206efffc	movea.l -$4(a6), a0
+0x147448	0x1475c6	176800060006	move.b $6(a0), $6(a3)
+0x147448	0x1475cc	17430004	move.b d3, $4(a3)
+0x147448	0x1475d0	707f	moveq #$7f, d0
+0x147448	0x1475d2	9003	sub.b d3, d0
+0x147448	0x1475d4	17400007	move.b d0, $7(a3)
+0x147448	0x1475d8	206efffc	movea.l -$4(a6), a0
+0x147448	0x1475dc	176800050005	move.b $5(a0), $5(a3)
+0x147448	0x1475e2	206efffc	movea.l -$4(a6), a0
+0x147448	0x1475e6	376800080008	move.w $8(a0), $8(a3)
+0x147448	0x1475ec	302d0006	move.w $6(a5), d0
+0x147448	0x1475f0	906b0008	sub.w $8(a3), d0
+0x147448	0x1475f4	7200	moveq #$0, d1
+0x147448	0x1475f6	122b0006	move.b $6(a3), d1
+0x147448	0x1475fa	9041	sub.w d1, d0
+0x147448	0x1475fc	3740000a	move.w d0, $a(a3)
+0x147448	0x147600	207900ff8cb8	movea.l $ff8cb8.l, a0
+0x147448	0x147606	42280023	clr.b $23(a0)
+0x147448	0x14760a	4cee3c1cffe0	movem.l -$20(a6), d2-d4/a2-a5
+0x147448	0x147610	4e5e	unlk a6
+0x147448	0x147612	4e75	rts
+0x14731e	0x14731e	48e73020	movem.l d2-d3/a2, -(a7)
+0x14731e	0x147322	242f0014	move.l $14(a7), d2
+0x14731e	0x147326	262f0010	move.l $10(a7), d3
+0x14731e	0x14732a	247c00ff8cc8	movea.l #$ff8cc8, a2
+0x14731e	0x147330	4a42	tst.w d2
+0x14731e	0x147332	6612	bne.b $147346
+0x14731e	0x147334	7000	moveq #$0, d0
+0x14731e	0x147336	1003	move.b d3, d0
+0x14731e	0x147338	e588	lsl.l #$2, d0
+0x14731e	0x14733a	d0b900ffa524	add.l $ffa524.l, d0
+0x14731e	0x147340	2040	movea.l d0, a0
+0x14731e	0x147342	4290	clr.l (a0)
+0x14731e	0x147344	603e	bra.b $147384
+0x14731e	0x147346	2012	move.l (a2), d0
+0x14731e	0x147348	223c5d588b65	move.l #$5d588b65, d1
+0x14731e	0x14734e	4eb90015fcf4	jsr $15fcf4.l
+0x14731e	0x147354	5280	addq.l #$1, d0
+0x14731e	0x147356	2480	move.l d0, (a2)
+0x14731e	0x147358	e088	lsr.l #$8, d0
+0x14731e	0x14735a	02407fff	andi.w #$7fff, d0
+0x14731e	0x14735e	02800000ffff	andi.l #$ffff, d0
+0x14731e	0x147364	7200	moveq #$0, d1
+0x14731e	0x147366	3202	move.w d2, d1
+0x14731e	0x147368	4eb90015fdce	jsr $15fdce.l
+0x14731e	0x14736e	02800000ffff	andi.l #$ffff, d0
+0x14731e	0x147374	7200	moveq #$0, d1
+0x14731e	0x147376	1203	move.b d3, d1
+0x14731e	0x147378	e589	lsl.l #$2, d1
+0x14731e	0x14737a	d2b900ffa524	add.l $ffa524.l, d1
+0x14731e	0x147380	2041	movea.l d1, a0
+0x14731e	0x147382	2080	move.l d0, (a0)
+0x14731e	0x147384	4cdf040c	movem.l (a7)+, d2-d3/a2
+0x14731e	0x147388	4e75	rts
+0x14731e	0x14738a	7000	moveq #$0, d0
+0x14731e	0x14738c	102f0007	move.b $7(a7), d0
+0x14731e	0x147390	e588	lsl.l #$2, d0
+0x14731e	0x147392	d0b900ffa524	add.l $ffa524.l, d0
+0x14731e	0x147398	2040	movea.l d0, a0
+0x14731e	0x14739a	2010	move.l (a0), d0
+0x14731e	0x14739c	e188	lsl.l #$8, d0
+0x14731e	0x14739e	23c000ff8cc8	move.l d0, $ff8cc8.l
+0x14731e	0x1473a4	4e75	rts
+0x14731e	0x1473a6	203900ff8cc8	move.l $ff8cc8.l, d0
+0x14731e	0x1473ac	e088	lsr.l #$8, d0
+0x14731e	0x1473ae	02800000ffff	andi.l #$ffff, d0
+0x14731e	0x1473b4	7200	moveq #$0, d1
+0x14731e	0x1473b6	122f0007	move.b $7(a7), d1
+0x14731e	0x1473ba	e589	lsl.l #$2, d1
+0x14731e	0x1473bc	d2b900ffa524	add.l $ffa524.l, d1
+0x14731e	0x1473c2	2041	movea.l d1, a0
+0x14731e	0x1473c4	2080	move.l d0, (a0)
+0x14731e	0x1473c6	4e75	rts
+0x0ea9b4	0x0ea9b4	48e70c30	movem.l d4-d5/a2-a3, -(a7)
+0x0ea9b4	0x0ea9b8	4ab900ff7458	tst.l $ff7458.l
+0x0ea9b4	0x0ea9be	6724	beq.b $ea9e4
+0x0ea9b4	0x0ea9c0	08f9000700ff6ea0	bset.b #$7, $ff6ea0.l
+0x0ea9b4	0x0ea9c8	600000d2	bra.w $eaa9c
+0x0ea9b4	0x0ea9cc	4cdf0c30	movem.l (a7)+, d4-d5/a2-a3
+0x0ea9b4	0x0ea9d0	4e75	rts
+0x0ea9b4	0x0ea9d2	48e70c30	movem.l d4-d5/a2-a3, -(a7)
+0x0ea9b4	0x0ea9d6	7000	moveq #$0, d0
+0x0ea9b4	0x0ea9d8	103900ff0017	move.b $ff0017.l, d0
+0x0ea9b4	0x0ea9de	0c00006e	cmpi.b #$6e, d0
+0x0ea9b4	0x0ea9e2	6514	bcs.b $ea9f8
+0x0ea9b4	0x0ea9e4	4879003e56ad	pea.l $3e56ad.l
+0x0ea9b4	0x0ea9ea	4eb900133d44	jsr $133d44.l
+0x0ea9b4	0x0ea9f0	588f	addq.l #$4, a7
+0x0ea9b4	0x0ea9f2	7000	moveq #$0, d0
+0x0ea9b4	0x0ea9f4	600000a8	bra.w $eaa9e
+0x0ea9b4	0x0ea9f8	c0fc0026	mulu.w #$26, d0
+0x0ea9b4	0x0ea9fc	068000ff110c	addi.l #$ff110c, d0
+0x0ea9b4	0x0eaa02	2640	movea.l d0, a3
+0x0ea9b4	0x0eaa04	7000	moveq #$0, d0
+0x0ea9b4	0x0eaa06	1003	move.b d3, d0
+0x0ea9b4	0x0eaa08	2f00	move.l d0, -(a7)
+0x0ea9b4	0x0eaa0a	4eb9000dea3c	jsr $dea3c.l
+0x0ea9b4	0x0eaa10	588f	addq.l #$4, a7
+0x0ea9b4	0x0eaa12	2440	movea.l d0, a2
+0x0ea9b4	0x0eaa14	508a	addq.l #$8, a2
+0x0ea9b4	0x0eaa16	7800	moveq #$0, d4
+0x0ea9b4	0x0eaa18	0c120001	cmpi.b #$1, (a2)
+0x0ea9b4	0x0eaa1c	673c	beq.b $eaa5a
+0x0ea9b4	0x0eaa1e	4eb9000de53a	jsr $de53a.l
+0x0ea9b4	0x0eaa24	4eb9000e44ce	jsr $e44ce.l
+0x0ea9b4	0x0eaa2a	48780001	pea.l $1.w
+0x0ea9b4	0x0eaa2e	7000	moveq #$0, d0
+0x0ea9b4	0x0eaa30	1012	move.b (a2), d0
+0x0ea9b4	0x0eaa32	2f00	move.l d0, -(a7)
+0x0ea9b4	0x0eaa34	4878066a	pea.l $66a.w
+0x0ea9b4	0x0eaa38	4eb9000de23c	jsr $de23c.l
+0x0ea9b4	0x0eaa3e	4297	clr.l (a7)
+0x0ea9b4	0x0eaa40	4eb9000dec7e	jsr $dec7e.l
+0x0ea9b4	0x0eaa46	2800	move.l d0, d4
+0x0ea9b4	0x0eaa48	4eb9000e1f44	jsr $e1f44.l
+0x0ea9b4	0x0eaa4e	4fef000c	lea.l $c(a7), a7
+0x0ea9b4	0x0eaa52	4a84	tst.l d4
+0x0ea9b4	0x0eaa54	679c	beq.b $ea9f2
+0x0ea9b4	0x0eaa56	5344	subq.w #$1, d4
+0x0ea9b4	0x0eaa58	9912	sub.b d4, (a2)
+0x0ea9b4	0x0eaa5a	204b	movea.l a3, a0
+0x0ea9b4	0x0eaa5c	61006ef2	bsr.w $f1950
+0x0ea9b4	0x0eaa60	41eb000e	lea.l $e(a3), a0
+0x0ea9b4	0x0eaa64	7000	moveq #$0, d0
+0x0ea9b4	0x0eaa66	1003	move.b d3, d0
+0x0ea9b4	0x0eaa68	04000091	subi.b #$91, d0
+0x0ea9b4	0x0eaa6c	e508	lsl.b #$2, d0
+0x0ea9b4	0x0eaa6e	43fa0034	lea.l $eaaa4(pc), a1
+0x0ea9b4	0x0eaa72	43f10000	lea.l (a1, d0.w), a1
+0x0ea9b4	0x0eaa76	7a03	moveq #$3, d5
+0x0ea9b4	0x0eaa78	1019	move.b (a1)+, d0
+0x0ea9b4	0x0eaa7a	0c00000a	cmpi.b #$a, d0
+0x0ea9b4	0x0eaa7e	6416	bcc.b $eaa96
+0x0ea9b4	0x0eaa80	2204	move.l d4, d1
+0x0ea9b4	0x0eaa82	0c3000290000	cmpi.b #$29, (a0, d0.w)
+0x0ea9b4	0x0eaa88	6508	bcs.b $eaa92
+0x0ea9b4	0x0eaa8a	53300000	subq.b #$1, (a0, d0.w)
+0x0ea9b4	0x0eaa8e	51c9fff2	dbra d1, $eaa82
+0x0ea9b4	0x0eaa92	51cdffe4	dbra d5, $eaa78
+0x0ea9b4	0x0eaa96	204b	movea.l a3, a0
+0x0ea9b4	0x0eaa98	61006e0c	bsr.w $f18a6
+0x0ea9b4	0x0eaa9c	7001	moveq #$1, d0
+0x0ea9b4	0x0eaa9e	4cdf0c30	movem.l (a7)+, d4-d5/a2-a3
+0x0ea9b4	0x0eaaa2	4e75	rts
+0x0f76c5	0x0f76c5	ff48	.byte 0xff, 0x48
+0x0f76c5	0x0f76c7	e70b	lsl.b #$3, d3
+0x0f76c5	0x0f76c9	007438c42a00	ori.w #$38c4, (a4, d2.l * 2)
+0x0f76c5	0x0f76cf	1ce6	move.b -(a6), (a6)+
+0x0f76c5	0x0f76d1	0ab43900ffaa256f0000	eori.l #$3900ffaa, ([a4])
+0x0f76c5	0x0f76db	ac2f	.byte 0xac, 0x2f
+0x0f76c5	0x0f76dd	044e	.byte 0x04, 0x4e
+0x0f76c5	0x0f76df	b900	eor.b d4, d0
+0x0f76c5	0x0f76e1	0de97e26	bset.b d6, $7e26(a1)
+0x0f76c5	0x0f76e5	4058	negx.w (a0)+
+0x0f76c5	0x0f76e7	8f7a	.byte 0x8f, 0x7a
+0x0f76c5	0x0f76e9	001a2b00	ori.b #$0, (a2)+
+0x0f76c5	0x0f76ed	1a0c	.byte 0x1a, 0x0c
+0x0f76c5	0x0f76ef	0500	btst.l d2, d0
+0x0f76c5	0x0f76f1	5064	addq.w #$8, -(a4)
+0x0f76c5	0x0f76f3	00009272	ori.b #$72, d0
+0x0f76c5	0x0f76f7	00122b00	ori.b #$0, (a2)
+0x0f76c5	0x0f76fb	1bc2	.byte 0x1b, 0xc2
+0x0f76c5	0x0f76fd	fc00	dc.w $fc00
+0x0f76c5	0x0f76ff	0ab2526e00008230	eori.l #$526e0000, $30(a2, a0.w)
+0x0f76c5	0x0f7707	0561	bchg.b d2, -(a1)
+0x0f76c5	0x0f7709	0019b00c	ori.b #$c, (a1)+
+0x0f76c5	0x0f770d	3200	move.w d0, d1
+0x0f76c5	0x0f770f	5000	addq.b #$8, d0
+0x0f76c5	0x0f7711	0e64	.byte 0x0e, 0x64
+0x0f76c5	0x0f7713	7278	moveq #$78, d1
+0x0f76c5	0x0f7715	0398	bclr.b d1, (a0)+
+0x0f76c5	0x0f7717	41c8	.byte 0x41, 0xc8
+0x0f76c5	0x0f7719	c23e	.byte 0xc2, 0x3e
+0x0f76c5	0x0f771b	0276320c0700	andi.w #$320c, (a6, d0.w * 8)
+0x0f76c5	0x0f7721	0365	bchg.b d1, -(a5)
+0x0f76c5	0x0f7723	0a260755	eori.b #$55, -(a6)
+0x0f76c5	0x0f7727	43c6	.byte 0x43, 0xc6
+0x0f76c5	0x0f7729	fc00	dc.w $fc00
+0x0f76c5	0x0f772b	327e	.byte 0x32, 0x7e
+0x0f76c5	0x0f772d	0353	bchg.b d1, (a3)
+0x0f76c5	0x0f772f	4774	.byte 0x47, 0x74
+0x0f76c5	0x0f7731	0ad4	.byte 0x0a, 0xd4
+0x0f76c5	0x0f7733	4561	.byte 0x45, 0x61
+0x0f76c5	0x0f7735	001070bc	ori.b #$bc, (a0)
+0x0f76c5	0x0f7739	4464	neg.w -(a4)
+0x0f76c5	0x0f773b	0238063a2b00	andi.b #$3a, $2b00.w
+0x0f76c5	0x0f7741	1822	move.b -(a2), d4
+0x0f76c5	0x0f7743	0570644e	bchg.b d2, $4e(a0, d6.w)
+0x0f76c5	0x0f7747	b900	eor.b d4, d0
+0x0f76c5	0x0f7749	15fc	.byte 0x15, 0xfc
+0x0f76c5	0x0f774b	f42a	dc.w $f42a
+0x0f76c5	0x0f774d	004e	.byte 0x00, 0x4e
+0x0f76c5	0x0f774f	b900	eor.b d4, d0
+0x0f76c5	0x0f7751	0ef2	.byte 0x0e, 0xf2
+0x0f76c5	0x0f7753	2a2c006b	move.l $6b(a4), d5
+0x0f76c5	0x0f7757	2e0c	move.l a4, d7
+0x0f76c5	0x0f7759	8600	or.b d0, d3
+0x0f76c5	0x0f775b	0f42	bchg.b d7, d2
+0x0f76c5	0x0f775d	4065	negx.w -(a5)
+0x0f76c5	0x0f775f	2622	move.l -(a2), d3
+0x0f76c5	0x0f7761	054eb900	movep.l -$4700(a6), d2
+0x0f76c5	0x0f7765	15fd	.byte 0x15, 0xfd
+0x0f76c5	0x0f7767	1eb04464	move.b $64(a0, d4.w), (a7)
+0x0f76c5	0x0f776b	023800200422	andi.b #$20, $422.w
+0x0f76c5	0x0f7771	054eb900	movep.l -$4700(a6), d2
+0x0f76c5	0x0f7775	15fc	.byte 0x15, 0xfc
+0x0f76c5	0x0f7777	f49c	dc.w $f49c
+0x0f76c5	0x0f7779	8020	or.b -(a0), d0
+0x0f76c5	0x0f777b	064e	.byte 0x06, 0x4e
+0x0f76c5	0x0f777d	b900	eor.b d4, d0
+0x0f76c5	0x0f777f	0ef2	.byte 0x0e, 0xf2
+0x0f76c5	0x0f7781	3a61	movea.w -(a1), a5
+0x0f76c5	0x0f7783	00116a4c	ori.b #$4c, (a1)
+0x0f76c5	0x0f7787	df00	addx.b d0, d7
+0x0f76c5	0x0f7789	d04e	add.w a6, d0

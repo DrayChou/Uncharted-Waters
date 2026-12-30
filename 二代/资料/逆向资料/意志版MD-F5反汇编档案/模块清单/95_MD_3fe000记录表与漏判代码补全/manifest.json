@@ -1,0 +1,58 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0x0F6CB8–0x0F6D2E代码常量/分支；capstone M68K反汇编；81/85号helper字典；67号unknown并集重算。",
+  "scope": "确认0x3FE000–0x400000整段为两张3字节记录表(2379项/793项)后段+4B零尾，并识别0x3FDAD0/0x3FF6B1表边界；补反汇编6段漏判代码(3023B)并生成函数候选；重算覆盖与剩余分类。",
+  "counts": {
+    "tables_records": 3172,
+    "table_region_bytes": 9520,
+    "code_gap_segments": 6,
+    "code_gap_bytes": 3023,
+    "code_gap_instructions": 951,
+    "code_gap_functions": 30,
+    "resolved_after": 870288,
+    "remaining_after": 595059
+  },
+  "limits": [
+    "0x3FDAD0/0x3FF6B1表大小由代码d0=0x94B及divu #3与分支基址推出，边界与表项数精确吻合；记录内三字节语义未逐字段命名。",
+    "6处漏判代码段补反汇编并计入代码候选，覆盖口径同81/85号不计已归类；函数边界为启发式。",
+    "0x0B03F5–0x0B9110仍为未识别高熵区；其余小间隙与代码函数语义未定名；无动态验证。"
+  ],
+  "files": {
+    "table-A-2379x3.tsv": {
+      "bytes": 73767,
+      "sha256": "ed0fcdb5160cbb9b920e8f1839140723f1ac4cefff002608b7c09b2f7764ae48"
+    },
+    "table-B-793x3.tsv": {
+      "bytes": 23652,
+      "sha256": "bbf9935221826f0a99fff0e14a71f5d8a7311942ec25aa4c69287c85c7cfa702"
+    },
+    "tables-3fdad0-400000.bin": {
+      "bytes": 9520,
+      "sha256": "673d37e6930557a03a239e522769d4f031cc2c55c4bcd2230dca1af4ea158698"
+    },
+    "tables-3fe000.tsv": {
+      "bytes": 770,
+      "sha256": "3922abd3b6f6287793782aab21208c0f168570c3d1a2caf4539b15f8ef067e07"
+    },
+    "code-gaps-disasm.tsv": {
+      "bytes": 39056,
+      "sha256": "634ecd05937d6922b94023387c42ae0528fbe328bd301fa0233862793551b913"
+    },
+    "code-gaps-functions.tsv": {
+      "bytes": 2699,
+      "sha256": "4cf0ad4e0dbf6cedefc98df17fc3f62a3c4a4980d22f3f676daa53a1abaa2ca3"
+    },
+    "code-gaps-calls.tsv": {
+      "bytes": 1593,
+      "sha256": "5af8ba74108b504d857bb6349cad60bec90a636f67c883b848bc6e25516e1532"
+    },
+    "code-gaps-summary.tsv": {
+      "bytes": 295,
+      "sha256": "fe8b26193112bd8fef7cc08c876b822f0ce24f163c0c6ce04cdc856db0085785"
+    },
+    "coverage-correction-v10.tsv": {
+      "bytes": 349,
+      "sha256": "b33cfb0112ce9f955a293f3a0f28298fb175ded45955e4ce2cb8c0d8a3a591c2"
+    }
+  }
+}

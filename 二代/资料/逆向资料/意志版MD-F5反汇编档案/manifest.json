@@ -4,11 +4,11 @@
   "source_tag": "archive-v1.18",
   "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
   "counts": {
-    "files": 1723,
-    "bytes": 102786798,
-    "reports_md": 132,
-    "data_tsv": 533,
-    "module_manifests": 93,
+    "files": 1730,
+    "bytes": 102806560,
+    "reports_md": 133,
+    "data_tsv": 538,
+    "module_manifests": 94,
     "scripts": 167,
     "audio": 53,
     "screenshots": 258,
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 6041,
-      "sha256": "1b263e810c3a1a1cbacbb04025d9bd09976946377b68a496ba7044cf5174a468"
+      "bytes": 6120,
+      "sha256": "e4d34ea6b7bd9ccb96d188660cfc3b12b354b76346a52875601a4ab59367aa5e"
     },
     {
       "path": "分析脚本/05_DOS繁中/既有提取/tools/decode_all_text.py",
@@ -5157,6 +5157,11 @@
       "sha256": "622b08e28e3e8f0d85534de285536d49c5d1d0ba9b1f59b265b4b242d74c8571"
     },
     {
+      "path": "报告/101_MD_全面提取核对报告/README.md",
+      "bytes": 2203,
+      "sha256": "8b175cf5a268a4e9aa0c6e9e7e2c30a5375646269a509baa7f72bd6a231f0027"
+    },
+    {
       "path": "数据表/01_MD_PicoDrive/achievement-ships-3.tsv",
       "bytes": 239,
       "sha256": "0cea6e1e53c189a82569bc04bd0731177c141246a07b78af687ade8638e88876"
@@ -5610,6 +5615,31 @@
       "path": "数据表/100_MD_接口字典扩容与函数重标注/subsystem-summary-v2.tsv",
       "bytes": 1272,
       "sha256": "00ddb780f43adcb234bf46454d45b91fff23d07e8ed1b8747895fb6f29f8b0f0"
+    },
+    {
+      "path": "数据表/101_MD_全面提取核对报告/extracted-summary.tsv",
+      "bytes": 1696,
+      "sha256": "b928e70cfd29d4681f3049f5183af5206721bd612740bccbd7f0145477e78775"
+    },
+    {
+      "path": "数据表/101_MD_全面提取核对报告/final-coverage.tsv",
+      "bytes": 572,
+      "sha256": "bac155852b5c746f735c6e7dacf701ecc9be43650baf853658a3579e0b2739f7"
+    },
+    {
+      "path": "数据表/101_MD_全面提取核对报告/not-extracted-summary.tsv",
+      "bytes": 868,
+      "sha256": "70b4664ea7080c102adb2a5fa50a084cd60cd20247395a0656536100666da810"
+    },
+    {
+      "path": "数据表/101_MD_全面提取核对报告/remaining-noncode-intervals.tsv",
+      "bytes": 11973,
+      "sha256": "de4a66b2a63cec85f5ffae57bf05c9e55ae9176b33654f9ad4d7142eaeedb2d1"
+    },
+    {
+      "path": "数据表/101_MD_全面提取核对报告/verification-status.tsv",
+      "bytes": 726,
+      "sha256": "9e70c1baef22af9a37ac2ae07c4abf760d2b62893bccee6df226ba41bc49e75a"
     },
     {
       "path": "数据表/10_MD_F5原表/原表索引.tsv",
@@ -7910,6 +7940,11 @@
       "path": "模块清单/100_MD_接口字典扩容与函数重标注/manifest.json",
       "bytes": 1993,
       "sha256": "d7b390812e8821f2e58901b39fe2c41257d4bee8c7cc88429d6923acded01e22"
+    },
+    {
+      "path": "模块清单/101_MD_全面提取核对报告/manifest.json",
+      "bytes": 1645,
+      "sha256": "98b8cf573bce897561c1fb59fc90c2361ff074c39a421244c950a0c89f00b3c6"
     },
     {
       "path": "模块清单/13_MD_显存图块/manifest.json",

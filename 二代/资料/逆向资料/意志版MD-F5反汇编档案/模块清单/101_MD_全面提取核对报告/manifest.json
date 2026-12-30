@@ -1,0 +1,43 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "coverage_state全部跨度并集；81/95/97代码跨度；98号剩余清单；模块文件实际行数。",
+  "scope": "全面核对：重算精确最终覆盖与剩余分类；汇总已提取成果与未提取项；输出剩余非代码136区间及验证边界。",
+  "counts": {
+    "rom_bytes": 4194304,
+    "resolved_unknown": 877773,
+    "remaining_total": 587574,
+    "code_in_gaps": 536072,
+    "noncode_in_gaps": 51502,
+    "noncode_intervals": 136
+  },
+  "limits": [
+    "本报告为静态核对；未做模拟器动态验证。",
+    "代码候选已反汇编但非已归类数据；非代码残余未逐块定名。"
+  ],
+  "files": {
+    "README.md": {
+      "bytes": 2203,
+      "sha256": "8b175cf5a268a4e9aa0c6e9e7e2c30a5375646269a509baa7f72bd6a231f0027"
+    },
+    "final-coverage.tsv": {
+      "bytes": 572,
+      "sha256": "bac155852b5c746f735c6e7dacf701ecc9be43650baf853658a3579e0b2739f7"
+    },
+    "extracted-summary.tsv": {
+      "bytes": 1696,
+      "sha256": "b928e70cfd29d4681f3049f5183af5206721bd612740bccbd7f0145477e78775"
+    },
+    "not-extracted-summary.tsv": {
+      "bytes": 868,
+      "sha256": "70b4664ea7080c102adb2a5fa50a084cd60cd20247395a0656536100666da810"
+    },
+    "remaining-noncode-intervals.tsv": {
+      "bytes": 11973,
+      "sha256": "de4a66b2a63cec85f5ffae57bf05c9e55ae9176b33654f9ad4d7142eaeedb2d1"
+    },
+    "verification-status.tsv": {
+      "bytes": 726,
+      "sha256": "9e70c1baef22af9a37ac2ae07c4abf760d2b62893bccee6df226ba41bc49e75a"
+    }
+  }
+}

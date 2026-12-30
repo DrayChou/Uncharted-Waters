@@ -1,0 +1,34 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "0xDB434 XOR格式(模块86已验证)；代码调用点0x0FD8CA/0x0FD8DE/0x0FD8FA/0x0F58AE；67号unknown.tsv并集重算。",
+  "scope": "识别0x30F7F0–0x311200为4条DB434 XOR流并精确铺满，解码6656B；登记覆盖。",
+  "counts": {
+    "streams": 4,
+    "source_bytes": 6672,
+    "decoded_bytes": 6656,
+    "resolved_after": 825890,
+    "remaining_after": 639457
+  },
+  "limits": [
+    "4条流按已验证DB434格式解码(4B头+大端long XOR递增key)，输出均为32B倍数；无外部期望输出，未做VDP运行验证。",
+    "0x0B03F5–0x0B9110、0x3FE000–0x400000与其余小间隙仍未定名；代码候选语义未逐函数命名。"
+  ],
+  "files": {
+    "db434-extra-streams.tsv": {
+      "bytes": 1153,
+      "sha256": "9bc933f435d3d6b183b0308668080bb77fcff574f5730ec6db5bbce7d56b977c"
+    },
+    "db434-extra-decoded.bin": {
+      "bytes": 6656,
+      "sha256": "ad6c13ec9cc5776a02be603c373be0db497275c67fbfc8c8b7b104fcef1da767"
+    },
+    "region-30f7f0.tsv": {
+      "bytes": 205,
+      "sha256": "0cffcf9da793b87a0fa9d3723c608275883d165dbd471657ad14db61e63e2451"
+    },
+    "coverage-correction-v7.tsv": {
+      "bytes": 222,
+      "sha256": "231f18fef9f759211eefdcec09c32261163bd1c274d1e7cad4ae6090b16599f1"
+    }
+  }
+}

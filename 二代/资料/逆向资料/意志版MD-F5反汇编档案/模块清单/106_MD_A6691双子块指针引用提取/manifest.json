@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "e8cb62a0f3fbbb2b3f78a492f84b749a2f51bba3fff39fc7edf4aab4067b31cb",
+  "source": "ROM指针表0x1AE85A(指向0x000A6694/0x000A66AC)；67号unknown并集重算。",
+  "scope": "将0xA6691–0xA66C4拆为3B零前缀+两个24B指针引用块(0x1AE862/0x1AE866)并登记覆盖。",
+  "counts": {
+    "bytes": 51,
+    "blocks": 2,
+    "resolved_after": 884137,
+    "remaining_after": 581210
+  },
+  "limits": [
+    "两个24B块按指针表边界提取，内部语义未定名；其余残片未变。"
+  ],
+  "files": {
+    "a6691-subblocks.bin": {
+      "bytes": 51,
+      "sha256": "11eb436f776d41da63b1dec49a68a2640cc7412e3a03d00ae12af466c306bd66"
+    },
+    "a6691-subblocks.tsv": {
+      "bytes": 582,
+      "sha256": "987d5a616c33f4b3c5f0625a1f36df1bb2867401887d9d7985c392033a490a7b"
+    },
+    "a6691-evidence.tsv": {
+      "bytes": 316,
+      "sha256": "432c9f3e009016590097673ac358b8e38a82a51f41567a7836ec9f57a7beda4c"
+    },
+    "coverage-correction-v16.tsv": {
+      "bytes": 227,
+      "sha256": "90ad39feaef25183e6819374901eacfae2adc91e54e3970f68cbea2bfdbb0155"
+    }
+  }
+}
